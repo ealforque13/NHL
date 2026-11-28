@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T21:33:37.709Z",
-  "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-11-28T22:48:28.541895+00:00",
+  "sourceUpdatedAt": "2026-11-28T23:42:39.785Z",
+  "sourceDescription": "Pittsburgh Penguins",
+  "cachedAtUTC": "2026-11-28T23:46:08.968151+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ville Koivunen",
-        "number": 41,
+        "name": "Avery Hayes",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34677,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
+        "sourcePlayerId": 29767,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29767/PIT_85_Hayes.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Avery Hayes",
-        "number": null,
+        "name": "Justin Brazeau",
+        "number": 15,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29767,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29767/PIT_85_Hayes.png",
+        "sourcePlayerId": 28622,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28622/PIT_16__Brazeau.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Justin Brazeau",
-        "number": 15,
+        "name": "Ville Koivunen",
+        "number": 41,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 28622,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28622/PIT_16__Brazeau.png",
+        "sourcePlayerId": 34677,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

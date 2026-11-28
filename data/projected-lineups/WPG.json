@@ -3,9 +3,9 @@
   "teamName": "Winnipeg Jets",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29186/WPG_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T16:45:02.557Z",
-  "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-28T22:48:47.342365+00:00",
+  "sourceUpdatedAt": "2026-11-28T23:44:08.746Z",
+  "sourceDescription": "Mitchell Clinton",
+  "cachedAtUTC": "2026-11-28T23:46:27.860682+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tyrel Bauer",
-        "number": 77,
+        "name": "Nino Niederreiter",
+        "number": 62,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29948,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29948/WPG_77__Bauer.png",
+        "sourcePlayerId": 1553,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/WPG_62_Niederreiter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Mario Ferraro",
-        "number": 38,
+        "name": "Haydn Fleury",
+        "number": 24,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 27666,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27666/WPG_38__Ferraro.png",
+        "sourcePlayerId": 2369,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2369/WPG_24_Fleury.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Henry Thrun",
-        "number": 8,
+        "name": "Mario Ferraro",
+        "number": 38,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 30428,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30428/WPG_8_Thrun.png",
+        "sourcePlayerId": 27666,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27666/WPG_38__Ferraro.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
