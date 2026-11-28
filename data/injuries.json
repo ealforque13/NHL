@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T12:56:08.045814+00:00",
+  "updatedAt": "2026-11-28T18:46:33.100278+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -40,8 +40,8 @@
     },
     "8475690": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "Tanev (lower body) was placed on injured reserve Saturday, David Alter of The Hockey News reports.",
+      "status": "Injured Reserve",
       "team": "TOR"
     },
     "8475786": {
@@ -88,7 +88,7 @@
     },
     "8476874": {
       "injured": true,
-      "description": "ir",
+      "description": "Maatta(upper body) is expected to travel with Minnesota during the team's upcoming three-game road trip, per Michael Russo of The Athletic.",
       "status": "Injured Reserve",
       "team": "MIN"
     },
@@ -148,8 +148,8 @@
     },
     "8477479": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "Bertuzzi (illness) will be a game-time call against Minnesota on Sunday, per Ben Pope of the Chicago Sun-Times.",
+      "status": "Day-To-Day",
       "team": "CHI"
     },
     "8477492": {
@@ -196,8 +196,8 @@
     },
     "8477956": {
       "injured": true,
-      "description": "Pastrnak sustained a lower-body injury and is unlikely to return to Friday's game against Toronto.",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "BOS"
     },
     "8477998": {
@@ -206,22 +206,16 @@
       "status": "Injured Reserve",
       "team": "OTT"
     },
-    "8478057": {
-      "injured": true,
-      "description": "out",
-      "status": "Out",
-      "team": "TOR"
-    },
     "8478413": {
       "injured": true,
-      "description": "Greenway missed Friday's game versus the Rangers due to an upper-body injury, Ben Pope of the Chicago Sun-Times reports.",
+      "description": "Greenway (upper body) is considered a game-time decision for Sunday's home clash against the Wild, per Ben Pope of the Chicago Sun-Times.",
       "status": "Day-To-Day",
       "team": "CHI"
     },
     "8478416": {
       "injured": true,
-      "description": "Cernak (illness) is expected to miss Friday's game against Ottawa, per Gabby Shirley of the Lightning's official site.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8478421": {
@@ -238,8 +232,8 @@
     },
     "8478458": {
       "injured": true,
-      "description": "Roslovic (upper body) is expected to miss Friday's road clash against the Bruins, per Mark Masters of TSN.",
-      "status": "Out",
+      "description": "Roslovic (upper body) will be a game-time decision against Pittsburgh on Saturday, per Mark Masters of TSN.",
+      "status": "Day-To-Day",
       "team": "TOR"
     },
     "8478465": {
@@ -286,21 +280,15 @@
     },
     "8480015": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "Tippett (lower body) will be a game-time decision against the Islanders on Saturday, per Jackie Spiegel of The Philadelphia Inquirer.",
+      "status": "Day-To-Day",
       "team": "PHI"
     },
     "8480039": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "COL"
-    },
-    "8480068": {
-      "injured": true,
-      "description": "Poehling (knee) is expected back in the short term, with head coach Joel Quenneville telling reporters, \"He's close. Would love to see him in by the weekend. We'll see,\" Derek Lee of The Hockey News reports.",
-      "status": "Injured Reserve",
-      "team": "ANA"
     },
     "8480078": {
       "injured": true,
@@ -352,8 +340,8 @@
     },
     "8480990": {
       "injured": true,
-      "description": "Chisholm (illness) is expected to miss Friday's game against Calgary, per Amanda Stein of the Devils' official site.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "NJD"
     },
     "8480995": {
@@ -373,12 +361,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "NYI"
-    },
-    "8481028": {
-      "injured": true,
-      "description": "Pospisil (upper body) didn't travel with his teammates for the start of Calgary's five-game road trip, per Eric Francis of Sportsnet on Monday.",
-      "status": "Out",
-      "team": "CGY"
     },
     "8481524": {
       "injured": true,
@@ -412,15 +394,9 @@
     },
     "8482171": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "DET"
-    },
-    "8482176": {
-      "injured": true,
-      "description": "Kaiser was suspended for three games by the NHL Department of Player Safety on Sunday for an illegal check to the head against Calgary's Martin Pospisil (upper body) on Saturday.",
-      "status": "Suspension",
-      "team": "CHI"
     },
     "8482475": {
       "injured": true,
@@ -439,6 +415,12 @@
       "description": "ir-lt",
       "status": "Injured Reserve",
       "team": "COL"
+    },
+    "8482747": {
+      "injured": true,
+      "description": "Othmann (upper body) will miss the remainder of Calgary's road trip, according to Eric Francis of Sportsnet on Saturday.",
+      "status": "Out",
+      "team": "CGY"
     },
     "8482765": {
       "injured": true,
@@ -472,8 +454,8 @@
     },
     "8483485": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CBJ"
     },
     "8483500": {
@@ -500,12 +482,6 @@
       "status": "Injured Reserve",
       "team": "TOR"
     },
-    "8483565": {
-      "injured": true,
-      "description": "Blankenburg (upper body) is day-to-day, according to David Alter of The Hockey News on Saturday.",
-      "status": "Injured Reserve",
-      "team": "TOR"
-    },
     "8483669": {
       "injured": true,
       "description": "ir",
@@ -526,8 +502,8 @@
     },
     "8484145": {
       "injured": true,
-      "description": "Benson (upper body) will not play in Friday's home clash against the Penguins, per Rachel Lenzi of The Buffalo News.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "BUF"
     },
     "8484149": {
