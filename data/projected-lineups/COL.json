@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-11-28T16:37:56.172Z",
   "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-28T20:51:54.943792+00:00",
+  "cachedAtUTC": "2026-11-28T22:47:59.286406+00:00",
   "forwards": [
     [
       {
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Beckman",
-        "number": null,
+        "name": "Taylor Makar",
+        "number": 16,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 30436,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
+        "sourcePlayerId": 38433,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38433/COL_16__Makar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Taylor Makar",
-        "number": 16,
+        "name": "Adam Beckman",
+        "number": null,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 38433,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38433/COL_16__Makar.png",
+        "sourcePlayerId": 30436,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
