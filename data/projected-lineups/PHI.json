@@ -3,9 +3,9 @@
   "teamName": "Philadelphia Flyers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T16:31:20.751Z",
-  "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-28T19:57:06.423201+00:00",
+  "sourceUpdatedAt": "2026-11-28T20:21:51.168Z",
+  "sourceDescription": "Projected",
+  "cachedAtUTC": "2026-11-28T20:52:22.158532+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Michael Bunting",
-        "number": 58,
+        "name": "Porter Martone",
+        "number": null,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 3778,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3778/PHI_58__Bunting.png",
+        "sourcePlayerId": 37366,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,17 +93,27 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Porter Martone",
-        "number": null,
+        "name": "Matvei Michkov",
+        "number": 39,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 37366,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
+        "sourcePlayerId": 33997,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33997/PHI_39_Michkov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
+      {
+        "name": "Michael Bunting",
+        "number": 58,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 3778,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3778/PHI_58__Bunting.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
       {
         "name": "Sean Couturier",
         "number": 14,
@@ -183,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Simon Benoit",
-        "number": 44,
+        "name": "David Jiricek",
+        "number": null,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 26550,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26550/PHI_44__Benoit.png",
+        "sourcePlayerId": 34374,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34374/PHI_5_Jiricek.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -269,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Cole Knuble",
-        "number": 54,
+        "name": "Matvei Michkov",
+        "number": 39,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 33787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33787/PHI_54__Knuble.png",
+        "sourcePlayerId": 33997,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33997/PHI_39_Michkov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -417,16 +427,6 @@
       "sourcePlayerId": 34689,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34689/PHI_17__Grebenkin.png",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Matvei Michkov",
-      "number": 39,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 33997,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33997/PHI_39_Michkov.png",
-      "injuryStatus": "out",
       "gameTimeDecision": false
     },
     {

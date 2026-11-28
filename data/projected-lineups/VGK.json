@@ -3,18 +3,18 @@
   "teamName": "Vegas Golden Knights",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T16:02:06.108Z",
-  "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-28T19:57:26.014888+00:00",
+  "sourceUpdatedAt": "2026-11-28T20:43:05.585Z",
+  "sourceDescription": "Hannah Kirkell",
+  "cachedAtUTC": "2026-11-28T20:52:40.992907+00:00",
   "forwards": [
     [
       {
-        "name": "Brett Howden",
-        "number": 21,
+        "name": "Ivan Barbashev",
+        "number": 49,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2660,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2660/VGK_21_Howden.png",
+        "sourcePlayerId": 2737,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2737/VGK_49_Barbashev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -29,14 +29,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mark Stone",
-        "number": 61,
+        "name": "Braeden Bowman",
+        "number": 42,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1779,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1779/VGK_61_Stone.png",
+        "sourcePlayerId": 30925,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30925/VGK_42__Bowman.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Ivan Barbashev",
-        "number": 49,
+        "name": "Brett Howden",
+        "number": 21,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2737,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2737/VGK_49_Barbashev.png",
+        "sourcePlayerId": 2660,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2660/VGK_21_Howden.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Braeden Bowman",
-        "number": 42,
+        "name": "Raphael Lavoie",
+        "number": 36,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30925,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30925/VGK_42__Bowman.png",
+        "sourcePlayerId": 27948,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27948/VGK_36__Lavoie.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,12 +161,12 @@
     ],
     [
       {
-        "name": "Jeremy Lauzon",
-        "number": 3,
+        "name": "Parker Wotherspoon",
+        "number": 29,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 3787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3787/VGK_5_Lauzon.png",
+        "sourcePlayerId": 3836,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3836/VGK_29__Wotherspoon.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Parker Wotherspoon",
-        "number": 29,
+        "name": "Jeremy Lauzon",
+        "number": 3,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 3836,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3836/VGK_29__Wotherspoon.png",
+        "sourcePlayerId": 3787,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3787/VGK_5_Lauzon.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -207,22 +207,22 @@
   "powerPlay": [
     [
       {
-        "name": "Mark Stone",
-        "number": 61,
-        "position": "SK1",
-        "positionName": "Skater 1",
-        "sourcePlayerId": 1779,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1779/VGK_61_Stone.png",
-        "injuryStatus": null,
-        "gameTimeDecision": true
-      },
-      {
         "name": "Tomas Hertl",
         "number": 48,
-        "position": "SK2",
-        "positionName": "Skater 2",
+        "position": "SK1",
+        "positionName": "Skater 1",
         "sourcePlayerId": 2125,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2125/VGK_48_Hertl.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Jack Eichel",
+        "number": 9,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 2472,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2472/VGK_9_Eichel.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -237,12 +237,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jack Eichel",
-        "number": 9,
+        "name": "Shea Theodore",
+        "number": 27,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2472,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2472/VGK_9_Eichel.png",
+        "sourcePlayerId": 2157,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2157/VGK_27_Theodore.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Shea Theodore",
-        "number": 27,
+        "name": "Parker Wotherspoon",
+        "number": 29,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2157,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2157/VGK_27_Theodore.png",
+        "sourcePlayerId": 3836,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3836/VGK_29__Wotherspoon.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -323,14 +323,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mark Stone",
-        "number": 61,
+        "name": "Brett Howden",
+        "number": 21,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 1779,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1779/VGK_61_Stone.png",
+        "sourcePlayerId": 2660,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2660/VGK_21_Howden.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Jeremy Lauzon",
