@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-27T19:36:59.794Z",
-  "sourceDescription": "Sammi Silber",
-  "cachedAtUTC": "2026-11-28T15:52:32.272302+00:00",
+  "sourceUpdatedAt": "2026-11-28T16:21:39.150Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:50:05.411136+00:00",
   "forwards": [
     [
       {
@@ -323,12 +323,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alex Tuch",
-        "number": 89,
+        "name": "Tom Wilson",
+        "number": 43,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2739,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2739/WSH_89_Tuch.png",
+        "sourcePlayerId": 1930,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1930/WSH_43_Wilson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -355,22 +355,22 @@
     ],
     [
       {
-        "name": "Justin Sourdif",
-        "number": 34,
+        "name": "Aliaksei Protas",
+        "number": 21,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 29606,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29606/WSH_34_Sourdif.png",
+        "sourcePlayerId": 30448,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30448/WSH_21_Protas.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Aliaksei Protas",
-        "number": 21,
+        "name": "Alex Tuch",
+        "number": 89,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 30448,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30448/WSH_21_Protas.png",
+        "sourcePlayerId": 2739,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2739/WSH_89_Tuch.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

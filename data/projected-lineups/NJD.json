@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-27T17:45:34.284Z",
-  "sourceDescription": "Mike Morreale",
-  "cachedAtUTC": "2026-11-28T15:51:59.146216+00:00",
+  "sourceUpdatedAt": "2026-11-28T16:19:12.561Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:49:32.122487+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Jake Allen",
-      "number": 34,
+      "name": "Connor Hellebuyck",
+      "number": 37,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 1305,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1305/NJD_34_Allen.png",
+      "sourcePlayerId": 2465,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2465/NJD_37__Hellebuyck.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Connor Hellebuyck",
-      "number": 37,
+      "name": "Jake Allen",
+      "number": 34,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2465,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2465/NJD_37__Hellebuyck.png",
+      "sourcePlayerId": 1305,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1305/NJD_34_Allen.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

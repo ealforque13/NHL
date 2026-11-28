@@ -3,9 +3,9 @@
   "teamName": "Ottawa Senators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-27T19:46:04.847Z",
-  "sourceDescription": "Ottawa Senators",
-  "cachedAtUTC": "2026-11-28T15:52:07.445056+00:00",
+  "sourceUpdatedAt": "2026-11-28T16:25:58.248Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:49:40.417396+00:00",
   "forwards": [
     [
       {
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Ridly Greig",
-        "number": 71,
+        "name": "Andre Burakovsky",
+        "number": 28,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 30383,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30383/OTT_71_Greig.png",
+        "sourcePlayerId": 2154,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Andre Burakovsky",
-        "number": 28,
+        "name": "Jordan Spence",
+        "number": 21,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2154,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
+        "sourcePlayerId": 29922,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29922/OTT_10_Spence.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

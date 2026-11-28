@@ -3,18 +3,18 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T00:45:39.782Z",
-  "sourceDescription": "Pittsburgh Penguins",
-  "cachedAtUTC": "2026-11-28T15:52:11.559614+00:00",
+  "sourceUpdatedAt": "2026-11-28T16:47:06.541Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:49:44.584708+00:00",
   "forwards": [
     [
       {
-        "name": "Evgeni Malkin",
-        "number": 71,
+        "name": "Tommy Novak",
+        "number": 18,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1236,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1236/PIT_71_Malkin.png",
+        "sourcePlayerId": 26595,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Tommy Novak",
-        "number": 18,
+        "name": "Evgeni Malkin",
+        "number": 71,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 26595,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
+        "sourcePlayerId": 1236,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1236/PIT_71_Malkin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

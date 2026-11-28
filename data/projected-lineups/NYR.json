@@ -3,9 +3,9 @@
   "teamName": "New York Rangers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30007/NYR_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-27T22:10:46.871Z",
-  "sourceDescription": "Mollie Walker",
-  "cachedAtUTC": "2026-11-28T15:52:05.366661+00:00",
+  "sourceUpdatedAt": "2026-11-28T16:40:57.897Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:49:38.340279+00:00",
   "forwards": [
     [
       {
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Max Sasson",
-        "number": null,
+        "name": "Taylor Raddysh",
+        "number": 14,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 30007,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30007/NYR_Frnt.png",
+        "sourcePlayerId": 3922,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3922/NYR_14_Raddysh.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

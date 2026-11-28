@@ -1,11 +1,11 @@
 {
   "team": "SEA",
   "teamName": "Seattle Kraken",
-  "teamFrontJerseyUrl": null,
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36358/SEA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T03:13:39.733Z",
-  "sourceDescription": "Seattle Kraken",
-  "cachedAtUTC": "2026-11-28T15:52:13.632391+00:00",
+  "sourceUpdatedAt": "2026-11-28T17:04:02.286Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:49:46.715844+00:00",
   "forwards": [
     [
       {
@@ -408,14 +408,14 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Philipp Grubauer",
-      "number": 31,
+      "name": "Nikke Kokko",
+      "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2065,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2065/SEA_31_Grubauer.png",
+      "sourcePlayerId": 36358,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36358/SEA_Frnt.png",
       "injuryStatus": null,
-      "gameTimeDecision": true
+      "gameTimeDecision": false
     }
   ],
   "injuries": [
@@ -446,7 +446,7 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 2065,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2065/SEA_31_Grubauer.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     }
   ]

@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-11-27T18:56:21.820Z",
   "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-11-28T15:51:44.717803+00:00",
+  "cachedAtUTC": "2026-11-28T17:49:17.587808+00:00",
   "forwards": [
     [
       {
@@ -19,12 +19,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Roope Hintz",
-        "number": 24,
+        "name": "Wyatt Johnston",
+        "number": 53,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 2863,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2863/DAL_24_Hintz.png",
+        "sourcePlayerId": 30835,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30835/DAL_53_Johnston.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -51,12 +51,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Wyatt Johnston",
-        "number": 53,
+        "name": "Roope Hintz",
+        "number": 24,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 30835,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30835/DAL_53_Johnston.png",
+        "sourcePlayerId": 2863,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2863/DAL_24_Hintz.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

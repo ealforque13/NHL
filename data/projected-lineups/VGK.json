@@ -3,9 +3,9 @@
   "teamName": "Vegas Golden Knights",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T00:07:29.353Z",
-  "sourceDescription": "@SinBinVegas",
-  "cachedAtUTC": "2026-11-28T15:52:28.132648+00:00",
+  "sourceUpdatedAt": "2026-11-28T16:02:06.108Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:50:01.261075+00:00",
   "forwards": [
     [
       {
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Braeden Bowman",
-        "number": 42,
+        "name": "Ivan Barbashev",
+        "number": 49,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 30925,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30925/VGK_42__Bowman.png",
+        "sourcePlayerId": 2737,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2737/VGK_49_Barbashev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ivan Barbashev",
-        "number": 49,
+        "name": "Braeden Bowman",
+        "number": 42,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2737,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2737/VGK_49_Barbashev.png",
+        "sourcePlayerId": 30925,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30925/VGK_42__Bowman.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -343,12 +343,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Rasmus Andersson",
-        "number": 4,
+        "name": "Brayden McNabb",
+        "number": 3,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2762,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2762/VGK_4__Andersson.png",
+        "sourcePlayerId": 1681,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1681/VGK_3_McNabb.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -375,22 +375,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brayden McNabb",
-        "number": 3,
+        "name": "Parker Wotherspoon",
+        "number": 29,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1681,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1681/VGK_3_McNabb.png",
+        "sourcePlayerId": 3836,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3836/VGK_29__Wotherspoon.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Parker Wotherspoon",
-        "number": 29,
+        "name": "Rasmus Andersson",
+        "number": 4,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 3836,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3836/VGK_29__Wotherspoon.png",
+        "sourcePlayerId": 2762,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2762/VGK_4__Andersson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

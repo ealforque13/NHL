@@ -3,9 +3,9 @@
   "teamName": "Chicago Blackhawks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2174/CHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-27T22:09:38.034Z",
-  "sourceDescription": "Jack Bushman",
-  "cachedAtUTC": "2026-11-28T15:51:40.607345+00:00",
+  "sourceUpdatedAt": "2026-11-28T16:44:09.970Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:49:13.405692+00:00",
   "forwards": [
     [
       {
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Artyom Levshunov",
-        "number": 55,
+        "name": "Ethan Del Mastro",
+        "number": 38,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 38138,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38138/CHI_55_Levshunov.png",
+        "sourcePlayerId": 30841,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30841/CHI_38_Del_Mastro.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ethan Del Mastro",
-        "number": 38,
+        "name": "Artyom Levshunov",
+        "number": 55,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 30841,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30841/CHI_38_Del_Mastro.png",
+        "sourcePlayerId": 38138,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38138/CHI_55_Levshunov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Anton Frondell",
-        "number": 16,
+        "name": "Ryan Greene",
+        "number": 20,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 38471,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38471/CHI_16__Frondell.png",
+        "sourcePlayerId": 31310,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31310/CHI_20_Greene.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -247,12 +247,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Teuvo Teravainen",
-        "number": 86,
+        "name": "Anton Frondell",
+        "number": 16,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2128,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2128/CHI_86_Teravainen.png",
+        "sourcePlayerId": 38471,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38471/CHI_16__Frondell.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ryan Greene",
-        "number": 20,
+        "name": "Andrew Mangiapane",
+        "number": 88,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 31310,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31310/CHI_20_Greene.png",
+        "sourcePlayerId": 4622,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4622/CHI_26_Mangiapane.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Kevin Korchinski",
-        "number": 14,
+        "name": "Teuvo Teravainen",
+        "number": 86,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 31513,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31513/CHI_14_Korchinski.png",
+        "sourcePlayerId": 2128,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2128/CHI_86_Teravainen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -467,6 +467,16 @@
       "sourcePlayerId": 305,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/305/CHI_88_Kane.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Jordan Greenway",
+      "number": 12,
+      "position": "IR6",
+      "positionName": "Injured Reserve 6",
+      "sourcePlayerId": 4644,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4644/CHI_12__Greenway.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

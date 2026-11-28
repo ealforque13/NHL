@@ -3,9 +3,9 @@
   "teamName": "Tampa Bay Lightning",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-27T19:39:51.298Z",
-  "sourceDescription": "Gabby Shirley",
-  "cachedAtUTC": "2026-11-28T15:52:19.868686+00:00",
+  "sourceUpdatedAt": "2026-11-28T16:28:35.750Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:49:52.937139+00:00",
   "forwards": [
     [
       {
@@ -29,24 +29,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nikita Kucherov",
-        "number": 86,
+        "name": "Jake Guentzel",
+        "number": 59,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2031,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2031/TBL_86_Kucherov.png",
+        "sourcePlayerId": 2707,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2707/TBL_59_Guentzel.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Jake Guentzel",
-        "number": 59,
+        "name": "Sam O'Reilly",
+        "number": 23,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2707,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2707/TBL_59_Guentzel.png",
+        "sourcePlayerId": 36872,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Gage Goncalves",
-        "number": 93,
+        "name": "Nikita Kucherov",
+        "number": 86,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 32521,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32521/TBL_93_Goncalves.png",
+        "sourcePlayerId": 2031,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2031/TBL_86_Kucherov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -115,12 +115,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sam O'Reilly",
-        "number": 23,
+        "name": "Gage Goncalves",
+        "number": 93,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 36872,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
+        "sourcePlayerId": 32521,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32521/TBL_93_Goncalves.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -180,7 +180,7 @@
         "sourcePlayerId": 1369,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1369/TBL_77_Hedman.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Maxwell Crozier",
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Victor Hedman",
-        "number": 77,
+        "name": "Yanni Gourde",
+        "number": 37,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 1369,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1369/TBL_77_Hedman.png",
+        "sourcePlayerId": 2566,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2566/TBL_37_Gourde.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -372,7 +372,7 @@
         "sourcePlayerId": 1369,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1369/TBL_77_Hedman.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Emil Lilleberg",
@@ -436,6 +436,16 @@
       "positionName": "Injured Reserve 3",
       "sourcePlayerId": 2749,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2749/TBL_81_Cernak.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Victor Hedman",
+      "number": 77,
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
+      "sourcePlayerId": 1369,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1369/TBL_77_Hedman.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

@@ -3,9 +3,9 @@
   "teamName": "Philadelphia Flyers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-27T19:44:15.257Z",
-  "sourceDescription": "Jackie Spiegel",
-  "cachedAtUTC": "2026-11-28T15:52:09.497783+00:00",
+  "sourceUpdatedAt": "2026-11-28T16:31:20.751Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:49:42.490615+00:00",
   "forwards": [
     [
       {
@@ -59,6 +59,16 @@
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35098/PHI_86_Barkey_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
+      },
+      {
+        "name": "Cole Knuble",
+        "number": 54,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 33787,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33787/PHI_54__Knuble.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
       }
     ],
     [
@@ -94,16 +104,6 @@
       }
     ],
     [
-      {
-        "name": "Cole Knuble",
-        "number": 54,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 33787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33787/PHI_54__Knuble.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
       {
         "name": "Sean Couturier",
         "number": 14,
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tyson Foerster",
-        "number": 71,
+        "name": "Michael Bunting",
+        "number": 58,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29750,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
+        "sourcePlayerId": 3778,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3778/PHI_58__Bunting.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,22 +279,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Cam York",
-        "number": 8,
+        "name": "Tyson Foerster",
+        "number": 71,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 30422,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30422/PHI_8_York.png",
+        "sourcePlayerId": 29750,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Travis Sanheim",
-        "number": 6,
+        "name": "David Jiricek",
+        "number": null,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2827,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2827/PHI_6_Sanheim.png",
+        "sourcePlayerId": 34374,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34374/PHI_5_Jiricek.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

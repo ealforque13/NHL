@@ -3,9 +3,9 @@
   "teamName": "Buffalo Sabres",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2723/BUF_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T00:48:43.994Z",
-  "sourceDescription": "Matthew Fairburn",
-  "cachedAtUTC": "2026-11-28T15:51:32.306233+00:00",
+  "sourceUpdatedAt": "2026-11-28T16:48:07.460Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:49:05.051824+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Jason Zucker",
-        "number": 17,
+        "name": "Peyton Krebs",
+        "number": 19,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1898,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1898/BUF_17_Zucker.png",
+        "sourcePlayerId": 28684,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28684/BUF_19_Krebs.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Peyton Krebs",
-        "number": 19,
+        "name": "Jason Zucker",
+        "number": 17,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 28684,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28684/BUF_19_Krebs.png",
+        "sourcePlayerId": 1898,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1898/BUF_17_Zucker.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -89,16 +89,6 @@
         "positionName": "Center",
         "sourcePlayerId": 28056,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28056/BUF_9_Norris.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Conor Sheary",
-        "number": 43,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 2568,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2568/BUF_43_Sheary.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

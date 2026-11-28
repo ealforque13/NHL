@@ -3,9 +3,9 @@
   "teamName": "Anaheim Ducks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38136/ANA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-27T20:39:05.111Z",
-  "sourceDescription": "Zach Cavanagh",
-  "cachedAtUTC": "2026-11-28T15:51:28.165695+00:00",
+  "sourceUpdatedAt": "2026-11-28T16:40:14.148Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:49:00.894059+00:00",
   "forwards": [
     [
       {
@@ -121,16 +121,6 @@
         "positionName": "Center",
         "sourcePlayerId": 30726,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30726/ANA_13_Nesterenko.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Nico Myatovic",
-        "number": 48,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 31622,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31622/ANA_48_Myatovic.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nico Myatovic",
-        "number": 48,
+        "name": "Frank Vatrano",
+        "number": 77,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 31622,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31622/ANA_48_Myatovic.png",
+        "sourcePlayerId": 2545,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2545/ANA_77_Vatrano_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

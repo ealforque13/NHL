@@ -3,9 +3,9 @@
   "teamName": "Calgary Flames",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4774/CGY_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-27T17:47:10.548Z",
-  "sourceDescription": "Derek Wills",
-  "cachedAtUTC": "2026-11-28T15:51:38.535421+00:00",
+  "sourceUpdatedAt": "2026-11-28T16:18:25.180Z",
+  "sourceDescription": "Last Game (2026-11-27)",
+  "cachedAtUTC": "2026-11-28T17:49:11.331839+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brennan Othmann",
-        "number": 78,
+        "name": "Martin Pospisil",
+        "number": 76,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 30831,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30831/CGY_78_Othmann.png",
+        "sourcePlayerId": 28414,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28414/CGY_76_Pospisil.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -440,13 +440,13 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Martin Pospisil",
-      "number": 76,
+      "name": "Brennan Othmann",
+      "number": 78,
       "position": "IR3",
       "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 28414,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28414/CGY_76_Pospisil.png",
-      "injuryStatus": "out",
+      "sourcePlayerId": 30831,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30831/CGY_78_Othmann.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
