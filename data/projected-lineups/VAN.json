@@ -3,18 +3,18 @@
   "teamName": "Vancouver Canucks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27658/VAN_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-29T13:45:26.956Z",
-  "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-11-29T20:54:37.040470+00:00",
+  "sourceUpdatedAt": "2026-11-29T21:40:03.567Z",
+  "sourceDescription": "Thomas Drance",
+  "cachedAtUTC": "2026-11-29T21:52:56.175187+00:00",
   "forwards": [
     [
       {
-        "name": "Liam Ohgren",
-        "number": 92,
+        "name": "Jake DeBrusk",
+        "number": 74,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 36367,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36367/VAN_92__Ohgren.png",
+        "sourcePlayerId": 2490,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2490/VAN_74_DeBrusk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Jake DeBrusk",
-        "number": 74,
+        "name": "Liam Ohgren",
+        "number": 92,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2490,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2490/VAN_74_DeBrusk.png",
+        "sourcePlayerId": 36367,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36367/VAN_92__Ohgren.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
