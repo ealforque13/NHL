@@ -9511,9 +9511,15 @@ document.addEventListener('DOMContentLoaded', function () {
      }
      return picks;
    });
-   // Bounded dynamic programming: one leg per matchup, at most six legs.
+   // Bounded search: multiple players per matchup, one selection per player.
+   const players=new Map();
+   for(const leg of groups.flat()){
+     const key=leg.r.team+':'+leg.r.name;
+     if(!players.has(key))players.set(key,[]);
+     players.get(key).push(leg);
+   }
    let states=[{odds:1,rate:1,legs:[]}];
-   for(const group of groups){
+   for(const group of players.values()){
      const next=new Map();
      const keep=x=>{const key=x.legs.length+':'+Math.round(Math.log(x.odds)*500);const old=next.get(key);if(!old||x.rate>old.rate)next.set(key,x);};
      for(const state of states){keep(state);if(state.legs.length>=6)continue;for(const leg of group){const odds=state.odds*leg.odds;if(odds>11)continue;keep({odds,rate:state.rate*leg.rate,legs:[...state.legs,leg]});}}
@@ -9521,7 +9527,7 @@ document.addEventListener('DOMContentLoaded', function () {
    }
    const best=states.filter(x=>x.legs.length>=2&&x.odds>=10&&x.odds<=11).sort((a,b)=>b.rate-a.rate||a.odds-b.odds)[0];
    if(!best){board.innerHTML='<p>No qualifying 10x combination with current odds for this date.</p>';return;}
-   board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><strong>${best.legs.length} LEGS</strong><strong class="pb-price">${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong><small>${line}+ ${safe(plural(line,labels[market]))} · ${safe(g.away)} @ ${safe(g.home)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}<p class="pb-tenx-note">Estimated joint historical rate: ${(best.rate*100).toFixed(1)}% (independence assumption). Not a calibrated prediction. Combined odds are indicative; verify with FanDuel.</p></article>`;
+   board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><strong>${best.legs.length} LEGS</strong><strong class="pb-price">${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong><small>${line}+ ${safe(plural(line,labels[market]))} · ${safe(g.away)} @ ${safe(g.home)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}<p class="pb-tenx-note">Same-game selections allowed. Combined odds are estimates from individual prices, not a FanDuel same-game quote. Historical rates are used for ranking only; correlated outcomes may change the actual probability. Verify eligibility and combined odds with FanDuel.</p></article>`;
  }
  async function renderParlay(){
    if(!parlay||parlay.classList.contains('hidden'))return;
