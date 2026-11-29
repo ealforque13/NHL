@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T23:42:39.785Z",
-  "sourceDescription": "Pittsburgh Penguins",
-  "cachedAtUTC": "2026-11-29T14:54:22.251479+00:00",
+  "sourceUpdatedAt": "2026-11-29T15:29:58.646Z",
+  "sourceDescription": "Last Game (2026-11-28)",
+  "cachedAtUTC": "2026-11-29T15:49:47.540020+00:00",
   "forwards": [
     [
       {
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Avery Hayes",
-        "number": null,
+        "name": "Justin Brazeau",
+        "number": 15,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29767,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29767/PIT_85_Hayes.png",
+        "sourcePlayerId": 28622,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28622/PIT_16__Brazeau.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

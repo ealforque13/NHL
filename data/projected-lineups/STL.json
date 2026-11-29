@@ -3,9 +3,9 @@
   "teamName": "St Louis Blues",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T23:54:11.893Z",
-  "sourceDescription": "Lou Korac",
-  "cachedAtUTC": "2026-11-29T14:54:28.485764+00:00",
+  "sourceUpdatedAt": "2026-11-29T15:34:21.811Z",
+  "sourceDescription": "Last Game (2026-11-28)",
+  "cachedAtUTC": "2026-11-29T15:49:53.858520+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Jordan Binnington",
-      "number": 50,
+      "name": "Joel Hofer",
+      "number": 30,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 1984,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1984/STL_50_Binnington.png",
+      "sourcePlayerId": 28910,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28910/STL_30_Hofer.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Joel Hofer",
-      "number": 30,
+      "name": "Jordan Binnington",
+      "number": 50,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 28910,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28910/STL_30_Hofer.png",
+      "sourcePlayerId": 1984,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1984/STL_50_Binnington.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

@@ -3,9 +3,9 @@
   "teamName": "Edmonton Oilers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-29T02:45:51.799Z",
-  "sourceDescription": "Bob Stauffer",
-  "cachedAtUTC": "2026-11-29T14:53:59.446893+00:00",
+  "sourceUpdatedAt": "2026-11-29T15:43:18.475Z",
+  "sourceDescription": "Last Game (2026-11-28)",
+  "cachedAtUTC": "2026-11-29T15:49:24.513286+00:00",
   "forwards": [
     [
       {
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ty Emberson",
-        "number": 49,
+        "name": "Mattias Ekholm",
+        "number": 14,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 28812,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28812/EDM_49_Emberson.png",
+        "sourcePlayerId": 1675,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1675/EDM_14_Ekholm.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

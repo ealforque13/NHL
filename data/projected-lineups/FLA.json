@@ -3,18 +3,18 @@
   "teamName": "Florida Panthers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-27T18:21:17.597Z",
-  "sourceDescription": "Jameson Olive",
-  "cachedAtUTC": "2026-11-28T15:51:50.895002+00:00",
+  "sourceUpdatedAt": "2026-11-29T15:23:54.059Z",
+  "sourceDescription": "Last Game (2026-11-28)",
+  "cachedAtUTC": "2026-11-29T15:49:26.596858+00:00",
   "forwards": [
     [
       {
-        "name": "Carter Verhaeghe",
-        "number": 23,
+        "name": "Brady Tkachuk",
+        "number": 8,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2818,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
+        "sourcePlayerId": 4790,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4790/FLA_8_Tkachuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Brady Tkachuk",
-        "number": 8,
+        "name": "Carter Verhaeghe",
+        "number": 23,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 4790,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4790/FLA_8_Tkachuk.png",
+        "sourcePlayerId": 2818,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Garnet Hathaway",
-        "number": 21,
+        "name": "Bokondji Imama",
+        "number": 14,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2561,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2561/FLA_21_Hathaway.png",
+        "sourcePlayerId": 3925,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3925/FLA_14__Imama.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Dmitry Kulikov",
-        "number": 7,
+        "name": "Uvis Balinskis",
+        "number": 26,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 593,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/593/FLA_7_Kulikov_2_.png",
+        "sourcePlayerId": 37929,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37929/FLA_26_Balinskis_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Radko Gudas",
-        "number": 6,
+        "name": "Dmitry Kulikov",
+        "number": 7,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 1366,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1366/FLA_6_Gudas.png",
+        "sourcePlayerId": 593,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/593/FLA_7_Kulikov_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -217,22 +217,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sam Reinhart",
-        "number": 13,
+        "name": "Aleksander Barkov",
+        "number": 16,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2364,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2364/FLA_13_Reinhart_2_.png",
+        "sourcePlayerId": 2132,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2132/FLA_16_Barkov_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Carter Verhaeghe",
-        "number": 23,
+        "name": "Sam Reinhart",
+        "number": 13,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2818,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
+        "sourcePlayerId": 2364,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2364/FLA_13_Reinhart_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Brad Marchand",
-        "number": 63,
+        "name": "Carter Verhaeghe",
+        "number": 23,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 124,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/124/FLA_63_Marchand_2_.png",
+        "sourcePlayerId": 2818,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Aleksander Barkov",
-        "number": 16,
+        "name": "Brad Marchand",
+        "number": 63,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2132,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2132/FLA_16_Barkov_2_.png",
+        "sourcePlayerId": 124,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/124/FLA_63_Marchand_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Akira Schmid",
-      "number": 40,
+      "name": "Jacob Markstrom",
+      "number": 25,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 29148,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29148/FLA_40_Schmid.png",
+      "sourcePlayerId": 594,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/594/FLA_25_Markstrom.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Jacob Markstrom",
-      "number": 25,
+      "name": "Akira Schmid",
+      "number": 40,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 594,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/594/FLA_25_Markstrom.png",
+      "sourcePlayerId": 29148,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29148/FLA_40_Schmid.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -427,6 +427,16 @@
       "sourcePlayerId": 4612,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4612/FLA_12_Gadjovich_2_.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Garnet Hathaway",
+      "number": 21,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 2561,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2561/FLA_21_Hathaway.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

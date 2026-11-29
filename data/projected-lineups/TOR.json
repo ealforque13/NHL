@@ -3,9 +3,9 @@
   "teamName": "Toronto Maple Leafs",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34668/TOR_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T23:47:53.938Z",
-  "sourceDescription": "Mark Masters",
-  "cachedAtUTC": "2026-11-29T14:54:32.623525+00:00",
+  "sourceUpdatedAt": "2026-11-29T15:29:10.210Z",
+  "sourceDescription": "Last Game (2026-11-28)",
+  "cachedAtUTC": "2026-11-29T15:49:58.063914+00:00",
   "forwards": [
     [
       {
@@ -171,24 +171,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Troy Stecher",
-        "number": 28,
+        "name": "Oliver Ekman-Larsson",
+        "number": 95,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2702,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2702/TOR_28__Stecher.png",
+        "sourcePlayerId": 1172,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1172/TOR_95_Ekman-Larsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Oliver Ekman-Larsson",
-        "number": 95,
+        "name": "Troy Stecher",
+        "number": 28,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 1172,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1172/TOR_95_Ekman-Larsson.png",
+        "sourcePlayerId": 2702,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2702/TOR_28__Stecher.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Sergei Bobrovsky",
-      "number": 72,
+      "name": "Anthony Stolarz",
+      "number": 41,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 1117,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1117/TOR_72_Bobrovsky.png",
+      "sourcePlayerId": 2432,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2432/TOR_41_Stolarz.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Anthony Stolarz",
-      "number": 41,
+      "name": "Sergei Bobrovsky",
+      "number": 72,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2432,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2432/TOR_41_Stolarz.png",
+      "sourcePlayerId": 1117,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1117/TOR_72_Bobrovsky.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

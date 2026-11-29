@@ -3,9 +3,9 @@
   "teamName": "New York Islanders",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-29T00:10:46.469Z",
-  "sourceDescription": "Andrew Gross",
-  "cachedAtUTC": "2026-11-29T14:54:13.944362+00:00",
+  "sourceUpdatedAt": "2026-11-29T15:35:13.636Z",
+  "sourceDescription": "Last Game (2026-11-28)",
+  "cachedAtUTC": "2026-11-29T15:49:39.156490+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Anthony Duclair",
-        "number": 11,
+        "name": "Ondrej Palat",
+        "number": 18,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2380,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2380/NYI_11_Duclair.png",
+        "sourcePlayerId": 1830,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1830/NYI_81__Palat.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Ondrej Palat",
-        "number": 18,
+        "name": "Anthony Duclair",
+        "number": 11,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1830,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1830/NYI_81__Palat.png",
+        "sourcePlayerId": 2380,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2380/NYI_11_Duclair.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Anthony Duclair",
-        "number": 11,
+        "name": "Emil Heineman",
+        "number": 51,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2380,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2380/NYI_11_Duclair.png",
+        "sourcePlayerId": 33094,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33094/NYI_51_Heineman.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

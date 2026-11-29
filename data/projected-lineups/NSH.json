@@ -3,9 +3,9 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T23:49:26.636Z",
-  "sourceDescription": "Brooks Bratten",
-  "cachedAtUTC": "2026-11-29T14:54:11.875643+00:00",
+  "sourceUpdatedAt": "2026-11-29T15:24:45.251Z",
+  "sourceDescription": "Last Game (2026-11-28)",
+  "cachedAtUTC": "2026-11-29T15:49:37.069311+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Justus Annunen",
-      "number": 29,
+      "name": "Juuse Saros",
+      "number": 74,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 29146,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29146/NSH_29_Annunen.png",
+      "sourcePlayerId": 2557,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2557/NSH_74_Saros.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Juuse Saros",
-      "number": 74,
+      "name": "Justus Annunen",
+      "number": 29,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2557,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2557/NSH_74_Saros.png",
+      "sourcePlayerId": 29146,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29146/NSH_29_Annunen.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

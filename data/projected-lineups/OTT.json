@@ -3,9 +3,9 @@
   "teamName": "Ottawa Senators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T16:25:58.248Z",
-  "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-29T14:54:18.122111+00:00",
+  "sourceUpdatedAt": "2026-11-29T15:32:15.019Z",
+  "sourceDescription": "Last Game (2026-11-28)",
+  "cachedAtUTC": "2026-11-29T15:49:43.340742+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Philip Tomasino",
-        "number": 53,
+        "name": "Andre Burakovsky",
+        "number": 28,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29220,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29220/OTT_62__Tomasino.png",
+        "sourcePlayerId": 2154,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Andre Burakovsky",
-        "number": 28,
+        "name": "Hayden Hodgson",
+        "number": 42,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2154,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
+        "sourcePlayerId": 23173,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23173/OTT_42_Hodgson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jordan Spence",
-        "number": 21,
+        "name": "Fabian Zetterlund",
+        "number": 20,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 29922,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29922/OTT_10_Spence.png",
+        "sourcePlayerId": 28130,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28130/OTT_20_Zetterlund.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Samuel Ersson",
-      "number": 33,
+      "name": "Linus Ullmark",
+      "number": 35,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 29149,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29149/OTT_30__Ersson.png",
+      "sourcePlayerId": 2534,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2534/OTT_35_Ullmark.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Linus Ullmark",
-      "number": 35,
+      "name": "Samuel Ersson",
+      "number": 33,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2534,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2534/OTT_35_Ullmark.png",
+      "sourcePlayerId": 29149,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29149/OTT_30__Ersson.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
