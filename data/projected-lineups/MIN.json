@@ -3,9 +3,9 @@
   "teamName": "Minnesota Wild",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T16:38:30.754Z",
-  "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-29T16:52:12.392078+00:00",
+  "sourceUpdatedAt": "2026-11-29T18:44:16.544Z",
+  "sourceDescription": "Joe Smith",
+  "cachedAtUTC": "2026-11-29T18:55:53.009484+00:00",
   "forwards": [
     [
       {
@@ -83,38 +83,6 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Danila Yurov",
-        "number": 22,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 36363,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36363/MIN_22__Yurov.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Yakov Trenin",
-        "number": 13,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 3775,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3775/MIN_13_Trenin.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Marcus Foligno",
-        "number": 17,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 1689,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1689/MIN_17_Foligno.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Ryan Hartman",
         "number": 38,
         "position": "C",
@@ -131,6 +99,38 @@
         "positionName": "Right Wing",
         "sourcePlayerId": 1081,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1081/MIN_71_Foligno.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Marcus Foligno",
+        "number": 17,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 1689,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1689/MIN_17_Foligno.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Nico Sturm",
+        "number": 78,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 27037,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27037/MIN_78_Sturm.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Yakov Trenin",
+        "number": 13,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 3775,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3775/MIN_13_Trenin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Danila Yurov",
-        "number": 22,
+        "name": "David Spacek",
+        "number": 82,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 36363,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36363/MIN_22__Yurov.png",
+        "sourcePlayerId": 34724,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34724/MIN_82__Spacek.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

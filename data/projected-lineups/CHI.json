@@ -3,18 +3,18 @@
   "teamName": "Chicago Blackhawks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2174/CHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T16:44:09.970Z",
-  "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-29T16:51:57.728597+00:00",
+  "sourceUpdatedAt": "2026-11-29T18:38:05.074Z",
+  "sourceDescription": "Ben Pope",
+  "cachedAtUTC": "2026-11-29T18:55:38.514797+00:00",
   "forwards": [
     [
       {
-        "name": "Ryan Donato",
-        "number": 8,
+        "name": "Teuvo Teravainen",
+        "number": 86,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 4635,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4635/CHI_8_Donato.png",
+        "sourcePlayerId": 2128,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2128/CHI_86_Teravainen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Teuvo Teravainen",
-        "number": 86,
+        "name": "Ryan Donato",
+        "number": 8,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2128,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2128/CHI_86_Teravainen.png",
+        "sourcePlayerId": 4635,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4635/CHI_8_Donato.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Andrew Mangiapane",
-        "number": 88,
+        "name": "Landon Slaggert",
+        "number": 84,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4622,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4622/CHI_26_Mangiapane.png",
+        "sourcePlayerId": 38089,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38089/CHI_84_Slaggert.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Landon Slaggert",
-        "number": 84,
+        "name": "Andrew Mangiapane",
+        "number": 88,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38089,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38089/CHI_84_Slaggert.png",
+        "sourcePlayerId": 4622,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4622/CHI_26_Mangiapane.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -171,34 +171,34 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ethan Del Mastro",
-        "number": 38,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 30841,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30841/CHI_38_Del_Mastro.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Kevin Korchinski",
-        "number": 14,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 31513,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31513/CHI_14_Korchinski.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Artyom Levshunov",
         "number": 55,
         "position": "RD",
         "positionName": "Right Defense",
         "sourcePlayerId": 38138,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38138/CHI_55_Levshunov.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Wyatt Kaiser",
+        "number": null,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 37913,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37913/CHI_44_Kaiser.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Ethan Del Mastro",
+        "number": 38,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 30841,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30841/CHI_38_Del_Mastro.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -436,16 +436,6 @@
       "positionName": "Injured Reserve 2",
       "sourcePlayerId": 33531,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33531/CHI_98_Bedard.png",
-      "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Wyatt Kaiser",
-      "number": null,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 37913,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37913/CHI_44_Kaiser.png",
       "injuryStatus": "out",
       "gameTimeDecision": false
     },
