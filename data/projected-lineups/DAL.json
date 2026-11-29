@@ -3,9 +3,9 @@
   "teamName": "Dallas Stars",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-27T18:56:21.820Z",
-  "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-11-28T23:45:41.928908+00:00",
+  "sourceUpdatedAt": "2026-11-29T00:37:49.414Z",
+  "sourceDescription": "Robert Tiffin",
+  "cachedAtUTC": "2026-11-29T03:33:42.479170+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "David Perron",
-        "number": 16,
+        "name": "Colin Blackwell",
+        "number": 15,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1338,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1338/DAL_16__Perron.png",
+        "sourcePlayerId": 4822,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4822/DAL_15_Blackwell.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "David Perron",
-        "number": 16,
+        "name": "Arttu Hyry",
+        "number": 25,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1338,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1338/DAL_16__Perron.png",
+        "sourcePlayerId": 38114,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38114/DAL_25__Hyry.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

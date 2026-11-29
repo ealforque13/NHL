@@ -3,9 +3,9 @@
   "teamName": "Tampa Bay Lightning",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32315/TBL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T22:36:01.007Z",
+  "sourceUpdatedAt": "2026-11-29T01:33:54.229Z",
   "sourceDescription": "Benjamin Report",
-  "cachedAtUTC": "2026-11-28T23:46:17.348147+00:00",
+  "cachedAtUTC": "2026-11-29T03:34:18.373423+00:00",
   "forwards": [
     [
       {
@@ -36,7 +36,7 @@
         "sourcePlayerId": 2031,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2031/TBL_86_Kucherov.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -234,7 +234,7 @@
         "sourcePlayerId": 2031,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2031/TBL_86_Kucherov.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Brayden Point",
@@ -466,6 +466,16 @@
       "positionName": "Injured Reserve 5",
       "sourcePlayerId": 27046,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27046/TBL_38_Hagel.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Nikita Kucherov",
+      "number": 86,
+      "position": "IR6",
+      "positionName": "Injured Reserve 6",
+      "sourcePlayerId": 2031,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2031/TBL_86_Kucherov.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

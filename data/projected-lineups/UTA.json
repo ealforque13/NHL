@@ -1,11 +1,11 @@
 {
   "team": "UTA",
   "teamName": "Utah Mammoth",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38911/UTH_Frnt.webp",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T16:20:23.867Z",
-  "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-28T23:46:21.500374+00:00",
+  "sourceUpdatedAt": "2026-11-29T02:35:10.065Z",
+  "sourceDescription": "Utah Mammoth",
+  "cachedAtUTC": "2026-11-29T03:34:22.591537+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Liam O'Brien",
-        "number": 38,
+        "name": "Yegor Borikov",
+        "number": null,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2377,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2377/UTH_38_O_Brien.png",
+        "sourcePlayerId": 38905,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTH_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -146,15 +146,15 @@
         "sourcePlayerId": 2639,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2639/UTH_98_Sergachev.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
-        "name": "Gregor Biber",
-        "number": null,
+        "name": "Andrew Peeke",
+        "number": 20,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 38911,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38911/UTH_Frnt.webp",
+        "sourcePlayerId": 27242,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27242/UTA_20__Peeke.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -171,24 +171,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Andrew Peeke",
-        "number": 20,
+        "name": "MacKenzie Weegar",
+        "number": 52,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 27242,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27242/UTA_20__Peeke.png",
+        "sourcePlayerId": 2777,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2777/UTA_52__Weegar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "MacKenzie Weegar",
-        "number": 52,
+        "name": "Gregor Biber",
+        "number": null,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2777,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2777/UTA_52__Weegar.png",
+        "sourcePlayerId": 38911,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38911/UTH_Frnt.webp",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -244,7 +244,7 @@
         "sourcePlayerId": 2639,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2639/UTH_98_Sergachev.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Dylan Guenther",
@@ -340,7 +340,7 @@
         "sourcePlayerId": 2639,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2639/UTH_98_Sergachev.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "MacKenzie Weegar",
@@ -467,6 +467,16 @@
       "sourcePlayerId": 3864,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3864/UTA_53_Carcone.png",
       "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Mikhail Sergachev",
+      "number": 98,
+      "position": "IR6",
+      "positionName": "Injured Reserve 6",
+      "sourcePlayerId": 2639,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2639/UTH_98_Sergachev.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

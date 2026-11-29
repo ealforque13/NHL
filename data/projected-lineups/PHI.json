@@ -3,9 +3,9 @@
   "teamName": "Philadelphia Flyers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T20:21:51.168Z",
-  "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-11-28T23:46:06.888307+00:00",
+  "sourceUpdatedAt": "2026-11-29T00:08:53.366Z",
+  "sourceDescription": "Will James",
+  "cachedAtUTC": "2026-11-29T03:34:07.776318+00:00",
   "forwards": [
     [
       {
@@ -93,27 +93,17 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matvei Michkov",
-        "number": 39,
+        "name": "Michael Bunting",
+        "number": 58,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 33997,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33997/PHI_39_Michkov.png",
+        "sourcePlayerId": 3778,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3778/PHI_58__Bunting.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
-      {
-        "name": "Michael Bunting",
-        "number": 58,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 3778,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3778/PHI_58__Bunting.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
       {
         "name": "Sean Couturier",
         "number": 14,
@@ -193,12 +183,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "David Jiricek",
-        "number": null,
+        "name": "Oliver Bonk",
+        "number": 59,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 34374,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34374/PHI_5_Jiricek.png",
+        "sourcePlayerId": 35107,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35107/PHI_59__Bonk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matvei Michkov",
-        "number": 39,
+        "name": "Michael Bunting",
+        "number": 58,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 33997,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33997/PHI_39_Michkov.png",
+        "sourcePlayerId": 3778,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3778/PHI_58__Bunting.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "David Jiricek",
-        "number": null,
+        "name": "Oliver Bonk",
+        "number": 59,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 34374,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34374/PHI_5_Jiricek.png",
+        "sourcePlayerId": 35107,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35107/PHI_59__Bonk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -427,6 +417,16 @@
       "sourcePlayerId": 34689,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34689/PHI_17__Grebenkin.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Matvei Michkov",
+      "number": 39,
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 33997,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33997/PHI_39_Michkov.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     },
     {

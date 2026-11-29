@@ -3,9 +3,9 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T16:21:22.447Z",
-  "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-28T23:45:58.560677+00:00",
+  "sourceUpdatedAt": "2026-11-28T23:49:26.636Z",
+  "sourceDescription": "Brooks Bratten",
+  "cachedAtUTC": "2026-11-29T03:33:59.291985+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Reid Schaefer",
-        "number": 49,
+        "name": "Vitali Pinchuk",
+        "number": 51,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 32867,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32867/NSH_49__Schaefer.png",
+        "sourcePlayerId": 31775,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31775/NSH_51__Pinchuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -418,16 +418,5 @@
       "gameTimeDecision": false
     }
   ],
-  "injuries": [
-    {
-      "name": "William Trudeau",
-      "number": 85,
-      "position": "IR1",
-      "positionName": "Injured Reserve 1",
-      "sourcePlayerId": 32461,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32461/NSH_85__Trudeau.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    }
-  ]
+  "injuries": []
 }

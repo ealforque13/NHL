@@ -3,9 +3,9 @@
   "teamName": "Edmonton Oilers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T16:49:50.583Z",
-  "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-28T23:45:46.070453+00:00",
+  "sourceUpdatedAt": "2026-11-29T02:45:51.799Z",
+  "sourceDescription": "Bob Stauffer",
+  "cachedAtUTC": "2026-11-29T03:33:46.687166+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Colton Dach",
-        "number": 34,
+        "name": "Isaac Howard",
+        "number": 53,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 32903,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32903/EDM_34_Dach.png",
+        "sourcePlayerId": 33270,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33270/EDM_53_Howard.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Jake Walman",
-        "number": 96,
+        "name": "Shakir Mukhamadullin",
+        "number": 85,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2859,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2859/EDM_96_Walman.png",
+        "sourcePlayerId": 33038,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33038/EDM_85__Mukhamadullin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Colton Dach",
-        "number": 34,
+        "name": "Isaac Howard",
+        "number": 53,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 32903,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32903/EDM_34_Dach.png",
+        "sourcePlayerId": 33270,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33270/EDM_53_Howard.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jake Walman",
-        "number": 96,
+        "name": "Ty Emberson",
+        "number": 49,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2859,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2859/EDM_96_Walman.png",
+        "sourcePlayerId": 28812,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28812/EDM_49_Emberson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -446,16 +446,6 @@
       "positionName": "Injured Reserve 3",
       "sourcePlayerId": 2447,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2447/EDM_13_Janmark.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Matthew Savoie",
-      "number": 22,
-      "position": "IR4",
-      "positionName": "Injured Reserve 4",
-      "sourcePlayerId": 31504,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31504/EDM_22_Savoie.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     },

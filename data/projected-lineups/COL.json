@@ -3,9 +3,9 @@
   "teamName": "Colorado Avalanche",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T16:37:56.172Z",
-  "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-28T23:45:39.851113+00:00",
+  "sourceUpdatedAt": "2026-11-29T01:45:45.715Z",
+  "sourceDescription": "Bailey Curtis",
+  "cachedAtUTC": "2026-11-29T03:33:40.389470+00:00",
   "forwards": [
     [
       {
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Taylor Makar",
-        "number": 16,
+        "name": "Adam Beckman",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38433,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38433/COL_16__Makar.png",
+        "sourcePlayerId": 30436,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Adam Beckman",
-        "number": null,
+        "name": "Taylor Makar",
+        "number": 16,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30436,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
+        "sourcePlayerId": 38433,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38433/COL_16__Makar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Mike Reilly",
-        "number": 6,
+        "name": "Noah Juulsen",
+        "number": 47,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2469,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2469/COL_Frnt.webp",
+        "sourcePlayerId": 2500,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2500/COL_47__Juulsen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -408,12 +408,12 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Mackenzie Blackwood",
-      "number": 39,
+      "name": "Trent Miner",
+      "number": 50,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 3792,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3792/COL_39_Blackwood.png",
+      "sourcePlayerId": 29611,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29611/Miner-Trent_COL-50_.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -447,6 +447,16 @@
       "sourcePlayerId": 2130,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2130/COL_29_MacKinnon.png",
       "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Mackenzie Blackwood",
+      "number": 39,
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
+      "sourcePlayerId": 3792,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3792/COL_39_Blackwood.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     },
     {

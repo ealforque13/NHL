@@ -3,9 +3,9 @@
   "teamName": "Calgary Flames",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4774/CGY_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T16:18:25.180Z",
-  "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-28T23:45:35.681269+00:00",
+  "sourceUpdatedAt": "2026-11-28T23:51:19.675Z",
+  "sourceDescription": "Derek Wills",
+  "cachedAtUTC": "2026-11-29T03:33:36.201784+00:00",
   "forwards": [
     [
       {
@@ -51,12 +51,44 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ryan Strome",
-        "number": 16,
+        "name": "Martin Pospisil",
+        "number": 76,
         "position": "C",
         "positionName": "Center",
+        "sourcePlayerId": 28414,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28414/CGY_76_Pospisil.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Ryan Strome",
+        "number": 16,
+        "position": "RW",
+        "positionName": "Right Wing",
         "sourcePlayerId": 1825,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1825/CGY_22_Strome.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Aydar Suniev",
+        "number": 61,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 34016,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34016/CGY_61__Suniev.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Morgan Frost",
+        "number": 48,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 2814,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2814/CGY_16_Frost.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -73,12 +105,12 @@
     ],
     [
       {
-        "name": "Matvei Gridin",
-        "number": 92,
+        "name": "Maxim Tsyplakov",
+        "number": 72,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 36778,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36778/CGY_92__Gridin.png",
+        "sourcePlayerId": 38122,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38122/CGY_72_Tsyplakov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,44 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Aydar Suniev",
-        "number": 61,
+        "name": "Matvei Gridin",
+        "number": 92,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34016,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34016/CGY_61__Suniev.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Maxim Tsyplakov",
-        "number": 72,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 38122,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38122/CGY_72_Tsyplakov.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Morgan Frost",
-        "number": 48,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 2814,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2814/CGY_16_Frost.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Martin Pospisil",
-        "number": 76,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 28414,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28414/CGY_76_Pospisil.png",
+        "sourcePlayerId": 36778,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36778/CGY_92__Gridin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

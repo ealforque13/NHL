@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-28T16:19:12.561Z",
-  "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-28T23:45:56.465484+00:00",
+  "sourceUpdatedAt": "2026-11-28T23:52:17.049Z",
+  "sourceDescription": "New Jersey Devils",
+  "cachedAtUTC": "2026-11-29T03:33:57.193126+00:00",
   "forwards": [
     [
       {
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Vladislav Kolyachonok",
-        "number": 74,
+        "name": "Declan Chisholm",
+        "number": 47,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 29791,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
+        "sourcePlayerId": 28803,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28803/NJD_47__Chisholm.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -375,12 +375,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Vladislav Kolyachonok",
-        "number": 74,
+        "name": "Declan Chisholm",
+        "number": 47,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29791,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
+        "sourcePlayerId": 28803,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28803/NJD_47__Chisholm.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -457,16 +457,6 @@
       "sourcePlayerId": 1575,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1575/NJD_5_Dillon.png",
       "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Declan Chisholm",
-      "number": 47,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 28803,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28803/NJD_47__Chisholm.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-11-28T23:44:08.746Z",
   "sourceDescription": "Mitchell Clinton",
-  "cachedAtUTC": "2026-11-28T23:46:27.860682+00:00",
+  "cachedAtUTC": "2026-11-29T03:34:28.877579+00:00",
   "forwards": [
     [
       {
@@ -139,28 +139,6 @@
   "defense": [
     [
       {
-        "name": "Josh Morrissey",
-        "number": 44,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 2144,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2144/WPG_44_Morrissey.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Elias Salomonsson",
-        "number": 57,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 36380,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36380/WPG_57__Salomonsson.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Dylan Samberg",
         "number": 54,
         "position": "LD",
@@ -183,6 +161,28 @@
     ],
     [
       {
+        "name": "Mario Ferraro",
+        "number": 38,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 27666,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27666/WPG_38__Ferraro.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Elias Salomonsson",
+        "number": 57,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 36380,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36380/WPG_57__Salomonsson.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
         "name": "Haydn Fleury",
         "number": 24,
         "position": "LD",
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mario Ferraro",
-        "number": 38,
+        "name": "Henry Thrun",
+        "number": 8,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 27666,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27666/WPG_38__Ferraro.png",
+        "sourcePlayerId": 30428,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30428/WPG_8_Thrun.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -237,12 +237,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Josh Morrissey",
-        "number": 44,
+        "name": "Neal Pionk",
+        "number": 4,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2144,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2144/WPG_44_Morrissey.png",
+        "sourcePlayerId": 4545,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4545/WPG_4_Pionk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Neal Pionk",
-        "number": 4,
+        "name": "Elias Salomonsson",
+        "number": 57,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 4545,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4545/WPG_4_Pionk.png",
+        "sourcePlayerId": 36380,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36380/WPG_57__Salomonsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -447,6 +447,16 @@
       "sourcePlayerId": 2033,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2033/WPG_2_DeMelo.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Josh Morrissey",
+      "number": 44,
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
+      "sourcePlayerId": 2144,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2144/WPG_44_Morrissey.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
