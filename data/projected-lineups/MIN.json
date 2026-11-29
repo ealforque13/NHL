@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-11-28T16:38:30.754Z",
   "sourceDescription": "Last Game (2026-11-27)",
-  "cachedAtUTC": "2026-11-29T12:28:35.779136+00:00",
+  "cachedAtUTC": "2026-11-29T13:44:44.542660+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Jesper Wallstedt",
-      "number": null,
+      "name": "Filip Gustavsson",
+      "number": 32,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 31763,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31763/MIN_30_Wallstedt.png",
+      "sourcePlayerId": 4565,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4565/MIN_32_Gustavsson.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Filip Gustavsson",
-      "number": 32,
+      "name": "Jesper Wallstedt",
+      "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 4565,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4565/MIN_32_Gustavsson.png",
+      "sourcePlayerId": 31763,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31763/MIN_30_Wallstedt.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
