@@ -6717,6 +6717,7 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="points">Points</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="shots">Shots</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="moneyline">Moneyline</button>
+      <button type="button" role="tab" aria-selected="false" data-parlay-filter="10x">10x</button>
     </div>
   <article class="parlay-open-layout" style="min-height:180px">
     <div id="hoist-parlay-content" data-filter="goals" role="tabpanel">
@@ -9490,13 +9491,45 @@ document.addEventListener('DOMContentLoaded', function () {
      return `<article class="pb-game"><header class="pb-game-header"><strong>${safe(g.away)} @ ${safe(g.home)}</strong>${g.live?'<span class="pb-live">● LIVE</span>':`<small>${safe(boardGameTime(g,feed,date))}</small>`}</header>${Array.from({length:count},(_,i)=>{const r=picks[i];if(!r)return '<div class="pb-card pb-empty">—</div>';return `<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'};color:${['ANA','BOS','LAK','NSH','PIT','SEA','UTA','VGK','EDM','PHI'].includes(r.team)?'#111':'#fff'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong>${money?'':`<small>${safe(pbPlayerMeta(r))}</small>`}</div><div class="pb-statline">${money?'':`<span title="Weighted historical hit rate; not a calibrated forecast"><b class="pb-model">${boardHistoricalRate(r)===null?'—':Math.round(100*boardHistoricalRate(r))+'%'}</b><small class="pb-subtitle">Model</small></span>`}<span title="FanDuel decimal odds"><b class="pb-price">${oddsButton(priceFor(feed,date,g.away,g.home,m,line,money?'':r.name,r.team),date,g.away,g.home,m,line,money?'':r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`;}).join('')}</article>`;
    }).join('')}</div>`;
  }
+ function drawTenX(games,data,date,feed){
+   const board=byId('parlay-board');
+   const groups=games.map(g=>{
+     const picks=[];
+     for(const [team,payload] of data){
+       if(team!==g.away&&team!==g.home)continue;
+       for(const player of payload.players||[]){
+         if(propInjuryMark(player))continue;
+         for(const [market,line] of [['goals',1],['points',1],...Array.from({length:5},(_,i)=>['shots',i+1])]){
+           const r=analyze(player,team,team===g.away?g.home:g.away,team===g.away?'at':'vs',date,line,0,false,market);
+           if(!r||r.nSeason<5)continue;
+           if(market!=='goals'&&!qualifyProp(r,propRules.find(x=>x.market===market)||{market:'shots',hits:4,h2hRate:.70}))continue;
+           const raw=priceFor(feed,date,g.away,g.home,market,line,r.name,team), label=oddsLabel(raw), rate=boardHistoricalRate(r);
+           if(label==='—'||rate===null||rate<=0)continue;
+           picks.push({r,g,market,line,raw,odds:1+(raw>0?raw/100:100/Math.abs(raw)),rate:Math.min(.98,rate)});
+         }
+       }
+     }
+     return picks;
+   });
+   // Bounded dynamic programming: one leg per matchup, at most six legs.
+   let states=[{odds:1,rate:1,legs:[]}];
+   for(const group of groups){
+     const next=new Map();
+     const keep=x=>{const key=x.legs.length+':'+Math.round(Math.log(x.odds)*500);const old=next.get(key);if(!old||x.rate>old.rate)next.set(key,x);};
+     for(const state of states){keep(state);if(state.legs.length>=6)continue;for(const leg of group){const odds=state.odds*leg.odds;if(odds>11)continue;keep({odds,rate:state.rate*leg.rate,legs:[...state.legs,leg]});}}
+     states=[...next.values()];
+   }
+   const best=states.filter(x=>x.legs.length>=2&&x.odds>=10&&x.odds<=11).sort((a,b)=>b.rate-a.rate||a.odds-b.odds)[0];
+   if(!best){board.innerHTML='<p>No qualifying 10x combination with current odds for this date.</p>';return;}
+   board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><strong>${best.legs.length} LEGS</strong><strong class="pb-price">${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong><small>${line}+ ${safe(plural(line,labels[market]))} · ${safe(g.away)} @ ${safe(g.home)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}<p class="pb-tenx-note">Estimated joint historical rate: ${(best.rate*100).toFixed(1)}% (independence assumption). Not a calibrated prediction. Combined odds are indicative; verify with FanDuel.</p></article>`;
+ }
  async function renderParlay(){
    if(!parlay||parlay.classList.contains('hidden'))return;
    const ticket=++parlayTicket, m=pc.dataset.filter, date=dateInput?.value||'', games=matchups(), status=byId('parlay-status'), rows=byId('parlay-rows'), head=byId('parlay-head');
    if(slipDate!==date){slip.clear();slipDate=date;}drawSlip();
    if(date && pd.value!==date){pd.value=date;pd.dispatchEvent(new Event('change'));}
    const teams=[...new Set(games.flatMap(g=>[g.away,g.home]))].sort();
-   byId('pb-market-title').textContent=({goals:'ANYTIME GOAL',points:'ANYTIME POINT',shots:'SHOT ON GOAL',moneyline:'MONEYLINE'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
+   byId('pb-market-title').textContent=({goals:'ANYTIME GOAL',points:'ANYTIME POINT',shots:'SHOT ON GOAL',moneyline:'MONEYLINE','10x':'10X PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
    const feed=await loadOdds();if(ticket!==parlayTicket)return;
    const oddsStatus=feed&&!feed.snapshot&&feed.updatedAt&&Date.now()-Date.parse(feed.updatedAt)<=45*60000?'FanDuel Ontario · updated '+new Date(feed.updatedAt).toLocaleString():'FanDuel odds unavailable or outdated';
    if(m==='moneyline'){drawMatchupBoard(games,[],m,1,date,feed);head.innerHTML='<tr><th>Team / Matchup</th><th class="parlay-odds">FanDuel Odds (Decimal)</th></tr>';rows.innerHTML=games.flatMap(g=>[g.away,g.home].map(t=>`<tr><td><strong>${safe(t)}</strong><small>${safe(g.away)} @ ${safe(g.home)}</small></td><td class="parlay-odds">${oddsButton(priceFor(feed,date,g.away,g.home,m,1,'',t),date,g.away,g.home,m,1,'',t)}</td></tr>`)).join('');sortableParlay(head,rows,m);drawSlip();status.textContent=games.length?'':'No scheduled matchups available for this date.';return;}
@@ -9505,6 +9538,7 @@ document.addEventListener('DOMContentLoaded', function () {
    const line=m==='shots'?shotLine:1, opponents=new Map();games.forEach(g=>{opponents.set(g.away,{opponent:g.home,venue:'at'});opponents.set(g.home,{opponent:g.away,venue:'vs'});});
    const [data]=await Promise.all([Promise.all(teams.map(async t=>[t,await load(t),await pbRoster(t)])),loadPropInjuries()]);
    if(ticket!==parlayTicket)return;
+   if(m==='10x'){drawTenX(games,data,date,feed);drawSlip();status.textContent='';return;}
    const results=[];for(const [team,payload,roster] of data){const match=opponents.get(team);for(const player of payload.players||[]){if(propInjuryMark(player))continue;const r=analyze(player,team,match.opponent,match.venue,date,line,0,false,m);if(r&&(m==='goals'?boardHistoricalRate(r)!==null:qualifyProp(r,propRules.find(rule=>rule.market===m)||{market:'shots',hits:4,h2hRate:.70})))results.push({...r,roster});}}
    drawMatchupBoard(games,results,m,line,date,feed);
    results.sort((a,b)=>a.name.localeCompare(b.name));
@@ -9664,5 +9698,6 @@ html.theme-light #parlay-board .pb-live{color:#dc2626}
 #parlay .parlay-open-layout{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;margin:16px 0 0;min-width:0}
 #parlay .parlay-open-layout .pb-titlebar{padding:0;margin:0 0 12px}
 </style>
+<style>#parlay-board .pb-tenx{max-width:760px}#parlay-board .pb-tenx-note{font-size:12px;opacity:.75;line-height:1.5}@media(max-width:650px){#parlay .hoist-parlay-tabs button{flex:1 1 20%;padding-inline:2px}}</style>
 </body>
 </html>
