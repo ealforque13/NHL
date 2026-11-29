@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:46:33.100278+00:00",
+  "updatedAt": "2026-11-29T01:02:18.317800+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -16,8 +16,8 @@
     },
     "8475167": {
       "injured": true,
-      "description": "Hedman (undisclosed) didn't finish Friday's game versus the Senators, Benjamin Pierce of the Lightning's official site reports.",
-      "status": "Day-To-Day",
+      "description": "Hedman (undisclosed) will miss Saturday's game against Florida, per Gabby Shirley of the Lightning's official site.",
+      "status": "Out",
       "team": "TBL"
     },
     "8475168": {
@@ -62,6 +62,12 @@
       "status": "Injured Reserve",
       "team": "VAN"
     },
+    "8475913": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "VGK"
+    },
     "8476312": {
       "injured": true,
       "description": "ir",
@@ -85,6 +91,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "WPG"
+    },
+    "8476483": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "PIT"
     },
     "8476874": {
       "injured": true,
@@ -154,9 +166,15 @@
     },
     "8477492": {
       "injured": true,
-      "description": "MacKinnon (lower body) has been evaluated by a specialist and is expected to miss the next 12 weeks, Aarif Deen of Colorado Hockey Now reports Saturday.",
-      "status": "Out",
+      "description": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site.",
+      "status": "Injured Reserve",
       "team": "COL"
+    },
+    "8477504": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "WPG"
     },
     "8477506": {
       "injured": true,
@@ -172,14 +190,14 @@
     },
     "8477903": {
       "injured": true,
-      "description": "out",
+      "description": "Hathaway (lower body) is expected to miss the next 1-3 weeks, George Richards of Florida Hockey Now reports Saturday.",
       "status": "Out",
       "team": "FLA"
     },
     "8477940": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "CAR"
     },
     "8477951": {
@@ -214,13 +232,13 @@
     },
     "8478416": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Cernak (illness) won't play against Florida on Saturday, Gabby Shirley of the Lightning's official site reports.",
+      "status": "Out",
       "team": "TBL"
     },
     "8478421": {
       "injured": true,
-      "description": "Greer (upper body) was placed on injured reserve Monday.",
+      "description": "Greer (upper body) was placed on long-term injured reserve Saturday, according to Zach Cavanagh of The Sporting Tribune.",
       "status": "Injured Reserve",
       "team": "ANA"
     },
@@ -229,12 +247,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "STL"
-    },
-    "8478458": {
-      "injured": true,
-      "description": "Roslovic (upper body) will be a game-time decision against Pittsburgh on Saturday, per Mark Masters of TSN.",
-      "status": "Day-To-Day",
-      "team": "TOR"
     },
     "8478465": {
       "injured": true,
@@ -266,6 +278,12 @@
       "status": "Injured Reserve",
       "team": "WSH"
     },
+    "8479542": {
+      "injured": true,
+      "description": "Hagel (undisclosed) won't play Saturday versus Florida, per Gabby Shirley of the Lightning's official site.",
+      "status": "Out",
+      "team": "TBL"
+    },
     "8479619": {
       "injured": true,
       "description": "ir",
@@ -280,14 +298,14 @@
     },
     "8480015": {
       "injured": true,
-      "description": "Tippett (lower body) will be a game-time decision against the Islanders on Saturday, per Jackie Spiegel of The Philadelphia Inquirer.",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "PHI"
     },
     "8480039": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "COL"
     },
     "8480078": {
@@ -322,8 +340,8 @@
     },
     "8480842": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site.",
+      "status": "Injured Reserve",
       "team": "EDM"
     },
     "8480860": {
@@ -337,12 +355,6 @@
       "description": "Sandin (knee) has been cleared to start taking contact, Sammi Silber of The District Standard reports Tuesday.",
       "status": "Injured Reserve",
       "team": "WSH"
-    },
-    "8480990": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "NJD"
     },
     "8480995": {
       "injured": true,
@@ -394,8 +406,8 @@
     },
     "8482171": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Wallinder (upper body) is expected to miss Saturday's game against Nashville, per Ansar Khan of MLive.com.",
+      "status": "Out",
       "team": "DET"
     },
     "8482475": {
@@ -529,6 +541,12 @@
       "description": "McWard (lower body) is considered day-to-day, per David Alter of The Hockey News on Saturday.",
       "status": "Injured Reserve",
       "team": "TOR"
+    },
+    "8484387": {
+      "injured": true,
+      "description": "Michkov will miss Saturday's game against the Islanders because of an illness.",
+      "status": "Out",
+      "team": "PHI"
     },
     "8484797": {
       "injured": true,
