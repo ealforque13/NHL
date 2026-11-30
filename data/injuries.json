@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:12:46.053425+00:00",
+  "updatedAt": "2026-11-30T19:04:44.564459+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -40,7 +40,7 @@
     },
     "8475690": {
       "injured": true,
-      "description": "Tanev (lower body) was placed on injured reserve Saturday, David Alter of The Hockey News reports.",
+      "description": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday.",
       "status": "Injured Reserve",
       "team": "TOR"
     },
@@ -49,12 +49,6 @@
       "description": "out",
       "status": "Out",
       "team": "EDM"
-    },
-    "8475810": {
-      "injured": true,
-      "description": "Rust (lower body) is skating in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports.",
-      "status": "Injured Reserve",
-      "team": "PIT"
     },
     "8475848": {
       "injured": true,
@@ -100,7 +94,7 @@
     },
     "8476483": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Rakell (lower body) will be a game-time call for Monday's matchup with Columbus, Seth Rorabaugh of Tribune-Review Sports reports.",
       "status": "Day-To-Day",
       "team": "PIT"
     },
@@ -118,7 +112,7 @@
     },
     "8476885": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Trouba (lower body) will be a game-time decision for Tuesday's matchup against New Jersey, according to Sheng Peng of San Jose Hockey Now.",
       "status": "Day-To-Day",
       "team": "SJS"
     },
@@ -172,8 +166,8 @@
     },
     "8477479": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CHI"
     },
     "8477492": {
@@ -184,15 +178,9 @@
     },
     "8477496": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "The Bruins announced Monday that Lindholm is dealing with a hand injury and is facing a long-term absence, Scott McLaughlin of WEEI reports.",
+      "status": "Injured Reserve",
       "team": "BOS"
-    },
-    "8477504": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "WPG"
     },
     "8477506": {
       "injured": true,
@@ -232,8 +220,8 @@
     },
     "8477956": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "Pastrnak (lower body) was placed on injured reserve Monday, Belle Fraser of the Bruins' official site reports.",
+      "status": "Injured Reserve",
       "team": "BOS"
     },
     "8477998": {
@@ -244,8 +232,8 @@
     },
     "8478413": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CHI"
     },
     "8478416": {
@@ -292,8 +280,8 @@
     },
     "8479345": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Chychrun (upper body) was placed on injured reserve Monday.",
+      "status": "Injured Reserve",
       "team": "WSH"
     },
     "8479346": {
@@ -310,8 +298,8 @@
     },
     "8479410": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Sergachev (lower body) is week-to-week, Catherine Bogart of the Mammoth's official site reports Monday.",
+      "status": "Out",
       "team": "UTA"
     },
     "8479542": {
@@ -346,8 +334,8 @@
     },
     "8480078": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "VAN"
     },
     "8480192": {
@@ -422,12 +410,6 @@
       "status": "Injured Reserve",
       "team": "PIT"
     },
-    "8481604": {
-      "injured": true,
-      "description": "Dorofeyev (lower body) will join the Rangers for their two-game road trip, Mollie Walker of the New York Post reports Tuesday.",
-      "status": "Injured Reserve",
-      "team": "NYR"
-    },
     "8481725": {
       "injured": true,
       "description": "Soderblom (upper body) is week-to-week, per Penguins PR on Monday.",
@@ -442,8 +424,8 @@
     },
     "8482171": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "DET"
     },
     "8482259": {
@@ -464,9 +446,15 @@
       "status": "Injured Reserve",
       "team": "OTT"
     },
-    "8482703": {
+    "8482702": {
       "injured": true,
       "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "CAR"
+    },
+    "8482703": {
+      "injured": true,
+      "description": "Dach (undisclosed) practiced Monday wearing a non-contact sweater, Bob Stauffer of the Oilers Radio Network reports.",
       "status": "Day-To-Day",
       "team": "EDM"
     },
@@ -500,6 +488,12 @@
       "status": "Injured Reserve",
       "team": "DAL"
     },
+    "8483431": {
+      "injured": true,
+      "description": "Head coach Andre Tourigny said Monday that Cooley is considered day-to-day due to an undisclosed injury, Cole Bagley of KSL Sports reports.",
+      "status": "Out",
+      "team": "UTA"
+    },
     "8483447": {
       "injured": true,
       "description": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.",
@@ -514,8 +508,8 @@
     },
     "8483485": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "CBJ"
     },
     "8483500": {
@@ -532,7 +526,7 @@
     },
     "8483525": {
       "injured": true,
-      "description": "Yurov (upper body) won't play against Chicago on Sunday, according to Joe Smith of The Athletic.",
+      "description": "out",
       "status": "Out",
       "team": "MIN"
     },
@@ -584,11 +578,11 @@
       "status": "Injured Reserve",
       "team": "TOR"
     },
-    "8484387": {
+    "8484388": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "PHI"
+      "description": "Head coach Andre Tourigny said Monday that But is considered day-to-day due to an undisclosed injury, Cole Bagley of KSL Sports reports.",
+      "status": "Out",
+      "team": "UTA"
     },
     "8484797": {
       "injured": true,
@@ -601,12 +595,6 @@
       "description": "day-to-day",
       "status": "Day-To-Day",
       "team": "SEA"
-    },
-    "8484984": {
-      "injured": true,
-      "description": "Demidov (anke) was a full participant in Sunday's practice, Arpon Basu of The Athletic reports.",
-      "status": "Injured Reserve",
-      "team": "MTL"
     },
     "8484994": {
       "injured": true,
