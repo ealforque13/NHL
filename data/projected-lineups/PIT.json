@@ -3,20 +3,20 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-29T15:29:58.646Z",
-  "sourceDescription": "Last Game (2026-11-28)",
-  "cachedAtUTC": "2026-11-30T14:50:25.372265+00:00",
+  "sourceUpdatedAt": "2026-11-30T15:46:58.315Z",
+  "sourceDescription": "Josh Getzoff",
+  "cachedAtUTC": "2026-11-30T16:10:23.920380+00:00",
   "forwards": [
     [
       {
-        "name": "Tommy Novak",
-        "number": 18,
+        "name": "Rickard Rakell",
+        "number": 67,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 26595,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
+        "sourcePlayerId": 1682,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1682/PIT_67_Rakell.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Sidney Crosby",
@@ -29,14 +29,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Avery Hayes",
-        "number": null,
+        "name": "Bryan Rust",
+        "number": 17,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29767,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29767/PIT_85_Hayes.png",
+        "sourcePlayerId": 2407,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2407/PIT_17_Rust.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Justin Brazeau",
-        "number": 15,
+        "name": "Tommy Novak",
+        "number": 18,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 28622,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28622/PIT_16__Brazeau.png",
+        "sourcePlayerId": 26595,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -139,28 +139,6 @@
   "defense": [
     [
       {
-        "name": "Kaedan Korczak",
-        "number": 6,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 28524,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28524/PIT_6__Korczak.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Erik Karlsson",
-        "number": 65,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 1087,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1087/PIT_65_Karlsson.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Samuel Girard",
         "number": 49,
         "position": "LD",
@@ -177,6 +155,28 @@
         "positionName": "Right Defense",
         "sourcePlayerId": 2383,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2383/PIT_57_van_Riemsdyk.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Kaedan Korczak",
+        "number": 6,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 28524,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28524/PIT_6__Korczak.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Erik Karlsson",
+        "number": 65,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 1087,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1087/PIT_65_Karlsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -207,14 +207,14 @@
   "powerPlay": [
     [
       {
-        "name": "Ben Kindel",
-        "number": 81,
+        "name": "Bryan Rust",
+        "number": 17,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 37573,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37573/PIT_81__Kindel.png",
+        "sourcePlayerId": 2407,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2407/PIT_17_Rust.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Evgeni Malkin",
@@ -227,14 +227,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tommy Novak",
-        "number": 18,
+        "name": "Rickard Rakell",
+        "number": 67,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 26595,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
+        "sourcePlayerId": 1682,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1682/PIT_67_Rakell.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Erik Karlsson",
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Rutger McGroarty",
-        "number": 2,
+        "name": "Ville Koivunen",
+        "number": 41,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 33262,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33262/PIT_2_McGroarty.png",
+        "sourcePlayerId": 34677,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,22 +279,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Justin Brazeau",
-        "number": 15,
+        "name": "Tommy Novak",
+        "number": 18,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 28622,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28622/PIT_16__Brazeau.png",
+        "sourcePlayerId": 26595,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Ville Koivunen",
-        "number": 41,
+        "name": "Ben Kindel",
+        "number": 81,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 34677,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
+        "sourcePlayerId": 37573,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37573/PIT_81__Kindel.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -430,16 +430,6 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Bryan Rust",
-      "number": 17,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 2407,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2407/PIT_17_Rust.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
       "name": "Elmer Soderblom",
       "number": null,
       "position": "IR3",
@@ -457,16 +447,6 @@
       "sourcePlayerId": 29254,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29254/PIT_14__Robertson.png",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Rickard Rakell",
-      "number": 67,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 1682,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1682/PIT_67_Rakell.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

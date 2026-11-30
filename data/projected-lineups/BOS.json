@@ -3,9 +3,9 @@
   "teamName": "Boston Bruins",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-29T23:21:48.162Z",
-  "sourceDescription": "Scott McLaughlin",
-  "cachedAtUTC": "2026-11-30T14:49:42.959935+00:00",
+  "sourceUpdatedAt": "2026-11-30T15:21:10.437Z",
+  "sourceDescription": "Last Game (2026-11-29)",
+  "cachedAtUTC": "2026-11-30T16:09:42.476966+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Michael DiPietro",
-      "number": 80,
+      "name": "Jeremy Swayman",
+      "number": 1,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 4771,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4771/BOS_80_DiPietro.png",
+      "sourcePlayerId": 28098,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28098/BOS_1_Swayman.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Jeremy Swayman",
-      "number": 1,
+      "name": "Michael DiPietro",
+      "number": 80,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 28098,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28098/BOS_1_Swayman.png",
+      "sourcePlayerId": 4771,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4771/BOS_80_DiPietro.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

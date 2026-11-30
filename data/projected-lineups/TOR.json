@@ -1,20 +1,20 @@
 {
   "team": "TOR",
   "teamName": "Toronto Maple Leafs",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34668/TOR_Frnt.webp",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25263/TOR_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-29T15:29:10.210Z",
-  "sourceDescription": "Last Game (2026-11-28)",
-  "cachedAtUTC": "2026-11-30T14:50:35.959084+00:00",
+  "sourceUpdatedAt": "2026-11-30T15:39:59.809Z",
+  "sourceDescription": "Andre Leal",
+  "cachedAtUTC": "2026-11-30T16:10:34.288446+00:00",
   "forwards": [
     [
       {
-        "name": "Easton Cowan",
-        "number": 53,
+        "name": "Nick Paul",
+        "number": 20,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 35106,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35106/TOR_53__Cowan.png",
+        "sourcePlayerId": 2357,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2357/TOR_20_Paul.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,22 +41,22 @@
     ],
     [
       {
-        "name": "Kirill Marchenko",
-        "number": 86,
+        "name": "Easton Cowan",
+        "number": 53,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29119,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29119/TOR_86__Marchenko.png",
+        "sourcePlayerId": 35106,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35106/TOR_53__Cowan.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Nick Paul",
-        "number": 20,
+        "name": "John Tavares",
+        "number": 91,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 2357,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2357/TOR_20_Paul.png",
+        "sourcePlayerId": 1016,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1016/TOR_91_Tavares.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "John Tavares",
-        "number": 91,
+        "name": "Kirill Marchenko",
+        "number": 86,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1016,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1016/TOR_91_Tavares.png",
+        "sourcePlayerId": 29119,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29119/TOR_86__Marchenko.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Brandon Duhaime",
-        "number": 24,
+        "name": "Dakota Joshua",
+        "number": 81,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 26984,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26984/TOR_24_Duhaime.png",
+        "sourcePlayerId": 25020,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Aatu Raty",
-        "number": 54,
+        "name": "Brandon Duhaime",
+        "number": 24,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34668,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34668/TOR_Frnt.webp",
+        "sourcePlayerId": 26984,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26984/TOR_24_Duhaime.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -171,34 +171,34 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Oliver Ekman-Larsson",
-        "number": 95,
+        "name": "Troy Stecher",
+        "number": 28,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 1172,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1172/TOR_95_Ekman-Larsson.png",
+        "sourcePlayerId": 2702,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2702/TOR_28__Stecher.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Troy Stecher",
-        "number": 28,
+        "name": "Dakota Mermis",
+        "number": 36,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2702,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2702/TOR_28__Stecher.png",
+        "sourcePlayerId": 2914,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2914/TOR_36_Mermis.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Dakota Mermis",
-        "number": 36,
+        "name": "Oliver Ekman-Larsson",
+        "number": 95,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2914,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2914/TOR_36_Mermis.png",
+        "sourcePlayerId": 1172,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1172/TOR_95_Ekman-Larsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -467,16 +467,6 @@
       "sourcePlayerId": 25666,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25666/TOR_83__Rifai.png",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Dakota Joshua",
-      "number": 81,
-      "position": "IR8",
-      "positionName": "Injured Reserve 8",
-      "sourcePlayerId": 25020,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

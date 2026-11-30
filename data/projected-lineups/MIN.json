@@ -3,9 +3,9 @@
   "teamName": "Minnesota Wild",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-29T18:44:16.544Z",
-  "sourceDescription": "Joe Smith",
-  "cachedAtUTC": "2026-11-30T14:50:08.403574+00:00",
+  "sourceUpdatedAt": "2026-11-30T15:14:08.921Z",
+  "sourceDescription": "Last Game (2026-11-29)",
+  "cachedAtUTC": "2026-11-30T16:10:07.289078+00:00",
   "forwards": [
     [
       {
@@ -323,54 +323,54 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Blake Coleman",
-        "number": 20,
-        "position": "SK2",
-        "positionName": "Skater 2",
-        "sourcePlayerId": 2728,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2728/MIN_20_Coleman.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Jonas Brodin",
-        "number": 25,
-        "position": "SK3",
-        "positionName": "Skater 3",
-        "sourcePlayerId": 1740,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1740/MIN_25_Brodin.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Zach Bogosian",
-        "number": 24,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 53,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/53/MIN_24_Bogosian.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Ryan Hartman",
-        "number": 38,
-        "position": "SK1",
-        "positionName": "Skater 1",
-        "sourcePlayerId": 2161,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2161/MIN_38_Hartman.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Yakov Trenin",
         "number": 13,
         "position": "SK2",
         "positionName": "Skater 2",
         "sourcePlayerId": 3775,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3775/MIN_13_Trenin.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Brock Faber",
+        "number": 7,
+        "position": "SK3",
+        "positionName": "Skater 3",
+        "sourcePlayerId": 30792,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30792/MIN_7_Faber.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Matt Kiersted",
+        "number": 26,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 34534,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34534/MIN_26__Kiersted.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Matt Boldy",
+        "number": 12,
+        "position": "SK1",
+        "positionName": "Skater 1",
+        "sourcePlayerId": 30421,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30421/MIN_12_Boldy.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Joel Eriksson Ek",
+        "number": 14,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 2494,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2494/MIN_14_Eriksson_Ek.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brock Faber",
-        "number": 7,
+        "name": "Zach Bogosian",
+        "number": 24,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 30792,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30792/MIN_7_Faber.png",
+        "sourcePlayerId": 53,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/53/MIN_24_Bogosian.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Filip Gustavsson",
-      "number": 32,
+      "name": "Jesper Wallstedt",
+      "number": null,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 4565,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4565/MIN_32_Gustavsson.png",
+      "sourcePlayerId": 31763,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31763/MIN_30_Wallstedt.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Jesper Wallstedt",
-      "number": null,
+      "name": "Filip Gustavsson",
+      "number": 32,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 31763,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31763/MIN_30_Wallstedt.png",
+      "sourcePlayerId": 4565,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4565/MIN_32_Gustavsson.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
