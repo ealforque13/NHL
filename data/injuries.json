@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:48:56.895247+00:00",
+  "updatedAt": "2026-11-30T01:09:37.404457+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -154,8 +154,8 @@
     },
     "8477407": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks.",
+      "status": "Injured Reserve",
       "team": "NYI"
     },
     "8477416": {
@@ -181,6 +181,12 @@
       "description": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site.",
       "status": "Injured Reserve",
       "team": "COL"
+    },
+    "8477496": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "BOS"
     },
     "8477504": {
       "injured": true,
@@ -340,8 +346,8 @@
     },
     "8480078": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "VAN"
     },
     "8480192": {
@@ -524,6 +530,12 @@
       "status": "Injured Reserve",
       "team": "STL"
     },
+    "8483525": {
+      "injured": true,
+      "description": "Yurov (upper body) won't play against Chicago on Sunday, according to Joe Smith of The Athletic.",
+      "status": "Out",
+      "team": "MIN"
+    },
     "8483546": {
       "injured": true,
       "description": "ir",
@@ -592,7 +604,7 @@
     },
     "8484984": {
       "injured": true,
-      "description": "Demidov is expected to travel to Vegas and join the Canadiens for practice Friday, Eric Engels of Sportsnet reports.",
+      "description": "Demidov (anke) was a full participant in Sunday's practice, Arpon Basu of The Athletic reports.",
       "status": "Injured Reserve",
       "team": "MTL"
     },
@@ -607,12 +619,6 @@
       "description": "The Kraken indicated Thursday that O'Brien (lower body) remains week-to-week, Mike Benton of the Kraken Audio Network reports.",
       "status": "Injured Reserve",
       "team": "SEA"
-    },
-    "8485395": {
-      "injured": true,
-      "description": "Hagens (back) is wearing a non-contact sweater ahead of Tuesday's practice, Steve Conroy of the Boston Herald reports.",
-      "status": "Injured Reserve",
-      "team": "BOS"
     },
     "8485957": {
       "injured": true,
