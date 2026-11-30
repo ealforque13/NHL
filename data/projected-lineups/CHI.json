@@ -3,9 +3,9 @@
   "teamName": "Chicago Blackhawks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2174/CHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-30T15:15:49.149Z",
-  "sourceDescription": "Last Game (2026-11-29)",
-  "cachedAtUTC": "2026-11-30T19:10:57.404630+00:00",
+  "sourceUpdatedAt": "2026-11-30T19:46:42.227Z",
+  "sourceDescription": "Vinnie Parise",
+  "cachedAtUTC": "2026-11-30T20:22:19.452889+00:00",
   "forwards": [
     [
       {
@@ -19,22 +19,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Anton Frondell",
-        "number": 16,
+        "name": "Roman Kantserov",
+        "number": 80,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 38471,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38471/CHI_16__Frondell.png",
+        "sourcePlayerId": 38906,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38906/CHI_80__Kantserov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Roman Kantserov",
-        "number": 80,
+        "name": "Anton Frondell",
+        "number": 16,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38906,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38906/CHI_80__Kantserov.png",
+        "sourcePlayerId": 38471,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38471/CHI_16__Frondell.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

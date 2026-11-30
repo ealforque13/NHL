@@ -3,9 +3,9 @@
   "teamName": "Montreal Canadiens",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-29T15:20:05.995Z",
-  "sourceDescription": "Last Game (2026-11-28)",
-  "cachedAtUTC": "2026-11-30T19:11:14.024548+00:00",
+  "sourceUpdatedAt": "2026-11-30T19:20:15.111Z",
+  "sourceDescription": "Projected",
+  "cachedAtUTC": "2026-11-30T20:22:36.123914+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jake Evans",
-        "number": 71,
+        "name": "Ivan Demidov",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4708,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4708/MTL_71_Evans.png",
+        "sourcePlayerId": 38445,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38445/MTL_93_Demidov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Zack Bolduc",
-        "number": 76,
+        "name": "Alexandre Texier",
+        "number": 85,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 31240,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31240/MTL_76_Bolduc.png",
+        "sourcePlayerId": 4759,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4759/MTL_85__Texier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alexandre Texier",
-        "number": 85,
+        "name": "Jake Evans",
+        "number": 71,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4759,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4759/MTL_85__Texier.png",
+        "sourcePlayerId": 4708,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4708/MTL_71_Evans.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Zack Bolduc",
-        "number": 76,
+        "name": "Ivan Demidov",
+        "number": null,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 31240,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31240/MTL_76_Bolduc.png",
+        "sourcePlayerId": 38445,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38445/MTL_93_Demidov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -420,26 +420,6 @@
   ],
   "injuries": [
     {
-      "name": "Ivan Demidov",
-      "number": null,
-      "position": "IR1",
-      "positionName": "Injured Reserve 1",
-      "sourcePlayerId": 38445,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38445/MTL_93_Demidov.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Josh Anderson",
-      "number": 17,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 21932,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/21932/MTL_17_Anderson.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
       "name": "Josh Anderson",
       "number": 17,
       "position": "IR3",
@@ -467,6 +447,16 @@
       "sourcePlayerId": 32947,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32947/MTL_21_Guhle.png",
       "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Zack Bolduc",
+      "number": 76,
+      "position": "IR6",
+      "positionName": "Injured Reserve 6",
+      "sourcePlayerId": 31240,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31240/MTL_76_Bolduc.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
