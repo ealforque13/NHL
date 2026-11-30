@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-11-29T18:38:05.074Z",
   "sourceDescription": "Ben Pope",
-  "cachedAtUTC": "2026-11-29T21:52:09.944535+00:00",
+  "cachedAtUTC": "2026-11-30T01:18:30.844060+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Spencer Knight",
-      "number": 30,
+      "name": "Drew Commesso",
+      "number": null,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 30475,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30475/CHI_30_Knight.png",
+      "sourcePlayerId": 30793,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30793/Commesso-Drew-CHI-33.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Drew Commesso",
-      "number": null,
+      "name": "Spencer Knight",
+      "number": 30,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 30793,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30793/Commesso-Drew-CHI-33.png",
+      "sourcePlayerId": 30475,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30475/CHI_30_Knight.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
