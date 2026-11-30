@@ -3,9 +3,9 @@
   "teamName": "Ottawa Senators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-29T15:32:15.019Z",
-  "sourceDescription": "Last Game (2026-11-28)",
-  "cachedAtUTC": "2026-11-30T17:38:12.338111+00:00",
+  "sourceUpdatedAt": "2026-11-30T17:46:15.025Z",
+  "sourceDescription": "@Senators",
+  "cachedAtUTC": "2026-11-30T19:11:24.450810+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Andre Burakovsky",
-        "number": 28,
+        "name": "Philip Tomasino",
+        "number": 53,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2154,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
+        "sourcePlayerId": 29220,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29220/OTT_62__Tomasino.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Nick Cousins",
-        "number": 21,
+        "name": "Andre Burakovsky",
+        "number": 28,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1893,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1893/OTT_21_Cousins.png",
+        "sourcePlayerId": 2154,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Hayden Hodgson",
-        "number": 42,
+        "name": "Nick Cousins",
+        "number": 21,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 23173,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23173/OTT_42_Hodgson.png",
+        "sourcePlayerId": 1893,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1893/OTT_21_Cousins.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

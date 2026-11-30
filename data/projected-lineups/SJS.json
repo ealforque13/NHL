@@ -3,9 +3,9 @@
   "teamName": "San Jose Sharks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35083/SJS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-29T15:39:41.726Z",
-  "sourceDescription": "Last Game (2026-11-28)",
-  "cachedAtUTC": "2026-11-30T17:38:20.641179+00:00",
+  "sourceUpdatedAt": "2026-11-30T18:19:14.501Z",
+  "sourceDescription": "Sheng Peng",
+  "cachedAtUTC": "2026-11-30T19:11:32.752196+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Gaudette",
-        "number": 81,
+        "name": "Collin Graf",
+        "number": 51,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4646,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4646/SJS_81_Gaudette.png",
+        "sourcePlayerId": 38105,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38105/SJS_51__Graf.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -83,12 +83,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ty Dellandrea",
-        "number": 10,
+        "name": "Adam Gaudette",
+        "number": 81,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 4813,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4813/SJS_10_Dellandrea.png",
+        "sourcePlayerId": 4646,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4646/SJS_81_Gaudette.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,14 +125,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Collin Graf",
-        "number": 51,
+        "name": "Cameron Lund",
+        "number": 46,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38105,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38105/SJS_51__Graf.png",
+        "sourcePlayerId": 33773,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33773/SJS_46_Lund.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ]
   ],
@@ -171,14 +171,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sam Dickinson",
-        "number": null,
+        "name": "Jacob Trouba",
+        "number": 65,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 37090,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37090/SJS_6__Dickinson.png",
+        "sourcePlayerId": 2099,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2099/SJS_65__Trouba.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Luca Cagnoni",
-        "number": 42,
+        "name": "Eric Pohlkamp",
+        "number": null,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 38123,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38123/SJS_42_Cagnoni.png",
+        "sourcePlayerId": 33798,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33798/SJS_48__Pohlkamp.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Luca Cagnoni",
-        "number": 42,
+        "name": "Eric Pohlkamp",
+        "number": null,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 38123,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38123/SJS_42_Cagnoni.png",
+        "sourcePlayerId": 33798,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33798/SJS_48__Pohlkamp.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -313,12 +313,12 @@
   "penaltyKill": [
     [
       {
-        "name": "Ty Dellandrea",
-        "number": 10,
+        "name": "Alexander Wennberg",
+        "number": 21,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 4813,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4813/SJS_10_Dellandrea.png",
+        "sourcePlayerId": 2145,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2145/SJS_21_Wennberg.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -343,34 +343,34 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nolan Allan",
-        "number": 5,
+        "name": "Jacob Trouba",
+        "number": 65,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 32541,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32541/SJS_5__Allan.png",
+        "sourcePlayerId": 2099,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2099/SJS_65__Trouba.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Alexander Wennberg",
-        "number": 21,
+        "name": "Adam Gaudette",
+        "number": 81,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2145,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2145/SJS_21_Wennberg.png",
+        "sourcePlayerId": 4646,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4646/SJS_81_Gaudette.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Gaudette",
-        "number": 81,
+        "name": "Collin Graf",
+        "number": 51,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 4646,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4646/SJS_81_Gaudette.png",
+        "sourcePlayerId": 38105,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38105/SJS_51__Graf.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sam Dickinson",
-        "number": null,
+        "name": "Nolan Allan",
+        "number": 5,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 37090,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37090/SJS_6__Dickinson.png",
+        "sourcePlayerId": 32541,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32541/SJS_5__Allan.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Alex Nedeljkovic",
-      "number": 33,
+      "name": "Yaroslav Askarov",
+      "number": 30,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 2727,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2727/SJS_33_Nedeljkovic.png",
+      "sourcePlayerId": 33018,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33018/SJS_30__Askarov.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Yaroslav Askarov",
-      "number": 30,
+      "name": "Alex Nedeljkovic",
+      "number": 33,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 33018,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33018/SJS_30__Askarov.png",
+      "sourcePlayerId": 2727,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2727/SJS_33_Nedeljkovic.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

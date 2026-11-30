@@ -3,9 +3,9 @@
   "teamName": "New York Islanders",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-30T00:08:06.701Z",
-  "sourceDescription": "Last Game (2026-11-28)",
-  "cachedAtUTC": "2026-11-30T17:38:08.182513+00:00",
+  "sourceUpdatedAt": "2026-11-30T18:09:54.875Z",
+  "sourceDescription": "Stefen Rosner",
+  "cachedAtUTC": "2026-11-30T19:11:20.304048+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Ondrej Palat",
-        "number": 18,
+        "name": "Matias Maccelli",
+        "number": 63,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1830,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1830/NYI_81__Palat.png",
+        "sourcePlayerId": 30063,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matias Maccelli",
-        "number": 63,
+        "name": "Calum Ritchie",
+        "number": 64,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 30063,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
+        "sourcePlayerId": 35084,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35084/NYI_64_Ritchie.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Pierre Engvall",
+        "name": "Ondrej Palat",
         "number": 18,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 4744,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4744/NYI_18_Engvall.png",
+        "sourcePlayerId": 1830,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1830/NYI_81__Palat.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Calum Ritchie",
-        "number": 64,
+        "name": "Pierre Engvall",
+        "number": 18,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 35084,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35084/NYI_64_Ritchie.png",
+        "sourcePlayerId": 4744,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4744/NYI_18_Engvall.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -207,52 +207,52 @@
   "powerPlay": [
     [
       {
-        "name": "Victor Eklund",
-        "number": 73,
-        "position": "SK1",
-        "positionName": "Skater 1",
-        "sourcePlayerId": 38469,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38469/NYI_73_Eklund.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Mathew Barzal",
-        "number": 13,
-        "position": "SK2",
-        "positionName": "Skater 2",
-        "sourcePlayerId": 2482,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2482/NYI_13_Barzal.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Brayden Schenn",
         "number": 10,
-        "position": "SK3",
-        "positionName": "Skater 3",
+        "position": "SK1",
+        "positionName": "Skater 1",
         "sourcePlayerId": 773,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/773/NYI_10_Schenn.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Matthew Schaefer",
-        "number": 48,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 38474,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38474/NYI_48_Schaefer.png",
+        "name": "Bo Horvat",
+        "number": 14,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 2141,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2141/NYI_14_Horvat.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Bo Horvat",
-        "number": 14,
+        "name": "Matias Maccelli",
+        "number": 63,
+        "position": "SK3",
+        "positionName": "Skater 3",
+        "sourcePlayerId": 30063,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Mathew Barzal",
+        "number": 13,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 2482,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2482/NYI_13_Barzal.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Matthew Schaefer",
+        "number": 48,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2141,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2141/NYI_14_Horvat.png",
+        "sourcePlayerId": 38474,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38474/NYI_48_Schaefer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matias Maccelli",
-        "number": 63,
+        "name": "Victor Eklund",
+        "number": 73,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 30063,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
+        "sourcePlayerId": 38469,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38469/NYI_73_Eklund.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
