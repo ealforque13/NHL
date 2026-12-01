@@ -3,9 +3,9 @@
   "teamName": "Los Angeles Kings",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-29T15:42:31.903Z",
-  "sourceDescription": "Last Game (2026-11-28)",
-  "cachedAtUTC": "2026-12-01T16:32:38.916523+00:00",
+  "sourceUpdatedAt": "2026-12-01T19:33:25.559Z",
+  "sourceDescription": "Zach Dooley",
+  "cachedAtUTC": "2026-12-01T22:46:04.552874+00:00",
   "forwards": [
     [
       {
@@ -115,12 +115,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alex Turcotte",
-        "number": 15,
+        "name": "Scott Laughton",
+        "number": 21,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 30420,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30420/LAK_15_Turcotte.png",
+        "sourcePlayerId": 2018,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2018/LAK_21_Laughton.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

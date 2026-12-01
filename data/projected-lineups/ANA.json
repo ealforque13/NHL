@@ -3,9 +3,9 @@
   "teamName": "Anaheim Ducks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38136/ANA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-01T02:22:02.497Z",
-  "sourceDescription": "Derek Lee",
-  "cachedAtUTC": "2026-12-01T16:32:13.893815+00:00",
+  "sourceUpdatedAt": "2026-12-01T18:29:33.543Z",
+  "sourceDescription": "Zach Cavanagh",
+  "cachedAtUTC": "2026-12-01T22:45:38.875166+00:00",
   "forwards": [
     [
       {
@@ -105,32 +105,32 @@
     ],
     [
       {
-        "name": "Nikita Nesterenko",
-        "number": 13,
+        "name": "Frank Vatrano",
+        "number": 77,
         "position": "LW",
         "positionName": "Left Wing",
+        "sourcePlayerId": 2545,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2545/ANA_77_Vatrano_2_.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Nikita Nesterenko",
+        "number": 13,
+        "position": "C",
+        "positionName": "Center",
         "sourcePlayerId": 30726,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30726/ANA_13_Nesterenko.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Roger McQueen",
-        "number": 95,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 37324,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37324/ANA_95__McQueen.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Frank Vatrano",
-        "number": 77,
+        "name": "Sam Colangelo",
+        "number": 12,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2545,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2545/ANA_77_Vatrano_2_.png",
+        "sourcePlayerId": 32857,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32857/ANA_12_Colangelo.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -269,22 +269,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Roger McQueen",
-        "number": 95,
+        "name": "Ryan Poehling",
+        "number": 25,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 37324,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37324/ANA_95__McQueen.png",
+        "sourcePlayerId": 2792,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2792/ANA_25_Poehling_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Ryan Poehling",
-        "number": 25,
+        "name": "Frank Vatrano",
+        "number": 77,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2792,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2792/ANA_25_Poehling_2_.png",
+        "sourcePlayerId": 2545,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2545/ANA_77_Vatrano_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -436,6 +436,16 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 37943,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37943/ANA_91_Carlsson_2_.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Roger McQueen",
+      "number": 95,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 37324,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37324/ANA_95__McQueen.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

@@ -3,18 +3,18 @@
   "teamName": "Florida Panthers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-29T15:23:54.059Z",
-  "sourceDescription": "Last Game (2026-11-28)",
-  "cachedAtUTC": "2026-12-01T16:32:36.703981+00:00",
+  "sourceUpdatedAt": "2026-12-01T19:50:50.814Z",
+  "sourceDescription": "Jameson Olive",
+  "cachedAtUTC": "2026-12-01T22:46:02.379131+00:00",
   "forwards": [
     [
       {
-        "name": "Brady Tkachuk",
-        "number": 8,
+        "name": "Carter Verhaeghe",
+        "number": 23,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 4790,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4790/FLA_8_Tkachuk.png",
+        "sourcePlayerId": 2818,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Carter Verhaeghe",
-        "number": 23,
+        "name": "Brady Tkachuk",
+        "number": 8,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2818,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
+        "sourcePlayerId": 4790,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4790/FLA_8_Tkachuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Uvis Balinskis",
-        "number": 26,
+        "name": "Dmitry Kulikov",
+        "number": 7,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 37929,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37929/FLA_26_Balinskis_2_.png",
+        "sourcePlayerId": 593,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/593/FLA_7_Kulikov_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Dmitry Kulikov",
-        "number": 7,
+        "name": "Radko Gudas",
+        "number": 6,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 593,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/593/FLA_7_Kulikov_2_.png",
+        "sourcePlayerId": 1366,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1366/FLA_6_Gudas.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
