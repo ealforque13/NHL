@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-11-30T18:03:14.836Z",
   "sourceDescription": "Sammi Silber",
-  "cachedAtUTC": "2026-12-01T00:00:34.376430+00:00",
+  "cachedAtUTC": "2026-12-01T09:09:34.665530+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Clay Stevenson",
-      "number": 33,
+      "name": "Logan Thompson",
+      "number": 48,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 36270,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36270/WSH_Frnt.png",
+      "sourcePlayerId": 28990,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28990/WSH_48_Thompson.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Logan Thompson",
-      "number": 48,
+      "name": "Charlie Lindgren",
+      "number": 79,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 28990,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28990/WSH_48_Thompson.png",
+      "sourcePlayerId": 2615,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2615/WSH_79_Lindgren.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
