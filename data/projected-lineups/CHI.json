@@ -3,9 +3,9 @@
   "teamName": "Chicago Blackhawks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2174/CHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-30T19:46:42.227Z",
-  "sourceDescription": "Vinnie Parise",
-  "cachedAtUTC": "2026-12-01T11:49:16.916294+00:00",
+  "sourceUpdatedAt": "2026-12-01T14:44:31.088Z",
+  "sourceDescription": "Last Game (2026-11-30)",
+  "cachedAtUTC": "2026-12-01T16:32:26.316651+00:00",
   "forwards": [
     [
       {
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Landon Slaggert",
-        "number": 84,
+        "name": "Jordan Greenway",
+        "number": 12,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38089,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38089/CHI_84_Slaggert.png",
+        "sourcePlayerId": 4644,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4644/CHI_12__Greenway.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -139,12 +139,12 @@
   "defense": [
     [
       {
-        "name": "Alex Vlasic",
-        "number": 72,
+        "name": "Wyatt Kaiser",
+        "number": null,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 30427,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30427/CHI_72_Vlasic.png",
+        "sourcePlayerId": 37913,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37913/CHI_44_Kaiser.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -171,24 +171,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Artyom Levshunov",
-        "number": 55,
+        "name": "Alex Vlasic",
+        "number": 72,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 38138,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38138/CHI_55_Levshunov.png",
+        "sourcePlayerId": 30427,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30427/CHI_72_Vlasic.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Wyatt Kaiser",
-        "number": null,
+        "name": "Artyom Levshunov",
+        "number": 55,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 37913,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37913/CHI_44_Kaiser.png",
+        "sourcePlayerId": 38138,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38138/CHI_55_Levshunov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Drew Commesso",
-      "number": null,
+      "name": "Spencer Knight",
+      "number": 30,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 30793,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30793/Commesso-Drew-CHI-33.png",
+      "sourcePlayerId": 30475,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30475/CHI_30_Knight.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Spencer Knight",
-      "number": 30,
+      "name": "Drew Commesso",
+      "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 30475,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30475/CHI_30_Knight.png",
+      "sourcePlayerId": 30793,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30793/Commesso-Drew-CHI-33.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -457,16 +457,6 @@
       "sourcePlayerId": 305,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/305/CHI_88_Kane.png",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Jordan Greenway",
-      "number": 12,
-      "position": "IR6",
-      "positionName": "Injured Reserve 6",
-      "sourcePlayerId": 4644,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4644/CHI_12__Greenway.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

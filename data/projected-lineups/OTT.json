@@ -3,9 +3,9 @@
   "teamName": "Ottawa Senators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-11-30T17:46:15.025Z",
-  "sourceDescription": "@Senators",
-  "cachedAtUTC": "2026-12-01T11:49:44.145774+00:00",
+  "sourceUpdatedAt": "2026-12-01T14:36:01.043Z",
+  "sourceDescription": "Last Game (2026-11-30)",
+  "cachedAtUTC": "2026-12-01T16:32:53.379387+00:00",
   "forwards": [
     [
       {
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Stephen Halliday",
-        "number": 34,
+        "name": "Dylan Cozens",
+        "number": 24,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 30030,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30030/OTT_34__Halliday.png",
+        "sourcePlayerId": 28444,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28444/OTT_24_Cozens.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dylan Cozens",
-        "number": 24,
+        "name": "Stephen Halliday",
+        "number": 34,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 28444,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28444/OTT_24_Cozens.png",
+        "sourcePlayerId": 30030,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30030/OTT_34__Halliday.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

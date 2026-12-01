@@ -3,9 +3,9 @@
   "teamName": "Montreal Canadiens",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-01T02:08:15.179Z",
-  "sourceDescription": "Eric Engels",
-  "cachedAtUTC": "2026-12-01T11:49:33.632191+00:00",
+  "sourceUpdatedAt": "2026-12-01T14:46:15.204Z",
+  "sourceDescription": "Last Game (2026-11-30)",
+  "cachedAtUTC": "2026-12-01T16:32:43.054531+00:00",
   "forwards": [
     [
       {
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Juraj Slafkovsky",
-        "number": 20,
+        "name": "Ivan Demidov",
+        "number": null,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 35721,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35721/MTL_20_Slafkovsky.png",
+        "sourcePlayerId": 38445,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38445/MTL_93_Demidov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alexandre Texier",
-        "number": 85,
+        "name": "Juraj Slafkovsky",
+        "number": 20,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 4759,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4759/MTL_85__Texier.png",
+        "sourcePlayerId": 35721,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35721/MTL_20_Slafkovsky.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ivan Demidov",
-        "number": null,
+        "name": "Alexandre Texier",
+        "number": 85,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 38445,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38445/MTL_93_Demidov.png",
+        "sourcePlayerId": 4759,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4759/MTL_85__Texier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
