@@ -1,6 +1,6 @@
 {
   "team": "BOS",
-  "updatedAt": "2026-11-30T11:21:17.872092+00:00",
+  "updatedAt": "2026-12-01T12:28:06.167486+00:00",
   "players": [
     {
       "id": 8479999,
@@ -163,6 +163,14 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8482213,
+      "name": "Riley Duran",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482213.png",
+      "number": 62,
+      "organizationGroup": "NHL"
+    },
+    {
       "id": 8476374,
       "name": "Sean Kuraly",
       "position": "C",
@@ -192,15 +200,6 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8483704.png",
       "number": 56,
-      "organizationGroup": "AHL",
-      "currentClub": "Providence Bruins"
-    },
-    {
-      "id": 8482213,
-      "name": "Riley Duran",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482213.png",
-      "number": 62,
       "organizationGroup": "AHL",
       "currentClub": "Providence Bruins"
     },
