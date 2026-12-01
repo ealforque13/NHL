@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:03:37.656640+00:00",
+  "updatedAt": "2026-12-01T19:56:24.734444+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -16,8 +16,8 @@
     },
     "8475167": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8475168": {
@@ -70,13 +70,13 @@
     },
     "8476453": {
       "injured": true,
-      "description": "Kucherov missed the third period of Saturday's 2-1 win over Florida because of an undisclosed injury, per Eduardo A. Encina of the Tampa Bay Times.",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8476456": {
       "injured": true,
-      "description": "Huberdeau (hip) was recalled from his conditioning stint with AHL Calgary on Monday.",
+      "description": "Huberdeau (undisclosed) is considered week-to-week after sustaining an injury unrelated to his hip surgery, per Eric Francis of Sportsnet.",
       "status": "Injured Reserve",
       "team": "CGY"
     },
@@ -154,8 +154,8 @@
     },
     "8477479": {
       "injured": true,
-      "description": "Bertuzzi (illness) is not an option for Monday's road game against the Jets, per the NHL media site.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CHI"
     },
     "8477492": {
@@ -190,8 +190,8 @@
     },
     "8477940": {
       "injured": true,
-      "description": "Ehlers (lower body) is not available for Monday's road matchup against the Rangers, according to Walt Ruff of the Hurricanes' official site.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CAR"
     },
     "8477951": {
@@ -220,27 +220,21 @@
     },
     "8478416": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8478421": {
       "injured": true,
-      "description": "Greer (upper body) was placed on long-term injured reserve Saturday, according to Zach Cavanagh of The Sporting Tribune.",
+      "description": "Greer (upper body) was spotted in a non-contact jersey during Tuesday's morning skate, per Derek Lee of The Hockey News.",
       "status": "Injured Reserve",
       "team": "ANA"
     },
     "8478443": {
       "injured": true,
-      "description": "ir",
+      "description": "Carlo (lower body) participated in Tuesday's practice, according to Lou Korac of NHL.com.",
       "status": "Injured Reserve",
       "team": "STL"
-    },
-    "8478449": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "DAL"
     },
     "8478465": {
       "injured": true,
@@ -259,6 +253,12 @@
       "description": "Marino (upper body) likely won't return during Utah's four-game road trip, per Brogan Houston of the Deseret News on Monday.",
       "status": "Injured Reserve",
       "team": "UTA"
+    },
+    "8478891": {
+      "injured": true,
+      "description": "Appleton (undisclosed) won't play against Calgary on Tuesday, per Ansar Khan of MLive.com.",
+      "status": "Out",
+      "team": "DET"
     },
     "8479345": {
       "injured": true,
@@ -286,8 +286,8 @@
     },
     "8479542": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8479619": {
@@ -304,8 +304,8 @@
     },
     "8480039": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "COL"
     },
     "8480078": {
@@ -352,7 +352,7 @@
     },
     "8480873": {
       "injured": true,
-      "description": "Sandin (knee) has been cleared to start taking contact, Sammi Silber of The District Standard reports Tuesday.",
+      "description": "Sandin (knee) won't be activated from long-term injured reserve to play in Tuesday's home clash against the Canucks, per Tom Gulitti of NHL.com.",
       "status": "Injured Reserve",
       "team": "WSH"
     },
@@ -394,8 +394,8 @@
     },
     "8482087": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "MTL"
     },
     "8482171": {
@@ -424,8 +424,8 @@
     },
     "8482702": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CAR"
     },
     "8482703": {
@@ -436,7 +436,7 @@
     },
     "8482742": {
       "injured": true,
-      "description": "ir-lt",
+      "description": "L'Heureux (upper body) still has no timeline to return to the lineup but is \"skating regularly,\" according to head coach Jared Bednar, Corey Masisak of The Denver Post reports Tuesday.",
       "status": "Injured Reserve",
       "team": "COL"
     },
@@ -466,8 +466,8 @@
     },
     "8483431": {
       "injured": true,
-      "description": "Head coach Andre Tourigny said Monday that Cooley is considered day-to-day due to an undisclosed injury, Cole Bagley of KSL Sports reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "UTA"
     },
     "8483447": {
@@ -484,8 +484,8 @@
     },
     "8483485": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CBJ"
     },
     "8483500": {
@@ -496,7 +496,7 @@
     },
     "8483516": {
       "injured": true,
-      "description": "ir",
+      "description": "Snuggerud (upper body) will be a game-time decision for Wednesday's clash with the Penguins, Lou Korac of NHL.com reports.",
       "status": "Injured Reserve",
       "team": "STL"
     },
@@ -532,7 +532,7 @@
     },
     "8484145": {
       "injured": true,
-      "description": "out",
+      "description": "Benson (upper body) has been cleared to meet the Sabres ahead of their matchup with Calgary on Thursday, Mike Harrington of The Buffalo News reports.",
       "status": "Out",
       "team": "BUF"
     },
@@ -556,8 +556,8 @@
     },
     "8484388": {
       "injured": true,
-      "description": "Head coach Andre Tourigny said Monday that But is considered day-to-day due to an undisclosed injury, Cole Bagley of KSL Sports reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "UTA"
     },
     "8484800": {
@@ -577,6 +577,12 @@
       "description": "The Kraken indicated Thursday that O'Brien (lower body) remains week-to-week, Mike Benton of the Kraken Audio Network reports.",
       "status": "Injured Reserve",
       "team": "SEA"
+    },
+    "8485400": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "ANA"
     },
     "8485957": {
       "injured": true,
