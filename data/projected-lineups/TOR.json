@@ -3,9 +3,9 @@
   "teamName": "Toronto Maple Leafs",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25263/TOR_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-01T14:42:47.238Z",
-  "sourceDescription": "Last Game (2026-11-30)",
-  "cachedAtUTC": "2026-12-02T17:57:38.518641+00:00",
+  "sourceUpdatedAt": "2026-12-02T18:02:44.688Z",
+  "sourceDescription": "Arun Srinivasan",
+  "cachedAtUTC": "2026-12-02T19:58:28.286956+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Dakota Joshua",
-        "number": 81,
+        "name": "Brandon Duhaime",
+        "number": 24,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 25020,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
+        "sourcePlayerId": 26984,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26984/TOR_24_Duhaime.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brandon Duhaime",
-        "number": 24,
+        "name": "Zack MacEwen",
+        "number": 19,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 26984,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26984/TOR_24_Duhaime.png",
+        "sourcePlayerId": 4489,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4489/TOR_19__MacEwen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Oliver Ekman-Larsson",
-        "number": 95,
+        "name": "Troy Stecher",
+        "number": 28,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 1172,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1172/TOR_95_Ekman-Larsson.png",
+        "sourcePlayerId": 2702,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2702/TOR_28__Stecher.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Troy Stecher",
-        "number": 28,
+        "name": "Oliver Ekman-Larsson",
+        "number": 95,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2702,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2702/TOR_28__Stecher.png",
+        "sourcePlayerId": 1172,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1172/TOR_95_Ekman-Larsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nick Paul",
-        "number": 20,
+        "name": "Jack Roslovic",
+        "number": 96,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2357,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2357/TOR_20_Paul.png",
+        "sourcePlayerId": 2499,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2499/TOR_96_Roslovic.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jack Roslovic",
-        "number": 96,
+        "name": "Oliver Ekman-Larsson",
+        "number": 95,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2499,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2499/TOR_96_Roslovic.png",
+        "sourcePlayerId": 1172,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1172/TOR_95_Ekman-Larsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
