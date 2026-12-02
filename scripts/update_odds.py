@@ -56,6 +56,7 @@ def extract(doc, games):
         if not g or m.get('marketStatus')!='OPEN' or m.get('inPlay'): continue
         if t=='MONEY_LINE': kind,line='moneyline',1
         elif t=='ANY_TIME_GOAL_SCORER': kind,line='goals',1
+        elif t=='FIRST_GOAL_SCORER': kind,line='firstgoal',1
         else:
             match=re.fullmatch(r'PLAYER_TO_(?:SCORE|RECORD)_(\d+)\+_(GOALS|POINTS|SHOTS_ON_GOAL)',t)
             if not match: continue
