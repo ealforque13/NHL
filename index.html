@@ -6716,7 +6716,6 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
       <button type="button" role="tab" class="active" aria-selected="true" data-parlay-filter="goals">Goals</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="points">Points</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="shots">Shots</button>
-      <button type="button" role="tab" aria-selected="false" data-parlay-filter="moneyline">Moneyline</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="10x">10x</button>
       <div id="pb-view-toggle" role="group" aria-label="Display view"><button type="button" class="active" data-pb-view="tiles" aria-pressed="true">Tiles</button><button type="button" data-pb-view="rows" aria-pressed="false">Rows</button></div>
     </div>
@@ -9544,16 +9543,15 @@ document.addEventListener('DOMContentLoaded', function () {
  async function renderParlay(){
    if(!parlay||parlay.classList.contains('hidden'))return;
    const ticket=++parlayTicket, m=pc.dataset.filter, date=dateInput?.value||'', games=matchups(), status=byId('parlay-status'), rows=byId('parlay-rows'), head=byId('parlay-head');
-   byId('pb-view-toggle').hidden=m==='moneyline'||m==='10x';
+   byId('pb-view-toggle').hidden=m==='10x';
    if(slipDate!==date){slip.clear();slipDate=date;}drawSlip();
    if(date && pd.value!==date){pd.value=date;pd.dispatchEvent(new Event('change'));}
    const teams=[...new Set(games.flatMap(g=>[g.away,g.home]))].sort();
-   byId('pb-market-title').textContent=({goals:'ANYTIME GOAL',points:'ANYTIME POINT',shots:'SHOT ON GOAL',moneyline:'MONEYLINE','10x':'10X PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
+   byId('pb-market-title').textContent=({goals:'ANYTIME GOAL',points:'ANYTIME POINT',shots:'SHOT ON GOAL','10x':'10X PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
    const feed=await loadOdds();if(ticket!==parlayTicket)return;
    const fresh=feed&&!feed.snapshot&&feed.updatedAt&&Date.now()-Date.parse(feed.updatedAt)<=45*60000;
    const available=feed?.games?.filter(g=>g.date===date).reduce((n,g)=>n+(g.prices?.length||0),0)||0;
    byId('pb-odds-status').textContent=fresh&&available?'FanDuel · '+(feed.partial?'Partial update · ':'')+new Date(feed.updatedAt).toLocaleString():'FanDuel odds unavailable or stale'+(feed?.updatedAt?' · Last update '+new Date(feed.updatedAt).toLocaleString():'');
-   if(m==='moneyline'){drawMatchupBoard(games,[],m,1,date,feed);head.innerHTML='<tr><th>Team / Matchup</th><th class="parlay-odds">FanDuel Odds (Decimal)</th></tr>';rows.innerHTML=games.flatMap(g=>[g.away,g.home].map(t=>`<tr><td><strong>${safe(t)}</strong><small>${safe(g.away)} @ ${safe(g.home)}</small></td><td class="parlay-odds">${oddsButton(priceFor(feed,date,g.away,g.home,m,1,'',t),date,g.away,g.home,m,1,'',t)}</td></tr>`)).join('');sortableParlay(head,rows,m);drawSlip();status.textContent=games.length?'':'No scheduled matchups available for this date.';return;}
    if(!games.length){status.textContent='No scheduled matchups available for this date.';return;}
    status.textContent='Loading recorded player statistics…';
    const line=m==='shots'?shotLine:1, opponents=new Map();games.forEach(g=>{opponents.set(g.away,{opponent:g.home,venue:'at'});opponents.set(g.home,{opponent:g.away,venue:'vs'});});
@@ -9729,5 +9727,13 @@ html.theme-light #parlay-board .pb-live{color:#dc2626}
 #parlay .hoist-parlay-tabs #pb-view-toggle button{flex:0 0 auto;padding-inline:16px}
 #parlay-board .pb-ranked{width:100%;box-sizing:border-box}
 @media(max-width:650px){#parlay .hoist-parlay-tabs{flex-wrap:wrap}#parlay .hoist-parlay-tabs>button{flex:1 1 0}#pb-view-toggle{margin-left:auto}#parlay .hoist-parlay-tabs #pb-view-toggle button{padding-inline:9px}}
+</style><style id="pb-filter-polish">
+#parlay .hoist-parlay-tabs>button[data-parlay-filter]{color:#fff!important;font-weight:400!important}
+#parlay .hoist-parlay-tabs>button[data-parlay-filter].active{font-weight:700!important}
+html.theme-light #parlay .hoist-parlay-tabs>button[data-parlay-filter]{color:#000!important}
+#parlay .hoist-parlay-tabs #pb-view-toggle{align-items:center;gap:4px}
+#parlay .hoist-parlay-tabs #pb-view-toggle button{border:0!important;border-radius:4px!important;background:transparent!important;color:#fff!important;font-weight:400!important;padding-block:8px}
+#parlay .hoist-parlay-tabs #pb-view-toggle button.active{background:#93c5fd!important;color:#10243d!important;font-weight:700!important}
+html.theme-light #parlay .hoist-parlay-tabs #pb-view-toggle button:not(.active){color:#000!important}
 </style></body>
 </html>
