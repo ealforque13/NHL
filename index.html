@@ -5957,7 +5957,8 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
 #parlay-board .pb-statline .parlay-price{padding:2px 3px}
 </style>
 <style>
-#parlay #parlay-board .pb-name .pb-fgs{display:inline-block;background:#15803d!important;color:#fff!important;font-weight:500;padding:2px 7px;border-radius:999px!important;overflow:hidden;white-space:nowrap;line-height:1.2;}
+#parlay #parlay-board .pb-name .pb-meta{display:flex;align-items:center;gap:4px;flex-wrap:wrap;}
+#parlay #parlay-board .pb-name .pb-fgs{display:inline-flex;align-items:center;vertical-align:middle;background:#15803d!important;color:#fff!important;font-weight:500;padding:2px 7px;border-radius:999px!important;overflow:hidden;white-space:nowrap;line-height:1.2;}
 </style>
 </head>
 
@@ -9517,7 +9518,7 @@ document.addEventListener('DOMContentLoaded', function () {
  function pbPlayerRow(r,g,m,line,date,feed,ranked=false){
    const money=m==='moneyline';
    const fgs=m==='goals'?oddsLabel(priceFor(feed,date,g.away,g.home,'firstgoal',1,r.name,r.team)):'—';
-   return `<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'};color:${['ANA','BOS','LAK','NSH','PIT','SEA','UTA','VGK','EDM','PHI'].includes(r.team)?'#111':'#fff'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong>${money?'':`<small>${safe(pbPlayerMeta(r))}${fgs!=='—'?` · <span class="pb-fgs" title="First goalscorer decimal odds">1st GS · ${safe(fgs)}</span>`:''}${ranked?` · ${safe(g.away)} @ ${safe(g.home)}`:''}</small>`}</div><div class="pb-statline">${money?'':`<span title="Weighted historical hit rate; not a calibrated forecast"><b class="pb-model">${boardHistoricalRate(r)===null?'—':Math.round(100*boardHistoricalRate(r))+'%'}</b><small class="pb-subtitle">Model</small></span>`}<span title="FanDuel decimal odds"><b class="pb-price">${oddsButton(priceFor(feed,date,g.away,g.home,m,line,money?'':r.name,r.team),date,g.away,g.home,m,line,money?'':r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`;
+   return `<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'};color:${['ANA','BOS','LAK','NSH','PIT','SEA','UTA','VGK','EDM','PHI'].includes(r.team)?'#111':'#fff'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong>${money?'':`<small class="pb-meta"><span>${safe(pbPlayerMeta(r))}</span>${fgs!=='—'?`<span aria-hidden="true">·</span><span class="pb-fgs" title="First goalscorer decimal odds">1st GS · ${safe(fgs)}</span>`:''}${ranked?` · ${safe(g.away)} @ ${safe(g.home)}`:''}</small>`}</div><div class="pb-statline">${money?'':`<span title="Weighted historical hit rate; not a calibrated forecast"><b class="pb-model">${boardHistoricalRate(r)===null?'—':Math.round(100*boardHistoricalRate(r))+'%'}</b><small class="pb-subtitle">Model</small></span>`}<span title="FanDuel decimal odds"><b class="pb-price">${oddsButton(priceFor(feed,date,g.away,g.home,m,line,money?'':r.name,r.team),date,g.away,g.home,m,line,money?'':r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`;
  }
  function drawMatchupBoard(games,results,m,line,date,feed){
    const money=m==='moneyline', count=2;
