@@ -3,9 +3,9 @@
   "teamName": "Buffalo Sabres",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2723/BUF_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-02T00:39:59.529Z",
-  "sourceDescription": "Paul Hamilton",
-  "cachedAtUTC": "2026-12-02T13:12:23.160887+00:00",
+  "sourceUpdatedAt": "2026-12-02T15:03:30.739Z",
+  "sourceDescription": "Last Game (2026-12-01)",
+  "cachedAtUTC": "2026-12-02T15:50:35.898675+00:00",
   "forwards": [
     [
       {
@@ -398,12 +398,12 @@
   ],
   "goalies": [
     {
-      "name": "Colten Ellis",
-      "number": 92,
+      "name": "Ukko-Pekka Luukkonen",
+      "number": 1,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 28686,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28686/BUF_92__Ellis.png",
+      "sourcePlayerId": 4783,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4783/BUF_1_Luukkonen.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },

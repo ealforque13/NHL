@@ -3,9 +3,9 @@
   "teamName": "Boston Bruins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32977/BOS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-02T00:36:13.736Z",
-  "sourceDescription": "Russ Macias",
-  "cachedAtUTC": "2026-12-02T13:12:21.081378+00:00",
+  "sourceUpdatedAt": "2026-12-02T15:02:35.921Z",
+  "sourceDescription": "Last Game (2026-12-01)",
+  "cachedAtUTC": "2026-12-02T15:50:33.818988+00:00",
   "forwards": [
     [
       {
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "James Hagens",
-        "number": 44,
+        "name": "Casey Mittelstadt",
+        "number": 11,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 37375,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37375/BOS_44__Hagens.png",
+        "sourcePlayerId": 2782,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2782/BOS_11_Mittelstadt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Casey Mittelstadt",
-        "number": 11,
+        "name": "James Hagens",
+        "number": 44,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2782,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2782/BOS_11_Mittelstadt.png",
+        "sourcePlayerId": 37375,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37375/BOS_44__Hagens.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

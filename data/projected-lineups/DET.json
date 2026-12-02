@@ -3,9 +3,9 @@
   "teamName": "Detroit Red Wings",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29585/DET_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-01T23:51:17.737Z",
-  "sourceDescription": "Ansar Khan",
-  "cachedAtUTC": "2026-12-02T13:12:37.777402+00:00",
+  "sourceUpdatedAt": "2026-12-02T14:54:15.327Z",
+  "sourceDescription": "Last Game (2026-12-01)",
+  "cachedAtUTC": "2026-12-02T15:50:50.688277+00:00",
   "forwards": [
     [
       {
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Justin Faulk",
-        "number": 72,
+        "name": "Anton Johansson",
+        "number": 42,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 1651,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1651/DET_72__Faulk.png",
+        "sourcePlayerId": 36465,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36465/DET_42__Johansson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Anton Johansson",
-        "number": 42,
+        "name": "Justin Faulk",
+        "number": 72,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 36465,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36465/DET_42__Johansson.png",
+        "sourcePlayerId": 1651,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1651/DET_72__Faulk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

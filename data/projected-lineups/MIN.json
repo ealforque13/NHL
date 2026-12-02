@@ -3,9 +3,9 @@
   "teamName": "Minnesota Wild",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-02T02:36:25.010Z",
-  "sourceDescription": "Joe Smith",
-  "cachedAtUTC": "2026-12-02T13:12:46.445863+00:00",
+  "sourceUpdatedAt": "2026-12-02T15:07:14.238Z",
+  "sourceDescription": "Last Game (2026-12-01)",
+  "cachedAtUTC": "2026-12-02T15:50:59.022008+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Yakov Trenin",
-        "number": 13,
+        "name": "Marcus Foligno",
+        "number": 17,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 3775,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3775/MIN_13_Trenin.png",
+        "sourcePlayerId": 1689,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1689/MIN_17_Foligno.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Marcus Foligno",
-        "number": 17,
+        "name": "Yakov Trenin",
+        "number": 13,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1689,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1689/MIN_17_Foligno.png",
+        "sourcePlayerId": 3775,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3775/MIN_13_Trenin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,22 +279,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Bobby Brink",
-        "number": 10,
+        "name": "Michael McCarron",
+        "number": 47,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 30223,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30223/MIN_10_Brink.png",
+        "sourcePlayerId": 2156,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2156/MIN_47_McCarron.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "David Spacek",
-        "number": 82,
+        "name": "Bobby Brink",
+        "number": 10,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 34724,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34724/MIN_82__Spacek.png",
+        "sourcePlayerId": 30223,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30223/MIN_10_Brink.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

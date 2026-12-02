@@ -3,9 +3,9 @@
   "teamName": "Vancouver Canucks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27658/VAN_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-01T23:42:47.431Z",
-  "sourceDescription": "Thomas Drance",
-  "cachedAtUTC": "2026-12-02T13:13:17.458706+00:00",
+  "sourceUpdatedAt": "2026-12-02T14:59:06.136Z",
+  "sourceDescription": "Last Game (2026-12-01)",
+  "cachedAtUTC": "2026-12-02T15:51:30.322756+00:00",
   "forwards": [
     [
       {
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Drew O'Connor",
-        "number": 18,
+        "name": "Jacob Quillan",
+        "number": 62,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 32925,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32925/VAN_18_O_Connor.png",
+        "sourcePlayerId": 32458,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32458/VAN_62__Quillan.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Liam Ohgren",
-        "number": 92,
+        "name": "Kirill Kudryavtsev",
+        "number": 59,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 36367,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36367/VAN_92__Ohgren.png",
+        "sourcePlayerId": 35671,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35671/Kudryavtsev-Kirill_VAN-59_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

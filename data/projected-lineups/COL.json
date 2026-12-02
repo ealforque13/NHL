@@ -3,9 +3,9 @@
   "teamName": "Colorado Avalanche",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-01T18:18:22.502Z",
-  "sourceDescription": "Aarif Deen",
-  "cachedAtUTC": "2026-12-02T13:12:33.651062+00:00",
+  "sourceUpdatedAt": "2026-12-02T15:01:31.598Z",
+  "sourceDescription": "Last Game (2026-12-01)",
+  "cachedAtUTC": "2026-12-02T15:50:46.441464+00:00",
   "forwards": [
     [
       {
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Taylor Makar",
-        "number": 16,
+        "name": "Adam Beckman",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38433,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38433/COL_16__Makar.png",
+        "sourcePlayerId": 30436,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Adam Beckman",
-        "number": null,
+        "name": "Taylor Makar",
+        "number": 16,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30436,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
+        "sourcePlayerId": 38433,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38433/COL_16__Makar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -139,12 +139,12 @@
   "defense": [
     [
       {
-        "name": "Brett Kulak",
-        "number": 77,
+        "name": "Devon Toews",
+        "number": 7,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2466,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2466/COL_27_Kulak.png",
+        "sourcePlayerId": 2874,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2874/COL_7_Toews.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,12 +161,12 @@
     ],
     [
       {
-        "name": "Devon Toews",
-        "number": 7,
+        "name": "Brett Kulak",
+        "number": 77,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2874,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2874/COL_7_Toews.png",
+        "sourcePlayerId": 2466,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2466/COL_27_Kulak.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Adam Beckman",
-        "number": null,
+        "name": "Gabriel Landeskog",
+        "number": 92,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 30436,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
+        "sourcePlayerId": 1763,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1763/COL_92_Landeskog.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -247,12 +247,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Gabriel Landeskog",
-        "number": 92,
+        "name": "Sam Malinski",
+        "number": 70,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 1763,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1763/COL_92_Landeskog.png",
+        "sourcePlayerId": 37993,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37993/COL_70_Malinski.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

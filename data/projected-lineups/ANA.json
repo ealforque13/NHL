@@ -3,9 +3,9 @@
   "teamName": "Anaheim Ducks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38136/ANA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-01T18:29:33.543Z",
-  "sourceDescription": "Zach Cavanagh",
-  "cachedAtUTC": "2026-12-02T13:12:19.014169+00:00",
+  "sourceUpdatedAt": "2026-12-02T15:08:15.068Z",
+  "sourceDescription": "Last Game (2026-12-01)",
+  "cachedAtUTC": "2026-12-02T15:50:31.734345+00:00",
   "forwards": [
     [
       {
@@ -121,16 +121,6 @@
         "positionName": "Center",
         "sourcePlayerId": 30726,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30726/ANA_13_Nesterenko.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Sam Colangelo",
-        "number": 12,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 32857,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32857/ANA_12_Colangelo.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

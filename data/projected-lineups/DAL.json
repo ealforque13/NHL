@@ -3,9 +3,9 @@
   "teamName": "Dallas Stars",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-02T04:45:37.852Z",
-  "sourceDescription": "Robert Tiffin",
-  "cachedAtUTC": "2026-12-02T13:12:35.709125+00:00",
+  "sourceUpdatedAt": "2026-12-02T15:05:06.412Z",
+  "sourceDescription": "Last Game (2026-12-01)",
+  "cachedAtUTC": "2026-12-02T15:50:48.525934+00:00",
   "forwards": [
     [
       {
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Arttu Hyry",
-        "number": 25,
+        "name": "David Perron",
+        "number": 16,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 38114,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38114/DAL_25__Hyry.png",
+        "sourcePlayerId": 1338,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1338/DAL_16__Perron.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
