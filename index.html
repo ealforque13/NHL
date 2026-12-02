@@ -6692,18 +6692,18 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
   </div>
   <div id="parlay-preview" hidden>
 
-    <header class="pb-page-header"><div id="pb-day-heading">NHL</div><h2 id="pb-market-title">ANYTIME GOAL</h2></header>
+    <header class="pb-page-header"><div id="pb-day-heading">NHL</div><h2 id="pb-market-title">ANYTIME <span class="pb-title-accent">GOAL</span></h2></header>
     <div class="hoist-parlay-tabs" role="tablist" aria-label="Parlay filters">
       <button type="button" role="tab" class="active" aria-selected="true" data-parlay-filter="goals">Goals</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="points">Points</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="shots">Shots</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="10x">10x</button>
-      <div id="pb-view-toggle" role="group" aria-label="Display view"><button type="button" class="active" data-pb-view="tiles" aria-pressed="true">Tiles</button><button type="button" data-pb-view="rows" aria-pressed="false">Rows</button></div>
+      
     </div>
   <article class="parlay-open-layout" style="min-height:180px">
     <div id="hoist-parlay-content" data-filter="goals" role="tabpanel">
 <input type="date" id="parlay-date" hidden aria-hidden="true" tabindex="-1"><div class="pb-titlebar"><div id="pb-shot-lines" role="group" aria-label="Shots on goal threshold" hidden><button type="button" data-shot-line="2" aria-pressed="true">2+</button><button type="button" data-shot-line="3" aria-pressed="false">3+</button><button type="button" data-shot-line="4" aria-pressed="false">4+</button></div></div>
-<div id="pb-odds-tools"><span id="pb-odds-status" role="status"></span><button type="button" id="pb-refresh-odds" aria-label="Refresh cached odds" title="Refresh cached odds">↻ Refresh Odds</button></div><p id="parlay-status" class="muted" role="status"></p><div id="parlay-board" class="parlay-scroll" aria-label="Matchup board"></div><div class="parlay-scroll" hidden><table class="parlay-table"><thead id="parlay-head"></thead><tbody id="parlay-rows"></tbody></table></div></div>
+<div id="pb-odds-tools"><span id="pb-odds-status" role="status"></span><div id="pb-view-toggle" role="group" aria-label="Display view"><button type="button" class="active" data-pb-view="tiles" aria-pressed="true">Tiles</button><button type="button" data-pb-view="rows" aria-pressed="false">Rows</button></div></div><p id="parlay-status" class="muted" role="status"></p><div id="parlay-board" class="parlay-scroll" aria-label="Matchup board"></div><div class="parlay-scroll" hidden><table class="parlay-table"><thead id="parlay-head"></thead><tbody id="parlay-rows"></tbody></table></div></div>
   </article>
   </div>
 </section>
@@ -9571,7 +9571,7 @@ document.addEventListener('DOMContentLoaded', function () {
    if(slipDate!==date){slip.clear();slipDate=date;}drawSlip();
    if(date && pd.value!==date)pd.value=date;
    const teams=[...new Set(games.flatMap(g=>[g.away,g.home]))].sort();
-   byId('pb-market-title').textContent=({goals:'ANYTIME GOAL',points:'ANYTIME POINT',shots:'SHOTS ON NET','10x':'10X PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
+   byId('pb-market-title').innerHTML=({goals:'ANYTIME <span class="pb-title-accent">GOAL</span>',points:'ANYTIME <span class="pb-title-accent">POINT</span>',shots:'<span class="pb-title-accent">SHOTS</span> ON NET','10x':'<span class="pb-title-accent">10X</span> PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
    const feed=await loadOdds();if(ticket!==parlayTicket)return;
    const fresh=feed&&!feed.snapshot&&feed.updatedAt&&Date.now()-Date.parse(feed.updatedAt)<=45*60000;
    const available=feed?.games?.filter(g=>g.date===date).reduce((n,g)=>n+(g.prices?.length||0),0)||0;
@@ -9594,7 +9594,6 @@ document.addEventListener('DOMContentLoaded', function () {
    document.addEventListener('click',e=>{const b=e.target.closest('#parlay-slip button');if(!b)return;if(b.id==='parlay-clear')slip.clear();else if(b.hasAttribute('data-remove-leg'))slip.delete(b.dataset.removeLeg);else return;drawSlip();});
    parlay.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='parlay-clear'){slip.clear();drawSlip();}else if(b.hasAttribute('data-remove-leg')){slip.delete(b.dataset.removeLeg);drawSlip();}else if(b.dataset.leg){if(slip.has(b.dataset.leg))slip.delete(b.dataset.leg);else slip.set(b.dataset.leg,JSON.parse(b.dataset.selection));drawSlip();}else if(b.classList.contains('parlay-history-toggle')){const detail=b.closest('tr').nextElementSibling;if(detail?.classList.contains('parlay-history')){detail.hidden=!detail.hidden;b.setAttribute('aria-expanded',String(!detail.hidden));}}});
    byId('pb-view-toggle').addEventListener('click',e=>{const b=e.target.closest('[data-pb-view]');if(!b||b.dataset.pbView===pbView)return;pbView=b.dataset.pbView;byId('pb-view-toggle').querySelectorAll('button').forEach(t=>{t.classList.toggle('active',t===b);t.setAttribute('aria-pressed',String(t===b));});renderParlay();});
-   byId('pb-refresh-odds').addEventListener('click',renderParlay);
    setInterval(()=>{if(!document.hidden&&!parlay.classList.contains('hidden'))renderParlay();},60000);
    new MutationObserver(renderParlay).observe(parlay,{attributes:true,attributeFilter:['class']});
    new MutationObserver(renderParlay).observe(pc,{attributes:true,attributeFilter:['data-filter']});
@@ -9744,20 +9743,20 @@ html.theme-light #parlay-board .pb-live{color:#dc2626}
 #parlay .parlay-open-layout .pb-titlebar{padding:0;margin:0 0 12px}
 </style>
 <style>#parlay-board .pb-tenx{max-width:760px}#parlay-board .pb-tenx-note{font-size:12px;opacity:.75;line-height:1.5}@media(max-width:650px){#parlay .hoist-parlay-tabs button{flex:1 1 20%;padding-inline:2px}}</style>
-<style>#pb-odds-tools{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:0 0 8px;font-size:11px;color:inherit}#pb-odds-status{opacity:.75}#pb-refresh-odds{background:transparent;color:inherit;border:1px solid #64748b55;padding:5px 8px;cursor:pointer;white-space:nowrap}</style><style id="pb-ranked-view">
+<style>#pb-odds-tools{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:0 0 8px;font-size:11px;color:inherit}#pb-odds-status{opacity:.75}</style><style id="pb-ranked-view">
 #pb-view-toggle{display:flex;align-items:stretch;margin-left:auto;flex:none}
 #pb-view-toggle[hidden]{display:none!important}
-#parlay .hoist-parlay-tabs #pb-view-toggle button{flex:0 0 auto;padding-inline:16px}
+#parlay #pb-view-toggle button{flex:0 0 auto;padding-inline:16px}
 #parlay-board .pb-ranked{width:100%;box-sizing:border-box}
-@media(max-width:650px){#parlay .hoist-parlay-tabs{flex-wrap:wrap}#parlay .hoist-parlay-tabs>button{flex:1 1 0}#pb-view-toggle{margin-left:auto}#parlay .hoist-parlay-tabs #pb-view-toggle button{padding-inline:9px}}
+@media(max-width:650px){#parlay .hoist-parlay-tabs{flex-wrap:wrap}#parlay .hoist-parlay-tabs>button{flex:1 1 0}#pb-view-toggle{margin-left:auto}#parlay #pb-view-toggle button{padding-inline:9px}}
 </style><style id="pb-filter-polish">
 #parlay .hoist-parlay-tabs>button[data-parlay-filter]{color:#fff!important;font-weight:400!important}
 #parlay .hoist-parlay-tabs>button[data-parlay-filter].active{font-weight:700!important}
 html.theme-light #parlay .hoist-parlay-tabs>button[data-parlay-filter]{color:#000!important}
-#parlay .hoist-parlay-tabs #pb-view-toggle{align-items:center;gap:4px}
-#parlay .hoist-parlay-tabs #pb-view-toggle button{border:0!important;border-radius:4px!important;background:transparent!important;color:#fff!important;font-weight:400!important;padding-block:8px}
-#parlay .hoist-parlay-tabs #pb-view-toggle button.active{background:#93c5fd!important;color:#10243d!important;font-weight:700!important}
-html.theme-light #parlay .hoist-parlay-tabs #pb-view-toggle button:not(.active){color:#000!important}
+#parlay #pb-view-toggle{align-items:center;gap:4px}
+#parlay #pb-view-toggle button{border:0!important;border-radius:4px!important;background:transparent!important;color:#fff!important;font-weight:400!important;padding-block:8px}
+#parlay #pb-view-toggle button.active{background:#93c5fd!important;color:#10243d!important;font-weight:700!important}
+html.theme-light #parlay #pb-view-toggle button:not(.active){color:#000!important}
 </style><style id="pb-leaderboard-style">
 #parlay-board .pb-leaderboard{list-style:none;margin:0;padding:0}
 #parlay-board .pb-leaderboard li{display:flex;align-items:center;gap:12px;border-bottom:1px solid #64748b33}
@@ -9768,6 +9767,9 @@ html.theme-light #parlay .hoist-parlay-tabs #pb-view-toggle button:not(.active){
 #parlay-board .pb-expand:hover{background:#64748b22}
 @media(max-width:650px){#parlay-board .pb-leaderboard li{gap:5px}#parlay-board .pb-rank{flex-basis:22px;font-size:15px}}
 </style><style id="pb-daily-header">
+#parlay .pb-title-accent{color:#48a9ff}
+#parlay #pb-odds-tools{justify-content:space-between;flex-wrap:wrap}
+#parlay #pb-view-toggle button{font:inherit;font-size:14px;cursor:pointer}
 #parlay .pb-page-header{margin:0 0 14px;color:inherit}
 #parlay #pb-day-heading{font-size:14px;opacity:.85;margin-bottom:8px}
 #parlay #pb-market-title{font-size:32px;line-height:1.15;margin:0;font-weight:800;color:inherit}
