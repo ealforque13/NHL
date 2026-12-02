@@ -1,5 +1,6 @@
 """Fetch permitted FanDuel Ontario data; stop on access errors. Python 3.12."""
-import argparse, json, os, re, tempfile
+import argparse, json, os, re, tempfile, time
+from urllib.error import URLError
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlencode
@@ -8,7 +9,9 @@ from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
 BASE='https://sbapi.on.sportsbook.fanduel.ca/api/'
 TEAMS=dict(zip('Anaheim Ducks|Boston Bruins|Buffalo Sabres|Calgary Flames|Carolina Hurricanes|Chicago Blackhawks|Colorado Avalanche|Columbus Blue Jackets|Dallas Stars|Detroit Red Wings|Edmonton Oilers|Florida Panthers|Los Angeles Kings|Minnesota Wild|Montreal Canadiens|Nashville Predators|New Jersey Devils|New York Islanders|New York Rangers|Ottawa Senators|Philadelphia Flyers|Pittsburgh Penguins|San Jose Sharks|Seattle Kraken|St. Louis Blues|Tampa Bay Lightning|Toronto Maple Leafs|Utah Mammoth|Vancouver Canucks|Vegas Golden Knights|Washington Capitals|Winnipeg Jets'.split('|'),'ANA BOS BUF CGY CAR CHI COL CBJ DAL DET EDM FLA LAK MIN MTL NSH NJD NYI NYR OTT PHI PIT SJS SEA STL TBL TOR UTA VAN VGK WSH WPG'.split()))
-def fetch(endpoint, **params):
+class TemporaryFailure(Exception): pass
+
+def fetch(endpoint, _retry=True, **params):
     key=os.environ.get('FANDUEL_APP_KEY','')
     if not key or key != key.strip() or not re.fullmatch(r'[A-Za-z0-9_-]+',key):
         raise SystemExit('FANDUEL_APP_KEY missing or malformed; check repository secret.')
@@ -24,7 +27,21 @@ def fetch(endpoint, **params):
             if re.search(pattern,body): hints.append(label)
         print(f'HTTP {exc.code}; response type: '+str(exc.headers.get_content_type()),flush=True)
         print('Response indicators: '+(', '.join(hints) if hints else 'none recognized'),flush=True)
+        if exc.code == 408 and not hints:
+            if _retry:
+                time.sleep(5)
+                params.pop('_ak',None)
+                return fetch(endpoint, _retry=False, **params)
+            raise TemporaryFailure('HTTP 408 after one retry') from None
         raise SystemExit('FanDuel request failed; existing odds file left unchanged. No automatic retry.') from None
+    except (TimeoutError, URLError) as exc:
+        if isinstance(exc, TimeoutError) or isinstance(getattr(exc,'reason',None),TimeoutError):
+            if _retry:
+                time.sleep(5)
+                params.pop('_ak',None)
+                return fetch(endpoint, _retry=False, **params)
+            raise TemporaryFailure('Request timed out') from None
+        raise SystemExit('Network request failed; existing odds file left unchanged.') from None
 def events(doc):
     out={}
     for e in doc['attachments']['events'].values():
@@ -58,8 +75,19 @@ def main():
     if offline:
         for f in a.event: extract(json.loads(Path(f).read_text()),games)
     else:
-        for eid in games: extract(fetch('event-page',eventId=eid,tab='same-game-parlay-',useCombinedTouchdownsVirtualMarket='true',useQuickBets='true'),games)
-    result={'source':'FanDuel Ontario','snapshot':offline,'updatedAt':None if offline else datetime.now(timezone.utc).isoformat(),'games':list(games.values())}
+        failed=[]
+        for eid,g in games.items():
+            try:
+                extract(fetch('event-page',eventId=eid,tab='same-game-parlay-',useCombinedTouchdownsVirtualMarket='true',useQuickBets='true'),{eid:g})
+            except TemporaryFailure as exc:
+                failed.append(eid)
+                print(f'Event {eid}: {exc}; retaining only fresh schedule prices, stopping further requests this run.',flush=True)
+                break
+        # Schedule prices were retrieved this run; never relabel old cached prices as fresh.
+        if not any(g['prices'] for g in games.values()):
+            raise SystemExit('No fresh prices; existing odds file left unchanged.')
+        print(f'Partial refresh: {bool(failed)}',flush=True)
+    result={'source':'FanDuel Ontario','snapshot':offline,'updatedAt':None if offline else datetime.now(timezone.utc).isoformat(),'games':list(games.values()),'partial':False if offline else bool(failed)}
     path=Path(a.output);path.parent.mkdir(parents=True,exist_ok=True)
     with tempfile.NamedTemporaryFile(mode='w',dir=path.parent,delete=False) as f: json.dump(result,f,ensure_ascii=False); temp=f.name
     os.replace(temp,path);print(len(games),'games;',sum(len(g['prices']) for g in games.values()),'prices')
