@@ -3,18 +3,18 @@
   "teamName": "Carolina Hurricanes",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-01T14:37:33.577Z",
-  "sourceDescription": "Last Game (2026-11-30)",
-  "cachedAtUTC": "2026-12-02T15:50:38.050886+00:00",
+  "sourceUpdatedAt": "2026-12-02T16:11:13.047Z",
+  "sourceDescription": "Walt Ruff",
+  "cachedAtUTC": "2026-12-02T17:56:48.856448+00:00",
   "forwards": [
     [
       {
-        "name": "Andrei Svechnikov",
-        "number": 37,
+        "name": "William Carrier",
+        "number": 28,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 4787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4787/CAR_37_Svechnikov.png",
+        "sourcePlayerId": 2704,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2704/CAR_28_Carrier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -29,14 +29,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "William Carrier",
-        "number": 28,
+        "name": "Andrei Svechnikov",
+        "number": 37,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2704,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2704/CAR_28_Carrier.png",
+        "sourcePlayerId": 4787,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4787/CAR_37_Svechnikov.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -51,14 +51,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mark Jankowski",
-        "number": 77,
+        "name": "Logan Stankoven",
+        "number": 22,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 2711,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2711/CAR_77_Jankowski.png",
+        "sourcePlayerId": 34617,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34617/CAR_22_Stankoven.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Jackson Blake",
@@ -73,14 +73,14 @@
     ],
     [
       {
-        "name": "Jordan Martinook",
-        "number": 48,
+        "name": "Nikolaj Ehlers",
+        "number": 27,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2049,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2049/CAR_48_Martinook.png",
+        "sourcePlayerId": 2370,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2370/CAR_27_Ehlers.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Jordan Staal",
@@ -105,32 +105,32 @@
     ],
     [
       {
-        "name": "Eric Robinson",
-        "number": 50,
+        "name": "Jordan Martinook",
+        "number": 48,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 4650,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4650/CAR_50_Robinson.png",
+        "sourcePlayerId": 2049,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2049/CAR_48_Martinook.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Jesperi Kotkaniemi",
-        "number": 82,
+        "name": "Mark Jankowski",
+        "number": 77,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 4788,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4788/CAR_82_Kotkaniemi.png",
+        "sourcePlayerId": 2711,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2711/CAR_77_Jankowski.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Nicolas Deslauriers",
-        "number": 44,
+        "name": "Eric Robinson",
+        "number": 50,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1699,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1699/CAR_44__Deslauriers.png",
+        "sourcePlayerId": 4650,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4650/CAR_50_Robinson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -214,15 +214,15 @@
         "sourcePlayerId": 4787,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4787/CAR_37_Svechnikov.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
-        "name": "Seth Jarvis",
-        "number": 24,
+        "name": "Sebastian Aho",
+        "number": 20,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 29549,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29549/CAR_24_Jarvis.png",
+        "sourcePlayerId": 2677,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2677/CAR_20_Aho.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -237,14 +237,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sebastian Aho",
-        "number": 20,
+        "name": "Nikolaj Ehlers",
+        "number": 27,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2677,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2677/CAR_20_Aho.png",
+        "sourcePlayerId": 2370,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2370/CAR_27_Ehlers.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Shayne Gostisbehere",
@@ -269,22 +269,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jesperi Kotkaniemi",
-        "number": 82,
+        "name": "Logan Stankoven",
+        "number": 22,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 4788,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4788/CAR_82_Kotkaniemi.png",
+        "sourcePlayerId": 34617,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34617/CAR_22_Stankoven.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
-        "name": "Mark Jankowski",
-        "number": 77,
+        "name": "Seth Jarvis",
+        "number": 24,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2711,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2711/CAR_77_Jankowski.png",
+        "sourcePlayerId": 29549,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29549/CAR_24_Jarvis.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
