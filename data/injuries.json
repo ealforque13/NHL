@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:56:32.111270+00:00",
+  "updatedAt": "2026-12-02T08:21:55.051008+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -56,6 +56,12 @@
       "status": "Injured Reserve",
       "team": "VAN"
     },
+    "8475913": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "VGK"
+    },
     "8476312": {
       "injured": true,
       "description": "ir",
@@ -97,6 +103,12 @@
       "description": "Matheson (lower body) was placed on long-term injured reserve Tuesday, Renaud Lavoie of TVA Sports reports.",
       "status": "Injured Reserve",
       "team": "MTL"
+    },
+    "8476889": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "DAL"
     },
     "8476891": {
       "injured": true,
@@ -272,6 +284,12 @@
       "status": "Injured Reserve",
       "team": "WSH"
     },
+    "8479407": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "NJD"
+    },
     "8479410": {
       "injured": true,
       "description": "Sergachev (lower body) was placed on injured reserve Monday, per the NHL Media Site.",
@@ -295,6 +313,12 @@
       "description": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
       "status": "Injured Reserve",
       "team": "FLA"
+    },
+    "8479999": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "BOS"
     },
     "8480039": {
       "injured": true,
@@ -553,6 +577,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "SEA"
+    },
+    "8484803": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "VGK"
     },
     "8484994": {
       "injured": true,
