@@ -6722,7 +6722,7 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
   <article class="parlay-open-layout" style="min-height:180px">
     <div id="hoist-parlay-content" data-filter="goals" role="tabpanel">
 <input type="date" id="parlay-date" hidden aria-hidden="true" tabindex="-1"><div class="pb-titlebar"><h2 id="pb-market-title">ANYTIME GOAL</h2><div id="pb-shot-lines" role="group" aria-label="Shots on goal threshold" hidden><button type="button" data-shot-line="1" aria-pressed="true">1+</button><button type="button" data-shot-line="2" aria-pressed="false">2+</button><button type="button" data-shot-line="3" aria-pressed="false">3+</button><button type="button" data-shot-line="4" aria-pressed="false">4+</button><button type="button" data-shot-line="5" aria-pressed="false">5+</button></div></div>
-<p id="parlay-status" class="muted" role="status"></p><div id="parlay-board" class="parlay-scroll" aria-label="Matchup board"></div><div class="parlay-scroll" hidden><table class="parlay-table"><thead id="parlay-head"></thead><tbody id="parlay-rows"></tbody></table></div></div>
+<div id="pb-odds-tools"><span id="pb-odds-status" role="status"></span><button type="button" id="pb-refresh-odds" aria-label="Refresh cached odds" title="Refresh cached odds">↻ Refresh Odds</button></div><p id="parlay-status" class="muted" role="status"></p><div id="parlay-board" class="parlay-scroll" aria-label="Matchup board"></div><div class="parlay-scroll" hidden><table class="parlay-table"><thead id="parlay-head"></thead><tbody id="parlay-rows"></tbody></table></div></div>
   </article>
   </div>
 </section>
@@ -9537,7 +9537,9 @@ document.addEventListener('DOMContentLoaded', function () {
    const teams=[...new Set(games.flatMap(g=>[g.away,g.home]))].sort();
    byId('pb-market-title').textContent=({goals:'ANYTIME GOAL',points:'ANYTIME POINT',shots:'SHOT ON GOAL',moneyline:'MONEYLINE','10x':'10X PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
    const feed=await loadOdds();if(ticket!==parlayTicket)return;
-   const oddsStatus=feed&&!feed.snapshot&&feed.updatedAt&&Date.now()-Date.parse(feed.updatedAt)<=45*60000?'FanDuel Ontario · updated '+new Date(feed.updatedAt).toLocaleString():'FanDuel odds unavailable or outdated';
+   const fresh=feed&&!feed.snapshot&&feed.updatedAt&&Date.now()-Date.parse(feed.updatedAt)<=45*60000;
+   const available=feed?.games?.filter(g=>g.date===date).reduce((n,g)=>n+(g.prices?.length||0),0)||0;
+   byId('pb-odds-status').textContent=fresh&&available?'FanDuel · '+(feed.partial?'Partial update · ':'')+new Date(feed.updatedAt).toLocaleString():'FanDuel odds unavailable or stale'+(feed?.updatedAt?' · Last update '+new Date(feed.updatedAt).toLocaleString():'');
    if(m==='moneyline'){drawMatchupBoard(games,[],m,1,date,feed);head.innerHTML='<tr><th>Team / Matchup</th><th class="parlay-odds">FanDuel Odds (Decimal)</th></tr>';rows.innerHTML=games.flatMap(g=>[g.away,g.home].map(t=>`<tr><td><strong>${safe(t)}</strong><small>${safe(g.away)} @ ${safe(g.home)}</small></td><td class="parlay-odds">${oddsButton(priceFor(feed,date,g.away,g.home,m,1,'',t),date,g.away,g.home,m,1,'',t)}</td></tr>`)).join('');sortableParlay(head,rows,m);drawSlip();status.textContent=games.length?'':'No scheduled matchups available for this date.';return;}
    if(!games.length){status.textContent='No scheduled matchups available for this date.';return;}
    status.textContent='Loading recorded player statistics…';
@@ -9556,6 +9558,8 @@ document.addEventListener('DOMContentLoaded', function () {
  if(parlay){
    document.addEventListener('click',e=>{const b=e.target.closest('#parlay-slip button');if(!b)return;if(b.id==='parlay-clear')slip.clear();else if(b.hasAttribute('data-remove-leg'))slip.delete(b.dataset.removeLeg);else return;drawSlip();});
    parlay.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='parlay-clear'){slip.clear();drawSlip();}else if(b.hasAttribute('data-remove-leg')){slip.delete(b.dataset.removeLeg);drawSlip();}else if(b.dataset.leg){if(slip.has(b.dataset.leg))slip.delete(b.dataset.leg);else slip.set(b.dataset.leg,JSON.parse(b.dataset.selection));drawSlip();}else if(b.classList.contains('parlay-history-toggle')){const detail=b.closest('tr').nextElementSibling;if(detail?.classList.contains('parlay-history')){detail.hidden=!detail.hidden;b.setAttribute('aria-expanded',String(!detail.hidden));}}});
+   byId('pb-refresh-odds').addEventListener('click',renderParlay);
+   setInterval(()=>{if(!document.hidden&&!parlay.classList.contains('hidden'))renderParlay();},60000);
    new MutationObserver(renderParlay).observe(parlay,{attributes:true,attributeFilter:['class']});
    new MutationObserver(renderParlay).observe(pc,{attributes:true,attributeFilter:['data-filter']});
    byId('pb-shot-lines').addEventListener('click',e=>{const b=e.target.closest('[data-shot-line]');if(!b)return;shotLine=Number(b.dataset.shotLine);renderParlay();});
@@ -9705,5 +9709,5 @@ html.theme-light #parlay-board .pb-live{color:#dc2626}
 #parlay .parlay-open-layout .pb-titlebar{padding:0;margin:0 0 12px}
 </style>
 <style>#parlay-board .pb-tenx{max-width:760px}#parlay-board .pb-tenx-note{font-size:12px;opacity:.75;line-height:1.5}@media(max-width:650px){#parlay .hoist-parlay-tabs button{flex:1 1 20%;padding-inline:2px}}</style>
-</body>
+<style>#pb-odds-tools{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:0 0 8px;font-size:11px;color:inherit}#pb-odds-status{opacity:.75}#pb-refresh-odds{background:transparent;color:inherit;border:1px solid #64748b55;padding:5px 8px;cursor:pointer;white-space:nowrap}</style></body>
 </html>
