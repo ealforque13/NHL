@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:05:51.918208+00:00",
+  "updatedAt": "2026-12-02T19:54:15.009973+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -16,8 +16,8 @@
     },
     "8475167": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "Hedman (undisclosed) was placed on injured reserve, per the NHL media site.",
+      "status": "Injured Reserve",
       "team": "TBL"
     },
     "8475168": {
@@ -46,8 +46,8 @@
     },
     "8475786": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "EDM"
     },
     "8475848": {
@@ -58,8 +58,8 @@
     },
     "8475913": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VGK"
     },
     "8476312": {
@@ -106,8 +106,8 @@
     },
     "8476889": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "Faksa (lower body) was placed on injured reserve Wednesday, retroactive to Dec. 1.",
+      "status": "Injured Reserve",
       "team": "DAL"
     },
     "8476891": {
@@ -122,17 +122,17 @@
       "status": "Injured Reserve",
       "team": "LAK"
     },
-    "8476981": {
-      "injured": true,
-      "description": "Anderson (lower body) will be out for approximately 3-4 weeks, per Renaud Lavoie of TVA Sports on Sunday.",
-      "status": "Injured Reserve",
-      "team": "MTL"
-    },
     "8477220": {
       "injured": true,
-      "description": "The Mammoth announced Thursday that Schmidt (upper body) is considered week-to-week, Cole Bagley of KSL Sports reports.",
+      "description": "Schmidt (upper body) was skating in a regular sweater ahead of Wednesday's matchup with Winnipeg, Brogan Houston of the Deseret News reports.",
       "status": "Injured Reserve",
       "team": "UTA"
+    },
+    "8477402": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "STL"
     },
     "8477406": {
       "injured": true,
@@ -236,12 +236,6 @@
       "status": "Injured Reserve",
       "team": "ANA"
     },
-    "8478443": {
-      "injured": true,
-      "description": "Carlo (lower body) participated in Tuesday's practice, according to Lou Korac of NHL.com.",
-      "status": "Injured Reserve",
-      "team": "STL"
-    },
     "8478465": {
       "injured": true,
       "description": "ir",
@@ -260,10 +254,16 @@
       "status": "Injured Reserve",
       "team": "UTA"
     },
+    "8478519": {
+      "injured": true,
+      "description": "Cirelli (undisclosed) is expected to be a game-time decision Wednesday versus Montreal, per Renaud Lavoie of TVA Sports.",
+      "status": "Day-To-Day",
+      "team": "TBL"
+    },
     "8478891": {
       "injured": true,
-      "description": "Appleton (undisclosed) won't play against Calgary on Tuesday, per Ansar Khan of MLive.com.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "DET"
     },
     "8479345": {
@@ -412,14 +412,14 @@
     },
     "8482087": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Guhle (upper body) isn't expected to play Wednesday versus Tampa Bay, per Renaud Lavoie of TVA Sports.",
+      "status": "Out",
       "team": "MTL"
     },
     "8482171": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "DET"
     },
     "8482259": {
@@ -436,15 +436,9 @@
     },
     "8482667": {
       "injured": true,
-      "description": "Eklund had surgery to repair a torn ankle tendon and will be out 10-12 weeks, Bruce Garrioch of Postmedia reports Thursday.",
+      "description": "Eklund (ankle) is unlikely to return before the NHL's Christmas break, with head coach Travis Green telling reporters Wednesday, \"Hopefully, some time after Christmas. If we're lucky, maybe before. But I haven't asked about it for a while,\"",
       "status": "Injured Reserve",
       "team": "OTT"
-    },
-    "8482702": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "CAR"
     },
     "8482742": {
       "injured": true,
@@ -454,8 +448,8 @@
     },
     "8482747": {
       "injured": true,
-      "description": "Othmann (upper body) will miss the remainder of Calgary's road trip, according to Eric Francis of Sportsnet on Saturday.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CGY"
     },
     "8482765": {
@@ -496,8 +490,8 @@
     },
     "8483485": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "CBJ"
     },
     "8483500": {
@@ -505,12 +499,6 @@
       "description": "Ostlund (undisclosed) will miss at least one more and likely more time than that, Mike Harrington of The Buffalo News reports.",
       "status": "Injured Reserve",
       "team": "BUF"
-    },
-    "8483516": {
-      "injured": true,
-      "description": "Snuggerud (upper body) will be a game-time decision for Wednesday's clash with the Penguins, Lou Korac of NHL.com reports.",
-      "status": "Injured Reserve",
-      "team": "STL"
     },
     "8483525": {
       "injured": true,
@@ -544,8 +532,8 @@
     },
     "8484145": {
       "injured": true,
-      "description": "Benson (upper body) has been cleared to meet the Sabres ahead of their matchup with Calgary on Thursday, Mike Harrington of The Buffalo News reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "BUF"
     },
     "8484153": {
@@ -568,13 +556,13 @@
     },
     "8484798": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VAN"
     },
     "8484800": {
       "injured": true,
-      "description": "ir",
+      "description": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months.",
       "status": "Injured Reserve",
       "team": "SEA"
     },
@@ -598,8 +586,8 @@
     },
     "8485400": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "ANA"
     },
     "8485957": {
