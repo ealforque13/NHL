@@ -84,8 +84,8 @@ def main():
                 print(f'Event {eid}: {exc}; retaining only fresh schedule prices, stopping further requests this run.',flush=True)
                 break
         # Schedule prices were retrieved this run; never relabel old cached prices as fresh.
-        if not any(g['prices'] for g in games.values()):
-            raise SystemExit('No fresh prices; existing odds file left unchanged.')
+        if not any(row['market'] in ('goals','points','shots') for g in games.values() for row in g['prices']):
+            raise SystemExit('No fresh player prop prices; existing odds file left unchanged.')
         print(f'Partial refresh: {bool(failed)}',flush=True)
     result={'source':'FanDuel Ontario','snapshot':offline,'updatedAt':None if offline else datetime.now(timezone.utc).isoformat(),'games':list(games.values()),'partial':False if offline else bool(failed)}
     path=Path(a.output);path.parent.mkdir(parents=True,exist_ok=True)
