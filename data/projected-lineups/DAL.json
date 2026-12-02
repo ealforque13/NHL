@@ -3,9 +3,9 @@
   "teamName": "Dallas Stars",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-01T19:27:36.248Z",
+  "sourceUpdatedAt": "2026-12-02T04:45:37.852Z",
   "sourceDescription": "Robert Tiffin",
-  "cachedAtUTC": "2026-12-02T03:24:45.580751+00:00",
+  "cachedAtUTC": "2026-12-02T10:59:33.354159+00:00",
   "forwards": [
     [
       {
@@ -122,7 +122,7 @@
         "sourcePlayerId": 1989,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1989/DAL_12_Faksa.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "David Perron",
@@ -362,7 +362,7 @@
         "sourcePlayerId": 1989,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1989/DAL_12_Faksa.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Justin Hryckowian",
@@ -447,6 +447,16 @@
       "sourcePlayerId": 36369,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36369/DAL_6_Bichsel.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Radek Faksa",
+      "number": 12,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 1989,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1989/DAL_12_Faksa.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
