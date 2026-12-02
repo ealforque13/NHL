@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:56:24.734444+00:00",
+  "updatedAt": "2026-12-02T01:56:32.111270+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -98,12 +98,6 @@
       "status": "Injured Reserve",
       "team": "MTL"
     },
-    "8476885": {
-      "injured": true,
-      "description": "Trouba (lower body) will be a game-time decision for Tuesday's matchup against New Jersey, according to Sheng Peng of San Jose Hockey Now.",
-      "status": "Day-To-Day",
-      "team": "SJS"
-    },
     "8476891": {
       "injured": true,
       "description": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
@@ -166,7 +160,7 @@
     },
     "8477496": {
       "injured": true,
-      "description": "The Bruins announced Monday that Lindholm is dealing with a hand injury and is facing a long-term absence, Scott McLaughlin of WEEI reports.",
+      "description": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",
       "status": "Injured Reserve",
       "team": "BOS"
     },
@@ -328,7 +322,7 @@
     },
     "8480800": {
       "injured": true,
-      "description": "Hughes (upper body) is doubtful to play Friday versus the Avalanche but is expected to join the wild on their road trip, which begins Sunday in Chicago, Michael Russo of The Athletic reports.",
+      "description": "Hughes (upper body) will not play in Tuesday's road clash against the Ducks, per Joe Smith of The Athletic.",
       "status": "Injured Reserve",
       "team": "MIN"
     },
@@ -427,12 +421,6 @@
       "description": "day-to-day",
       "status": "Day-To-Day",
       "team": "CAR"
-    },
-    "8482703": {
-      "injured": true,
-      "description": "out",
-      "status": "Out",
-      "team": "EDM"
     },
     "8482742": {
       "injured": true,
@@ -538,7 +526,7 @@
     },
     "8484153": {
       "injured": true,
-      "description": "ir",
+      "description": "Carlsson (upper body) is nearing his return to the lineup, according to Zach Cavanagh of The Sporting Tribune on Tuesday.",
       "status": "Injured Reserve",
       "team": "ANA"
     },
@@ -548,17 +536,17 @@
       "status": "Injured Reserve",
       "team": "NYR"
     },
-    "8484287": {
-      "injured": true,
-      "description": "McWard (lower body) is considered day-to-day, per David Alter of The Hockey News on Saturday.",
-      "status": "Injured Reserve",
-      "team": "TOR"
-    },
     "8484388": {
       "injured": true,
       "description": "day-to-day",
       "status": "Day-To-Day",
       "team": "UTA"
+    },
+    "8484798": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "VAN"
     },
     "8484800": {
       "injured": true,
