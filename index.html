@@ -6718,6 +6718,7 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="shots">Shots</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="moneyline">Moneyline</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="10x">10x</button>
+      <div id="pb-view-toggle" role="group" aria-label="Display view"><button type="button" class="active" data-pb-view="tiles" aria-pressed="true">Tiles</button><button type="button" data-pb-view="rows" aria-pressed="false">Rows</button></div>
     </div>
   <article class="parlay-open-layout" style="min-height:180px">
     <div id="hoist-parlay-content" data-filter="goals" role="tabpanel">
@@ -9483,12 +9484,23 @@ document.addEventListener('DOMContentLoaded', function () {
  const pbRosterCache=new Map();
  function pbRoster(team){if(!pbRosterCache.has(team))pbRosterCache.set(team,fetch('./data/lineups/'+encodeURIComponent(team)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>[...(d?.forwards||[]),...(d?.defense||[]),...(d?.goalies||[])]).catch(()=>[]));return pbRosterCache.get(team);}
  function pbPlayerMeta(r){const p=r.sourcePlayer||{}, roster=r.roster||[];const id=p.id??p.playerId;const q=roster.find(x=>id!=null&&String(x.id??x.playerId)===String(id))||roster.find(x=>normalizePlayerName(x.name)===normalizePlayerName(r.name))||{};const n=q.number??q.sweaterNumber??q.jerseyNumber??p.number??p.sweaterNumber??p.jerseyNumber;const raw=q.position??q.positionCode??p.positionCode??p.position??p.positionAbbrev;const pos=typeof raw==='object'&&raw?(raw.abbrev??raw.code??raw.name):raw;return [n!=null&&n!==''?'#'+n:'',pos?String(pos).toUpperCase():''].filter(Boolean).join(' · ');}
+ let pbView='tiles';
+ function pbPlayerRow(r,g,m,line,date,feed,ranked=false){
+   const money=m==='moneyline';
+   return `<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'};color:${['ANA','BOS','LAK','NSH','PIT','SEA','UTA','VGK','EDM','PHI'].includes(r.team)?'#111':'#fff'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong>${money?'':`<small>${safe(pbPlayerMeta(r))}${ranked?` · ${safe(g.away)} @ ${safe(g.home)}`:''}</small>`}</div><div class="pb-statline">${money?'':`<span title="Weighted historical hit rate; not a calibrated forecast"><b class="pb-model">${boardHistoricalRate(r)===null?'—':Math.round(100*boardHistoricalRate(r))+'%'}</b><small class="pb-subtitle">Model</small></span>`}<span title="FanDuel decimal odds"><b class="pb-price">${oddsButton(priceFor(feed,date,g.away,g.home,m,line,money?'':r.name,r.team),date,g.away,g.home,m,line,money?'':r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`;
+ }
  function drawMatchupBoard(games,results,m,line,date,feed){
    const money=m==='moneyline', count=2;
    const board=byId('parlay-board');
+   if(pbView==='rows'&&!money){
+     const ranked=results.filter(r=>boardHistoricalRate(r)!==null).slice().sort((a,b)=>boardHistoricalRate(b)-boardHistoricalRate(a)||b.nSeason-a.nSeason||a.name.localeCompare(b.name));
+     board.innerHTML=`<article class="pb-game pb-ranked">${ranked.map(r=>{const g=games.find(g=>(r.team===g.away&&r.opponent===g.home)||(r.team===g.home&&r.opponent===g.away));return g?pbPlayerRow(r,g,m,line,date,feed,true):'';}).join('')}</article>`;
+     if(!ranked.length)board.innerHTML='';
+     return;
+   }
    board.innerHTML=`<div class="pb-grid">${games.map(g=>{
      const picks=money?[{team:g.away,name:g.away},{team:g.home,name:g.home}]:results.filter(r=>(r.team===g.away&&r.opponent===g.home)||(r.team===g.home&&r.opponent===g.away)).sort((a,b)=>(m==='goals'?(boardHistoricalRate(b)??-1)-(boardHistoricalRate(a)??-1):b.score-a.score)||b.nSeason-a.nSeason||a.name.localeCompare(b.name)).slice(0,count);
-     return `<article class="pb-game"><header class="pb-game-header"><strong>${safe(g.away)} @ ${safe(g.home)}</strong>${g.live?'<span class="pb-live">● LIVE</span>':`<small>${safe(boardGameTime(g,feed,date))}</small>`}</header>${Array.from({length:count},(_,i)=>{const r=picks[i];if(!r)return '<div class="pb-card pb-empty">—</div>';return `<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'};color:${['ANA','BOS','LAK','NSH','PIT','SEA','UTA','VGK','EDM','PHI'].includes(r.team)?'#111':'#fff'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong>${money?'':`<small>${safe(pbPlayerMeta(r))}</small>`}</div><div class="pb-statline">${money?'':`<span title="Weighted historical hit rate; not a calibrated forecast"><b class="pb-model">${boardHistoricalRate(r)===null?'—':Math.round(100*boardHistoricalRate(r))+'%'}</b><small class="pb-subtitle">Model</small></span>`}<span title="FanDuel decimal odds"><b class="pb-price">${oddsButton(priceFor(feed,date,g.away,g.home,m,line,money?'':r.name,r.team),date,g.away,g.home,m,line,money?'':r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`;}).join('')}</article>`;
+     return `<article class="pb-game"><header class="pb-game-header"><strong>${safe(g.away)} @ ${safe(g.home)}</strong>${g.live?'<span class="pb-live">● LIVE</span>':`<small>${safe(boardGameTime(g,feed,date))}</small>`}</header>${Array.from({length:count},(_,i)=>{const r=picks[i];if(!r)return '<div class="pb-card pb-empty">—</div>';return pbPlayerRow(r,g,m,line,date,feed);}).join('')}</article>`;
    }).join('')}</div>`;
  }
  function drawTenX(games,data,date,feed){
@@ -9532,6 +9544,7 @@ document.addEventListener('DOMContentLoaded', function () {
  async function renderParlay(){
    if(!parlay||parlay.classList.contains('hidden'))return;
    const ticket=++parlayTicket, m=pc.dataset.filter, date=dateInput?.value||'', games=matchups(), status=byId('parlay-status'), rows=byId('parlay-rows'), head=byId('parlay-head');
+   byId('pb-view-toggle').hidden=m==='moneyline'||m==='10x';
    if(slipDate!==date){slip.clear();slipDate=date;}drawSlip();
    if(date && pd.value!==date){pd.value=date;pd.dispatchEvent(new Event('change'));}
    const teams=[...new Set(games.flatMap(g=>[g.away,g.home]))].sort();
@@ -9558,6 +9571,7 @@ document.addEventListener('DOMContentLoaded', function () {
  if(parlay){
    document.addEventListener('click',e=>{const b=e.target.closest('#parlay-slip button');if(!b)return;if(b.id==='parlay-clear')slip.clear();else if(b.hasAttribute('data-remove-leg'))slip.delete(b.dataset.removeLeg);else return;drawSlip();});
    parlay.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='parlay-clear'){slip.clear();drawSlip();}else if(b.hasAttribute('data-remove-leg')){slip.delete(b.dataset.removeLeg);drawSlip();}else if(b.dataset.leg){if(slip.has(b.dataset.leg))slip.delete(b.dataset.leg);else slip.set(b.dataset.leg,JSON.parse(b.dataset.selection));drawSlip();}else if(b.classList.contains('parlay-history-toggle')){const detail=b.closest('tr').nextElementSibling;if(detail?.classList.contains('parlay-history')){detail.hidden=!detail.hidden;b.setAttribute('aria-expanded',String(!detail.hidden));}}});
+   byId('pb-view-toggle').addEventListener('click',e=>{const b=e.target.closest('[data-pb-view]');if(!b||b.dataset.pbView===pbView)return;pbView=b.dataset.pbView;byId('pb-view-toggle').querySelectorAll('button').forEach(t=>{t.classList.toggle('active',t===b);t.setAttribute('aria-pressed',String(t===b));});renderParlay();});
    byId('pb-refresh-odds').addEventListener('click',renderParlay);
    setInterval(()=>{if(!document.hidden&&!parlay.classList.contains('hidden'))renderParlay();},60000);
    new MutationObserver(renderParlay).observe(parlay,{attributes:true,attributeFilter:['class']});
@@ -9709,5 +9723,11 @@ html.theme-light #parlay-board .pb-live{color:#dc2626}
 #parlay .parlay-open-layout .pb-titlebar{padding:0;margin:0 0 12px}
 </style>
 <style>#parlay-board .pb-tenx{max-width:760px}#parlay-board .pb-tenx-note{font-size:12px;opacity:.75;line-height:1.5}@media(max-width:650px){#parlay .hoist-parlay-tabs button{flex:1 1 20%;padding-inline:2px}}</style>
-<style>#pb-odds-tools{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:0 0 8px;font-size:11px;color:inherit}#pb-odds-status{opacity:.75}#pb-refresh-odds{background:transparent;color:inherit;border:1px solid #64748b55;padding:5px 8px;cursor:pointer;white-space:nowrap}</style></body>
+<style>#pb-odds-tools{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:0 0 8px;font-size:11px;color:inherit}#pb-odds-status{opacity:.75}#pb-refresh-odds{background:transparent;color:inherit;border:1px solid #64748b55;padding:5px 8px;cursor:pointer;white-space:nowrap}</style><style id="pb-ranked-view">
+#pb-view-toggle{display:flex;align-items:stretch;margin-left:auto;flex:none}
+#pb-view-toggle[hidden]{display:none!important}
+#parlay .hoist-parlay-tabs #pb-view-toggle button{flex:0 0 auto;padding-inline:16px}
+#parlay-board .pb-ranked{width:100%;box-sizing:border-box}
+@media(max-width:650px){#parlay .hoist-parlay-tabs{flex-wrap:wrap}#parlay .hoist-parlay-tabs>button{flex:1 1 0}#pb-view-toggle{margin-left:auto}#parlay .hoist-parlay-tabs #pb-view-toggle button{padding-inline:9px}}
+</style></body>
 </html>
