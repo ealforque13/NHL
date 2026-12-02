@@ -9765,5 +9765,11 @@ html.theme-light #parlay #pb-view-toggle button:not(.active){color:#000!importan
 #parlay .pb-titlebar:has(#pb-shot-lines[hidden]){display:none}
 @media(max-width:650px){#parlay #pb-market-title{font-size:26px}#parlay #pb-day-heading{font-size:12px}}
 </style>
+<style id="pb-balanced-player-sections">
+#parlay-board .pb-grid > .pb-game{display:grid;grid-template-rows:auto repeat(2,minmax(min-content,1fr));padding-bottom:0}
+#parlay-board .pb-grid > .pb-game > .pb-card{box-sizing:border-box;padding-block:12px;border-top:1px solid transparent}
+#parlay-board .pb-grid > .pb-game > .pb-card + .pb-card{border-top-color:#64748b44}
+#parlay-board .pb-statline b.pb-price,#parlay-board .pb-statline .pb-price .parlay-price{font-weight:600!important}
+</style>
 </body>
 </html>
