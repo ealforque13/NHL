@@ -9432,7 +9432,16 @@ document.addEventListener('DOMContentLoaded', function () {
    }
    headers.forEach((h,i)=>{if(i===0&&market!=='moneyline')return;const label=h.textContent;const b=document.createElement('button');b.type='button';b.className='parlay-sort-button';b.textContent=label;const arrow=document.createElement('span');arrow.className='parlay-sort-arrow';arrow.setAttribute('aria-hidden','true');b.append(arrow);h.replaceChildren(b);b.addEventListener('click',()=>{if(state.index===i)state.dir*=-1;else{state.index=i;state.dir=i===0?1:-1;}apply();});});apply();
  }
- async function loadOdds(){try{const r=await fetch('./data/odds.json',{cache:'no-store'});if(!r.ok)return null;return await r.json();}catch{return null;}}
+ const pbOddsCacheKey='hoist-fanduel-last-good-v1';
+ let pbOddsMemory=null;
+ function pbUsableOdds(feed){return !!(feed&&!feed.snapshot&&Number.isFinite(Date.parse(feed.updatedAt))&&Date.now()-Date.parse(feed.updatedAt)<=45*60000&&Array.isArray(feed.games)&&feed.games.some(g=>Array.isArray(g.prices)&&g.prices.some(p=>['goals','points','shots'].includes(p.market))));}
+ async function loadOdds(){
+   let saved=pbOddsMemory;try{const stored=JSON.parse(localStorage.getItem(pbOddsCacheKey)||'null');if(pbUsableOdds(stored)&&(!pbUsableOdds(saved)||Date.parse(stored.updatedAt)>Date.parse(saved.updatedAt)))saved=stored;}catch{}
+   let incoming=null;try{const r=await fetch('./data/odds.json',{cache:'no-store'});if(r.ok)incoming=await r.json();}catch{}
+   if(pbUsableOdds(incoming)&&(!pbUsableOdds(saved)||Date.parse(incoming.updatedAt)>=Date.parse(saved.updatedAt))){pbOddsMemory=incoming;try{localStorage.setItem(pbOddsCacheKey,JSON.stringify(incoming));}catch{}return incoming;}
+   if(pbUsableOdds(saved)){pbOddsMemory=saved;return {...saved,deploymentFallback:true};}
+   return incoming;
+ }
  function oddsLabel(v){return Number.isInteger(v)&&Math.abs(v)>=100?(1+(v>0?v/100:100/Math.abs(v))).toFixed(2):'—';}
  function oddsName(v){return normalizePlayerName(String(v).replace(/\s*\([A-Z]{2,3}\)\s*$/,''));}
  function priceFor(feed,date,away,home,market,line,name,team){
@@ -9575,7 +9584,7 @@ document.addEventListener('DOMContentLoaded', function () {
    const feed=await loadOdds();if(ticket!==parlayTicket)return;
    const fresh=feed&&!feed.snapshot&&feed.updatedAt&&Date.now()-Date.parse(feed.updatedAt)<=45*60000;
    const available=feed?.games?.filter(g=>g.date===date).reduce((n,g)=>n+(g.prices?.length||0),0)||0;
-   byId('pb-odds-status').textContent=fresh&&available?'FanDuel · '+(feed.partial?'Partial update · ':'')+new Date(feed.updatedAt).toLocaleString():'FanDuel odds unavailable or stale'+(feed?.updatedAt?' · Last update '+new Date(feed.updatedAt).toLocaleString():'');
+   byId('pb-odds-status').textContent=fresh&&available?'FanDuel · '+(feed.deploymentFallback?'Cached · ':feed.partial?'Partial update · ':'')+new Date(feed.updatedAt).toLocaleString():'FanDuel odds unavailable or stale'+(feed?.updatedAt?' · Last update '+new Date(feed.updatedAt).toLocaleString():'');
    if(!games.length){status.textContent='No scheduled matchups available for this date.';return;}
    status.textContent='Loading recorded player statistics…';
    const line=m==='shots'?shotLine:1, opponents=new Map();games.forEach(g=>{opponents.set(g.away,{opponent:g.home,venue:'at'});opponents.set(g.home,{opponent:g.away,venue:'vs'});});
