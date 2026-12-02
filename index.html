@@ -6686,11 +6686,7 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
 
 <!-- PARLAY BUILDER -->
 <section id="parlay" class="tab-section hidden" aria-label="Parlay Builder">
-  <div id="parlay-coming-soon">
-    <h2>COMING SOON</h2>
-    <button id="parlay-preview-open" type="button" aria-label="Open Parlay Builder preview" title="Open preview"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></button>
-  </div>
-  <div id="parlay-preview" hidden>
+  <div id="parlay-preview">
 
     <header class="pb-page-header"><div id="pb-day-heading">NHL</div><h2 id="pb-market-title">ANYTIME <span class="pb-title-accent">GOAL</span></h2></header>
     <div class="hoist-parlay-tabs" role="tablist" aria-label="Parlay filters">
@@ -9510,7 +9506,7 @@ document.addEventListener('DOMContentLoaded', function () {
  }
  const pbRosterCache=new Map();
  function pbRoster(team){if(!pbRosterCache.has(team))pbRosterCache.set(team,fetch('./data/lineups/'+encodeURIComponent(team)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>[...(d?.forwards||[]),...(d?.defense||[]),...(d?.goalies||[])]).catch(()=>[]));return pbRosterCache.get(team);}
- function pbPlayerMeta(r){const p=r.sourcePlayer||{}, roster=r.roster||[];const id=p.id??p.playerId;const q=roster.find(x=>id!=null&&String(x.id??x.playerId)===String(id))||roster.find(x=>normalizePlayerName(x.name)===normalizePlayerName(r.name))||{};const n=q.number??q.sweaterNumber??q.jerseyNumber??p.number??p.sweaterNumber??p.jerseyNumber;const raw=q.position??q.positionCode??p.positionCode??p.position??p.positionAbbrev;const pos=typeof raw==='object'&&raw?(raw.abbrev??raw.code??raw.name):raw;return [n!=null&&n!==''?'#'+n:'',pos?String(pos).toUpperCase():''].filter(Boolean).join(' · ');}
+ function pbPlayerMeta(r){const p=r.sourcePlayer||{}, roster=r.roster||[];const id=p.id??p.playerId;const q=roster.find(x=>id!=null&&String(x.id??x.playerId)===String(id))||roster.find(x=>normalizePlayerName(x.name)===normalizePlayerName(r.name))||{};const n=q.number??q.sweaterNumber??q.jerseyNumber??p.number??p.sweaterNumber??p.jerseyNumber;const raw=q.position??q.positionCode??p.positionCode??p.position??p.positionAbbrev;const pos=typeof raw==='object'&&raw?(raw.abbrev??raw.code??raw.name):raw;return [n!=null&&n!==''?'#'+n:'',pos?({L:'LW',R:'RW'}[String(pos).toUpperCase()]||String(pos).toUpperCase()):''].filter(Boolean).join(' · ');}
  let pbView='tiles', pbExpanded=false, pbRankKey='';
  function pbPlayerRow(r,g,m,line,date,feed,ranked=false){
    const money=m==='moneyline';
@@ -9566,7 +9562,7 @@ document.addEventListener('DOMContentLoaded', function () {
    }
    const best=states.filter(x=>x.legs.length>=2&&x.odds>=10&&x.odds<=11).sort((a,b)=>b.rate-a.rate||a.odds-b.odds)[0];
    if(!best){board.innerHTML='<p>No qualifying 10x combination with current odds for this date.</p>';return;}
-   board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><strong>${best.legs.length} LEGS</strong><strong class="pb-price">${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong><small>${line}+ ${safe(plural(line,labels[market]))} · ${safe(g.away)} @ ${safe(g.home)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}<p class="pb-tenx-note">Same-game selections allowed. Combined odds are estimates from individual prices, not a FanDuel same-game quote. Historical rates are used for ranking only; correlated outcomes may change the actual probability. Verify eligibility and combined odds with FanDuel.</p></article>`;
+   board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><strong>${best.legs.length} LEGS</strong><strong class="pb-price">${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong><small>${line}+ ${safe(plural(line,labels[market]))} · ${safe(g.away)} @ ${safe(g.home)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}</article>`;
  }
  async function renderParlay(){
    if(!parlay||parlay.classList.contains('hidden'))return;
@@ -9670,20 +9666,7 @@ toggle.addEventListener('click',()=>show(true));close.addEventListener('click',(
 <script>
 (()=>{const tabs=document.querySelectorAll('#parlay [data-parlay-filter]');const panel=document.getElementById('hoist-parlay-content');tabs.forEach(tab=>tab.addEventListener('click',()=>{tabs.forEach(t=>{t.classList.toggle('active',t===tab);t.setAttribute('aria-selected',String(t===tab));});panel.dataset.filter=tab.dataset.parlayFilter;}));})();
 </script>
-<style>
-#parlay-coming-soon[hidden],#parlay-preview[hidden]{display:none!important}
-#parlay-coming-soon{position:relative;min-height:60vh;display:grid;place-items:center}
-#parlay-coming-soon h2{font-size:clamp(25px,5vw,48px);font-weight:800;letter-spacing:.12em;margin:0;text-align:center;color:inherit}
-#parlay-preview-open{position:absolute;right:8px;bottom:8px;width:34px;height:34px;display:grid;place-items:center;padding:0;background:transparent;border:1px solid rgba(125,155,195,.25);border-radius:5px;color:inherit;opacity:.65;cursor:pointer}
-#parlay-preview-open:hover,#parlay-preview-open:focus-visible{opacity:1}
-</style>
-<script>
-(()=>{const page=document.getElementById('parlay'),landing=document.getElementById('parlay-coming-soon'),preview=document.getElementById('parlay-preview'),open=document.getElementById('parlay-preview-open');
-function reset(){landing.hidden=false;preview.hidden=true;}
-open.addEventListener('click',()=>{landing.hidden=true;preview.hidden=false;});
-new MutationObserver(()=>{if(page.classList.contains('hidden'))reset();}).observe(page,{attributes:true,attributeFilter:['class']});
-})();
-</script>
+
 <script id="hoist-light-neutral-text">
 (()=>{
  const root=document.documentElement, mark='hoist-light-black-text';
@@ -9721,7 +9704,7 @@ html.theme-light #parlay-board .pb-statline .pb-model,html.theme-light #parlay-b
 #parlay-board{overflow:visible;container-type:inline-size}
 #parlay-board .pb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0;gap:12px}
 #parlay-board .pb-game{min-width:0;background:#172438;color:#fff;border:1px solid #64748b55;border-radius:7px;padding:12px 14px}
-#parlay-board .pb-game-header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 0 5px;font-size:14px;letter-spacing:.5px;background:transparent;color:inherit}
+#parlay-board .pb-game-header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 0 9px;font-size:14px;letter-spacing:.5px;background:transparent;color:inherit;border-bottom:1px solid #64748b44}
 #parlay-board .pb-game-header small{font-size:12px;white-space:nowrap;font-weight:600}
 #parlay-board .pb-game .pb-card{display:flex;align-items:center;gap:8px;background:transparent;border:0;border-radius:0;padding:12px 0;min-height:58px;color:inherit}
 #parlay-board .pb-game .pb-card+.pb-card{border-top:1px solid #64748b44}
