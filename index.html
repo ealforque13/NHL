@@ -6692,26 +6692,7 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
   </div>
   <div id="parlay-preview" hidden>
 
-    <div class="hoist-games-weekbar" aria-label="Games by date">
-      <button class="hoist-games-week-arrow" id="hoist-parlay-week-prev" type="button" aria-label="Previous week">‹</button>
-      <div class="hoist-games-week-days" id="hoist-parlay-week-days"></div>
-      <button class="hoist-games-week-arrow" id="hoist-parlay-week-next" type="button" aria-label="Next week">›</button>
-      <button class="hoist-games-calendar-button" id="hoist-parlay-calendar-button" type="button" aria-label="Open monthly calendar" aria-expanded="false" title="Select a date">
-        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg>
-      </button>
-    </div>
-    <div class="hoist-games-calendar-overlay" id="hoist-parlay-calendar-overlay" hidden>
-      <div class="hoist-games-calendar-modal" role="dialog" aria-modal="true" aria-label="Choose game date">
-        <div class="hoist-games-calendar-modal-head">
-          <button type="button" id="hoist-parlay-month-prev" aria-label="Previous month">‹</button>
-          <strong id="hoist-parlay-month-label"></strong>
-          <button type="button" id="hoist-parlay-month-next" aria-label="Next month">›</button>
-          <button type="button" id="hoist-parlay-calendar-close" aria-label="Close calendar">×</button>
-        </div>
-        <div class="hoist-games-month-grid" id="hoist-parlay-month-grid"></div>
-        <div class="hoist-games-calendar-foot"><span><i></i> Today</span><button type="button" id="hoist-parlay-jump-today">Go to today</button></div>
-      </div>
-    </div>
+    <header class="pb-page-header"><div id="pb-day-heading">NHL</div><h2 id="pb-market-title">ANYTIME GOAL</h2></header>
     <div class="hoist-parlay-tabs" role="tablist" aria-label="Parlay filters">
       <button type="button" role="tab" class="active" aria-selected="true" data-parlay-filter="goals">Goals</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="points">Points</button>
@@ -6721,7 +6702,7 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
     </div>
   <article class="parlay-open-layout" style="min-height:180px">
     <div id="hoist-parlay-content" data-filter="goals" role="tabpanel">
-<input type="date" id="parlay-date" hidden aria-hidden="true" tabindex="-1"><div class="pb-titlebar"><h2 id="pb-market-title">ANYTIME GOAL</h2><div id="pb-shot-lines" role="group" aria-label="Shots on goal threshold" hidden><button type="button" data-shot-line="2" aria-pressed="true">2+</button><button type="button" data-shot-line="3" aria-pressed="false">3+</button><button type="button" data-shot-line="4" aria-pressed="false">4+</button></div></div>
+<input type="date" id="parlay-date" hidden aria-hidden="true" tabindex="-1"><div class="pb-titlebar"><div id="pb-shot-lines" role="group" aria-label="Shots on goal threshold" hidden><button type="button" data-shot-line="2" aria-pressed="true">2+</button><button type="button" data-shot-line="3" aria-pressed="false">3+</button><button type="button" data-shot-line="4" aria-pressed="false">4+</button></div></div>
 <div id="pb-odds-tools"><span id="pb-odds-status" role="status"></span><button type="button" id="pb-refresh-odds" aria-label="Refresh cached odds" title="Refresh cached odds">↻ Refresh Odds</button></div><p id="parlay-status" class="muted" role="status"></p><div id="parlay-board" class="parlay-scroll" aria-label="Matchup board"></div><div class="parlay-scroll" hidden><table class="parlay-table"><thead id="parlay-head"></thead><tbody id="parlay-rows"></tbody></table></div></div>
   </article>
   </div>
@@ -9249,7 +9230,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // games.js initializes the date asynchronously; sync its initial selection.
     setTimeout(()=>{if(input.value){current=parse(input.value);renderWeek();renderMonth()}},400);
   }
-  function boot(){init('hoist-games-','hoist-games-date');init('hoist-parlay-','parlay-date');}
+  function boot(){init('hoist-games-','hoist-games-date');}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);
   else boot();
 })();
@@ -9581,12 +9562,16 @@ document.addEventListener('DOMContentLoaded', function () {
  }
  async function renderParlay(){
    if(!parlay||parlay.classList.contains('hidden'))return;
-   const ticket=++parlayTicket, m=pc.dataset.filter, date=dateInput?.value||'', games=matchups(), status=byId('parlay-status'), rows=byId('parlay-rows'), head=byId('parlay-head');
+   const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Toronto',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+   if(dateInput&&dateInput.value!==today){dateInput.value=today;dateInput.dispatchEvent(new Event('change',{bubbles:true}));return;}
+   const ticket=++parlayTicket, m=pc.dataset.filter, date=today, games=matchups(), status=byId('parlay-status'), rows=byId('parlay-rows'), head=byId('parlay-head');
+   const day=new Date(date+'T12:00:00');const n=day.getDate();const suffix=n%100>=11&&n%100<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th');
+   byId('pb-day-heading').textContent='NHL - '+day.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+suffix+' - '+games.length+' '+(games.length===1?'game':'games');
    byId('pb-view-toggle').hidden=m==='10x';
    if(slipDate!==date){slip.clear();slipDate=date;}drawSlip();
-   if(date && pd.value!==date){pd.value=date;pd.dispatchEvent(new Event('change'));}
+   if(date && pd.value!==date)pd.value=date;
    const teams=[...new Set(games.flatMap(g=>[g.away,g.home]))].sort();
-   byId('pb-market-title').textContent=({goals:'ANYTIME GOAL',points:'ANYTIME POINT',shots:'SHOT ON GOAL','10x':'10X PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
+   byId('pb-market-title').textContent=({goals:'ANYTIME GOAL',points:'ANYTIME POINT',shots:'SHOTS ON NET','10x':'10X PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
    const feed=await loadOdds();if(ticket!==parlayTicket)return;
    const fresh=feed&&!feed.snapshot&&feed.updatedAt&&Date.now()-Date.parse(feed.updatedAt)<=45*60000;
    const available=feed?.games?.filter(g=>g.date===date).reduce((n,g)=>n+(g.prices?.length||0),0)||0;
@@ -9614,8 +9599,7 @@ document.addEventListener('DOMContentLoaded', function () {
    new MutationObserver(renderParlay).observe(parlay,{attributes:true,attributeFilter:['class']});
    new MutationObserver(renderParlay).observe(pc,{attributes:true,attributeFilter:['data-filter']});
    byId('pb-shot-lines').addEventListener('click',e=>{const b=e.target.closest('[data-shot-line]');if(!b)return;shotLine=Number(b.dataset.shotLine);renderParlay();});
-   pd.addEventListener('change',()=>{if(dateInput&&pd.value&&dateInput.value!==pd.value){dateInput.value=pd.value;dateInput.dispatchEvent(new Event('change',{bubbles:true}));}});
-   dateInput?.addEventListener('change',()=>{if(dateInput.value&&pd.value!==dateInput.value){pd.value=dateInput.value;pd.dispatchEvent(new Event('change'));}});
+   dateInput?.addEventListener('change',()=>{if(!parlay.classList.contains('hidden'))renderParlay();});
    new MutationObserver(renderParlay).observe(grid,{childList:true,subtree:true});
    renderParlay();
  }
@@ -9783,5 +9767,13 @@ html.theme-light #parlay .hoist-parlay-tabs #pb-view-toggle button:not(.active){
 #parlay-board .pb-expand{display:block;margin:12px auto 0;padding:9px 28px;background:transparent;color:inherit;border:1px solid #64748b66;border-radius:4px;cursor:pointer;font:inherit}
 #parlay-board .pb-expand:hover{background:#64748b22}
 @media(max-width:650px){#parlay-board .pb-leaderboard li{gap:5px}#parlay-board .pb-rank{flex-basis:22px;font-size:15px}}
-</style></body>
+</style><style id="pb-daily-header">
+#parlay .pb-page-header{margin:0 0 14px;color:inherit}
+#parlay #pb-day-heading{font-size:14px;opacity:.85;margin-bottom:8px}
+#parlay #pb-market-title{font-size:32px;line-height:1.15;margin:0;font-weight:800;color:inherit}
+#parlay .pb-titlebar{justify-content:flex-end}
+#parlay .pb-titlebar:has(#pb-shot-lines[hidden]){display:none}
+@media(max-width:650px){#parlay #pb-market-title{font-size:26px}#parlay #pb-day-heading{font-size:12px}}
+</style>
+</body>
 </html>
