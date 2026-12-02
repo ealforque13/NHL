@@ -9483,7 +9483,7 @@ document.addEventListener('DOMContentLoaded', function () {
  const pbRosterCache=new Map();
  function pbRoster(team){if(!pbRosterCache.has(team))pbRosterCache.set(team,fetch('./data/lineups/'+encodeURIComponent(team)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>[...(d?.forwards||[]),...(d?.defense||[]),...(d?.goalies||[])]).catch(()=>[]));return pbRosterCache.get(team);}
  function pbPlayerMeta(r){const p=r.sourcePlayer||{}, roster=r.roster||[];const id=p.id??p.playerId;const q=roster.find(x=>id!=null&&String(x.id??x.playerId)===String(id))||roster.find(x=>normalizePlayerName(x.name)===normalizePlayerName(r.name))||{};const n=q.number??q.sweaterNumber??q.jerseyNumber??p.number??p.sweaterNumber??p.jerseyNumber;const raw=q.position??q.positionCode??p.positionCode??p.position??p.positionAbbrev;const pos=typeof raw==='object'&&raw?(raw.abbrev??raw.code??raw.name):raw;return [n!=null&&n!==''?'#'+n:'',pos?String(pos).toUpperCase():''].filter(Boolean).join(' · ');}
- let pbView='tiles';
+ let pbView='tiles', pbExpanded=false, pbRankKey='';
  function pbPlayerRow(r,g,m,line,date,feed,ranked=false){
    const money=m==='moneyline';
    return `<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'};color:${['ANA','BOS','LAK','NSH','PIT','SEA','UTA','VGK','EDM','PHI'].includes(r.team)?'#111':'#fff'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong>${money?'':`<small>${safe(pbPlayerMeta(r))}${ranked?` · ${safe(g.away)} @ ${safe(g.home)}`:''}</small>`}</div><div class="pb-statline">${money?'':`<span title="Weighted historical hit rate; not a calibrated forecast"><b class="pb-model">${boardHistoricalRate(r)===null?'—':Math.round(100*boardHistoricalRate(r))+'%'}</b><small class="pb-subtitle">Model</small></span>`}<span title="FanDuel decimal odds"><b class="pb-price">${oddsButton(priceFor(feed,date,g.away,g.home,m,line,money?'':r.name,r.team),date,g.away,g.home,m,line,money?'':r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`;
@@ -9492,9 +9492,9 @@ document.addEventListener('DOMContentLoaded', function () {
    const money=m==='moneyline', count=2;
    const board=byId('parlay-board');
    if(pbView==='rows'&&!money){
-     const ranked=results.filter(r=>boardHistoricalRate(r)!==null).slice().sort((a,b)=>boardHistoricalRate(b)-boardHistoricalRate(a)||b.nSeason-a.nSeason||a.name.localeCompare(b.name));
-     board.innerHTML=`<article class="pb-game pb-ranked">${ranked.map(r=>{const g=games.find(g=>(r.team===g.away&&r.opponent===g.home)||(r.team===g.home&&r.opponent===g.away));return g?pbPlayerRow(r,g,m,line,date,feed,true):'';}).join('')}</article>`;
-     if(!ranked.length)board.innerHTML='';
+     const key=[date,m,line].join(':');if(pbRankKey!==key){pbRankKey=key;pbExpanded=false;}
+     const ranked=results.filter(r=>boardHistoricalRate(r)!==null).slice().sort((a,b)=>boardHistoricalRate(b)-boardHistoricalRate(a)||b.nSeason-a.nSeason||a.name.localeCompare(b.name)).map(r=>({r,g:games.find(g=>(r.team===g.away&&r.opponent===g.home)||(r.team===g.home&&r.opponent===g.away))})).filter(x=>x.g).slice(0,20);
+     const paint=()=>{board.innerHTML=ranked.length?`<article class="pb-game pb-ranked"><ol class="pb-leaderboard">${ranked.slice(0,pbExpanded?20:10).map(({r,g},i)=>`<li><span class="pb-rank">${i+1}</span>${pbPlayerRow(r,g,m,line,date,feed,true)}</li>`).join('')}</ol></article>${ranked.length>10?`<button type="button" class="pb-expand" aria-expanded="${pbExpanded}">${pbExpanded?'Collapse':'Expand'}</button>`:''}`:'';board.querySelector('.pb-expand')?.addEventListener('click',()=>{pbExpanded=!pbExpanded;paint();drawSlip();});};paint();
      return;
    }
    board.innerHTML=`<div class="pb-grid">${games.map(g=>{
@@ -9735,5 +9735,14 @@ html.theme-light #parlay .hoist-parlay-tabs>button[data-parlay-filter]{color:#00
 #parlay .hoist-parlay-tabs #pb-view-toggle button{border:0!important;border-radius:4px!important;background:transparent!important;color:#fff!important;font-weight:400!important;padding-block:8px}
 #parlay .hoist-parlay-tabs #pb-view-toggle button.active{background:#93c5fd!important;color:#10243d!important;font-weight:700!important}
 html.theme-light #parlay .hoist-parlay-tabs #pb-view-toggle button:not(.active){color:#000!important}
+</style><style id="pb-leaderboard-style">
+#parlay-board .pb-leaderboard{list-style:none;margin:0;padding:0}
+#parlay-board .pb-leaderboard li{display:flex;align-items:center;gap:12px;border-bottom:1px solid #64748b33}
+#parlay-board .pb-leaderboard li:last-child{border-bottom:0}
+#parlay-board .pb-leaderboard .pb-card{flex:1;min-width:0;border:0!important}
+#parlay-board .pb-rank{flex:0 0 32px;text-align:center;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;color:inherit;opacity:.8}
+#parlay-board .pb-expand{display:block;margin:12px auto 0;padding:9px 28px;background:transparent;color:inherit;border:1px solid #64748b66;border-radius:4px;cursor:pointer;font:inherit}
+#parlay-board .pb-expand:hover{background:#64748b22}
+@media(max-width:650px){#parlay-board .pb-leaderboard li{gap:5px}#parlay-board .pb-rank{flex-basis:22px;font-size:15px}}
 </style></body>
 </html>
