@@ -3,18 +3,18 @@
   "teamName": "Florida Panthers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-01T19:50:50.814Z",
+  "sourceUpdatedAt": "2026-12-01T23:38:32.745Z",
   "sourceDescription": "Jameson Olive",
-  "cachedAtUTC": "2026-12-01T22:46:02.379131+00:00",
+  "cachedAtUTC": "2026-12-02T00:44:45.996753+00:00",
   "forwards": [
     [
       {
-        "name": "Carter Verhaeghe",
-        "number": 23,
+        "name": "Brady Tkachuk",
+        "number": 8,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2818,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
+        "sourcePlayerId": 4790,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4790/FLA_8_Tkachuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Brady Tkachuk",
-        "number": 8,
+        "name": "Carter Verhaeghe",
+        "number": 23,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 4790,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4790/FLA_8_Tkachuk.png",
+        "sourcePlayerId": 2818,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

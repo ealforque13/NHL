@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-01T16:53:36.924Z",
+  "sourceUpdatedAt": "2026-12-01T23:51:31.284Z",
   "sourceDescription": "Sammi Silber",
-  "cachedAtUTC": "2026-12-01T22:46:45.217038+00:00",
+  "cachedAtUTC": "2026-12-02T00:45:27.429509+00:00",
   "forwards": [
     [
       {
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Timothy Liljegren",
-        "number": 37,
+        "name": "Justin Holl",
+        "number": 3,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2805,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2805/WSH_27__Liljegren.png",
+        "sourcePlayerId": 2857,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Justin Holl",
-        "number": 3,
+        "name": "Timothy Liljegren",
+        "number": 37,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2857,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
+        "sourcePlayerId": 2805,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2805/WSH_27__Liljegren.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
