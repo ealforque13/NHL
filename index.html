@@ -6702,8 +6702,7 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
     </div>
   <article class="parlay-open-layout" style="min-height:180px">
     <div id="hoist-parlay-content" data-filter="goals" role="tabpanel">
-<input type="date" id="parlay-date" hidden aria-hidden="true" tabindex="-1"><div class="pb-titlebar"><div id="pb-shot-lines" role="group" aria-label="Shots on goal threshold" hidden><button type="button" data-shot-line="2" aria-pressed="true">2+</button><button type="button" data-shot-line="3" aria-pressed="false">3+</button><button type="button" data-shot-line="4" aria-pressed="false">4+</button></div></div>
-<div id="pb-odds-tools"><span id="pb-odds-status" role="status"></span><div id="pb-view-toggle" role="group" aria-label="Display view"><button type="button" class="active" data-pb-view="tiles" aria-pressed="true">Tiles</button><button type="button" data-pb-view="rows" aria-pressed="false">Rows</button></div></div><p id="parlay-status" class="muted" role="status"></p><div id="parlay-board" class="parlay-scroll" aria-label="Matchup board"></div><div class="parlay-scroll" hidden><table class="parlay-table"><thead id="parlay-head"></thead><tbody id="parlay-rows"></tbody></table></div></div>
+<input type="date" id="parlay-date" hidden aria-hidden="true" tabindex="-1"><div id="pb-odds-tools"><div id="pb-shot-lines" role="group" aria-label="Shots on goal threshold" hidden><button type="button" data-shot-line="2" aria-pressed="true">2+</button><button type="button" data-shot-line="3" aria-pressed="false">3+</button><button type="button" data-shot-line="4" aria-pressed="false">4+</button></div><div id="pb-view-toggle" role="group" aria-label="Display view"><button type="button" class="active" data-pb-view="tiles" aria-pressed="true">Tiles</button><button type="button" data-pb-view="rows" aria-pressed="false">Rows</button></div></div><p id="parlay-status" class="muted" role="status"></p><div id="parlay-board" class="parlay-scroll" aria-label="Matchup board"></div><div class="parlay-scroll" hidden><table class="parlay-table"><thead id="parlay-head"></thead><tbody id="parlay-rows"></tbody></table></div></div>
   </article>
   </div>
 </section>
@@ -9582,9 +9581,6 @@ document.addEventListener('DOMContentLoaded', function () {
    const teams=[...new Set(games.flatMap(g=>[g.away,g.home]))].sort();
    byId('pb-market-title').innerHTML=({goals:'ANYTIME <span class="pb-title-accent">GOAL</span>',points:'ANYTIME <span class="pb-title-accent">POINT</span>',shots:'<span class="pb-title-accent">SHOTS</span> ON NET','10x':'<span class="pb-title-accent">10X</span> PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
    const feed=await loadOdds();if(ticket!==parlayTicket)return;
-   const fresh=feed&&!feed.snapshot&&feed.updatedAt&&Date.now()-Date.parse(feed.updatedAt)<=45*60000;
-   const available=feed?.games?.filter(g=>g.date===date).reduce((n,g)=>n+(g.prices?.length||0),0)||0;
-   byId('pb-odds-status').textContent=fresh&&available?'FanDuel · '+(feed.deploymentFallback?'Cached · ':feed.partial?'Partial update · ':'')+new Date(feed.updatedAt).toLocaleString():'FanDuel odds unavailable or stale'+(feed?.updatedAt?' · Last update '+new Date(feed.updatedAt).toLocaleString():'');
    if(!games.length){status.textContent='No scheduled matchups available for this date.';return;}
    status.textContent='Loading recorded player statistics…';
    const line=m==='shots'?shotLine:1, opponents=new Map();games.forEach(g=>{opponents.set(g.away,{opponent:g.home,venue:'at'});opponents.set(g.home,{opponent:g.away,venue:'vs'});});
@@ -9752,7 +9748,7 @@ html.theme-light #parlay-board .pb-live{color:#dc2626}
 #parlay .parlay-open-layout .pb-titlebar{padding:0;margin:0 0 12px}
 </style>
 <style>#parlay-board .pb-tenx{max-width:760px}#parlay-board .pb-tenx-note{font-size:12px;opacity:.75;line-height:1.5}@media(max-width:650px){#parlay .hoist-parlay-tabs button{flex:1 1 20%;padding-inline:2px}}</style>
-<style>#pb-odds-tools{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:0 0 8px;font-size:11px;color:inherit}#pb-odds-status{opacity:.75}</style><style id="pb-ranked-view">
+<style>#pb-odds-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px;font-size:11px;color:inherit}#pb-odds-tools:has(#pb-view-toggle[hidden]):has(#pb-shot-lines[hidden]){display:none}</style><style id="pb-ranked-view">
 #pb-view-toggle{display:flex;align-items:stretch;margin-left:auto;flex:none}
 #pb-view-toggle[hidden]{display:none!important}
 #parlay #pb-view-toggle button{flex:0 0 auto;padding-inline:16px}
