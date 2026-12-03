@@ -3,9 +3,9 @@
   "teamName": "New York Rangers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30007/NYR_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T17:39:58.580Z",
-  "sourceDescription": "Jim Cerny",
-  "cachedAtUTC": "2026-12-03T21:57:36.761730+00:00",
+  "sourceUpdatedAt": "2026-12-03T23:36:48.804Z",
+  "sourceDescription": "Jonny Lazarus",
+  "cachedAtUTC": "2026-12-03T23:51:12.805278+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pavel Dorofeyev",
-        "number": 16,
+        "name": "Eeli Tolvanen",
+        "number": 17,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 30622,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30622/NYR_16__Dorofeyev.png",
+        "sourcePlayerId": 2787,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2787/NYR_17__Tolvanen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Eeli Tolvanen",
-        "number": 17,
+        "name": "Max Sasson",
+        "number": null,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2787/NYR_17__Tolvanen.png",
+        "sourcePlayerId": 30007,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30007/NYR_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -115,12 +115,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Max Sasson",
+        "name": "Glenn Gawdin",
         "number": null,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 30007,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30007/NYR_Frnt.png",
+        "sourcePlayerId": 3934,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3934/NYR-Front_2024_.webp",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pavel Dorofeyev",
-        "number": 16,
+        "name": "Eeli Tolvanen",
+        "number": 17,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 30622,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30622/NYR_16__Dorofeyev.png",
+        "sourcePlayerId": 2787,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2787/NYR_17__Tolvanen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,32 +259,32 @@
     ],
     [
       {
-        "name": "Eeli Tolvanen",
-        "number": 17,
+        "name": "Will Cuylle",
+        "number": 50,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2787/NYR_17__Tolvanen.png",
+        "sourcePlayerId": 29725,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29725/NYR_50_Cuylle.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Noah Laba",
+        "number": 42,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 34399,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34399/NYR_42_Laba.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Taylor Raddysh",
         "number": 14,
-        "position": "SK2",
-        "positionName": "Skater 2",
-        "sourcePlayerId": 3922,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3922/NYR_14_Raddysh.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Will Cuylle",
-        "number": 50,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29725,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29725/NYR_50_Cuylle.png",
+        "sourcePlayerId": 3922,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3922/NYR_14_Raddysh.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -477,6 +477,16 @@
       "sourcePlayerId": 2603,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2603/NYR_28__Bjorkstrand.png",
       "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Pavel Dorofeyev",
+      "number": 16,
+      "position": "IR7",
+      "positionName": "Injured Reserve 7",
+      "sourcePlayerId": 30622,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30622/NYR_16__Dorofeyev.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
