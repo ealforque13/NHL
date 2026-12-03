@@ -3,18 +3,18 @@
   "teamName": "Calgary Flames",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4774/CGY_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-02T14:52:09.662Z",
-  "sourceDescription": "Last Game (2026-12-01)",
-  "cachedAtUTC": "2026-12-03T15:32:58.360367+00:00",
+  "sourceUpdatedAt": "2026-12-03T17:38:00.123Z",
+  "sourceDescription": "Pat Steinberg",
+  "cachedAtUTC": "2026-12-03T17:39:08.391212+00:00",
   "forwards": [
     [
       {
-        "name": "Yegor Sharangovich",
-        "number": 17,
+        "name": "Joel Farabee",
+        "number": 86,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29637,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29637/CGY_17_Sharangovich.png",
+        "sourcePlayerId": 4799,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4799/CGY_86_Farabee.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,44 +41,12 @@
     ],
     [
       {
-        "name": "Joel Farabee",
-        "number": 86,
+        "name": "Yegor Sharangovich",
+        "number": 17,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 4799,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4799/CGY_86_Farabee.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Martin Pospisil",
-        "number": 76,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 28414,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28414/CGY_76_Pospisil.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Ryan Strome",
-        "number": 16,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 1825,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1825/CGY_22_Strome.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Matvei Gridin",
-        "number": 92,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 36778,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36778/CGY_92__Gridin.png",
+        "sourcePlayerId": 29637,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29637/CGY_17_Sharangovich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,6 +73,38 @@
     ],
     [
       {
+        "name": "Matvei Gridin",
+        "number": 92,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 36778,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36778/CGY_92__Gridin.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Martin Pospisil",
+        "number": 76,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 28414,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28414/CGY_76_Pospisil.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Ryan Strome",
+        "number": 16,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 1825,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1825/CGY_22_Strome.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
         "name": "Maxim Tsyplakov",
         "number": 72,
         "position": "LW",
@@ -121,16 +121,6 @@
         "positionName": "Center",
         "sourcePlayerId": 35221,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35221/CGY_38__Castagna.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Aydar Suniev",
-        "number": 61,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 34016,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34016/CGY_61__Suniev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -269,22 +259,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ryan Strome",
-        "number": 16,
+        "name": "Mikael Backlund",
+        "number": 11,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 1825,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1825/CGY_22_Strome.png",
+        "sourcePlayerId": 193,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/193/CGY_11_Backlund.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Aydar Suniev",
-        "number": 61,
+        "name": "Ryan Strome",
+        "number": 16,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 34016,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34016/CGY_61__Suniev.png",
+        "sourcePlayerId": 1825,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1825/CGY_22_Strome.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +388,22 @@
   ],
   "goalies": [
     {
-      "name": "Devin Cooley",
-      "number": null,
+      "name": "Dustin Wolf",
+      "number": 32,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 32944,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32944/CGY_1__Cooley.png",
+      "sourcePlayerId": 29507,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29507/CGY_32_Wolf.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Dustin Wolf",
-      "number": 32,
+      "name": "Devin Cooley",
+      "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 29507,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29507/CGY_32_Wolf.png",
+      "sourcePlayerId": 32944,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32944/CGY_1__Cooley.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

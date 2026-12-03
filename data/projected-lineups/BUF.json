@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-02T15:03:30.739Z",
   "sourceDescription": "Last Game (2026-12-01)",
-  "cachedAtUTC": "2026-12-03T15:32:52.145751+00:00",
+  "cachedAtUTC": "2026-12-03T17:39:02.119728+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Alex Lyon",
-      "number": 34,
+      "name": "Ukko-Pekka Luukkonen",
+      "number": 1,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 2873,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2873/BUF_34_Lyon.png",
+      "sourcePlayerId": 4783,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4783/BUF_1_Luukkonen.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Ukko-Pekka Luukkonen",
-      "number": 1,
+      "name": "Alex Lyon",
+      "number": 34,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 4783,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4783/BUF_1_Luukkonen.png",
+      "sourcePlayerId": 2873,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2873/BUF_34_Lyon.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
