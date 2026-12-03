@@ -58,9 +58,9 @@ def extract(doc, games):
         elif t=='ANY_TIME_GOAL_SCORER': kind,line='goals',1
         elif t=='FIRST_GOAL_SCORER': kind,line='firstgoal',1
         else:
-            match=re.fullmatch(r'PLAYER_TO_(?:SCORE|RECORD)_(\d+)\+_(GOALS|POINTS|SHOTS_ON_GOAL)',t)
+            match=re.fullmatch(r'PLAYER_TO_(?:SCORE|RECORD)_(\d+)\+_(GOALS|POINTS|ASSISTS|SHOTS_ON_GOAL)',t)
             if not match: continue
-            line=int(match[1]); kind={'GOALS':'goals','POINTS':'points','SHOTS_ON_GOAL':'shots'}[match[2]]
+            line=int(match[1]); kind={'GOALS':'goals','POINTS':'points','ASSISTS':'assists','SHOTS_ON_GOAL':'shots'}[match[2]]
         for r in m['runners']:
             odds=r.get('winRunnerOdds',{}).get('americanDisplayOdds',{}).get('americanOddsInt')
             if r.get('runnerStatus')!='ACTIVE' or not isinstance(odds,int) or abs(odds)<100: continue
@@ -85,7 +85,7 @@ def main():
                 print(f'Event {eid}: {exc}; retaining only fresh schedule prices, stopping further requests this run.',flush=True)
                 break
         # Schedule prices were retrieved this run; never relabel old cached prices as fresh.
-        if not any(row['market'] in ('goals','points','shots') for g in games.values() for row in g['prices']):
+        if not any(row['market'] in ('goals','points','assists','shots') for g in games.values() for row in g['prices']):
             raise SystemExit('No fresh player prop prices; existing odds file left unchanged.')
         print(f'Partial refresh: {bool(failed)}',flush=True)
     result={'source':'FanDuel Ontario','snapshot':offline,'updatedAt':None if offline else datetime.now(timezone.utc).isoformat(),'games':list(games.values()),'partial':False if offline else bool(failed)}
