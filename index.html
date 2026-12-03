@@ -5960,7 +5960,15 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
 #parlay #parlay-board .pb-name .pb-meta{display:flex;align-items:center;gap:4px;flex-wrap:wrap;}
 #parlay #parlay-board .pb-name .pb-fgs{display:inline-flex;align-items:center;vertical-align:middle;background:#15803d!important;color:#fff!important;font-weight:500;padding:2px 7px;border-radius:999px!important;overflow:hidden;white-space:nowrap;line-height:1.2;}
 </style>
-<style>#parlay #pb-create-legs{display:flex;gap:5px;flex-wrap:wrap;margin:12px 0}#parlay #pb-create-legs[hidden]{display:none!important}#parlay #pb-create-legs button{padding:8px 12px;border:0;border-radius:4px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:14px}#parlay #pb-create-legs button[aria-pressed="true"]{background:#2563eb;color:white;font-weight:700}</style></head>
+<style>#parlay #pb-create-legs{display:flex;gap:5px;flex-wrap:wrap;margin:12px 0}#parlay #pb-create-legs[hidden]{display:none!important}#parlay #pb-create-legs button{padding:8px 12px;border:0;border-radius:4px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:14px}#parlay #pb-create-legs button[aria-pressed="true"]{background:#2563eb;color:white;font-weight:700}</style><style>
+#parlay #pb-create-mode{display:flex;gap:5px;margin:12px 0;flex-wrap:wrap}
+#parlay #pb-create-mode button{padding:8px 12px;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer}
+#parlay #pb-create-mode button[aria-pressed="true"]{background:#2563eb;color:white;font-weight:700}
+#parlay #pb-sgp-picker{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0}
+#parlay #pb-sgp-picker[hidden]{display:none!important}
+#parlay #pb-sgp-game{padding:8px 12px;max-width:100%;background:var(--panel,#182335);color:inherit;border:1px solid #64748b}
+html.theme-light #parlay #pb-sgp-game{background:white;color:#111}
+</style></head>
 
 <body>
 
@@ -6703,7 +6711,7 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
     </div>
   <article class="parlay-open-layout" style="min-height:180px">
     <div id="hoist-parlay-content" data-filter="goals" role="tabpanel">
-<input type="date" id="parlay-date" hidden aria-hidden="true" tabindex="-1"><div id="pb-odds-tools"><div id="pb-shot-lines" role="group" aria-label="Shots on goal threshold" hidden><button type="button" data-shot-line="2" aria-pressed="true">2+</button><button type="button" data-shot-line="3" aria-pressed="false">3+</button><button type="button" data-shot-line="4" aria-pressed="false">4+</button></div><div id="pb-leg-count" role="group" aria-label="Parlay leg count" hidden><button type="button" data-leg-count="3" aria-pressed="true">3 Legs</button><button type="button" data-leg-count="4" aria-pressed="false">4 Legs</button><button type="button" data-leg-count="5" aria-pressed="false">5 Legs</button><button type="button" data-leg-count="6" aria-pressed="false">6 Legs</button></div><div id="pb-view-toggle" role="group" aria-label="Display view"><button type="button" class="active" data-pb-view="tiles" aria-pressed="true">Tiles</button><button type="button" data-pb-view="rows" aria-pressed="false">Rows</button></div></div><section id="pb-create" hidden><form id="pb-create-form"><label>Bet Amount<span class="pb-money-field"><span class="pb-money-prefix" aria-hidden="true">$</span><input id="pb-stake" type="number" inputmode="decimal" min="0.01" step="0.01" required></span></label><label>Win Amount<span class="pb-money-field"><span class="pb-money-prefix" aria-hidden="true">$</span><input id="pb-win" type="number" inputmode="decimal" min="0.01" step="0.01" required></span></label><button type="submit">Calculate odds</button></form><p id="pb-create-target" role="status"></p><div id="pb-create-legs" role="group" aria-label="Custom parlay leg count" hidden><button type="button" data-create-legs="3" aria-pressed="true">3 Legs</button><button type="button" data-create-legs="4" aria-pressed="false">4 Legs</button><button type="button" data-create-legs="5" aria-pressed="false">5 Legs</button><button type="button" data-create-legs="6" aria-pressed="false">6 Legs</button></div></section><p id="parlay-status" class="muted" role="status"></p><div id="parlay-board" class="parlay-scroll" aria-label="Matchup board"></div><div class="parlay-scroll" hidden><table class="parlay-table"><thead id="parlay-head"></thead><tbody id="parlay-rows"></tbody></table></div></div>
+<input type="date" id="parlay-date" hidden aria-hidden="true" tabindex="-1"><div id="pb-odds-tools"><div id="pb-shot-lines" role="group" aria-label="Shots on goal threshold" hidden><button type="button" data-shot-line="2" aria-pressed="true">2+</button><button type="button" data-shot-line="3" aria-pressed="false">3+</button><button type="button" data-shot-line="4" aria-pressed="false">4+</button></div><div id="pb-leg-count" role="group" aria-label="Parlay leg count" hidden><button type="button" data-leg-count="3" aria-pressed="true">3 Legs</button><button type="button" data-leg-count="4" aria-pressed="false">4 Legs</button><button type="button" data-leg-count="5" aria-pressed="false">5 Legs</button><button type="button" data-leg-count="6" aria-pressed="false">6 Legs</button></div><div id="pb-view-toggle" role="group" aria-label="Display view"><button type="button" class="active" data-pb-view="tiles" aria-pressed="true">Tiles</button><button type="button" data-pb-view="rows" aria-pressed="false">Rows</button></div></div><section id="pb-create" hidden><div id="pb-create-mode" role="group" aria-label="Parlay scope"><button type="button" data-scope="all" aria-pressed="true">All Games</button><button type="button" data-scope="sgp" aria-pressed="false">SGP</button></div><label id="pb-sgp-picker" hidden>Select Game <select id="pb-sgp-game"><option value="">Choose a matchup</option></select></label><form id="pb-create-form"><label>Bet Amount<span class="pb-money-field"><span class="pb-money-prefix" aria-hidden="true">$</span><input id="pb-stake" type="number" inputmode="decimal" min="0.01" step="0.01" required></span></label><label>Win Amount<span class="pb-money-field"><span class="pb-money-prefix" aria-hidden="true">$</span><input id="pb-win" type="number" inputmode="decimal" min="0.01" step="0.01" required></span></label><button type="submit">Calculate odds</button></form><p id="pb-create-target" role="status"></p><div id="pb-create-legs" role="group" aria-label="Custom parlay leg count" hidden><button type="button" data-create-legs="3" aria-pressed="true">3 Legs</button><button type="button" data-create-legs="4" aria-pressed="false">4 Legs</button><button type="button" data-create-legs="5" aria-pressed="false">5 Legs</button><button type="button" data-create-legs="6" aria-pressed="false">6 Legs</button></div></section><p id="parlay-status" class="muted" role="status"></p><div id="parlay-board" class="parlay-scroll" aria-label="Matchup board"></div><div class="parlay-scroll" hidden><table class="parlay-table"><thead id="parlay-head"></thead><tbody id="parlay-rows"></tbody></table></div></div>
   </article>
   </div>
 </section>
@@ -9529,7 +9537,15 @@ document.addEventListener('DOMContentLoaded', function () {
  const pbRosterCache=new Map();
  function pbRoster(team){if(!pbRosterCache.has(team))pbRosterCache.set(team,fetch('./data/lineups/'+encodeURIComponent(team)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>[...(d?.forwards||[]),...(d?.defense||[]),...(d?.goalies||[])]).catch(()=>[]));return pbRosterCache.get(team);}
  function pbPlayerMeta(r){const p=r.sourcePlayer||{}, roster=r.roster||[];const id=p.id??p.playerId;const q=roster.find(x=>id!=null&&String(x.id??x.playerId)===String(id))||roster.find(x=>normalizePlayerName(x.name)===normalizePlayerName(r.name))||{};const n=q.number??q.sweaterNumber??q.jerseyNumber??p.number??p.sweaterNumber??p.jerseyNumber;const raw=q.position??q.positionCode??p.positionCode??p.position??p.positionAbbrev;const pos=typeof raw==='object'&&raw?(raw.abbrev??raw.code??raw.name):raw;return [n!=null&&n!==''?'#'+n:'',pos?({L:'LW',R:'RW'}[String(pos).toUpperCase()]||String(pos).toUpperCase()):''].filter(Boolean).join(' · ');}
- let pbCreateTarget=null, pbCreateLegCount=3;
+ let pbCreateTarget=null, pbCreateLegCount=3, pbCreateScope='all';
+ function pbSyncGames(games,date){
+   const select=byId('pb-sgp-game'), previous=select.value;
+   const options=games.map(g=>({key:date+'|'+g.away+'|'+g.home,label:g.away+' @ '+g.home}));
+   const signature=JSON.stringify(options);
+   if(select.dataset.signature!==signature){select.replaceChildren(new Option('Choose a matchup',''),...options.map(o=>new Option(o.label,o.key)));select.dataset.signature=signature;select.value=options.some(o=>o.key===previous)?previous:'';}
+   byId('pb-sgp-picker').hidden=pbCreateScope!=='sgp';
+   return pbCreateScope==='sgp'?games.filter(g=>select.value===date+'|'+g.away+'|'+g.home):games;
+ }
  let pbLegCount=Number(pbRead('legs',['3','4','5','6'],'3'));
  let pbView=pbRead('view',['tiles','rows'],'tiles'), pbExpanded=false, pbRankKey='';
  function pbPlayerRow(r,g,m,line,date,feed,ranked=false){
@@ -9551,7 +9567,7 @@ document.addEventListener('DOMContentLoaded', function () {
      return `<article class="pb-game"><header class="pb-game-header"><strong>${safe(g.away)} @ ${safe(g.home)}</strong>${g.live?'<span class="pb-live">● LIVE</span>':`<small>${safe(boardGameTime(g,feed,date))}</small>`}</header>${Array.from({length:count},(_,i)=>{const r=picks[i];if(!r)return '<div class="pb-card pb-empty">—</div>';return pbPlayerRow(r,g,m,line,date,feed);}).join('')}</article>`;
    }).join('')}</div>`;
  }
- function drawTenX(games,data,date,feed,legCount=pbLegCount,target=10,upper=11){
+ function drawTenX(games,data,date,feed,legCount=pbLegCount,target=10,upper=11,sgp=false){
    const board=byId('parlay-board');
    const groups=games.map(g=>{
      const picks=[];
@@ -9606,7 +9622,7 @@ document.addEventListener('DOMContentLoaded', function () {
    const rank=(a,b)=>b.rate-a.rate||(b.rate*b.odds-a.rate*a.odds)||a.odds-b.odds;
    const best=complete.filter(x=>x.odds>=target&&x.odds<=upper).sort(rank)[0];
    if(!best){board.innerHTML=`<p>No ${legCount}-leg combination found in the ${target.toFixed(2)}–${upper.toFixed(2)} range. ${players.size} eligible players with available prices.</p>`;return;}
-   board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><strong>${best.legs.length} LEGS</strong><strong class="pb-price">${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong><small>${line}+ ${safe(plural(line,labels[market]))} · ${safe(g.away)} @ ${safe(g.home)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}</article>`;
+   board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><strong>${best.legs.length} LEGS</strong><strong class="pb-price">${sgp?"Estimated Odds · ":""}${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong><small>${line}+ ${safe(plural(line,labels[market]))} · ${safe(g.away)} @ ${safe(g.home)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}</article>`;
  }
  function pbSyncControls(){const m=pc.dataset.filter;byId("pb-create").hidden=m!=="create";byId("pb-leg-count").hidden=m!=="10x";byId("pb-shot-lines").hidden=m!=="shots";byId("pb-view-toggle").hidden=m==="10x"||m==="create";byId("pb-leg-count").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.legCount)===pbLegCount)));}
  async function renderParlay(){
@@ -9623,16 +9639,18 @@ document.addEventListener('DOMContentLoaded', function () {
    byId('pb-view-toggle').querySelectorAll('button').forEach(b=>{const active=b.dataset.pbView===pbView;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
    if(slipDate!==date){slip.clear();slipDate=date;}drawSlip();
    if(date && pd.value!==date)pd.value=date;
-   const teams=[...new Set(games.flatMap(g=>[g.away,g.home]))].sort();
+   const scopedGames=m==='create'?pbSyncGames(games,date):games;
+   const teams=[...new Set(scopedGames.flatMap(g=>[g.away,g.home]))].sort();
    byId('pb-market-title').innerHTML=({goals:'ANYTIME <span class="pb-title-accent">GOAL</span>',points:'ANYTIME <span class="pb-title-accent">POINT</span>',shots:'<span class="pb-title-accent">SHOTS</span> ON NET','10x':'<span class="pb-title-accent">10X</span> PARLAY',create:'<span class="pb-title-accent">CREATE</span> PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
    if(m==='create'&&pbCreateTarget===null){status.textContent="";return;}
+   if(m==='create'&&pbCreateScope==='sgp'&&!scopedGames.length){status.textContent='Select a game to build a same-game parlay.';return;}
    const feed=await loadOdds();if(ticket!==parlayTicket)return;
    if(!games.length){status.textContent='No scheduled matchups available for this date.';return;}
    status.textContent='Loading recorded player statistics…';
    const line=m==='shots'?shotLine:1, opponents=new Map();games.forEach(g=>{opponents.set(g.away,{opponent:g.home,venue:'at'});opponents.set(g.home,{opponent:g.away,venue:'vs'});});
    const [data]=await Promise.all([Promise.all(teams.map(async t=>[t,await load(t),await pbRoster(t)])),loadPropInjuries(),(m==='points'||m==='10x'||m==='create')?pbLoadDefense(date):Promise.resolve()]);
    if(ticket!==parlayTicket)return;
-   if(m==='10x'||m==='create'){try{if(m==='create')drawTenX(games,data,date,feed,pbCreateLegCount,pbCreateTarget,pbCreateTarget*1.10);else drawTenX(games,data,date,feed);drawSlip();status.textContent=pbOddsWarning(feed,date);}catch(e){console.error("10x builder",e);status.textContent="Unable to build combinations from the available data.";}return;}
+   if(m==='10x'||m==='create'){try{if(m==='create')drawTenX(scopedGames,data,date,feed,pbCreateLegCount,pbCreateTarget,pbCreateTarget*1.10,pbCreateScope==='sgp');else drawTenX(games,data,date,feed);drawSlip();status.textContent=pbOddsWarning(feed,date);}catch(e){console.error("10x builder",e);status.textContent="Unable to build combinations from the available data.";}return;}
    const results=[];for(const [team,payload,roster] of data){const match=opponents.get(team);for(const player of payload.players||[]){if(propInjuryMark(player))continue;const r=analyze(player,team,match.opponent,match.venue,date,line,0,false,m);if(r&&(m==='points'||m==='shots'))r.modelDate=date;if(r&&boardHistoricalRate(r)!==null)results.push({...r,roster});}}
    drawMatchupBoard(games,results,m,line,date,feed);
    results.sort((a,b)=>a.name.localeCompare(b.name));
@@ -9642,6 +9660,8 @@ document.addEventListener('DOMContentLoaded', function () {
    status.textContent=results.length?pbOddsWarning(feed,date):'No players meet the prop eligibility criteria for this selection.';
  }
  if(parlay){
+   byId('pb-create-mode').addEventListener('click',e=>{const b=e.target.closest('[data-scope]');if(!b)return;pbCreateScope=b.dataset.scope;byId('pb-create-mode').querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));renderParlay();});
+   byId('pb-sgp-game').addEventListener('change',renderParlay);
    byId("pb-create-form").addEventListener("submit",e=>{e.preventDefault();const stake=Number(byId("pb-stake").value),win=Number(byId("pb-win").value),target=1+win/stake;pbCreateTarget=stake>0&&win>0&&Number.isFinite(target)&&Number.isFinite(stake+win)?target:null;byId("pb-create-target").textContent=pbCreateTarget!==null?`Odds: ${target.toFixed(2)}x · Total payout: $${(stake+win).toFixed(2)}`:"Enter valid positive amounts.";byId("pb-create-legs").hidden=pbCreateTarget===null;renderParlay();});
    byId("pb-create-legs").addEventListener("click",e=>{const b=e.target.closest("[data-create-legs]");if(!b)return;pbCreateLegCount=Number(b.dataset.createLegs);byId("pb-create-legs").querySelectorAll("button").forEach(t=>t.setAttribute("aria-pressed",String(t===b)));renderParlay();});
    document.addEventListener('click',e=>{const b=e.target.closest('#parlay-slip button');if(!b)return;if(b.id==='parlay-clear')slip.clear();else if(b.hasAttribute('data-remove-leg'))slip.delete(b.dataset.removeLeg);else return;drawSlip();});
