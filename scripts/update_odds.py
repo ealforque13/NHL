@@ -90,6 +90,24 @@ def main():
         print(f'Partial refresh: {bool(failed)}',flush=True)
     result={'source':'FanDuel Ontario','snapshot':offline,'updatedAt':None if offline else datetime.now(timezone.utc).isoformat(),'games':list(games.values()),'partial':False if offline else bool(failed)}
     path=Path(a.output);path.parent.mkdir(parents=True,exist_ok=True)
+    if not offline:
+        try: previous=json.loads(path.read_text())
+        except (OSError, ValueError): previous={}
+        now=datetime.now(timezone.utc)
+        def key(g): return (g['date'],g['away'],g['home'])
+        old={key(g):g for g in previous.get('games',[]) if not previous.get('snapshot') and datetime.fromisoformat(g['start'])>now}
+        for g in result['games']:
+            prior=old.pop(key(g),{})
+            fresh={(r['market'],r['line']) for r in g['prices']}
+            for r in g['prices']: r['updatedAt']=result['updatedAt']
+            for r in prior.get('prices',[]):
+                if (r['market'],r['line']) not in fresh and previous.get('updatedAt'):
+                    g['prices'].append({**r,'updatedAt':r.get('updatedAt') or previous['updatedAt']})
+        # Preserve absent upcoming matchups only during an explicitly partial refresh.
+        if result['partial'] and previous.get('updatedAt'):
+            for g in old.values():
+                g['prices']=[{**r,'updatedAt':r.get('updatedAt') or previous['updatedAt']} for r in g['prices']]
+                result['games'].append(g)
     with tempfile.NamedTemporaryFile(mode='w',dir=path.parent,delete=False) as f: json.dump(result,f,ensure_ascii=False); temp=f.name
     os.replace(temp,path);print(len(games),'games;',sum(len(g['prices']) for g in games.values()),'prices')
 if __name__=='__main__': main()
