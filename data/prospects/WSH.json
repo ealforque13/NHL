@@ -1,6 +1,6 @@
 {
   "team": "WSH",
-  "updatedAt": "2026-12-02T12:21:42.965031+00:00",
+  "updatedAt": "2026-12-03T12:33:23.883243+00:00",
   "players": [
     {
       "id": 8471214,
@@ -123,14 +123,6 @@
       "organizationGroup": "NHL"
     },
     {
-      "id": 8475718,
-      "name": "Justin Holl",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8475718.png",
-      "number": 4,
-      "organizationGroup": "NHL"
-    },
-    {
       "id": 8482088,
       "name": "Justin Sourdif",
       "position": "C",
@@ -176,6 +168,14 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8480873.png",
       "number": 38,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8483430,
+      "name": "Ryan Chesley",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8483430.png",
+      "number": 41,
       "organizationGroup": "NHL"
     },
     {
@@ -328,15 +328,6 @@
       "currentClub": "Hershey Bears"
     },
     {
-      "id": 8483430,
-      "name": "Ryan Chesley",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20252026/WSH/8483430.png",
-      "number": 22,
-      "organizationGroup": "AHL",
-      "currentClub": "Hershey Bears"
-    },
-    {
       "id": 8478867,
       "name": "Spencer Smallman",
       "position": "R",
@@ -421,6 +412,14 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8477380.png",
       "number": 76,
+      "organizationGroup": "Prospects"
+    },
+    {
+      "id": 8475718,
+      "name": "Justin Holl",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8475718.png",
+      "number": 4,
       "organizationGroup": "Prospects"
     },
     {

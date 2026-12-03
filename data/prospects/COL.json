@@ -1,6 +1,6 @@
 {
   "team": "COL",
-  "updatedAt": "2026-12-02T12:21:21.383295+00:00",
+  "updatedAt": "2026-12-03T12:33:06.187549+00:00",
   "players": [
     {
       "id": 8481550,
@@ -208,6 +208,15 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8479387.png",
       "number": 67,
+      "organizationGroup": "AHL",
+      "currentClub": "Colorado Eagles"
+    },
+    {
+      "id": 8484497,
+      "name": "Maros Jedlicka",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/latest/8484497.png",
+      "number": "",
       "organizationGroup": "AHL",
       "currentClub": "Colorado Eagles"
     },

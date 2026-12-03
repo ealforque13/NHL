@@ -1,6 +1,6 @@
 {
   "team": "TBL",
-  "updatedAt": "2026-12-02T12:21:38.541452+00:00",
+  "updatedAt": "2026-12-03T12:33:21.176986+00:00",
   "players": [
     {
       "id": 8476883,
@@ -56,6 +56,14 @@
       "position": "G",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8483710.png",
       "number": 35,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8483752,
+      "name": "Dominic James",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8483752.png",
+      "number": 17,
       "organizationGroup": "NHL"
     },
     {
@@ -136,6 +144,14 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481719.png",
       "number": 24,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8481720,
+      "name": "Nick Abruzzese",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481720.png",
+      "number": 80,
       "organizationGroup": "NHL"
     },
     {
