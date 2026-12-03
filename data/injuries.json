@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:14:18.775340+00:00",
+  "updatedAt": "2026-12-03T08:24:52.312593+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -368,6 +368,12 @@
       "status": "Injured Reserve",
       "team": "WSH"
     },
+    "8480980": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "PIT"
+    },
     "8480995": {
       "injured": true,
       "description": "ir",
@@ -464,12 +470,6 @@
       "status": "Injured Reserve",
       "team": "DAL"
     },
-    "8483431": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "UTA"
-    },
     "8483447": {
       "injured": true,
       "description": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.",
@@ -544,9 +544,15 @@
     },
     "8484388": {
       "injured": true,
+      "description": "But (undisclosed) will not play Wednesday versus the Jets.",
+      "status": "Out",
+      "team": "UTA"
+    },
+    "8484770": {
+      "injured": true,
       "description": "day-to-day",
       "status": "Day-To-Day",
-      "team": "UTA"
+      "team": "TBL"
     },
     "8484798": {
       "injured": true,
