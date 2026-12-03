@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-02T15:00:19.121Z",
-  "sourceDescription": "Last Game (2026-12-01)",
-  "cachedAtUTC": "2026-12-03T17:40:02.982432+00:00",
+  "sourceUpdatedAt": "2026-12-03T18:40:19.863Z",
+  "sourceDescription": "Projected",
+  "cachedAtUTC": "2026-12-03T19:59:40.744164+00:00",
   "forwards": [
     [
       {
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Justin Holl",
-        "number": 3,
+        "name": "Timothy Liljegren",
+        "number": 37,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2857,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
+        "sourcePlayerId": 2805,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2805/WSH_27__Liljegren.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Timothy Liljegren",
-        "number": 37,
+        "name": "Vincent Desharnais",
+        "number": 73,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2805,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2805/WSH_27__Liljegren.png",
+        "sourcePlayerId": 25716,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25716/WSH_73__Desharnais.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

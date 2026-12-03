@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-03T16:08:20.359Z",
   "sourceDescription": "Max Miller",
-  "cachedAtUTC": "2026-12-03T17:39:46.183082+00:00",
+  "cachedAtUTC": "2026-12-03T19:59:22.988162+00:00",
   "forwards": [
     [
       {
@@ -247,12 +247,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dmitry Orlov",
-        "number": 9,
+        "name": "Luca Cagnoni",
+        "number": 42,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 1572,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1572/SJS_9_Orlov.png",
+        "sourcePlayerId": 38123,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38123/SJS_42_Cagnoni.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Luca Cagnoni",
-        "number": 42,
+        "name": "Dmitry Orlov",
+        "number": 9,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 38123,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38123/SJS_42_Cagnoni.png",
+        "sourcePlayerId": 1572,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1572/SJS_9_Orlov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

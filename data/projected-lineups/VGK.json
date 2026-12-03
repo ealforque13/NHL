@@ -3,9 +3,9 @@
   "teamName": "Vegas Golden Knights",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-02T15:09:07.311Z",
-  "sourceDescription": "Last Game (2026-12-01)",
-  "cachedAtUTC": "2026-12-03T17:39:58.799372+00:00",
+  "sourceUpdatedAt": "2026-12-03T19:04:46.650Z",
+  "sourceDescription": "Danny Webster",
+  "cachedAtUTC": "2026-12-03T19:59:36.331870+00:00",
   "forwards": [
     [
       {
@@ -306,7 +306,7 @@
         "sourcePlayerId": 36773,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36773/VGK_24_Connelly.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ]
   ],
