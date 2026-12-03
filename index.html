@@ -6698,11 +6698,12 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="points">Points</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="shots">Shots</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="10x">10x</button>
+      <button type="button" role="tab" aria-selected="false" data-parlay-filter="create">Create</button>
       
     </div>
   <article class="parlay-open-layout" style="min-height:180px">
     <div id="hoist-parlay-content" data-filter="goals" role="tabpanel">
-<input type="date" id="parlay-date" hidden aria-hidden="true" tabindex="-1"><div id="pb-odds-tools"><div id="pb-shot-lines" role="group" aria-label="Shots on goal threshold" hidden><button type="button" data-shot-line="2" aria-pressed="true">2+</button><button type="button" data-shot-line="3" aria-pressed="false">3+</button><button type="button" data-shot-line="4" aria-pressed="false">4+</button></div><div id="pb-leg-count" role="group" aria-label="Parlay leg count" hidden><button type="button" data-leg-count="3" aria-pressed="true">3 Legs</button><button type="button" data-leg-count="4" aria-pressed="false">4 Legs</button><button type="button" data-leg-count="5" aria-pressed="false">5 Legs</button><button type="button" data-leg-count="6" aria-pressed="false">6 Legs</button></div><div id="pb-view-toggle" role="group" aria-label="Display view"><button type="button" class="active" data-pb-view="tiles" aria-pressed="true">Tiles</button><button type="button" data-pb-view="rows" aria-pressed="false">Rows</button></div></div><p id="parlay-status" class="muted" role="status"></p><div id="parlay-board" class="parlay-scroll" aria-label="Matchup board"></div><div class="parlay-scroll" hidden><table class="parlay-table"><thead id="parlay-head"></thead><tbody id="parlay-rows"></tbody></table></div></div>
+<input type="date" id="parlay-date" hidden aria-hidden="true" tabindex="-1"><div id="pb-odds-tools"><div id="pb-shot-lines" role="group" aria-label="Shots on goal threshold" hidden><button type="button" data-shot-line="2" aria-pressed="true">2+</button><button type="button" data-shot-line="3" aria-pressed="false">3+</button><button type="button" data-shot-line="4" aria-pressed="false">4+</button></div><div id="pb-leg-count" role="group" aria-label="Parlay leg count" hidden><button type="button" data-leg-count="3" aria-pressed="true">3 Legs</button><button type="button" data-leg-count="4" aria-pressed="false">4 Legs</button><button type="button" data-leg-count="5" aria-pressed="false">5 Legs</button><button type="button" data-leg-count="6" aria-pressed="false">6 Legs</button></div><div id="pb-view-toggle" role="group" aria-label="Display view"><button type="button" class="active" data-pb-view="tiles" aria-pressed="true">Tiles</button><button type="button" data-pb-view="rows" aria-pressed="false">Rows</button></div></div><section id="pb-create" hidden><form id="pb-create-form"><label>How much money do you want to bet?<input id="pb-stake" type="number" min="0.01" step="0.01" required></label><label>How much money do you want to win?<input id="pb-win" type="number" min="0.01" step="0.01" required></label><button type="submit">Calculate odds</button></form><p id="pb-create-target" role="status"></p></section><p id="parlay-status" class="muted" role="status"></p><div id="parlay-board" class="parlay-scroll" aria-label="Matchup board"></div><div class="parlay-scroll" hidden><table class="parlay-table"><thead id="parlay-head"></thead><tbody id="parlay-rows"></tbody></table></div></div>
   </article>
   </div>
 </section>
@@ -9606,7 +9607,7 @@ document.addEventListener('DOMContentLoaded', function () {
    if(!best){board.innerHTML=`<p>No ${pbLegCount}-leg combination found in the 10.00–11.00 range. ${players.size} eligible players with available prices.</p>`;return;}
    board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><strong>${best.legs.length} LEGS</strong><strong class="pb-price">${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong><small>${line}+ ${safe(plural(line,labels[market]))} · ${safe(g.away)} @ ${safe(g.home)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}</article>`;
  }
- function pbSyncControls(){const m=pc.dataset.filter;byId("pb-leg-count").hidden=m!=="10x";byId("pb-shot-lines").hidden=m!=="shots";byId("pb-view-toggle").hidden=m==="10x";byId("pb-leg-count").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.legCount)===pbLegCount)));}
+ function pbSyncControls(){const m=pc.dataset.filter;byId("pb-create").hidden=m!=="create";byId("pb-leg-count").hidden=m!=="10x";byId("pb-shot-lines").hidden=m!=="shots";byId("pb-view-toggle").hidden=m==="10x"||m==="create";byId("pb-leg-count").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.legCount)===pbLegCount)));}
  async function renderParlay(){
    if(!parlay||parlay.classList.contains('hidden'))return;
    pbSyncControls();
@@ -9615,14 +9616,15 @@ document.addEventListener('DOMContentLoaded', function () {
    const ticket=++parlayTicket, m=pc.dataset.filter, date=today, games=matchups(), status=byId('parlay-status'), rows=byId('parlay-rows'), head=byId('parlay-head');
    const day=new Date(date+'T12:00:00');const n=day.getDate();const suffix=n%100>=11&&n%100<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th');
    byId('pb-day-heading').textContent='NHL - '+day.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+suffix+' - '+games.length+' '+(games.length===1?'game':'games');
-   byId('pb-view-toggle').hidden=m==='10x';
+   byId('pb-view-toggle').hidden=m==='10x'||m==='create';
    byId('pb-leg-count').hidden=m!=='10x';
    byId('pb-leg-count').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.legCount)===pbLegCount)));
    byId('pb-view-toggle').querySelectorAll('button').forEach(b=>{const active=b.dataset.pbView===pbView;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
    if(slipDate!==date){slip.clear();slipDate=date;}drawSlip();
    if(date && pd.value!==date)pd.value=date;
    const teams=[...new Set(games.flatMap(g=>[g.away,g.home]))].sort();
-   byId('pb-market-title').innerHTML=({goals:'ANYTIME <span class="pb-title-accent">GOAL</span>',points:'ANYTIME <span class="pb-title-accent">POINT</span>',shots:'<span class="pb-title-accent">SHOTS</span> ON NET','10x':'<span class="pb-title-accent">10X</span> PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
+   byId('pb-market-title').innerHTML=({goals:'ANYTIME <span class="pb-title-accent">GOAL</span>',points:'ANYTIME <span class="pb-title-accent">POINT</span>',shots:'<span class="pb-title-accent">SHOTS</span> ON NET','10x':'<span class="pb-title-accent">10X</span> PARLAY',create:'<span class="pb-title-accent">CREATE</span> PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
+   if(m==='create'){status.textContent="";return;}
    const feed=await loadOdds();if(ticket!==parlayTicket)return;
    if(!games.length){status.textContent='No scheduled matchups available for this date.';return;}
    status.textContent='Loading recorded player statistics…';
@@ -9639,6 +9641,7 @@ document.addEventListener('DOMContentLoaded', function () {
    status.textContent=results.length?pbOddsWarning(feed,date):'No players meet the prop eligibility criteria for this selection.';
  }
  if(parlay){
+   byId("pb-create-form").addEventListener("submit",e=>{e.preventDefault();const stake=Number(byId("pb-stake").value),win=Number(byId("pb-win").value);const target=1+win/stake;byId("pb-create-target").textContent=stake>0&&win>0&&Number.isFinite(target)&&Number.isFinite(stake+win)?`Required decimal odds: ${target.toFixed(2)}x · Total payout: $${(stake+win).toFixed(2)} · Break-even probability: ${(100/target).toFixed(2)}%`:"Enter valid positive amounts.";});
    document.addEventListener('click',e=>{const b=e.target.closest('#parlay-slip button');if(!b)return;if(b.id==='parlay-clear')slip.clear();else if(b.hasAttribute('data-remove-leg'))slip.delete(b.dataset.removeLeg);else return;drawSlip();});
    parlay.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='parlay-clear'){slip.clear();drawSlip();}else if(b.hasAttribute('data-remove-leg')){slip.delete(b.dataset.removeLeg);drawSlip();}else if(b.dataset.leg){if(slip.has(b.dataset.leg))slip.delete(b.dataset.leg);else slip.set(b.dataset.leg,JSON.parse(b.dataset.selection));drawSlip();}else if(b.classList.contains('parlay-history-toggle')){const detail=b.closest('tr').nextElementSibling;if(detail?.classList.contains('parlay-history')){detail.hidden=!detail.hidden;b.setAttribute('aria-expanded',String(!detail.hidden));}}});
    byId('pb-view-toggle').addEventListener('click',e=>{const b=e.target.closest('[data-pb-view]');if(!b||b.dataset.pbView===pbView)return;pbView=b.dataset.pbView;pbSave('view',pbView);byId('pb-view-toggle').querySelectorAll('button').forEach(t=>{t.classList.toggle('active',t===b);t.setAttribute('aria-pressed',String(t===b));});renderParlay();});
@@ -9829,6 +9832,7 @@ html.theme-light #parlay-board .pb-game-header small,
 html.theme-light #parlay-board .pb-name small,
 html.theme-light #parlay-board .pb-statline .pb-subtitle{color:#526174!important}
 </style>
+<style>#parlay #pb-create[hidden]{display:none!important}#parlay [data-filter="create"] #pb-odds-tools{display:none!important}#pb-create-form{display:flex;flex-wrap:wrap;align-items:end;gap:16px;margin:18px 0}#pb-create-form label{display:grid;gap:8px}#pb-create-form input{width:100%;max-width:280px;padding:10px;border:1px solid #64748b;border-radius:4px;background:transparent;color:inherit}#pb-create-form button{background:#2563eb;color:white;padding:10px 16px;border:0;border-radius:4px}#pb-create-target{font-weight:600}</style>
 </body>
 </html>
 
