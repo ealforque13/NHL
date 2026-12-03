@@ -9517,16 +9517,16 @@ document.addEventListener('DOMContentLoaded', function () {
    add(Math.min(r.streak,5)/5,5);
    const weight=parts.reduce((a,x)=>a+x[1],0);return weight?parts.reduce((a,x)=>a+x[0]*x[1],0)/weight:null;
  }
- function pbGoalRate(r){
+ function pbGoalRate(r, stat='goals'){
    // Same historical components as points, with contextual factors scaled to the scoring baseline.
-   const games=(r.sourcePlayer?.games||[]).filter(g=>dateOf(g)&&dateOf(g)<r.modelDate&&metric(g,'goals')!==null).sort((a,b)=>dateOf(b).localeCompare(dateOf(a)));
+   const games=(r.sourcePlayer?.games||[]).filter(g=>dateOf(g)&&dateOf(g)<r.modelDate&&metric(g,stat)!==null).sort((a,b)=>dateOf(b).localeCompare(dateOf(a)));
    const season=games.filter(g=>String(g.season)==='20262027');
    const venue=season.filter(g=>{const v=String(g.homeRoadFlag||g.homeAway||g.homeOrAway||'').toUpperCase();return r.venue==='vs'?['H','HOME'].includes(v):['R','A','AWAY'].includes(v);});
    const parts=[];const clamp=x=>Math.max(0,Math.min(1,x));
    const add=(v,w)=>{if(Number.isFinite(v)&&w>0)parts.push([clamp(v),w]);};
    const hit=(h,n,w,target)=>{if(n>0)add(h/n,w*Math.min(1,n/target));};
    hit(r.seasonHits,r.nSeason,20,10);hit(r.hit10,r.n10,15,10);hit(r.hit5,r.n5,10,5);hit(r.h2hHits,r.h2hN,15,10);
-   hit(venue.filter(g=>metric(g,'goals')>=r.line).length,venue.length,10,10);
+   hit(venue.filter(g=>metric(g,stat)>=r.line).length,venue.length,10,10);
    const weight=parts.reduce((a,x)=>a+x[1],0);if(!weight)return null;
    const historical=parts.reduce((a,x)=>a+x[0]*x[1],0)/weight;
    const baseline=r.nSeason>0?(r.seasonHits+5*historical)/(r.nSeason+5):historical;
@@ -9554,6 +9554,7 @@ document.addEventListener('DOMContentLoaded', function () {
    const weight=parts.reduce((a,x)=>a+x[1],0);return weight?parts.reduce((a,x)=>a+x[0]*x[1],0)/weight:null;
  }
  function boardHistoricalRate(r){
+   if(r.market==='assists'&&r.modelDate){if(!Object.prototype.hasOwnProperty.call(r,'assistModelRate'))r.assistModelRate=pbGoalRate(r,'assists');return r.assistModelRate;}
    if(r.market==='goals'&&r.modelDate){if(!Object.prototype.hasOwnProperty.call(r,'goalModelRate'))r.goalModelRate=pbGoalRate(r);return r.goalModelRate;}
    if(r.market==='shots'&&r.modelDate){if(!Object.prototype.hasOwnProperty.call(r,'shotModelRate'))r.shotModelRate=pbShotRate(r);return r.shotModelRate;}
    if(r.market==='points'&&r.modelDate){if(!Object.prototype.hasOwnProperty.call(r,'pointModelRate'))r.pointModelRate=pbPointRate(r);return r.pointModelRate;}
@@ -9602,7 +9603,7 @@ document.addEventListener('DOMContentLoaded', function () {
        if(team!==g.away&&team!==g.home)continue;
        for(const player of payload.players||[]){
          if(propInjuryMark(player))continue;
-         for(const [market,line] of [['goals',1],['points',1],...[2,3,4].map(line=>['shots',line])]){
+         for(const [market,line] of [['goals',1],['points',1],['points',2],['assists',1],['assists',2],...[2,3,4].map(line=>['shots',line])]){
            const r=analyze(player,team,team===g.away?g.home:g.away,team===g.away?'at':'vs',date,line,0,false,market);
            if(!r||r.nSeason<5)continue;
            r.modelDate=date;
