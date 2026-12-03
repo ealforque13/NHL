@@ -5991,11 +5991,11 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
   </button>
   <div id="hoist-mobile-menu-options" class="hoist-mobile-menu-options" hidden>
     <button type="button" data-mobile-tab="games">Games</button>
-    <button type="button" data-mobile-tab="overview">Overview</button>
+    <button type="button" data-mobile-tab="parlay">Parlay Builder</button>
+    <button type="button" data-mobile-tab="overview">Teams</button>
     <button type="button" data-mobile-tab="standings">Standings</button>
     <button type="button" data-mobile-tab="stats">Stats</button>
     <button type="button" data-mobile-tab="lineups">Lineups</button>
-    <button type="button" data-mobile-tab="parlay">Parlay Builder</button>
   </div>
 </div>
 
@@ -6003,8 +6003,9 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
 
   <nav id="nav">
     <button class="nav-item active" data-tab="games">▦ <span>Games</span></button>
+    <button class="nav-item" data-tab="parlay">☷ <span>Parlay Builder</span></button>
     <button class="nav-item" data-tab="overview">
-      ◫ <span>Overview</span>
+      ◫ <span>Teams</span>
     </button>
     <button class="nav-item" data-tab="standings">
       ▤ <span>Standings</span>
@@ -6012,7 +6013,6 @@ html.theme-light body #overview #matchup-intelligence#matchup-intelligence .hois
     <button class="nav-item" data-tab="stats">▥ <span>Stats</span></button>
 
     <button class="nav-item" data-tab="lineups">♟ <span>Lineups</span></button>
-    <button class="nav-item" data-tab="parlay">☷ <span>Parlay Builder</span></button>
 </nav>
 
   <div class="sidebar-bottom">
@@ -8423,7 +8423,7 @@ body:has(#teams:not(.hidden)) .hoist-franchise-hero { display:none !important; }
     const options=[...menu.querySelectorAll('[data-mobile-tab]')];
     const close=()=>{menu.hidden=true;toggle.setAttribute('aria-expanded','false')};
     const pageTitle=document.getElementById('hoist-mobile-page-title');
-    const titles={games:'Games',overview:'Overview',standings:'Standings',stats:'Stats',lineups:'Lineups',parlay:'Parlay Builder'};
+    const titles={games:'Games',overview:'Teams',standings:'Standings',stats:'Stats',lineups:'Lineups',parlay:'Parlay Builder'};
     const sync=()=>{const active=navButtons.find(b=>b.classList.contains('active'));
       if(pageTitle)pageTitle.textContent=titles[active?.dataset.tab]||'Games';
       options.forEach(b=>b.classList.toggle('is-active',!!active&&b.dataset.mobileTab===active.dataset.tab));};
