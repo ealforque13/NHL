@@ -9457,7 +9457,7 @@ document.addEventListener('DOMContentLoaded', function () {
    if(pbOddsMemory)try{localStorage.setItem(pbOddsCacheKey,JSON.stringify(pbOddsMemory));}catch{}
    return pbOddsMemory;
  }
- function pbOddsWarning(feed,date){const rows=feed?.games?.filter(g=>g.date===date&&Date.parse(g.start)>Date.now()).flatMap(g=>g.prices)||[];return !rows.length?'FanDuel odds unavailable — awaiting a successful update.':rows.some(p=>Date.now()-Date.parse(p.updatedAt||feed.updatedAt)>45*60000)?'Some FanDuel prices are cached and over 45 minutes old. Verify current prices before use.':'';}
+ function pbOddsWarning(feed,date){const rows=feed?.games?.filter(g=>g.date===date&&Date.parse(g.start)>Date.now()).flatMap(g=>g.prices)||[];return !rows.length?'FanDuel odds unavailable — awaiting a successful update.':'';}
  function oddsLabel(v){return Number.isInteger(v)&&Math.abs(v)>=100?(1+(v>0?v/100:100/Math.abs(v))).toFixed(2):'—';}
  function oddsName(v){return normalizePlayerName(String(v).replace(/\s*\([A-Z]{2,3}\)\s*$/,''));}
  function priceFor(feed,date,away,home,market,line,name,team){
@@ -9533,7 +9533,7 @@ document.addEventListener('DOMContentLoaded', function () {
  function pbPlayerRow(r,g,m,line,date,feed,ranked=false){
    const money=m==='moneyline';
    const fgs=m==='goals'?oddsLabel(priceFor(feed,date,g.away,g.home,'firstgoal',1,r.name,r.team)):'—';
-   return `<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'};color:${['ANA','BOS','LAK','NSH','PIT','SEA','UTA','VGK','EDM','PHI'].includes(r.team)?'#111':'#fff'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong>${money?'':`<small class="pb-meta"><span>${safe(pbPlayerMeta(r))}</span>${fgs!=='—'?`<span aria-hidden="true">·</span><span class="pb-fgs" title="First goalscorer decimal odds">1st GS · ${safe(fgs)}</span>`:''}${ranked?` · ${safe(g.away)} @ ${safe(g.home)}`:''}</small>`}</div><div class="pb-statline">${money?'':`<span title="Weighted historical hit rate; not a calibrated forecast"><b class="pb-model">${boardHistoricalRate(r)===null?'—':Math.round(100*boardHistoricalRate(r))+'%'}</b><small class="pb-subtitle">Model</small></span>`}<span title="FanDuel decimal odds"><b class="pb-price">${oddsButton(priceFor(feed,date,g.away,g.home,m,line,money?'':r.name,r.team),date,g.away,g.home,m,line,money?'':r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`;
+   return `<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'};color:${['ANA','BOS','LAK','NSH','PIT','SEA','UTA','VGK','EDM','PHI'].includes(r.team)?'#111':'#fff'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong>${money?'':`<small class="pb-meta"><span>${safe(pbPlayerMeta(r))}</span>${fgs!=='—'?`<span aria-hidden="true">·</span><span class="pb-fgs" title="First goalscorer decimal odds">1st GS · ${safe(fgs)}</span>`:''}${ranked?` · ${safe(g.away)} @ ${safe(g.home)}`:''}</small>`}</div><div class="pb-statline">${money?'':`<span title="Weighted historical hit rate; not a calibrated forecast"><b class="pb-model">${boardHistoricalRate(r)===null?'—':Math.round(100*boardHistoricalRate(r))+'%'}</b><small class="pb-subtitle">Model</small></span>`}<span title="FanDuel decimal odds (may be cached)"><b class="pb-price">${oddsButton(priceFor(feed,date,g.away,g.home,m,line,money?'':r.name,r.team),date,g.away,g.home,m,line,money?'':r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`;
  }
  function drawMatchupBoard(games,results,m,line,date,feed){
    const money=m==='moneyline', count=2;
@@ -9583,16 +9583,20 @@ document.addEventListener('DOMContentLoaded', function () {
    for(const group of players.values()){
      const next=new Map();
      const keep=x=>{const counts=games.map(g=>x.legs.filter(l=>l.g===g).length).join(',');const key=x.legs.length+':'+Math.round(Math.log(x.odds)*250)+':'+counts;const old=next.get(key);if(!old||x.rate>old.rate)next.set(key,x);};
-     for(const state of states){keep(state);if(state.legs.length>=pbLegCount)continue;for(const leg of group){const odds=state.odds*leg.odds;if(odds>11)continue;const same=state.legs.filter(l=>l.g===leg.g).length;keep({odds,rate:state.rate*leg.adjusted*Math.pow(.95,same),legs:[...state.legs,leg]});}}
+     for(const state of states){keep(state);if(state.legs.length>=pbLegCount)continue;for(const leg of group){const odds=state.odds*leg.odds;if(odds>12)continue;const same=state.legs.filter(l=>l.g===leg.g).length;keep({odds,rate:state.rate*leg.adjusted*Math.pow(.95,same),legs:[...state.legs,leg]});}}
      states=[...next.values()];
      if(states.length>18000){const buckets=Array.from({length:pbLegCount+1},()=>[]);for(const x of states)buckets[x.legs.length].push(x);states=buckets.flatMap(b=>b.sort((a,b)=>b.rate-a.rate).slice(0,Math.ceil(18000/(pbLegCount+1))));}
    }
-   const best=states.filter(x=>x.legs.length===pbLegCount&&x.odds>=10&&x.odds<=11).sort((a,b)=>b.rate-a.rate||(b.rate*b.odds-a.rate*a.odds)||a.odds-b.odds)[0];
-   if(!best){board.innerHTML=`<p>No qualifying ${pbLegCount}-leg 10x combination with current odds for this date.</p>`;return;}
+   const complete=states.filter(x=>x.legs.length===pbLegCount);
+   const rank=(a,b)=>b.rate-a.rate||(b.rate*b.odds-a.rate*a.odds)||a.odds-b.odds;
+   const best=complete.filter(x=>x.odds>=10&&x.odds<=11).sort(rank)[0];
+   if(!best){board.innerHTML=`<p>No ${pbLegCount}-leg combination found in the 10.00–11.00 range. ${players.size} eligible players with available prices.</p>`;return;}
    board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><strong>${best.legs.length} LEGS</strong><strong class="pb-price">${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong><small>${line}+ ${safe(plural(line,labels[market]))} · ${safe(g.away)} @ ${safe(g.home)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}</article>`;
  }
+ function pbSyncControls(){const m=pc.dataset.filter;byId("pb-leg-count").hidden=m!=="10x";byId("pb-shot-lines").hidden=m!=="shots";byId("pb-view-toggle").hidden=m==="10x";byId("pb-leg-count").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.legCount)===pbLegCount)));}
  async function renderParlay(){
    if(!parlay||parlay.classList.contains('hidden'))return;
+   pbSyncControls();
    const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Toronto',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
    if(dateInput&&dateInput.value!==today){dateInput.value=today;dateInput.dispatchEvent(new Event('change',{bubbles:true}));return;}
    const ticket=++parlayTicket, m=pc.dataset.filter, date=today, games=matchups(), status=byId('parlay-status'), rows=byId('parlay-rows'), head=byId('parlay-head');
@@ -9612,7 +9616,7 @@ document.addEventListener('DOMContentLoaded', function () {
    const line=m==='shots'?shotLine:1, opponents=new Map();games.forEach(g=>{opponents.set(g.away,{opponent:g.home,venue:'at'});opponents.set(g.home,{opponent:g.away,venue:'vs'});});
    const [data]=await Promise.all([Promise.all(teams.map(async t=>[t,await load(t),await pbRoster(t)])),loadPropInjuries(),(m==='points'||m==='10x')?pbLoadDefense(date):Promise.resolve()]);
    if(ticket!==parlayTicket)return;
-   if(m==='10x'){drawTenX(games,data,date,feed);drawSlip();status.textContent=pbOddsWarning(feed,date);return;}
+   if(m==='10x'){try{drawTenX(games,data,date,feed);drawSlip();status.textContent=pbOddsWarning(feed,date);}catch(e){console.error("10x builder",e);status.textContent="Unable to build combinations from the available data.";}return;}
    const results=[];for(const [team,payload,roster] of data){const match=opponents.get(team);for(const player of payload.players||[]){if(propInjuryMark(player))continue;const r=analyze(player,team,match.opponent,match.venue,date,line,0,false,m);if(r&&(m==='points'||m==='shots'))r.modelDate=date;if(r&&boardHistoricalRate(r)!==null)results.push({...r,roster});}}
    drawMatchupBoard(games,results,m,line,date,feed);
    results.sort((a,b)=>a.name.localeCompare(b.name));
@@ -9816,3 +9820,5 @@ html.theme-light #parlay-board .pb-statline .pb-subtitle{color:#526174!important
 </html>
 
 <style>#parlay #pb-odds-tools:has(#pb-leg-count:not([hidden])){display:flex}#pb-leg-count{display:flex;gap:5px;flex-wrap:wrap}#pb-leg-count[hidden]{display:none!important}#parlay #pb-leg-count button{padding:8px 12px;border:0;border-radius:4px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:14px}#parlay #pb-leg-count button[aria-pressed="true"]{background:#2563eb;color:white;border-color:#2563eb;font-weight:700}</style>
+
+<style id="pb-tenx-controls-fix">#parlay #hoist-parlay-content[data-filter="10x"] #pb-odds-tools{display:flex!important}#parlay #hoist-parlay-content[data-filter="10x"] #pb-leg-count{display:flex!important;gap:5px;flex-wrap:wrap}#parlay #hoist-parlay-content:not([data-filter="10x"]) #pb-leg-count{display:none!important}#parlay #hoist-parlay-content[data-filter="10x"] #pb-view-toggle,#parlay #hoist-parlay-content[data-filter="10x"] #pb-shot-lines{display:none!important}</style>
