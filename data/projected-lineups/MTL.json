@@ -3,9 +3,9 @@
   "teamName": "Montreal Canadiens",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-02T16:27:24.760Z",
-  "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-12-02T23:58:20.955686+00:00",
+  "sourceUpdatedAt": "2026-12-03T00:16:42.313Z",
+  "sourceDescription": "Arpon Basu",
+  "cachedAtUTC": "2026-12-03T02:23:06.342870+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Alexandre Texier",
-        "number": 85,
+        "name": "Jake Evans",
+        "number": 71,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 4759,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4759/MTL_85__Texier.png",
+        "sourcePlayerId": 4708,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4708/MTL_71_Evans.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jake Evans",
-        "number": 71,
+        "name": "Josh Anderson",
+        "number": 17,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4708,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4708/MTL_71_Evans.png",
+        "sourcePlayerId": 21932,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/21932/MTL_17_Anderson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Josh Anderson",
-        "number": 17,
+        "name": "Alexandre Texier",
+        "number": 85,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 21932,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/21932/MTL_17_Anderson.png",
+        "sourcePlayerId": 4759,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4759/MTL_85__Texier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
