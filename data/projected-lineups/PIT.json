@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T00:32:20.008Z",
-  "sourceDescription": "@penguins",
-  "cachedAtUTC": "2026-12-03T12:55:54.367788+00:00",
+  "sourceUpdatedAt": "2026-12-03T14:53:24.251Z",
+  "sourceDescription": "Last Game (2026-12-02)",
+  "cachedAtUTC": "2026-12-03T15:33:31.602150+00:00",
   "forwards": [
     [
       {
@@ -313,32 +313,32 @@
   "penaltyKill": [
     [
       {
-        "name": "Blake Lizotte",
-        "number": 46,
+        "name": "Ben Kindel",
+        "number": 81,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 27482,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27482/PIT_46_Lizotte.png",
+        "sourcePlayerId": 37573,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37573/PIT_81__Kindel.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Connor Dewar",
-        "number": 19,
+        "name": "Bryan Rust",
+        "number": 17,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 25396,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25396/PIT_19_Dewar.png",
+        "sourcePlayerId": 2407,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2407/PIT_17_Rust.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Trevor van Riemsdyk",
-        "number": 57,
+        "name": "Samuel Girard",
+        "number": 49,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2383,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2383/PIT_57_van_Riemsdyk.png",
+        "sourcePlayerId": 2773,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2773/PIT_49_Girard.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -355,42 +355,42 @@
     ],
     [
       {
-        "name": "Hendrix Lapierre",
-        "number": 22,
+        "name": "Rickard Rakell",
+        "number": 67,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 29894,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29894/PIT_22__Lapierre.png",
+        "sourcePlayerId": 1682,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1682/PIT_67_Rakell.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Ville Koivunen",
-        "number": 41,
+        "name": "Rutger McGroarty",
+        "number": 2,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 34677,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
+        "sourcePlayerId": 33262,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33262/PIT_2_McGroarty.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Kris Letang",
-        "number": 58,
+        "name": "Trevor van Riemsdyk",
+        "number": 57,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1233,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1233/PIT_58_Letang.png",
+        "sourcePlayerId": 2383,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2383/PIT_57_van_Riemsdyk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Erik Karlsson",
-        "number": 65,
+        "name": "Spencer Stastney",
+        "number": 24,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 1087,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1087/PIT_65_Karlsson.png",
+        "sourcePlayerId": 28862,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28862/PIT_24__Stastney.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

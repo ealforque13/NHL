@@ -3,9 +3,9 @@
   "teamName": "St Louis Blues",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T00:37:25.104Z",
-  "sourceDescription": "Matthew DeFranks",
-  "cachedAtUTC": "2026-12-03T12:56:00.694557+00:00",
+  "sourceUpdatedAt": "2026-12-03T14:54:34.629Z",
+  "sourceDescription": "Last Game (2026-12-02)",
+  "cachedAtUTC": "2026-12-03T15:33:37.817546+00:00",
   "forwards": [
     [
       {
@@ -313,22 +313,22 @@
   "penaltyKill": [
     [
       {
-        "name": "Pius Suter",
-        "number": 24,
+        "name": "Pavel Buchnevich",
+        "number": 89,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 32940,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32940/STL_22_Suter.png",
+        "sourcePlayerId": 2673,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Alexey Toropchenko",
-        "number": 13,
+        "name": "Robert Thomas",
+        "number": 18,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 28113,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28113/STL_13_Toropchenko.png",
+        "sourcePlayerId": 2810,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2810/STL_18_Thomas.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -355,12 +355,12 @@
     ],
     [
       {
-        "name": "Robert Thomas",
-        "number": 18,
+        "name": "Connor McMichael",
+        "number": 77,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2810,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2810/STL_18_Thomas.png",
+        "sourcePlayerId": 29203,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29203/STL_77__McMichael.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Justin Barron",
-        "number": 72,
+        "name": "Brandon Carlo",
+        "number": 25,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 29338,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29338/STL_72__Barron.png",
+        "sourcePlayerId": 2692,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2692/STL_25__Carlo.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

@@ -3,9 +3,9 @@
   "teamName": "Utah Mammoth",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-02T17:47:34.178Z",
-  "sourceDescription": "Brogan Houston",
-  "cachedAtUTC": "2026-12-03T12:56:06.935337+00:00",
+  "sourceUpdatedAt": "2026-12-03T14:59:16.580Z",
+  "sourceDescription": "Last Game (2026-12-02)",
+  "cachedAtUTC": "2026-12-03T15:33:44.025989+00:00",
   "forwards": [
     [
       {
@@ -58,7 +58,7 @@
         "sourcePlayerId": 33387,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33387/UTH_92_Cooley.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Dylan Guenther",
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Jack McBain",
-        "number": 22,
+        "name": "Kailer Yamamoto",
+        "number": 56,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 28796,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28796/UTH_22_McBain.png",
+        "sourcePlayerId": 2796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,27 +93,17 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Daniil But",
-        "number": 50,
+        "name": "Yegor Borikov",
+        "number": 65,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38459,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38459/UTA_50_But.png",
+        "sourcePlayerId": 38905,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTA_65__Borikov.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
-      {
-        "name": "Liam O'Brien",
-        "number": 38,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 2377,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2377/UTH_38_O_Brien.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
       {
         "name": "Kevin Stenlund",
         "number": 82,
@@ -125,12 +115,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Yegor Borikov",
-        "number": 65,
+        "name": "Jack McBain",
+        "number": 22,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38905,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTA_65__Borikov.png",
+        "sourcePlayerId": 28796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28796/UTH_22_McBain.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -183,12 +173,12 @@
     ],
     [
       {
-        "name": "Gregor Biber",
-        "number": 94,
+        "name": "Artem Duda",
+        "number": 84,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 38911,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38911/UTA_94__Biber.png",
+        "sourcePlayerId": 36382,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36382/UTA_84__Duda.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -224,7 +214,7 @@
         "sourcePlayerId": 33387,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33387/UTH_92_Cooley.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Vincent Trocheck",
@@ -289,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dmitri Simashev",
-        "number": 26,
+        "name": "Kailer Yamamoto",
+        "number": 56,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 38458,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38458/UTA_26__Simashev.png",
+        "sourcePlayerId": 2796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -355,22 +345,22 @@
     ],
     [
       {
-        "name": "Vincent Trocheck",
-        "number": 16,
+        "name": "Barrett Hayton",
+        "number": 27,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2006,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2006/UTA_16_Trocheck.png",
+        "sourcePlayerId": 4796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4796/UTH_27_Hayton.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Jack McBain",
-        "number": 22,
+        "name": "Kailer Yamamoto",
+        "number": 56,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 28796,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28796/UTH_22_McBain.png",
+        "sourcePlayerId": 2796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

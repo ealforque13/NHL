@@ -3,9 +3,9 @@
   "teamName": "Winnipeg Jets",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29186/WPG_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-02T19:12:10.537Z",
-  "sourceDescription": "Mike McIntyre",
-  "cachedAtUTC": "2026-12-03T12:56:13.188060+00:00",
+  "sourceUpdatedAt": "2026-12-03T14:55:40.937Z",
+  "sourceDescription": "Last Game (2026-12-02)",
+  "cachedAtUTC": "2026-12-03T15:33:50.257731+00:00",
   "forwards": [
     [
       {
@@ -365,12 +365,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alex Iafallo",
-        "number": 9,
+        "name": "Kyle Connor",
+        "number": 81,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2888,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2888/WPG_9_Iafallo.png",
+        "sourcePlayerId": 2483,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2483/WPG_81_Connor.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

@@ -3,9 +3,9 @@
   "teamName": "Tampa Bay Lightning",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30037/TBL-Front_2024_.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T00:27:35.838Z",
-  "sourceDescription": "Tampa Bay Lightning",
-  "cachedAtUTC": "2026-12-03T12:56:02.777586+00:00",
+  "sourceUpdatedAt": "2026-12-03T14:50:36.537Z",
+  "sourceDescription": "Last Game (2026-12-02)",
+  "cachedAtUTC": "2026-12-03T15:33:39.885554+00:00",
   "forwards": [
     [
       {
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Ilya Mikheyev",
-        "number": 95,
+        "name": "Dominic James",
+        "number": 17,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 30651,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30651/TBL_95__Mikheyev.png",
+        "sourcePlayerId": 32816,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32816/TBL_17__James.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
