@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:54:15.009973+00:00",
+  "updatedAt": "2026-12-03T02:14:18.775340+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -128,12 +128,6 @@
       "status": "Injured Reserve",
       "team": "UTA"
     },
-    "8477402": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "STL"
-    },
     "8477406": {
       "injured": true,
       "description": "Janmark (undisclosed) does not have a timetable for his return from injury.",
@@ -160,7 +154,7 @@
     },
     "8477479": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Bertuzzi (illness) is questionable for Thursday's game against Nashville, per Scott Powers of The Athletic.",
       "status": "Day-To-Day",
       "team": "CHI"
     },
@@ -226,8 +220,8 @@
     },
     "8478416": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "TBL"
     },
     "8478421": {
@@ -256,8 +250,8 @@
     },
     "8478519": {
       "injured": true,
-      "description": "Cirelli (undisclosed) is expected to be a game-time decision Wednesday versus Montreal, per Renaud Lavoie of TVA Sports.",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8478891": {
