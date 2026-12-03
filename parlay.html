@@ -6054,7 +6054,7 @@ html.theme-light #parlay #pb-sgp-game{background:white;color:#111}
 <!-- MAIN -->
 
 <main class="main">
-<header id="parlay-app-header"><div><img src="parlay-icon-192.png" alt=""><strong>HOIST <span>PARLAY</span></strong></div><button type="button" id="parlay-app-refresh" aria-label="Refresh data">↻</button></header>
+<header id="parlay-app-header"><div><img src="parlay-icon-192.png" alt=""><strong>HOIST <span>PARLAY</span></strong></div><button type="button" id="parlay-app-refresh" aria-label="Refresh data"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 1-3-6M20 3v7h-7"/></svg></button></header>
 
 <header class="topbar">
   <div>
@@ -6710,11 +6710,11 @@ html.theme-light #parlay #pb-sgp-game{background:white;color:#111}
 
     <header class="pb-page-header"><div id="pb-day-heading">NHL</div><h2 id="pb-market-title">ANYTIME <span class="pb-title-accent">GOAL</span></h2></header>
     <div class="hoist-parlay-tabs" role="tablist" aria-label="Parlay filters">
-      <button type="button" role="tab" class="active" aria-selected="true" data-parlay-filter="goals">Goals</button>
-      <button type="button" role="tab" aria-selected="false" data-parlay-filter="points">Points</button>
-      <button type="button" role="tab" aria-selected="false" data-parlay-filter="shots">Shots</button>
-      <button type="button" role="tab" aria-selected="false" data-parlay-filter="10x">10x</button>
-      <button type="button" role="tab" aria-selected="false" data-parlay-filter="create">Create</button>
+      <button type="button" role="tab" class="active" aria-selected="true" data-parlay-filter="goals"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><span>Goals</span></button>
+      <button type="button" role="tab" aria-selected="false" data-parlay-filter="points"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19V12M12 19V5M19 19V9"/></svg><span>Points</span></button>
+      <button type="button" role="tab" aria-selected="false" data-parlay-filter="shots"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></svg><span>Shots</span></button>
+      <button type="button" role="tab" aria-selected="false" data-parlay-filter="10x"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m13 2-9 12h7l-1 8 10-12h-7z"/></svg><span>10x</span></button>
+      <button type="button" role="tab" aria-selected="false" data-parlay-filter="create"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8m-4-4h8"/></svg><span>Create</span></button>
       
     </div>
   <article class="parlay-open-layout" style="min-height:180px">
@@ -9922,7 +9922,11 @@ html body .hoist-parlay-app{display:block!important;min-height:100dvh!important;
 </style><script>
 (()=>{const show=()=>{const p=document.getElementById('parlay');if(p.classList.contains('hidden'))p.classList.remove('hidden');};window.addEventListener('load',()=>{show();setTimeout(show,250);});document.getElementById('parlay-app-refresh').addEventListener('click',()=>location.reload());if('serviceWorker' in navigator)navigator.serviceWorker.register('./parlay-sw.js',{scope:'./parlay.html'}).catch(console.warn);})();
 </script>
-</body>
+<style id="hoist-app-v11">
+#parlay-app-header{padding:calc(3px + env(safe-area-inset-top)) 12px 5px!important;min-height:0!important}#parlay-app-header img{width:30px;height:30px}#parlay-app-header>div{gap:8px;font-size:15px}#parlay-app-refresh{border:0!important;border-radius:50%!important;width:44px;height:44px;padding:11px!important;display:grid;place-items:center}#parlay-app-refresh svg{width:22px;height:22px}html body .hoist-parlay-app .content{padding:10px 12px calc(78px + env(safe-area-inset-bottom))!important}html body #parlay .hoist-parlay-tabs{padding:4px 4px calc(2px + env(safe-area-inset-bottom))!important;border-top:1px solid #64748b55!important;flex-wrap:nowrap!important}html body #parlay .hoist-parlay-tabs>button[data-parlay-filter]{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px!important;font-size:11px!important;padding:4px 1px!important;border-bottom:0!important;border-radius:10px!important;color:#aeb8c8!important;background:transparent!important}html body #parlay .hoist-parlay-tabs>button[data-parlay-filter].active{color:#48a9ff!important;background:#48a9ff12!important}#parlay .hoist-parlay-tabs svg{width:22px;height:22px;flex-shrink:0}html.theme-light body #parlay .hoist-parlay-tabs>button[data-parlay-filter]{color:#475569!important}html.theme-light body #parlay .hoist-parlay-tabs>button[data-parlay-filter].active{color:#175cb5!important}#hp-pull{position:fixed;top:calc(env(safe-area-inset-top) + 48px);left:50%;transform:translateX(-50%);z-index:1100;background:#172235;color:#fff;padding:8px 14px;border-radius:20px;font-size:12px;pointer-events:none}#hp-pull[hidden]{display:none!important}@keyframes hp-tab-in{from{opacity:.55;transform:translateY(3px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:no-preference){#parlay-board.hp-tab-in{animation:hp-tab-in .18s ease-out}}
+</style><div id="hp-pull" role="status" hidden></div><script>
+(()=>{const hint=document.getElementById('hp-pull');let start=null;const top=()=>Math.max(window.scrollY,document.documentElement.scrollTop,document.body.scrollTop)<=1;const reset=()=>{start=null;hint.hidden=true};document.addEventListener('touchstart',e=>{reset();if(e.touches.length===1&&top()&&!e.target.closest('input,select,button,textarea'))start={x:e.touches[0].clientX,y:e.touches[0].clientY,d:0};},{passive:true});document.addEventListener('touchmove',e=>{if(!start||e.touches.length!==1)return;const t=e.touches[0];if(Math.abs(t.clientX-start.x)>45||!top()){reset();return}start.d=t.clientY-start.y;hint.hidden=start.d<30;hint.textContent=start.d>=90?'Release to refresh':'Pull to refresh';},{passive:true});document.addEventListener('touchend',()=>{if(start&&start.d>=90&&top()){hint.textContent='Refreshing…';hint.hidden=false;start=null;location.reload()}else reset()},{passive:true});document.addEventListener('touchcancel',reset,{passive:true});document.querySelector('.hoist-parlay-tabs').addEventListener('click',e=>{if(!e.target.closest('button'))return;window.scrollTo(0,0);const b=document.getElementById('parlay-board');b.classList.remove('hp-tab-in');requestAnimationFrame(()=>b.classList.add('hp-tab-in'));});})();
+</script></body>
 </html>
 
 <style>#parlay #pb-odds-tools:has(#pb-leg-count:not([hidden])){display:flex}#pb-leg-count{display:flex;gap:5px;flex-wrap:wrap}#pb-leg-count[hidden]{display:none!important}#parlay #pb-leg-count button{padding:8px 12px;border:0;border-radius:4px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:14px}#parlay #pb-leg-count button[aria-pressed="true"]{background:#2563eb;color:white;border-color:#2563eb;font-weight:700}</style>
