@@ -3,9 +3,9 @@
   "teamName": "Edmonton Oilers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T17:44:37.832Z",
-  "sourceDescription": "Jason Gregor",
-  "cachedAtUTC": "2026-12-04T15:12:55.205720+00:00",
+  "sourceUpdatedAt": "2026-12-04T15:47:32.223Z",
+  "sourceDescription": "Last Game (2026-12-03)",
+  "cachedAtUTC": "2026-12-04T17:37:17.147441+00:00",
   "forwards": [
     [
       {
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mattias Ekholm",
-        "number": 14,
+        "name": "Colton Dach",
+        "number": 34,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 1675,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1675/EDM_14_Ekholm.png",
+        "sourcePlayerId": 32903,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32903/EDM_34_Dach.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

@@ -3,9 +3,9 @@
   "teamName": "Utah Mammoth",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36879/UTH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T02:50:58.574Z",
-  "sourceDescription": "@VGK_PR",
-  "cachedAtUTC": "2026-12-04T15:13:31.212661+00:00",
+  "sourceUpdatedAt": "2026-12-04T15:50:38.573Z",
+  "sourceDescription": "Last Game (2026-12-03)",
+  "cachedAtUTC": "2026-12-04T17:37:52.610958+00:00",
   "forwards": [
     [
       {
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Daniil But",
-        "number": 50,
+        "name": "Liam O'Brien",
+        "number": 38,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38459,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38459/UTA_50_But.png",
+        "sourcePlayerId": 2377,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2377/UTH_38_O_Brien.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Liam O'Brien",
-        "number": 38,
+        "name": "Daniil But",
+        "number": 50,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2377,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2377/UTH_38_O_Brien.png",
+        "sourcePlayerId": 38459,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38459/UTA_50_But.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -247,12 +247,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Zac Jones",
-        "number": 15,
+        "name": "Dmitri Simashev",
+        "number": 26,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 30457,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30457/UTA_15__Jones.png",
+        "sourcePlayerId": 38458,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38458/UTA_26__Simashev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Sebastian Cossa",
-      "number": 33,
+      "name": "Karel Vejmelka",
+      "number": 70,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 34654,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34654/UTA_33__Cossa.png",
+      "sourcePlayerId": 26614,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26614/UTH_70_Vejmelka.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Karel Vejmelka",
-      "number": 70,
+      "name": "Sebastian Cossa",
+      "number": 33,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 26614,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26614/UTH_70_Vejmelka.png",
+      "sourcePlayerId": 34654,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34654/UTA_33__Cossa.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

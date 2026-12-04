@@ -3,18 +3,18 @@
   "teamName": "New York Rangers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30007/NYR_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T23:36:48.804Z",
-  "sourceDescription": "Jonny Lazarus",
-  "cachedAtUTC": "2026-12-04T15:13:12.142120+00:00",
+  "sourceUpdatedAt": "2026-12-04T17:22:16.360Z",
+  "sourceDescription": "Vince Mercogliano",
+  "cachedAtUTC": "2026-12-04T17:37:33.793810+00:00",
   "forwards": [
     [
       {
-        "name": "Will Cuylle",
-        "number": 50,
+        "name": "Eeli Tolvanen",
+        "number": 17,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29725,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29725/NYR_50_Cuylle.png",
+        "sourcePlayerId": 2787,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2787/NYR_17__Tolvanen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Eeli Tolvanen",
-        "number": 17,
+        "name": "Jaroslav Chmelar",
+        "number": 49,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2787/NYR_17__Tolvanen.png",
+        "sourcePlayerId": 34742,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34742/NYR_49_Chmelar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Max Sasson",
-        "number": null,
+        "name": "Will Cuylle",
+        "number": 50,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30007,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30007/NYR_Frnt.png",
+        "sourcePlayerId": 29725,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29725/NYR_50_Cuylle.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jaroslav Chmelar",
-        "number": 49,
+        "name": "Max Sasson",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34742,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34742/NYR_49_Chmelar.png",
+        "sourcePlayerId": 30007,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30007/NYR_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -149,12 +149,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Fox",
-        "number": 23,
+        "name": "Sean Durzi",
+        "number": 5,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 27251,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27251/NYR_23_Fox.png",
+        "sourcePlayerId": 27104,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27104/NYR_5__Durzi.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -171,34 +171,34 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sean Durzi",
-        "number": 5,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 27104,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27104/NYR_5__Durzi.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Scott Morrow",
-        "number": 60,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 34620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34620/NYR_60__Morrow.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Braden Schneider",
         "number": 4,
         "position": "RD",
         "positionName": "Right Defense",
         "sourcePlayerId": 29483,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29483/NYR_4_Schneider.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Matthew Robertson",
+        "number": 29,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 29499,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29499/NYR_29__Robertson.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Scott Morrow",
+        "number": 60,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 34620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34620/NYR_60__Morrow.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Eeli Tolvanen",
-        "number": 17,
+        "name": "Will Cuylle",
+        "number": 50,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2787/NYR_17__Tolvanen.png",
+        "sourcePlayerId": 29725,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29725/NYR_50_Cuylle.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -247,24 +247,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Fox",
-        "number": 23,
+        "name": "Scott Morrow",
+        "number": 60,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 27251,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27251/NYR_23_Fox.png",
+        "sourcePlayerId": 34620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34620/NYR_60__Morrow.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Will Cuylle",
-        "number": 50,
+        "name": "Eeli Tolvanen",
+        "number": 17,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 29725,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29725/NYR_50_Cuylle.png",
+        "sourcePlayerId": 2787,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2787/NYR_17__Tolvanen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Scott Morrow",
-        "number": 60,
+        "name": "Vladislav Gavrikov",
+        "number": 44,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 34620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34620/NYR_60__Morrow.png",
+        "sourcePlayerId": 25250,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25250/NYR_44_Gavrikov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -343,12 +343,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Fox",
-        "number": 23,
+        "name": "Sean Durzi",
+        "number": 5,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 27251,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27251/NYR_23_Fox.png",
+        "sourcePlayerId": 27104,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27104/NYR_5__Durzi.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sean Durzi",
-        "number": 5,
+        "name": "Braden Schneider",
+        "number": 4,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 27104,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27104/NYR_5__Durzi.png",
+        "sourcePlayerId": 29483,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29483/NYR_4_Schneider.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -486,6 +486,16 @@
       "positionName": "Injured Reserve 7",
       "sourcePlayerId": 30622,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30622/NYR_16__Dorofeyev.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Adam Fox",
+      "number": 23,
+      "position": "IR8",
+      "positionName": "Injured Reserve 8",
+      "sourcePlayerId": 27251,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27251/NYR_23_Fox.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

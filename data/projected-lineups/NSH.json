@@ -3,9 +3,9 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-01T14:36:44.993Z",
-  "sourceDescription": "Last Game (2026-11-30)",
-  "cachedAtUTC": "2026-12-04T15:13:07.906197+00:00",
+  "sourceUpdatedAt": "2026-12-04T17:17:06.586Z",
+  "sourceDescription": "Last Game (2026-12-03)",
+  "cachedAtUTC": "2026-12-04T17:37:29.632477+00:00",
   "forwards": [
     [
       {
@@ -112,7 +112,7 @@
         "sourcePlayerId": 27086,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Jack Drury",
@@ -122,7 +122,7 @@
         "sourcePlayerId": 27584,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27584/NSH_18__Drury.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Adam Edstrom",
@@ -286,7 +286,7 @@
         "sourcePlayerId": 27086,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Brady Skjei",
@@ -320,7 +320,7 @@
         "sourcePlayerId": 27584,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27584/NSH_18__Drury.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Alex Kerfoot",
@@ -418,5 +418,26 @@
       "gameTimeDecision": false
     }
   ],
-  "injuries": []
+  "injuries": [
+    {
+      "name": "Jack Drury",
+      "number": 18,
+      "position": "IR1",
+      "positionName": "Injured Reserve 1",
+      "sourcePlayerId": 27584,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27584/NSH_18__Drury.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Ross Colton",
+      "number": 79,
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 27086,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    }
+  ]
 }

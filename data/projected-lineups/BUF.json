@@ -3,9 +3,9 @@
   "teamName": "Buffalo Sabres",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2723/BUF_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T00:40:06.229Z",
-  "sourceDescription": "Matthew Fairburn",
-  "cachedAtUTC": "2026-12-04T15:12:38.243715+00:00",
+  "sourceUpdatedAt": "2026-12-04T15:44:58.477Z",
+  "sourceDescription": "Last Game (2026-12-03)",
+  "cachedAtUTC": "2026-12-04T17:37:00.437609+00:00",
   "forwards": [
     [
       {
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jiri Kulich",
-        "number": 20,
+        "name": "Josh Doan",
+        "number": 91,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 36381,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
+        "sourcePlayerId": 32990,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32990/BUF_91_Doan.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -269,22 +269,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Konsta Helenius",
-        "number": 94,
+        "name": "Josh Norris",
+        "number": 9,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 38139,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38139/BUF_94__Helenius.png",
+        "sourcePlayerId": 28056,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28056/BUF_9_Norris.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Josh Doan",
-        "number": 91,
+        "name": "Jiri Kulich",
+        "number": 20,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 32990,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32990/BUF_91_Doan.png",
+        "sourcePlayerId": 36381,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Josh Norris",
-        "number": 9,
+        "name": "Mattias Samuelsson",
+        "number": 23,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 28056,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28056/BUF_9_Norris.png",
+        "sourcePlayerId": 28792,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28792/BUF_23_Samuelsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

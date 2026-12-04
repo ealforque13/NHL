@@ -3,9 +3,9 @@
   "teamName": "Detroit Red Wings",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29585/DET_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T15:11:34.674Z",
+  "sourceUpdatedAt": "2026-12-04T17:23:45.284Z",
   "sourceDescription": "Last Game (2026-12-03)",
-  "cachedAtUTC": "2026-12-04T15:12:53.054830+00:00",
+  "cachedAtUTC": "2026-12-04T17:37:15.043056+00:00",
   "forwards": [
     [
       {
@@ -111,16 +111,6 @@
         "positionName": "Left Wing",
         "sourcePlayerId": 34532,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34532/DET_34__Mazur.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Michael Rasmussen",
-        "number": 27,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 2784,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2784/DET_27_Rasmussen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -323,12 +313,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Michael Rasmussen",
-        "number": 27,
+        "name": "Michael Brandsegg-Nygård",
+        "number": null,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2784,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2784/DET_27_Rasmussen.png",
+        "sourcePlayerId": 38141,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38141/DET_28_Brandsegg_Nygard.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -456,6 +446,16 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 4582,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4582/DET_22_Appleton.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Michael Rasmussen",
+      "number": 27,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 2784,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2784/DET_27_Rasmussen.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

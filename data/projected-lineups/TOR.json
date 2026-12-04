@@ -3,9 +3,9 @@
   "teamName": "Toronto Maple Leafs",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25263/TOR_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T15:06:56.483Z",
+  "sourceUpdatedAt": "2026-12-04T16:56:10.632Z",
   "sourceDescription": "Last Game (2026-12-03)",
-  "cachedAtUTC": "2026-12-04T15:13:29.110104+00:00",
+  "cachedAtUTC": "2026-12-04T17:37:50.517804+00:00",
   "forwards": [
     [
       {
@@ -80,7 +80,7 @@
         "sourcePlayerId": 37717,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37717/TOR_92_McKenna.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Colton Sissons",
@@ -234,7 +234,7 @@
         "sourcePlayerId": 37717,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37717/TOR_92_McKenna.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Darren Raddysh",
@@ -450,6 +450,16 @@
       "gameTimeDecision": false
     },
     {
+      "name": "Marshall Rifai",
+      "number": null,
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
+      "sourcePlayerId": 25666,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25666/TOR_83__Rifai.png",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
       "name": "Miles Wood",
       "number": 28,
       "position": "IR5",
@@ -460,13 +470,13 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Marshall Rifai",
-      "number": null,
+      "name": "Gavin McKenna",
+      "number": 92,
       "position": "IR6",
       "positionName": "Injured Reserve 6",
-      "sourcePlayerId": 25666,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25666/TOR_83__Rifai.png",
-      "injuryStatus": "ir",
+      "sourcePlayerId": 37717,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37717/TOR_92_McKenna.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

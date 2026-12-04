@@ -3,9 +3,9 @@
   "teamName": "Calgary Flames",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4774/CGY_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T17:38:00.123Z",
-  "sourceDescription": "Pat Steinberg",
-  "cachedAtUTC": "2026-12-04T15:12:44.593462+00:00",
+  "sourceUpdatedAt": "2026-12-04T15:45:47.433Z",
+  "sourceDescription": "Last Game (2026-12-03)",
+  "cachedAtUTC": "2026-12-04T17:37:06.693634+00:00",
   "forwards": [
     [
       {
@@ -259,22 +259,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mikael Backlund",
-        "number": 11,
+        "name": "Ryan Strome",
+        "number": 16,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 193,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/193/CGY_11_Backlund.png",
+        "sourcePlayerId": 1825,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1825/CGY_22_Strome.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Ryan Strome",
-        "number": 16,
+        "name": "Maxim Tsyplakov",
+        "number": 72,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1825,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1825/CGY_22_Strome.png",
+        "sourcePlayerId": 38122,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38122/CGY_72_Tsyplakov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

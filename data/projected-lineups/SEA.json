@@ -3,9 +3,9 @@
   "teamName": "Seattle Kraken",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31585/SEA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T18:31:38.479Z",
-  "sourceDescription": "@sound_hockey",
-  "cachedAtUTC": "2026-12-04T15:13:20.647024+00:00",
+  "sourceUpdatedAt": "2026-12-04T15:49:13.204Z",
+  "sourceDescription": "Last Game (2026-12-03)",
+  "cachedAtUTC": "2026-12-04T17:37:42.153792+00:00",
   "forwards": [
     [
       {
@@ -104,16 +104,6 @@
       }
     ],
     [
-      {
-        "name": "Curtis Douglas",
-        "number": 42,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 27811,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27811/SEA_42_Douglas.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
       {
         "name": "Ben Meyers",
         "number": 59,

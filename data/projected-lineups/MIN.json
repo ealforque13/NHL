@@ -3,9 +3,9 @@
   "teamName": "Minnesota Wild",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T02:38:18.718Z",
-  "sourceDescription": "Anthony LaPanta",
-  "cachedAtUTC": "2026-12-04T15:13:01.549357+00:00",
+  "sourceUpdatedAt": "2026-12-04T15:52:18.202Z",
+  "sourceDescription": "Last Game (2026-12-03)",
+  "cachedAtUTC": "2026-12-04T17:37:23.369836+00:00",
   "forwards": [
     [
       {
@@ -279,22 +279,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Michael McCarron",
-        "number": 47,
+        "name": "Bobby Brink",
+        "number": 10,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2156,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2156/MIN_47_McCarron.png",
+        "sourcePlayerId": 30223,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30223/MIN_10_Brink.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Bobby Brink",
-        "number": 10,
+        "name": "Jared Spurgeon",
+        "number": 46,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 30223,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30223/MIN_10_Brink.png",
+        "sourcePlayerId": 1557,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1557/MIN_46_Spurgeon.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
