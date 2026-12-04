@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-03T23:41:19.056Z",
   "sourceDescription": "Ryan Henkel",
-  "cachedAtUTC": "2026-12-03T23:50:41.117792+00:00",
+  "cachedAtUTC": "2026-12-04T02:19:18.386907+00:00",
   "forwards": [
     [
       {
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Logan Stankoven",
-        "number": 22,
+        "name": "Taylor Hall",
+        "number": 71,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 34617,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34617/CAR_22_Stankoven.png",
+        "sourcePlayerId": 537,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/537/CAR_71_Hall.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Taylor Hall",
-        "number": 71,
+        "name": "Logan Stankoven",
+        "number": 22,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 537,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/537/CAR_71_Hall.png",
+        "sourcePlayerId": 34617,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34617/CAR_22_Stankoven.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

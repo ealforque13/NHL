@@ -3,9 +3,9 @@
   "teamName": "St Louis Blues",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T14:54:34.629Z",
-  "sourceDescription": "Last Game (2026-12-02)",
-  "cachedAtUTC": "2026-12-03T23:51:25.519254+00:00",
+  "sourceUpdatedAt": "2026-12-04T01:59:23.490Z",
+  "sourceDescription": "Lou Korac",
+  "cachedAtUTC": "2026-12-04T02:20:02.223233+00:00",
   "forwards": [
     [
       {
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Connor McMichael",
-        "number": 77,
+        "name": "Otto Stenberg",
+        "number": 28,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29203,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29203/STL_77__McMichael.png",
+        "sourcePlayerId": 38119,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38119/STL_28_Stenberg.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Connor McMichael",
-        "number": 77,
+        "name": "Dalibor Dvorsky",
+        "number": 15,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29203,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29203/STL_77__McMichael.png",
+        "sourcePlayerId": 35010,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35010/STL_15__Dvorsky.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dalibor Dvorsky",
-        "number": 15,
+        "name": "Cam Fowler",
+        "number": 17,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 35010,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35010/STL_15__Dvorsky.png",
+        "sourcePlayerId": 16,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/16/STL_17_Fowler.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -313,22 +313,22 @@
   "penaltyKill": [
     [
       {
-        "name": "Pavel Buchnevich",
-        "number": 89,
+        "name": "Robert Thomas",
+        "number": 18,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2673,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
+        "sourcePlayerId": 2810,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2810/STL_18_Thomas.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Robert Thomas",
-        "number": 18,
+        "name": "Pavel Buchnevich",
+        "number": 89,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2810,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2810/STL_18_Thomas.png",
+        "sourcePlayerId": 2673,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -355,12 +355,12 @@
     ],
     [
       {
-        "name": "Connor McMichael",
-        "number": 77,
+        "name": "Pius Suter",
+        "number": 24,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 29203,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29203/STL_77__McMichael.png",
+        "sourcePlayerId": 32940,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32940/STL_22_Suter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

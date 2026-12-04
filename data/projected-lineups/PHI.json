@@ -3,10 +3,42 @@
   "teamName": "Philadelphia Flyers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-02T19:11:38.423Z",
+  "sourceUpdatedAt": "2026-12-04T00:43:21.851Z",
   "sourceDescription": "Charlie O'Connor",
-  "cachedAtUTC": "2026-12-03T23:51:17.094430+00:00",
+  "cachedAtUTC": "2026-12-04T02:19:53.899072+00:00",
   "forwards": [
+    [
+      {
+        "name": "Tyson Foerster",
+        "number": 71,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 29750,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Christian Dvorak",
+        "number": 22,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 2682,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2682/PHI_22_Dvorak.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Porter Martone",
+        "number": null,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 37366,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
     [
       {
         "name": "Travis Konecny",
@@ -79,38 +111,6 @@
         "positionName": "Left Wing",
         "sourcePlayerId": 3778,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3778/PHI_58__Bunting.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Christian Dvorak",
-        "number": 22,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 2682,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2682/PHI_22_Dvorak.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Tyson Foerster",
-        "number": 71,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 29750,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Porter Martone",
-        "number": null,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 37366,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
