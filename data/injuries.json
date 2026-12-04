@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:54:27.551706+00:00",
+  "updatedAt": "2026-12-04T02:13:10.517730+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -50,23 +50,11 @@
       "status": "Out",
       "team": "EDM"
     },
-    "8475791": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "CAR"
-    },
     "8475848": {
       "injured": true,
       "description": "Gallagher (lower body) was placed on injured reserve Saturday.",
       "status": "Injured Reserve",
       "team": "VAN"
-    },
-    "8475913": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "VGK"
     },
     "8476312": {
       "injured": true,
@@ -302,6 +290,12 @@
       "status": "Injured Reserve",
       "team": "FLA"
     },
+    "8479992": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "DET"
+    },
     "8479999": {
       "injured": true,
       "description": "day-to-day",
@@ -334,8 +328,8 @@
     },
     "8480830": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "CAR"
     },
     "8480831": {
@@ -398,6 +392,12 @@
       "status": "Injured Reserve",
       "team": "PIT"
     },
+    "8481604": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "NYR"
+    },
     "8481725": {
       "injured": true,
       "description": "Soderblom (upper body) is week-to-week, per Penguins PR on Monday.",
@@ -442,8 +442,8 @@
     },
     "8482747": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "CGY"
     },
     "8482765": {
@@ -524,12 +524,6 @@
       "status": "Injured Reserve",
       "team": "CHI"
     },
-    "8484145": {
-      "injured": true,
-      "description": "Benson (upper body) is considered a game-time decision for Thursday's matchup against Calgary, Mike Harrington of The Buffalo News reports.",
-      "status": "Day-To-Day",
-      "team": "BUF"
-    },
     "8484153": {
       "injured": true,
       "description": "Carlsson (upper body) is nearing his return to the lineup, according to Zach Cavanagh of The Sporting Tribune on Tuesday.",
@@ -565,12 +559,6 @@
       "description": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months.",
       "status": "Injured Reserve",
       "team": "SEA"
-    },
-    "8484803": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "VGK"
     },
     "8484994": {
       "injured": true,
