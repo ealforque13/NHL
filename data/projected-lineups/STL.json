@@ -3,9 +3,9 @@
   "teamName": "St Louis Blues",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T17:18:16.862Z",
-  "sourceDescription": "Lou Korac",
-  "cachedAtUTC": "2026-12-04T17:37:46.339663+00:00",
+  "sourceUpdatedAt": "2026-12-04T18:12:53.453Z",
+  "sourceDescription": "St. Louis Blues",
+  "cachedAtUTC": "2026-12-04T18:38:52.367195+00:00",
   "forwards": [
     [
       {
@@ -207,22 +207,22 @@
   "powerPlay": [
     [
       {
-        "name": "Jimmy Snuggerud",
-        "number": 21,
+        "name": "Mason McTavish",
+        "number": 83,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 31706,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31706/STL_21_Snuggerud.png",
+        "sourcePlayerId": 30834,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30834/STL_83__McTavish.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Mason McTavish",
-        "number": 83,
+        "name": "Robert Thomas",
+        "number": 18,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 30834,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30834/STL_83__McTavish.png",
+        "sourcePlayerId": 2810,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2810/STL_18_Thomas.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -237,12 +237,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Robert Thomas",
-        "number": 18,
+        "name": "Jimmy Snuggerud",
+        "number": 21,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2810,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2810/STL_18_Thomas.png",
+        "sourcePlayerId": 31706,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31706/STL_21_Snuggerud.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -375,12 +375,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Cam Fowler",
-        "number": 17,
+        "name": "Justin Barron",
+        "number": 72,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 16,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/16/STL_17_Fowler.png",
+        "sourcePlayerId": 29338,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29338/STL_72__Barron.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

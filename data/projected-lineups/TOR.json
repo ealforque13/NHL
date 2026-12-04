@@ -3,9 +3,9 @@
   "teamName": "Toronto Maple Leafs",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25263/TOR_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T16:56:10.632Z",
-  "sourceDescription": "Last Game (2026-12-03)",
-  "cachedAtUTC": "2026-12-04T17:37:50.517804+00:00",
+  "sourceUpdatedAt": "2026-12-04T18:27:55.271Z",
+  "sourceDescription": "Andre Leal",
+  "cachedAtUTC": "2026-12-04T18:38:56.618494+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Easton Cowan",
-        "number": 53,
+        "name": "Dakota Joshua",
+        "number": 81,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 35106,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35106/TOR_53__Cowan.png",
+        "sourcePlayerId": 25020,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -73,14 +73,14 @@
     ],
     [
       {
-        "name": "Gavin McKenna",
-        "number": 92,
+        "name": "Easton Cowan",
+        "number": 53,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 37717,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37717/TOR_92_McKenna.png",
+        "sourcePlayerId": 35106,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35106/TOR_53__Cowan.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Colton Sissons",
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dakota Joshua",
-        "number": 81,
+        "name": "Zack MacEwen",
+        "number": 19,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 25020,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
+        "sourcePlayerId": 4489,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4489/TOR_19__MacEwen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -227,14 +227,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Gavin McKenna",
-        "number": 92,
+        "name": "William Nylander",
+        "number": 88,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 37717,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37717/TOR_92_McKenna.png",
+        "sourcePlayerId": 2375,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2375/TOR_88_Nylander.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Darren Raddysh",
@@ -269,22 +269,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jack Roslovic",
-        "number": 96,
+        "name": "Nick Paul",
+        "number": 20,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2499,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2499/TOR_96_Roslovic.png",
+        "sourcePlayerId": 2357,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2357/TOR_20_Paul.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "William Nylander",
-        "number": 88,
+        "name": "Jack Roslovic",
+        "number": 96,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2375,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2375/TOR_88_Nylander.png",
+        "sourcePlayerId": 2499,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2499/TOR_96_Roslovic.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
