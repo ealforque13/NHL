@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:13:10.517730+00:00",
+  "updatedAt": "2026-12-04T07:15:51.538388+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -284,6 +284,12 @@
       "status": "Injured Reserve",
       "team": "UTA"
     },
+    "8479977": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "UTA"
+    },
     "8479981": {
       "injured": true,
       "description": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
@@ -512,6 +518,12 @@
       "status": "Injured Reserve",
       "team": "NYR"
     },
+    "8483695": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "NJD"
+    },
     "8483733": {
       "injured": true,
       "description": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
@@ -535,12 +547,6 @@
       "description": "Perreault (lower body) was put on injured reserve Thursday, per Mollie Walker of the New York Post.",
       "status": "Injured Reserve",
       "team": "NYR"
-    },
-    "8484388": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "UTA"
     },
     "8484770": {
       "injured": true,
