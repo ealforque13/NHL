@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:18:17.442083+00:00",
+  "updatedAt": "2026-12-04T19:02:14.391436+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -32,12 +32,6 @@
       "status": "Injured Reserve",
       "team": "MTL"
     },
-    "8475455": {
-      "injured": true,
-      "description": "suspension",
-      "status": "Suspension",
-      "team": "NJD"
-    },
     "8475690": {
       "injured": true,
       "description": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday.",
@@ -55,6 +49,12 @@
       "description": "Gallagher (lower body) was placed on injured reserve Saturday.",
       "status": "Injured Reserve",
       "team": "VAN"
+    },
+    "8475913": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "VGK"
     },
     "8476312": {
       "injured": true,
@@ -160,7 +160,7 @@
     },
     "8477506": {
       "injured": true,
-      "description": "Pulock (shoulder) is expected to miss 1-2 weeks, Andrew Gross of Newsday reports Tuesday.",
+      "description": "out",
       "status": "Out",
       "team": "NYI"
     },
@@ -178,8 +178,8 @@
     },
     "8477940": {
       "injured": true,
-      "description": "Ehlers (lower body) has been ruled out for Thursday's game against the Blue Jackets, Cory Lavalette of the North State Journal reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CAR"
     },
     "8477951": {
@@ -196,7 +196,7 @@
     },
     "8477956": {
       "injured": true,
-      "description": "Pastrnak (lower body) was placed on injured reserve Monday, Belle Fraser of the Bruins' official site reports.",
+      "description": "Pastrnak (lower body) might be ready to play in Saturday's clash with the Red Wings, Scott McLaughlin of WEEI reports.",
       "status": "Injured Reserve",
       "team": "BOS"
     },
@@ -238,9 +238,15 @@
     },
     "8478891": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "DET"
+    },
+    "8479323": {
+      "injured": true,
+      "description": "Fox didn't participate in Friday's practice session due to an upper-body injury, Vince Z. Mercogliano of The Athletic reports.",
+      "status": "Day-To-Day",
+      "team": "NYR"
     },
     "8479345": {
       "injured": true,
@@ -262,8 +268,8 @@
     },
     "8479407": {
       "injured": true,
-      "description": "Bratt (face) will not play in Thursday's road clash against the Senators and is expected to miss the remainder of the team's road trip.",
-      "status": "Out",
+      "description": "Bratt (face) was placed on injured reserve Friday, retroactive to Dec. 1.",
+      "status": "Injured Reserve",
       "team": "NJD"
     },
     "8479410": {
@@ -286,8 +292,8 @@
     },
     "8479977": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "UTA"
     },
     "8479981": {
@@ -298,13 +304,13 @@
     },
     "8479992": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "DET"
     },
     "8479999": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Head coach Marco Sturm said Friday that he's hopeful that Mittelstadt (lower body) will be available for Saturday's game against the Red Wings, Scott McLaughlin of WEEI reports.",
       "status": "Day-To-Day",
       "team": "BOS"
     },
@@ -322,7 +328,7 @@
     },
     "8480192": {
       "injured": true,
-      "description": "Kovacevic (ankle) is expected to be sidelined for 4-6 weeks, per Kristy Flannery of The Hockey News.",
+      "description": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
       "status": "Injured Reserve",
       "team": "NJD"
     },
@@ -334,8 +340,8 @@
     },
     "8480830": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CAR"
     },
     "8480831": {
@@ -361,12 +367,6 @@
       "description": "Sandin (knee) won't be activated from long-term injured reserve to play in Tuesday's home clash against the Canucks, per Tom Gulitti of NHL.com.",
       "status": "Injured Reserve",
       "team": "WSH"
-    },
-    "8480980": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "PIT"
     },
     "8480995": {
       "injured": true,
@@ -400,26 +400,26 @@
     },
     "8481604": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "NYR"
     },
     "8481725": {
       "injured": true,
-      "description": "Soderblom (upper body) is week-to-week, per Penguins PR on Monday.",
+      "description": "Soderblom (upper body) practiced in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports.",
       "status": "Injured Reserve",
       "team": "PIT"
     },
     "8482087": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "MTL"
     },
     "8482171": {
       "injured": true,
-      "description": "Wallinder (upper body) will not be in the lineup versus Colorado on Thursday, Ansar Khan of MLive.com reports.",
-      "status": "Out",
+      "description": "Wallinder (upper body) appears to be a game-time decision for Saturday's matchup against the Bruins, Helene St. James of the Detroit Free Press reports.",
+      "status": "Day-To-Day",
       "team": "DET"
     },
     "8482259": {
@@ -448,8 +448,8 @@
     },
     "8482747": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CGY"
     },
     "8482765": {
@@ -460,8 +460,8 @@
     },
     "8482768": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "COL"
     },
     "8482896": {
@@ -490,8 +490,8 @@
     },
     "8483485": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CBJ"
     },
     "8483500": {
@@ -571,12 +571,6 @@
       "description": "Head coach Ryan Warsofsky said Sunday that Chernyshov (upper body) is not close to returning to game action, per Curtis Pashelka of The San Jose Mercury News.",
       "status": "Injured Reserve",
       "team": "SJS"
-    },
-    "8485383": {
-      "injured": true,
-      "description": "The Kraken indicated Thursday that O'Brien (lower body) remains week-to-week, Mike Benton of the Kraken Audio Network reports.",
-      "status": "Injured Reserve",
-      "team": "SEA"
     },
     "8485400": {
       "injured": true,
