@@ -3,9 +3,9 @@
   "teamName": "Colorado Avalanche",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T18:29:55.741Z",
-  "sourceDescription": "Aaron Portzline",
-  "cachedAtUTC": "2026-12-04T13:53:43.641829+00:00",
+  "sourceUpdatedAt": "2026-12-04T15:10:22.678Z",
+  "sourceDescription": "Last Game (2026-12-03)",
+  "cachedAtUTC": "2026-12-04T15:12:48.828491+00:00",
   "forwards": [
     [
       {
@@ -173,12 +173,12 @@
     ],
     [
       {
-        "name": "Mike Reilly",
-        "number": 6,
+        "name": "Noah Juulsen",
+        "number": 47,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2469,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2469/COL_Frnt.webp",
+        "sourcePlayerId": 2500,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2500/COL_47__Juulsen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -237,12 +237,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sam Malinski",
-        "number": 70,
+        "name": "Adam Beckman",
+        "number": null,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 37993,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37993/COL_70_Malinski.png",
+        "sourcePlayerId": 30436,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

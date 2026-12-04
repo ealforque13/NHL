@@ -3,9 +3,9 @@
   "teamName": "Ottawa Senators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-02T19:12:34.532Z",
-  "sourceDescription": "Alex Adams",
-  "cachedAtUTC": "2026-12-04T13:54:08.611851+00:00",
+  "sourceUpdatedAt": "2026-12-04T15:09:10.828Z",
+  "sourceDescription": "Last Game (2026-12-03)",
+  "cachedAtUTC": "2026-12-04T15:13:14.291298+00:00",
   "forwards": [
     [
       {
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Shane Pinto",
-        "number": 12,
+        "name": "Stephen Halliday",
+        "number": 34,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 30117,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30117/OTT_12_Pinto.png",
+        "sourcePlayerId": 30030,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30030/OTT_34__Halliday.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -269,22 +269,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Stephen Halliday",
-        "number": 34,
+        "name": "Shane Pinto",
+        "number": 12,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 30030,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30030/OTT_34__Halliday.png",
+        "sourcePlayerId": 30117,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30117/OTT_12_Pinto.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Claude Giroux",
-        "number": 28,
+        "name": "Ridly Greig",
+        "number": 71,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1126,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1126/OTT_28_Giroux.png",
+        "sourcePlayerId": 30383,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30383/OTT_71_Greig.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Fabian Zetterlund",
-        "number": 20,
+        "name": "Claude Giroux",
+        "number": 28,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 28130,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28130/OTT_20_Zetterlund.png",
+        "sourcePlayerId": 1126,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1126/OTT_28_Giroux.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
