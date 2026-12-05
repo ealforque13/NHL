@@ -3,42 +3,10 @@
   "teamName": "New York Rangers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30007/NYR_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T17:22:16.360Z",
+  "sourceUpdatedAt": "2026-12-05T02:02:10.743Z",
   "sourceDescription": "Vince Mercogliano",
-  "cachedAtUTC": "2026-12-05T00:35:56.939012+00:00",
+  "cachedAtUTC": "2026-12-05T02:09:45.953850+00:00",
   "forwards": [
-    [
-      {
-        "name": "Eeli Tolvanen",
-        "number": 17,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 2787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2787/NYR_17__Tolvanen.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Mika Zibanejad",
-        "number": 93,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 1751,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1751/NYR_93_Zibanejad.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Jaroslav Chmelar",
-        "number": 49,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 34742,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34742/NYR_49_Chmelar.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
     [
       {
         "name": "Tye Kartye",
@@ -67,6 +35,38 @@
         "positionName": "Right Wing",
         "sourcePlayerId": 28771,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28771/NYR_13_Lafreniere.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Eeli Tolvanen",
+        "number": 17,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 2787,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2787/NYR_17__Tolvanen.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Mika Zibanejad",
+        "number": 93,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 1751,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1751/NYR_93_Zibanejad.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Jaroslav Chmelar",
+        "number": 49,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 34742,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34742/NYR_49_Chmelar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Joonas Korpisalo",
-      "number": 70,
+      "name": "Dylan Garand",
+      "number": null,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 2556,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2556/NYR_70__Korpisalo.png",
+      "sourcePlayerId": 32794,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32794/NYR_33__Garand.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Dylan Garand",
-      "number": null,
+      "name": "Joonas Korpisalo",
+      "number": 70,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 32794,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32794/NYR_33__Garand.png",
+      "sourcePlayerId": 2556,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2556/NYR_70__Korpisalo.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

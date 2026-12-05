@@ -3,9 +3,9 @@
   "teamName": "Buffalo Sabres",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2723/BUF_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T15:44:58.477Z",
-  "sourceDescription": "Last Game (2026-12-03)",
-  "cachedAtUTC": "2026-12-05T00:35:23.447962+00:00",
+  "sourceUpdatedAt": "2026-12-05T01:45:46.232Z",
+  "sourceDescription": "Matthew Fairburn",
+  "cachedAtUTC": "2026-12-05T02:09:12.326814+00:00",
   "forwards": [
     [
       {
@@ -139,22 +139,22 @@
   "defense": [
     [
       {
-        "name": "Mattias Samuelsson",
-        "number": 23,
+        "name": "Rasmus Dahlin",
+        "number": 26,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 28792,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28792/BUF_23_Samuelsson.png",
+        "sourcePlayerId": 4786,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4786/BUF_26_Dahlin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Rasmus Dahlin",
-        "number": 26,
+        "name": "Zach Metsa",
+        "number": 73,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 4786,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4786/BUF_26_Dahlin.png",
+        "sourcePlayerId": 28387,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28387/BUF_73__Metsa.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Josh Norris",
-        "number": 9,
+        "name": "Konsta Helenius",
+        "number": 94,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 28056,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28056/BUF_9_Norris.png",
+        "sourcePlayerId": 38139,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38139/BUF_94__Helenius.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mattias Samuelsson",
-        "number": 23,
+        "name": "Josh Norris",
+        "number": 9,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 28792,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28792/BUF_23_Samuelsson.png",
+        "sourcePlayerId": 28056,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28056/BUF_9_Norris.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -333,12 +333,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mattias Samuelsson",
-        "number": 23,
+        "name": "Rasmus Dahlin",
+        "number": 26,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 28792,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28792/BUF_23_Samuelsson.png",
+        "sourcePlayerId": 4786,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4786/BUF_26_Dahlin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Alex Lyon",
-      "number": 34,
+      "name": "Colten Ellis",
+      "number": 92,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 2873,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2873/BUF_34_Lyon.png",
+      "sourcePlayerId": 28686,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28686/BUF_92__Ellis.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Ukko-Pekka Luukkonen",
-      "number": 1,
+      "name": "Alex Lyon",
+      "number": 34,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 4783,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4783/BUF_1_Luukkonen.png",
+      "sourcePlayerId": 2873,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2873/BUF_34_Lyon.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -427,6 +427,16 @@
       "sourcePlayerId": 2723,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2723/BUF_Frnt.webp",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Mattias Samuelsson",
+      "number": 23,
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 28792,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28792/BUF_23_Samuelsson.png",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     },
     {
