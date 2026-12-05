@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:58:45.978579+00:00",
+  "updatedAt": "2026-12-05T18:50:12.486155+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -16,7 +16,7 @@
     },
     "8475167": {
       "injured": true,
-      "description": "Hedman (undisclosed) was placed on injured reserve, per the NHL media site.",
+      "description": "Hedman (undisclosed) isn't expected to play Saturday versus Ottawa, per Gabby Shirley of the Lightning's official site.",
       "status": "Injured Reserve",
       "team": "TBL"
     },
@@ -40,8 +40,8 @@
     },
     "8475786": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "EDM"
     },
     "8475848": {
@@ -70,8 +70,8 @@
     },
     "8476453": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Kucherov (undisclosed) is expected to miss Saturday's game against Ottawa, per Gabby Shirley of the Lightning's official site.",
+      "status": "Out",
       "team": "TBL"
     },
     "8476456": {
@@ -88,7 +88,7 @@
     },
     "8476874": {
       "injured": true,
-      "description": "Maatta(upper body) is expected to travel with Minnesota during the team's upcoming three-game road trip, per Michael Russo of The Athletic.",
+      "description": "Maatta (upper body) is expected to miss Saturday's game against Philadelphia, per Michael Russo of The Athletic.",
       "status": "Injured Reserve",
       "team": "MIN"
     },
@@ -124,8 +124,8 @@
     },
     "8477402": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "STL"
     },
     "8477406": {
@@ -184,8 +184,8 @@
     },
     "8477940": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Ehlers (lower body) is slated to miss Saturday's game against Toronto, per Walt Ruff of the Hurricanes' official site.",
+      "status": "Out",
       "team": "CAR"
     },
     "8477951": {
@@ -199,12 +199,6 @@
       "description": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday.",
       "status": "Injured Reserve",
       "team": "SEA"
-    },
-    "8477956": {
-      "injured": true,
-      "description": "Pastrnak (lower body) might be ready to play in Saturday's clash with the Red Wings, Scott McLaughlin of WEEI reports.",
-      "status": "Injured Reserve",
-      "team": "BOS"
     },
     "8478416": {
       "injured": true,
@@ -238,9 +232,15 @@
     },
     "8478519": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Cirelli (undisclosed) will not play in Saturday's road clash against the Senators, per Gabby Shirley of the Lightning's official site.",
+      "status": "Out",
       "team": "TBL"
+    },
+    "8478569": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "PHI"
     },
     "8478891": {
       "injured": true,
@@ -286,8 +286,8 @@
     },
     "8479542": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
+      "status": "Injured Reserve",
       "team": "TBL"
     },
     "8479619": {
@@ -313,12 +313,6 @@
       "description": "out",
       "status": "Out",
       "team": "DET"
-    },
-    "8479999": {
-      "injured": true,
-      "description": "Head coach Marco Sturm said Friday that he's hopeful that Mittelstadt (lower body) will be available for Saturday's game against the Red Wings, Scott McLaughlin of WEEI reports.",
-      "status": "Day-To-Day",
-      "team": "BOS"
     },
     "8480039": {
       "injured": true,
@@ -346,8 +340,8 @@
     },
     "8480830": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "CAR"
     },
     "8480831": {
@@ -406,8 +400,8 @@
     },
     "8481604": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Dorofeyev (lower body) was put on injured reserve Saturday, per Mollie Walker of the New York Post.",
+      "status": "Injured Reserve",
       "team": "NYR"
     },
     "8481725": {
@@ -424,8 +418,8 @@
     },
     "8482171": {
       "injured": true,
-      "description": "Wallinder (upper body) appears to be a game-time decision for Saturday's matchup against the Bruins, Helene St. James of the Detroit Free Press reports.",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "DET"
     },
     "8482259": {
@@ -500,12 +494,6 @@
       "status": "Injured Reserve",
       "team": "UTA"
     },
-    "8483485": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "CBJ"
-    },
     "8483500": {
       "injured": true,
       "description": "Ostlund (undisclosed) will miss at least one more and likely more time than that, Mike Harrington of The Buffalo News reports.",
@@ -556,8 +544,8 @@
     },
     "8484770": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8484798": {
@@ -578,17 +566,17 @@
       "status": "Injured Reserve",
       "team": "SJS"
     },
-    "8485400": {
-      "injured": true,
-      "description": "out",
-      "status": "Out",
-      "team": "ANA"
-    },
     "8485957": {
       "injured": true,
       "description": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday.",
       "status": "Injured Reserve",
       "team": "NYR"
+    },
+    "8486067": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "TOR"
     }
   }
 }
