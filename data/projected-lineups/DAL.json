@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-04T15:48:21.646Z",
   "sourceDescription": "Last Game (2026-12-03)",
-  "cachedAtUTC": "2026-12-05T18:23:06.406700+00:00",
+  "cachedAtUTC": "2026-12-05T19:35:26.415916+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "David Perron",
-        "number": 16,
+        "name": "Colin Blackwell",
+        "number": 15,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1338,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1338/DAL_16__Perron.png",
+        "sourcePlayerId": 4822,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4822/DAL_15_Blackwell.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "David Perron",
-        "number": 16,
+        "name": "Tyler Seguin",
+        "number": 91,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1338,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1338/DAL_16__Perron.png",
+        "sourcePlayerId": 139,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/139/DAL_91_Seguin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tyler Seguin",
-        "number": 91,
+        "name": "Kyle Burroughs",
+        "number": 28,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 139,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/139/DAL_91_Seguin.png",
+        "sourcePlayerId": 3758,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3758/DAL_28__Burroughs.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

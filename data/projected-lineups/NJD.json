@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T17:55:33.775Z",
-  "sourceDescription": "Amanda Stein",
-  "cachedAtUTC": "2026-12-05T18:23:21.043731+00:00",
+  "sourceUpdatedAt": "2026-12-05T19:12:02.652Z",
+  "sourceDescription": "DFO Projections",
+  "cachedAtUTC": "2026-12-05T19:35:41.157598+00:00",
   "forwards": [
     [
       {
@@ -183,12 +183,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Declan Chisholm",
-        "number": 47,
+        "name": "Brenden Dillon",
+        "number": 5,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 28803,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28803/NJD_47__Chisholm.png",
+        "sourcePlayerId": 1575,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1575/NJD_5_Dillon.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -365,12 +365,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Declan Chisholm",
-        "number": 47,
+        "name": "Brenden Dillon",
+        "number": 5,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 28803,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28803/NJD_47__Chisholm.png",
+        "sourcePlayerId": 1575,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1575/NJD_5_Dillon.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -430,13 +430,13 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Brenden Dillon",
-      "number": 5,
+      "name": "Amadeus Lombardi",
+      "number": 93,
       "position": "IR4",
       "positionName": "Injured Reserve 4",
-      "sourcePlayerId": 1575,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1575/NJD_5_Dillon.png",
-      "injuryStatus": "out",
+      "sourcePlayerId": 31074,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31074/NJD_93__Lombardi.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     },
     {

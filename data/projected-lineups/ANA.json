@@ -3,9 +3,9 @@
   "teamName": "Anaheim Ducks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38136/ANA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T18:58:49.004Z",
-  "sourceDescription": "Patrick Present",
-  "cachedAtUTC": "2026-12-05T18:22:49.770414+00:00",
+  "sourceUpdatedAt": "2026-12-05T19:31:38.210Z",
+  "sourceDescription": "Derek Lee",
+  "cachedAtUTC": "2026-12-05T19:35:09.504445+00:00",
   "forwards": [
     [
       {
@@ -427,16 +427,6 @@
       "sourcePlayerId": 2706,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2706/ANA_18_Greer.png",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Roger McQueen",
-      "number": 95,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 37324,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37324/ANA_95__McQueen.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
