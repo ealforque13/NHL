@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-04T18:12:53.453Z",
   "sourceDescription": "St. Louis Blues",
-  "cachedAtUTC": "2026-12-04T23:33:11.547681+00:00",
+  "cachedAtUTC": "2026-12-05T00:36:09.471415+00:00",
   "forwards": [
     [
       {
@@ -83,12 +83,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pavel Buchnevich",
-        "number": 89,
+        "name": "Connor McMichael",
+        "number": 77,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 2673,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
+        "sourcePlayerId": 29203,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29203/STL_77__McMichael.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -269,22 +269,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pavel Buchnevich",
-        "number": 89,
+        "name": "Connor McMichael",
+        "number": 77,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2673,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
+        "sourcePlayerId": 29203,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29203/STL_77__McMichael.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Otto Stenberg",
-        "number": 28,
+        "name": "Jonatan Berggren",
+        "number": 29,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 38119,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38119/STL_28_Stenberg.png",
+        "sourcePlayerId": 29107,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29107/STL_29__Berggren.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -323,12 +323,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pavel Buchnevich",
-        "number": 89,
+        "name": "Alexey Toropchenko",
+        "number": 13,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2673,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
+        "sourcePlayerId": 28113,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28113/STL_13_Toropchenko.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -437,6 +437,16 @@
       "sourcePlayerId": 27631,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27631/STL_75_Tucker.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Pavel Buchnevich",
+      "number": 89,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 2673,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
+      "injuryStatus": "none",
       "gameTimeDecision": false
     }
   ]
