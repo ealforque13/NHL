@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:02:14.391436+00:00",
+  "updatedAt": "2026-12-05T01:19:26.735456+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -52,8 +52,8 @@
     },
     "8475913": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "VGK"
     },
     "8476312": {
@@ -121,6 +121,12 @@
       "description": "Schmidt (upper body) was skating in a regular sweater ahead of Wednesday's matchup with Winnipeg, Brogan Houston of the Deseret News reports.",
       "status": "Injured Reserve",
       "team": "UTA"
+    },
+    "8477402": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "STL"
     },
     "8477406": {
       "injured": true,
@@ -332,11 +338,11 @@
       "status": "Injured Reserve",
       "team": "NJD"
     },
-    "8480748": {
+    "8480807": {
       "injured": true,
-      "description": "Sherwood (upper body) is sporting a regular jersey ahead of Thursday's matchup with the Rangers, Max Miller of NHL.com reports.",
-      "status": "Injured Reserve",
-      "team": "SJS"
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "BUF"
     },
     "8480830": {
       "injured": true,
@@ -454,7 +460,7 @@
     },
     "8482765": {
       "injured": true,
-      "description": "ir",
+      "description": "Rosen is slated to be a game-time decision Saturday versus Vegas, per Mitchell Clinton of the Jets' official site.",
       "status": "Injured Reserve",
       "team": "WPG"
     },
@@ -535,12 +541,6 @@
       "description": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced.",
       "status": "Injured Reserve",
       "team": "CHI"
-    },
-    "8484153": {
-      "injured": true,
-      "description": "Carlsson (upper body) is nearing his return to the lineup, according to Zach Cavanagh of The Sporting Tribune on Tuesday.",
-      "status": "Injured Reserve",
-      "team": "ANA"
     },
     "8484210": {
       "injured": true,
