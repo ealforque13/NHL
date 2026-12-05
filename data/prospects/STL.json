@@ -1,6 +1,6 @@
 {
   "team": "STL",
-  "updatedAt": "2026-12-04T11:13:20.023140+00:00",
+  "updatedAt": "2026-12-05T11:07:46.685802+00:00",
   "players": [
     {
       "id": 8484790,
@@ -230,15 +230,6 @@
       "currentClub": "Springfield Thunderbirds"
     },
     {
-      "id": 8486134,
-      "name": "Felix Trudeau",
-      "position": "L",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8486134.png",
-      "number": 46,
-      "organizationGroup": "AHL",
-      "currentClub": "Springfield Thunderbirds"
-    },
-    {
       "id": 8484312,
       "name": "Georgii Romanov",
       "position": "G",
@@ -397,6 +388,14 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8482121.png",
       "number": 32,
+      "organizationGroup": "Prospects"
+    },
+    {
+      "id": 8486134,
+      "name": "Felix Trudeau",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8486134.png",
+      "number": 46,
       "organizationGroup": "Prospects"
     },
     {
