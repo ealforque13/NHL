@@ -3,18 +3,18 @@
   "teamName": "Montreal Canadiens",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T14:51:16.928Z",
-  "sourceDescription": "Last Game (2026-12-02)",
-  "cachedAtUTC": "2026-12-05T15:20:26.582164+00:00",
+  "sourceUpdatedAt": "2026-12-05T17:39:08.494Z",
+  "sourceDescription": "J-F Chaumont",
+  "cachedAtUTC": "2026-12-05T18:23:18.935873+00:00",
   "forwards": [
     [
       {
-        "name": "Alex Newhook",
-        "number": 15,
+        "name": "Cole Caufield",
+        "number": 13,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30425,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30425/MTL_15_Newhook.png",
+        "sourcePlayerId": 30424,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30424/MTL_13_Caufield.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -29,24 +29,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ivan Demidov",
-        "number": null,
+        "name": "Juraj Slafkovsky",
+        "number": 20,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38445,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38445/MTL_93_Demidov.png",
+        "sourcePlayerId": 35721,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35721/MTL_20_Slafkovsky.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Cole Caufield",
-        "number": 13,
+        "name": "Alex Newhook",
+        "number": 15,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30424,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30424/MTL_13_Caufield.png",
+        "sourcePlayerId": 30425,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30425/MTL_15_Newhook.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Juraj Slafkovsky",
-        "number": 20,
+        "name": "Ivan Demidov",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 35721,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35721/MTL_20_Slafkovsky.png",
+        "sourcePlayerId": 38445,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38445/MTL_93_Demidov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Florian Xhekaj",
-        "number": 63,
+        "name": "Owen Beck",
+        "number": null,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 37772,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37772/MTL_63__Xhekaj.png",
+        "sourcePlayerId": 33212,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33212/MTL_62_Beck_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

@@ -3,9 +3,9 @@
   "teamName": "Ottawa Senators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T15:09:10.828Z",
-  "sourceDescription": "Last Game (2026-12-03)",
-  "cachedAtUTC": "2026-12-05T15:20:37.342062+00:00",
+  "sourceUpdatedAt": "2026-12-05T15:32:21.613Z",
+  "sourceDescription": "Andrew Wilimek",
+  "cachedAtUTC": "2026-12-05T18:23:29.394993+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Andre Burakovsky",
-        "number": 28,
+        "name": "Nick Cousins",
+        "number": 21,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2154,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
+        "sourcePlayerId": 1893,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1893/OTT_21_Cousins.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nick Cousins",
-        "number": 21,
+        "name": "Hayden Hodgson",
+        "number": 42,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1893,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1893/OTT_21_Cousins.png",
+        "sourcePlayerId": 23173,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23173/OTT_42_Hodgson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Andre Burakovsky",
-        "number": 28,
+        "name": "Michael Amadio",
+        "number": 22,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2154,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
+        "sourcePlayerId": 2910,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2910/OTT_22_Amadio.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

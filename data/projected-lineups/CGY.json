@@ -1,11 +1,11 @@
 {
   "team": "CGY",
   "teamName": "Calgary Flames",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4774/CGY_Frnt.webp",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29849/CGY-Front_2024_.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T15:45:47.433Z",
-  "sourceDescription": "Last Game (2026-12-03)",
-  "cachedAtUTC": "2026-12-05T15:20:07.615588+00:00",
+  "sourceUpdatedAt": "2026-12-05T17:22:15.065Z",
+  "sourceDescription": "DFO Projections",
+  "cachedAtUTC": "2026-12-05T18:23:00.163762+00:00",
   "forwards": [
     [
       {
@@ -121,6 +121,16 @@
         "positionName": "Center",
         "sourcePlayerId": 35221,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35221/CGY_38__Castagna.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Rory Kerins",
+        "number": 6,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 29849,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29849/CGY-Front_2024_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

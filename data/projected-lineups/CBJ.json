@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-04T15:23:12.389Z",
   "sourceDescription": "Last Game (2026-12-03)",
-  "cachedAtUTC": "2026-12-05T15:20:05.524349+00:00",
+  "cachedAtUTC": "2026-12-05T18:22:58.090641+00:00",
   "forwards": [
     [
       {
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Jake Christiansen",
-        "number": 2,
+        "name": "Denton Mateychuk",
+        "number": 5,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 25394,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25394/CBJ_2_Christiansen.png",
+        "sourcePlayerId": 31514,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31514/CBJ_5__Mateychuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -333,12 +333,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jake Christiansen",
-        "number": 2,
+        "name": "Denton Mateychuk",
+        "number": 5,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 25394,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25394/CBJ_2_Christiansen.png",
+        "sourcePlayerId": 31514,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31514/CBJ_5__Mateychuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -436,16 +436,6 @@
       "positionName": "Injured Reserve 2",
       "sourcePlayerId": 23595,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23595/CBJ_24_Olivier.png",
-      "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Denton Mateychuk",
-      "number": 5,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 31514,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31514/CBJ_5__Mateychuk.png",
       "injuryStatus": "out",
       "gameTimeDecision": false
     }
