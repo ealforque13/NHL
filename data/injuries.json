@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:19:26.735456+00:00",
+  "updatedAt": "2026-12-05T07:06:39.580411+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -244,8 +244,8 @@
     },
     "8478891": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Appleton (undisclosed) was placed on injured reserve Friday.",
+      "status": "Injured Reserve",
       "team": "DET"
     },
     "8479323": {
@@ -340,8 +340,8 @@
     },
     "8480807": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Samuelsson (lower body) won't play Friday versus the Canucks and is slated to miss at least one month, Mike Harrington of The Buffalo News reports.",
+      "status": "Out",
       "team": "BUF"
     },
     "8480830": {
@@ -488,6 +488,12 @@
       "status": "Injured Reserve",
       "team": "TBL"
     },
+    "8483466": {
+      "injured": true,
+      "description": "Korchinski (undisclosed) will miss some time with the injury he sustained Friday against the Blues, Ben Pope of the Chicago Sun-Times reports.",
+      "status": "Out",
+      "team": "CHI"
+    },
     "8483472": {
       "injured": true,
       "description": "ir",
@@ -574,8 +580,8 @@
     },
     "8485400": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "ANA"
     },
     "8485957": {
