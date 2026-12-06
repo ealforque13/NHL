@@ -3,9 +3,9 @@
   "teamName": "Boston Bruins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32977/BOS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T17:39:35.261Z",
-  "sourceDescription": "Jack Studley",
-  "cachedAtUTC": "2026-12-06T11:52:44.723994+00:00",
+  "sourceUpdatedAt": "2026-12-06T14:56:50.830Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T14:57:11.269365+00:00",
   "forwards": [
     [
       {
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "JJ Peterka",
-        "number": 10,
+        "name": "Casey Mittelstadt",
+        "number": 11,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 31777,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31777/BOS_10_Peterka.png",
+        "sourcePlayerId": 2782,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2782/BOS_11_Mittelstadt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Casey Mittelstadt",
-        "number": 11,
+        "name": "JJ Peterka",
+        "number": 10,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2782,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2782/BOS_11_Mittelstadt.png",
+        "sourcePlayerId": 31777,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31777/BOS_10_Peterka.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

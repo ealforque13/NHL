@@ -3,9 +3,9 @@
   "teamName": "Columbus Blue Jackets",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T18:53:42.800Z",
-  "sourceDescription": "Columbus Blue Jackets",
-  "cachedAtUTC": "2026-12-06T11:52:50.908031+00:00",
+  "sourceUpdatedAt": "2026-12-06T13:51:23.135Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T14:57:17.502649+00:00",
   "forwards": [
     [
       {
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Fantilli",
-        "number": 19,
+        "name": "Luca Del Bel Belluz",
+        "number": 93,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 33179,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33179/CBJ_19_Fantilli.png",
+        "sourcePlayerId": 30880,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30880/CBJ_93_Del_Bel_Belluz.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -269,22 +269,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sean Monahan",
-        "number": 23,
+        "name": "Adam Fantilli",
+        "number": 19,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2138,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2138/CBJ_23_Monahan.png",
+        "sourcePlayerId": 33179,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33179/CBJ_19_Fantilli.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Luca Del Bel Belluz",
-        "number": 93,
+        "name": "Sean Monahan",
+        "number": 23,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 30880,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30880/CBJ_93_Del_Bel_Belluz.png",
+        "sourcePlayerId": 2138,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2138/CBJ_23_Monahan.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -323,44 +323,44 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Valeri Nichushkin",
-        "number": 43,
+        "name": "Jack Williams",
+        "number": null,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2142,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2142/CBJ_43_Nichushkin.png",
+        "sourcePlayerId": 38425,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38425/CBJ_92__Williams.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Denton Mateychuk",
-        "number": 5,
+        "name": "Zach Werenski",
+        "number": 8,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 31514,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31514/CBJ_5__Mateychuk.png",
+        "sourcePlayerId": 2479,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2479/CBJ_8_Werenski.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Ivan Provorov",
-        "number": 9,
+        "name": "Damon Severson",
+        "number": 78,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2478,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2478/CBJ_9_Provorov.png",
+        "sourcePlayerId": 2038,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2038/CBJ_78_Severson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Cole Sillinger",
-        "number": 4,
+        "name": "Sean Monahan",
+        "number": 23,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 34454,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34454/CBJ_4_Sillinger.png",
+        "sourcePlayerId": 2138,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2138/CBJ_23_Monahan.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -375,12 +375,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Zach Werenski",
-        "number": 8,
+        "name": "Dante Fabbro",
+        "number": 15,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2479,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2479/CBJ_8_Werenski.png",
+        "sourcePlayerId": 2651,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2651/CBJ_15_Fabbro.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -420,23 +420,23 @@
   ],
   "injuries": [
     {
-      "name": "Conor Garland",
-      "number": 8,
+      "name": "Mathieu Olivier",
+      "number": 24,
       "position": "IR1",
       "positionName": "Injured Reserve 1",
-      "sourcePlayerId": 3791,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3791/CBJ_83_Garland.png",
+      "sourcePlayerId": 23595,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23595/CBJ_24_Olivier.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     },
     {
-      "name": "Mathieu Olivier",
-      "number": 24,
+      "name": "Conor Garland",
+      "number": 8,
       "position": "IR2",
       "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 23595,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23595/CBJ_24_Olivier.png",
-      "injuryStatus": "out",
+      "sourcePlayerId": 3791,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3791/CBJ_83_Garland.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

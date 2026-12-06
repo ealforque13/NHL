@@ -1,11 +1,11 @@
 {
   "team": "NSH",
   "teamName": "Nashville Predators",
-  "teamFrontJerseyUrl": null,
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T18:38:18.107Z",
-  "sourceDescription": "Brooks Bratten",
-  "cachedAtUTC": "2026-12-06T11:53:15.769813+00:00",
+  "sourceUpdatedAt": "2026-12-06T13:49:43.730Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T14:57:42.420930+00:00",
   "forwards": [
     [
       {
@@ -343,12 +343,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Roman Josi",
-        "number": 59,
+        "name": "Nick Perbix",
+        "number": 48,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 897,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/897/NSH_59_Josi.png",
+        "sourcePlayerId": 28161,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28161/NSH_48_Perbix.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nick Perbix",
-        "number": 48,
+        "name": "Roman Josi",
+        "number": 59,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 28161,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28161/NSH_48_Perbix.png",
+        "sourcePlayerId": 897,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/897/NSH_59_Josi.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -418,5 +418,16 @@
       "gameTimeDecision": false
     }
   ],
-  "injuries": []
+  "injuries": [
+    {
+      "name": "Nino Niederreiter",
+      "number": 62,
+      "position": "IR1",
+      "positionName": "Injured Reserve 1",
+      "sourcePlayerId": 1553,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    }
+  ]
 }

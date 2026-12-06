@@ -3,9 +3,9 @@
   "teamName": "Vegas Golden Knights",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T23:44:22.989Z",
-  "sourceDescription": "Sin Bin Vegas",
-  "cachedAtUTC": "2026-12-06T11:53:42.729299+00:00",
+  "sourceUpdatedAt": "2026-12-06T14:19:55.799Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T14:58:09.628040+00:00",
   "forwards": [
     [
       {
@@ -313,48 +313,6 @@
   "penaltyKill": [
     [
       {
-        "name": "Jack Eichel",
-        "number": 9,
-        "position": "SK1",
-        "positionName": "Skater 1",
-        "sourcePlayerId": 2472,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2472/VGK_9_Eichel.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Brett Howden",
-        "number": 21,
-        "position": "SK2",
-        "positionName": "Skater 2",
-        "sourcePlayerId": 2660,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2660/VGK_21_Howden.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Jeremy Lauzon",
-        "number": 3,
-        "position": "SK3",
-        "positionName": "Skater 3",
-        "sourcePlayerId": 3787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3787/VGK_5_Lauzon.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Brayden McNabb",
-        "number": 3,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 1681,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1681/VGK_3_McNabb.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "William Karlsson",
         "number": 71,
         "position": "SK1",
@@ -371,6 +329,48 @@
         "positionName": "Skater 2",
         "sourcePlayerId": 2475,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2475/VGK_93_Marner.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Brayden McNabb",
+        "number": 3,
+        "position": "SK3",
+        "positionName": "Skater 3",
+        "sourcePlayerId": 1681,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1681/VGK_3_McNabb.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Shea Theodore",
+        "number": 27,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 2157,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2157/VGK_27_Theodore.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Jack Eichel",
+        "number": 9,
+        "position": "SK1",
+        "positionName": "Skater 1",
+        "sourcePlayerId": 2472,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2472/VGK_9_Eichel.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Ivan Barbashev",
+        "number": 49,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 2737,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2737/VGK_49_Barbashev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -426,14 +426,14 @@
       "positionName": "Injured Reserve 1",
       "sourcePlayerId": 2473,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2473/VGK_15_Hanifin.png",
-      "injuryStatus": "out",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     },
     {
       "name": "Mark Stone",
       "number": 61,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
       "sourcePlayerId": 1779,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1779/VGK_61_Stone.png",
       "injuryStatus": "dtd",
@@ -442,8 +442,8 @@
     {
       "name": "Nic Dowd",
       "number": 26,
-      "position": "IR4",
-      "positionName": "Injured Reserve 4",
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
       "sourcePlayerId": 2607,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2607/VGK_26__Dowd.png",
       "injuryStatus": "dtd",

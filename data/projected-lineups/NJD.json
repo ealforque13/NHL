@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T00:25:26.775Z",
-  "sourceDescription": "Amanda Stein",
-  "cachedAtUTC": "2026-12-06T11:53:13.630076+00:00",
+  "sourceUpdatedAt": "2026-12-06T14:17:00.137Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T14:57:40.359536+00:00",
   "forwards": [
     [
       {
@@ -333,14 +333,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brett Pesce",
-        "number": 22,
+        "name": "Dougie Hamilton",
+        "number": 7,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2541,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2541/NJD_22_Pesce.png",
+        "sourcePlayerId": 1821,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1821/NJD_7_Hamilton.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
@@ -375,14 +375,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dougie Hamilton",
-        "number": 7,
+        "name": "Brett Pesce",
+        "number": 22,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 1821,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1821/NJD_7_Hamilton.png",
+        "sourcePlayerId": 2541,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2541/NJD_22_Pesce.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ]
   ],
@@ -410,6 +410,16 @@
   ],
   "injuries": [
     {
+      "name": "Johnathan Kovacevic",
+      "number": 8,
+      "position": "IR1",
+      "positionName": "Injured Reserve 1",
+      "sourcePlayerId": 28131,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28131/NJD_8_Kovacevic.png",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
       "name": "Anthony Mantha",
       "number": 39,
       "position": "IR2",
@@ -420,12 +430,12 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Johnathan Kovacevic",
-      "number": 8,
+      "name": "Jesper Bratt",
+      "number": 63,
       "position": "IR3",
       "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 28131,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28131/NJD_8_Kovacevic.png",
+      "sourcePlayerId": 2845,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2845/NJD_63_Bratt.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     },
@@ -436,24 +446,14 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 31074,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31074/NJD_93__Lombardi.png",
-      "injuryStatus": "dtd",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Jesper Bratt",
-      "number": 63,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 2845,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2845/NJD_63_Bratt.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     },
     {
       "name": "Brett Pesce",
       "number": 22,
-      "position": "IR6",
-      "positionName": "Injured Reserve 6",
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
       "sourcePlayerId": 2541,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2541/NJD_22_Pesce.png",
       "injuryStatus": "dtd",

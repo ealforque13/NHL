@@ -3,9 +3,9 @@
   "teamName": "Ottawa Senators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T23:46:41.821Z",
-  "sourceDescription": "Ottawa Senators",
-  "cachedAtUTC": "2026-12-06T11:53:21.986611+00:00",
+  "sourceUpdatedAt": "2026-12-06T13:53:20.663Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T14:57:48.648296+00:00",
   "forwards": [
     [
       {
@@ -48,7 +48,7 @@
         "sourcePlayerId": 3911,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3911/OTT_37__Foegele.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Shane Pinto",
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ridly Greig",
-        "number": 71,
+        "name": "Tim Stützle",
+        "number": 18,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 30383,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30383/OTT_71_Greig.png",
+        "sourcePlayerId": 31746,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31746/OTT_18_Stutzle.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jordan Spence",
-        "number": 21,
+        "name": "Tyler Kleven",
+        "number": 43,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 29922,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29922/OTT_10_Spence.png",
+        "sourcePlayerId": 30802,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30802/OTT_43_Kleven.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -427,6 +427,16 @@
       "sourcePlayerId": 34666,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34666/OTT_27__Eklund.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Warren Foegele",
+      "number": 37,
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 3911,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3911/OTT_37__Foegele.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

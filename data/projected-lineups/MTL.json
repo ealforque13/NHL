@@ -3,9 +3,9 @@
   "teamName": "Montreal Canadiens",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T17:39:08.494Z",
-  "sourceDescription": "J-F Chaumont",
-  "cachedAtUTC": "2026-12-06T11:53:11.564354+00:00",
+  "sourceUpdatedAt": "2026-12-06T13:47:10.879Z",
+  "sourceDescription": "Last Game (2026-12-06)",
+  "cachedAtUTC": "2026-12-06T14:57:38.293185+00:00",
   "forwards": [
     [
       {
@@ -355,22 +355,22 @@
     ],
     [
       {
-        "name": "Dylan Larkin",
-        "number": 89,
+        "name": "Alex Newhook",
+        "number": 15,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2522,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2522/MTL_89_Larkin.png",
+        "sourcePlayerId": 30425,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30425/MTL_15_Newhook.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Alex Newhook",
-        "number": 15,
+        "name": "Josh Anderson",
+        "number": 17,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 30425,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30425/MTL_15_Newhook.png",
+        "sourcePlayerId": 21932,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/21932/MTL_17_Anderson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Noah Dobson",
-        "number": 8,
+        "name": "David Reinbacher",
+        "number": 64,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 4789,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4789/MTL_53_Dobson.png",
+        "sourcePlayerId": 37747,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37747/MTL_64__Reinbacher.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -422,28 +422,38 @@
     {
       "name": "Mike Matheson",
       "number": 8,
-      "position": "IR4",
-      "positionName": "Injured Reserve 4",
+      "position": "IR1",
+      "positionName": "Injured Reserve 1",
       "sourcePlayerId": 2583,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2583/MTL_8_Matheson.png",
-      "injuryStatus": "out",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Chris Kreider",
+      "number": 22,
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 1926,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1926/MTL_22_Kreider.png",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     },
     {
       "name": "Kaiden Guhle",
       "number": 21,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
       "sourcePlayerId": 32947,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32947/MTL_21_Guhle.png",
-      "injuryStatus": "out",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     },
     {
       "name": "Zack Bolduc",
       "number": 76,
-      "position": "IR6",
-      "positionName": "Injured Reserve 6",
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
       "sourcePlayerId": 31240,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31240/MTL_76_Bolduc.png",
       "injuryStatus": "dtd",
