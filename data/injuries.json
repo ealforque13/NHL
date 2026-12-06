@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:03:33.212957+00:00",
+  "updatedAt": "2026-12-06T07:06:15.449353+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -212,6 +212,12 @@
       "status": "Injured Reserve",
       "team": "SEA"
     },
+    "8477998": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "OTT"
+    },
     "8478416": {
       "injured": true,
       "description": "ir",
@@ -235,6 +241,12 @@
       "description": "Capobianco (leg) was moved to long-term injured reserve Saturday.",
       "status": "Injured Reserve",
       "team": "DAL"
+    },
+    "8478498": {
+      "injured": true,
+      "description": "DeBrusk (lower body) won't play in Saturday's game against Dallas.",
+      "status": "Out",
+      "team": "VAN"
     },
     "8478507": {
       "injured": true,
@@ -475,6 +487,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "BUF"
+    },
+    "8482929": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "TBL"
     },
     "8483425": {
       "injured": true,
