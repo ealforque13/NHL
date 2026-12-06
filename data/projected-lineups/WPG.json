@@ -3,9 +3,9 @@
   "teamName": "Winnipeg Jets",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29186/WPG_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T14:55:40.937Z",
-  "sourceDescription": "Last Game (2026-12-02)",
-  "cachedAtUTC": "2026-12-05T19:36:12.726996+00:00",
+  "sourceUpdatedAt": "2026-12-05T23:47:45.560Z",
+  "sourceDescription": "Winnipeg Jets",
+  "cachedAtUTC": "2026-12-06T01:54:51.427597+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tyrel Bauer",
-        "number": 77,
+        "name": "Isak Rosen",
+        "number": 63,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29948,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29948/WPG_77__Bauer.png",
+        "sourcePlayerId": 34670,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34670/WPG_27_Rosen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -447,16 +447,6 @@
       "sourcePlayerId": 2033,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2033/WPG_2_DeMelo.png",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Isak Rosen",
-      "number": 63,
-      "position": "IR4",
-      "positionName": "Injured Reserve 4",
-      "sourcePlayerId": 34670,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34670/WPG_27_Rosen.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

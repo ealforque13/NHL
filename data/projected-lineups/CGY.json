@@ -3,9 +3,9 @@
   "teamName": "Calgary Flames",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29849/CGY-Front_2024_.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T17:22:15.065Z",
-  "sourceDescription": "DFO Projections",
-  "cachedAtUTC": "2026-12-05T19:35:20.079477+00:00",
+  "sourceUpdatedAt": "2026-12-05T20:10:45.854Z",
+  "sourceDescription": "Ryan Pike",
+  "cachedAtUTC": "2026-12-06T01:53:59.391684+00:00",
   "forwards": [
     [
       {
@@ -35,38 +35,6 @@
         "positionName": "Right Wing",
         "sourcePlayerId": 32801,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32801/CGY_27_Coronato.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Yegor Sharangovich",
-        "number": 17,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 29637,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29637/CGY_17_Sharangovich.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Morgan Frost",
-        "number": 48,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 2814,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2814/CGY_16_Frost.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Adam Klapka",
-        "number": 43,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 34398,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34398/CGY_43__Klapka.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -105,6 +73,38 @@
     ],
     [
       {
+        "name": "Rory Kerins",
+        "number": 6,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 29849,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29849/CGY-Front_2024_.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Morgan Frost",
+        "number": 48,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 2814,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2814/CGY_16_Frost.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Yegor Sharangovich",
+        "number": 17,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 29637,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29637/CGY_17_Sharangovich.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
         "name": "Maxim Tsyplakov",
         "number": 72,
         "position": "LW",
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Rory Kerins",
-        "number": 6,
+        "name": "Adam Klapka",
+        "number": 43,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29849,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29849/CGY-Front_2024_.png",
+        "sourcePlayerId": 34398,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34398/CGY_43__Klapka.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T19:12:02.652Z",
-  "sourceDescription": "DFO Projections",
-  "cachedAtUTC": "2026-12-05T19:35:41.157598+00:00",
+  "sourceUpdatedAt": "2026-12-06T00:25:26.775Z",
+  "sourceDescription": "Amanda Stein",
+  "cachedAtUTC": "2026-12-06T01:54:20.283298+00:00",
   "forwards": [
     [
       {
@@ -146,7 +146,7 @@
         "sourcePlayerId": 2541,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2541/NJD_22_Pesce.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -183,12 +183,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brenden Dillon",
-        "number": 5,
+        "name": "Declan Chisholm",
+        "number": 47,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 1575,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1575/NJD_5_Dillon.png",
+        "sourcePlayerId": 28803,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28803/NJD_47__Chisholm.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -340,7 +340,7 @@
         "sourcePlayerId": 2541,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2541/NJD_22_Pesce.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -446,6 +446,16 @@
       "positionName": "Injured Reserve 5",
       "sourcePlayerId": 2845,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2845/NJD_63_Bratt.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Brett Pesce",
+      "number": 22,
+      "position": "IR6",
+      "positionName": "Injured Reserve 6",
+      "sourcePlayerId": 2541,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2541/NJD_22_Pesce.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

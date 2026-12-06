@@ -1,11 +1,11 @@
 {
   "team": "TBL",
   "teamName": "Tampa Bay Lightning",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30037/TBL-Front_2024_.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30877/TBL-Front_2024_.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-03T14:50:36.537Z",
-  "sourceDescription": "Last Game (2026-12-02)",
-  "cachedAtUTC": "2026-12-05T15:20:50.020134+00:00",
+  "sourceUpdatedAt": "2026-12-05T23:45:11.599Z",
+  "sourceDescription": "Gabby Shirley",
+  "cachedAtUTC": "2026-12-06T01:54:41.011553+00:00",
   "forwards": [
     [
       {
@@ -19,22 +19,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sam O'Reilly",
-        "number": 23,
+        "name": "Brayden Point",
+        "number": 21,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 36872,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
+        "sourcePlayerId": 2456,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2456/TBL_21_Point.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Brayden Point",
-        "number": 21,
+        "name": "Gage Goncalves",
+        "number": 93,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2456,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2456/TBL_21_Point.png",
+        "sourcePlayerId": 32521,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32521/TBL_93_Goncalves.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -73,38 +73,6 @@
     ],
     [
       {
-        "name": "Nick Abruzzese",
-        "number": null,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 30037,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30037/TBL-Front_2024_.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Dominic James",
-        "number": 17,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 32816,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32816/TBL_17__James.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Gage Goncalves",
-        "number": 93,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 32521,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32521/TBL_93_Goncalves.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Jeffrey Viel",
         "number": 28,
         "position": "LW",
@@ -131,6 +99,38 @@
         "positionName": "Right Wing",
         "sourcePlayerId": 2171,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2171/TBL_46__Sabourin.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Dylan Duke",
+        "number": null,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 30877,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30877/TBL-Front_2024_.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Dominic James",
+        "number": 17,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 32816,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32816/TBL_17__James.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Jakob Pelletier",
+        "number": 22,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 28670,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28670/TBL-Front_2024_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,22 +279,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nick Abruzzese",
-        "number": null,
+        "name": "Ilya Mikheyev",
+        "number": 95,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 30037,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30037/TBL-Front_2024_.png",
+        "sourcePlayerId": 30651,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30651/TBL_95__Mikheyev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Sam O'Reilly",
-        "number": 23,
+        "name": "Lucas Mercuri",
+        "number": 75,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 36872,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
+        "sourcePlayerId": 32315,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32315/TBL_75__Mercuri.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -486,6 +486,16 @@
       "positionName": "Injured Reserve 7",
       "sourcePlayerId": 3842,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3842/TBL_71_Cirelli.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Sam O'Reilly",
+      "number": 23,
+      "position": "IR8",
+      "positionName": "Injured Reserve 8",
+      "sourcePlayerId": 36872,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T15:46:49.888Z",
-  "sourceDescription": "Last Game (2026-12-03)",
-  "cachedAtUTC": "2026-12-05T19:36:14.832567+00:00",
+  "sourceUpdatedAt": "2026-12-05T20:12:57.124Z",
+  "sourceDescription": "Mike Vogel",
+  "cachedAtUTC": "2026-12-06T01:54:53.492625+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tom Wilson",
-        "number": 43,
+        "name": "Alex Tuch",
+        "number": 89,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1930,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1930/WSH_43_Wilson.png",
+        "sourcePlayerId": 2739,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2739/WSH_89_Tuch.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alex Tuch",
-        "number": 89,
+        "name": "Tom Wilson",
+        "number": 43,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2739,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2739/WSH_89_Tuch.png",
+        "sourcePlayerId": 1930,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1930/WSH_43_Wilson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Ivan Miroshnichenko",
-        "number": 63,
+        "name": "Ethen Frank",
+        "number": 53,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 33184,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33184/WSH_63__Miroshnichenko.png",
+        "sourcePlayerId": 27817,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27817/WSH_53_Frank.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

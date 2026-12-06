@@ -3,9 +3,9 @@
   "teamName": "Minnesota Wild",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T15:52:18.202Z",
-  "sourceDescription": "Last Game (2026-12-03)",
-  "cachedAtUTC": "2026-12-05T19:35:36.931221+00:00",
+  "sourceUpdatedAt": "2026-12-06T00:36:57.943Z",
+  "sourceDescription": "Michael Russo",
+  "cachedAtUTC": "2026-12-06T01:54:16.107029+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Yakov Trenin",
-        "number": 13,
+        "name": "Nick Foligno",
+        "number": 17,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 3775,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3775/MIN_13_Trenin.png",
+        "sourcePlayerId": 1081,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1081/MIN_71_Foligno.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nick Foligno",
-        "number": 17,
+        "name": "Tyler Pitlick",
+        "number": 19,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1081,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1081/MIN_71_Foligno.png",
+        "sourcePlayerId": 1649,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1649/MIN_19__Pitlick.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -323,12 +323,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Yakov Trenin",
-        "number": 13,
+        "name": "Nico Sturm",
+        "number": 78,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 3775,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3775/MIN_13_Trenin.png",
+        "sourcePlayerId": 27037,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27037/MIN_78_Sturm.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

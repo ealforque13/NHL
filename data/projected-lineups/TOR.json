@@ -3,9 +3,9 @@
   "teamName": "Toronto Maple Leafs",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25263/TOR_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T03:52:41.323Z",
-  "sourceDescription": "Andre Leal",
-  "cachedAtUTC": "2026-12-05T19:36:04.326544+00:00",
+  "sourceUpdatedAt": "2026-12-05T23:46:12.701Z",
+  "sourceDescription": "David Alter",
+  "cachedAtUTC": "2026-12-06T01:54:43.140288+00:00",
   "forwards": [
     [
       {
@@ -41,14 +41,14 @@
     ],
     [
       {
-        "name": "Gavin McKenna",
-        "number": 92,
+        "name": "Dakota Joshua",
+        "number": 81,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 37717,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37717/TOR_92_McKenna.png",
+        "sourcePlayerId": 25020,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "John Tavares",
@@ -227,14 +227,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Gavin McKenna",
-        "number": 92,
+        "name": "William Nylander",
+        "number": 88,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 37717,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37717/TOR_92_McKenna.png",
+        "sourcePlayerId": 2375,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2375/TOR_88_Nylander.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Darren Raddysh",
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "William Nylander",
-        "number": 88,
+        "name": "Dakota Joshua",
+        "number": 81,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2375,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2375/TOR_88_Nylander.png",
+        "sourcePlayerId": 25020,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
