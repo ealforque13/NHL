@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:56:16.578851+00:00",
+  "updatedAt": "2026-12-06T18:48:50.428725+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -34,8 +34,8 @@
     },
     "8475343": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VGK"
     },
     "8475690": {
@@ -50,6 +50,12 @@
       "status": "Injured Reserve",
       "team": "EDM"
     },
+    "8475799": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "NSH"
+    },
     "8475848": {
       "injured": true,
       "description": "Gallagher (lower body) was placed on injured reserve Saturday.",
@@ -58,8 +64,8 @@
     },
     "8475913": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VGK"
     },
     "8476312": {
@@ -76,8 +82,8 @@
     },
     "8476453": {
       "injured": true,
-      "description": "Kucherov (undisclosed) is expected to miss Saturday's game against Ottawa, per Gabby Shirley of the Lightning's official site.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8476456": {
@@ -178,7 +184,7 @@
     },
     "8477506": {
       "injured": true,
-      "description": "out",
+      "description": "Pulock (shoulder) will not return in Monday's home clash against the Avalanche, per Andrew Gross of Newsday.",
       "status": "Out",
       "team": "NYI"
     },
@@ -196,8 +202,8 @@
     },
     "8477940": {
       "injured": true,
-      "description": "Ehlers (lower body) is slated to miss Saturday's game against Toronto, per Walt Ruff of the Hurricanes' official site.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CAR"
     },
     "8477951": {
@@ -244,8 +250,8 @@
     },
     "8478498": {
       "injured": true,
-      "description": "DeBrusk (lower body) won't play in Saturday's game against Dallas.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VAN"
     },
     "8478507": {
@@ -256,20 +262,20 @@
     },
     "8478508": {
       "injured": true,
-      "description": "Trenin (lower body) won't play against Philadelphia on Saturday.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "MIN"
     },
     "8478519": {
       "injured": true,
-      "description": "Cirelli (undisclosed) will not play in Saturday's road clash against the Senators, per Gabby Shirley of the Lightning's official site.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8478569": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "PHI"
     },
     "8478891": {
@@ -280,8 +286,8 @@
     },
     "8479323": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "NYR"
     },
     "8479345": {
@@ -295,6 +301,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "STL"
+    },
+    "8479378": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "NYI"
     },
     "8479385": {
       "injured": true,
@@ -328,8 +340,8 @@
     },
     "8479977": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "UTA"
     },
     "8479981": {
@@ -340,8 +352,8 @@
     },
     "8479992": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "DET"
     },
     "8480078": {
@@ -364,8 +376,8 @@
     },
     "8480830": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CAR"
     },
     "8480831": {
@@ -440,10 +452,16 @@
       "status": "Out",
       "team": "MTL"
     },
-    "8482171": {
+    "8482148": {
       "injured": true,
       "description": "out",
       "status": "Out",
+      "team": "PIT"
+    },
+    "8482171": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "DET"
     },
     "8482259": {
@@ -472,14 +490,14 @@
     },
     "8482747": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CGY"
     },
     "8482768": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "COL"
     },
     "8482896": {
@@ -505,6 +523,12 @@
       "description": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.",
       "status": "Injured Reserve",
       "team": "TBL"
+    },
+    "8483450": {
+      "injured": true,
+      "description": "Greene (illness) likely won't play against Edmonton Sunday, per Mark Lazerus of The Athletic.",
+      "status": "Out",
+      "team": "CHI"
     },
     "8483466": {
       "injured": true,
@@ -568,8 +592,8 @@
     },
     "8484770": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8484798": {
@@ -598,8 +622,8 @@
     },
     "8486067": {
       "injured": true,
-      "description": "McKenna (upper body) won't play against Carolina on Saturday.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TOR"
     }
   }
