@@ -1,6 +1,6 @@
 {
   "team": "TBL",
-  "updatedAt": "2026-12-05T11:07:47.802149+00:00",
+  "updatedAt": "2026-12-06T11:03:14.228326+00:00",
   "players": [
     {
       "id": 8476883,
@@ -67,6 +67,14 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8482663,
+      "name": "Dylan Duke",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482663.png",
+      "number": 53,
+      "organizationGroup": "NHL"
+    },
+    {
       "id": 8482929,
       "name": "Emil Lilleberg",
       "position": "D",
@@ -112,6 +120,14 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8477404.png",
       "number": 59,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8481592,
+      "name": "Jakob Pelletier",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481592.png",
+      "number": 22,
       "organizationGroup": "NHL"
     },
     {
@@ -209,15 +225,6 @@
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8476878.png",
       "number": 28,
       "organizationGroup": "NHL"
-    },
-    {
-      "id": 8482663,
-      "name": "Dylan Duke",
-      "position": "L",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482663.png",
-      "number": 53,
-      "organizationGroup": "AHL",
-      "currentClub": "Syracuse Crunch"
     },
     {
       "id": 8484173,

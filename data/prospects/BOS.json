@@ -1,6 +1,6 @@
 {
   "team": "BOS",
-  "updatedAt": "2026-12-05T11:07:16.316813+00:00",
+  "updatedAt": "2026-12-06T11:02:56.514037+00:00",
   "players": [
     {
       "id": 8479999,
@@ -163,14 +163,6 @@
       "organizationGroup": "NHL"
     },
     {
-      "id": 8482213,
-      "name": "Riley Duran",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482213.png",
-      "number": 62,
-      "organizationGroup": "NHL"
-    },
-    {
       "id": 8476374,
       "name": "Sean Kuraly",
       "position": "C",
@@ -255,6 +247,14 @@
       "number": "",
       "organizationGroup": "Prospects",
       "currentClub": "Wheeling Nailers"
+    },
+    {
+      "id": 8482213,
+      "name": "Riley Duran",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482213.png",
+      "number": 62,
+      "organizationGroup": "Prospects"
     },
     {
       "id": 8484467,

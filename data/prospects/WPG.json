@@ -1,6 +1,6 @@
 {
   "team": "WPG",
-  "updatedAt": "2026-12-05T11:07:51.409927+00:00",
+  "updatedAt": "2026-12-06T11:03:15.833209+00:00",
   "players": [
     {
       "id": 8476392,
@@ -99,6 +99,14 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8480950,
+      "name": "Ilya Lyubushkin",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480950.png",
+      "number": "",
+      "organizationGroup": "NHL"
+    },
+    {
       "id": 8482765,
       "name": "Isak Rosen",
       "position": "R",
@@ -160,14 +168,6 @@
       "position": "G",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482076.png",
       "number": 35,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8475799,
-      "name": "Nino Niederreiter",
-      "position": "R",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8475799.png",
-      "number": 62,
       "organizationGroup": "NHL"
     },
     {
