@@ -3,9 +3,9 @@
   "teamName": "Vancouver Canucks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28385/VAN_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T13:50:36.507Z",
-  "sourceDescription": "Jeff Paterson",
-  "cachedAtUTC": "2026-12-06T01:54:47.282601+00:00",
+  "sourceUpdatedAt": "2026-12-06T02:44:38.352Z",
+  "sourceDescription": "Brendan Batchelor",
+  "cachedAtUTC": "2026-12-06T02:56:44.474150+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Jake DeBrusk",
-        "number": 74,
+        "name": "Paul Cotter",
+        "number": 47,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2490,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2490/VAN_74_DeBrusk.png",
+        "sourcePlayerId": 27620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Paul Cotter",
-        "number": 47,
+        "name": "Arshdeep Bains",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 27620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
+        "sourcePlayerId": 28969,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28969/VAN_13__Bains.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Jake DeBrusk",
-        "number": 74,
+        "name": "Paul Cotter",
+        "number": 47,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2490,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2490/VAN_74_DeBrusk.png",
+        "sourcePlayerId": 27620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Paul Cotter",
-        "number": 47,
+        "name": "Arshdeep Bains",
+        "number": null,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 27620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
+        "sourcePlayerId": 28969,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28969/VAN_13__Bains.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -446,6 +446,16 @@
       "positionName": "Injured Reserve 3",
       "sourcePlayerId": 2811,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2811/VAN_77__Chytil.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Jake DeBrusk",
+      "number": 74,
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
+      "sourcePlayerId": 2490,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2490/VAN_74_DeBrusk.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     },
