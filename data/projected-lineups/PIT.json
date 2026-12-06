@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T18:41:22.400Z",
-  "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-12-06T18:55:18.553854+00:00",
+  "sourceUpdatedAt": "2026-12-06T19:44:18.971Z",
+  "sourceDescription": "@penguins",
+  "cachedAtUTC": "2026-12-06T19:58:44.432368+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Tommy Novak",
-        "number": 18,
+        "name": "Rutger McGroarty",
+        "number": 2,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 26595,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
+        "sourcePlayerId": 33262,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33262/PIT_2_McGroarty.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -73,32 +73,32 @@
     ],
     [
       {
-        "name": "Rutger McGroarty",
-        "number": 2,
+        "name": "Ville Koivunen",
+        "number": 41,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 33262,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33262/PIT_2_McGroarty.png",
+        "sourcePlayerId": 34677,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Tommy Novak",
+        "number": 18,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 26595,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Avery Hayes",
         "number": null,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 29767,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29767/PIT_85_Hayes.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Ville Koivunen",
-        "number": 41,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34677,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
+        "sourcePlayerId": 29767,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29767/PIT_85_Hayes.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -161,12 +161,12 @@
     ],
     [
       {
-        "name": "Spencer Stastney",
-        "number": 24,
+        "name": "Declan Carlile",
+        "number": 72,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 28862,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28862/PIT_24__Stastney.png",
+        "sourcePlayerId": 30124,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30124/PIT_72__Carlile.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Spencer Stastney",
-        "number": 24,
+        "name": "Kris Letang",
+        "number": 58,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 28862,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28862/PIT_24__Stastney.png",
+        "sourcePlayerId": 1233,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1233/PIT_58_Letang.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
