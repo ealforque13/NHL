@@ -3,9 +3,9 @@
   "teamName": "Calgary Flames",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29849/CGY-Front_2024_.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T20:10:45.854Z",
-  "sourceDescription": "Ryan Pike",
-  "cachedAtUTC": "2026-12-06T14:57:19.626292+00:00",
+  "sourceUpdatedAt": "2026-12-06T14:59:33.713Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T15:51:49.677364+00:00",
   "forwards": [
     [
       {
@@ -139,12 +139,12 @@
   "defense": [
     [
       {
-        "name": "Jacob Middleton",
-        "number": 5,
+        "name": "Joel Hanley",
+        "number": 44,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 22822,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/22822/CGY_55_Middleton.png",
+        "sourcePlayerId": 2605,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2605/CGY_44_Hanley.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,12 +161,12 @@
     ],
     [
       {
-        "name": "Joel Hanley",
-        "number": 44,
+        "name": "Jacob Middleton",
+        "number": 5,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2605,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2605/CGY_44_Hanley.png",
+        "sourcePlayerId": 22822,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/22822/CGY_55_Middleton.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Maxim Tsyplakov",
-        "number": 72,
+        "name": "Rory Kerins",
+        "number": 6,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 38122,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38122/CGY_72_Tsyplakov.png",
+        "sourcePlayerId": 29849,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29849/CGY-Front_2024_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

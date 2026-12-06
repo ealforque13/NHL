@@ -3,9 +3,9 @@
   "teamName": "Colorado Avalanche",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T00:03:31.894Z",
-  "sourceDescription": "Colorado Avalanche",
-  "cachedAtUTC": "2026-12-06T14:57:23.790466+00:00",
+  "sourceUpdatedAt": "2026-12-06T15:25:28.566Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T15:51:54.241666+00:00",
   "forwards": [
     [
       {
@@ -247,12 +247,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Beckman",
-        "number": null,
+        "name": "Martin Necas",
+        "number": 88,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 30436,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
+        "sourcePlayerId": 2804,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2804/COL_88_Necas.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

@@ -3,9 +3,9 @@
   "teamName": "Vancouver Canucks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28385/VAN_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T02:44:38.352Z",
-  "sourceDescription": "Brendan Batchelor",
-  "cachedAtUTC": "2026-12-06T14:58:07.511353+00:00",
+  "sourceUpdatedAt": "2026-12-06T15:40:16.394Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T15:52:38.101049+00:00",
   "forwards": [
     [
       {
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Paul Cotter",
-        "number": 47,
+        "name": "Liam Ohgren",
+        "number": 92,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 27620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
+        "sourcePlayerId": 36367,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36367/VAN_92__Ohgren.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

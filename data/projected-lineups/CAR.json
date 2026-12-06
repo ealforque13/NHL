@@ -3,9 +3,9 @@
   "teamName": "Carolina Hurricanes",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T00:02:08.994Z",
-  "sourceDescription": "Hurricanes PR",
-  "cachedAtUTC": "2026-12-06T14:57:15.423895+00:00",
+  "sourceUpdatedAt": "2026-12-06T15:28:45.818Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T15:51:45.452903+00:00",
   "forwards": [
     [
       {
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Seth Jarvis",
-        "number": 24,
+        "name": "Jordan Staal",
+        "number": 11,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 29549,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29549/CAR_24_Jarvis.png",
+        "sourcePlayerId": 1246,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1246/CAR_11_Staal.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jordan Staal",
-        "number": 11,
+        "name": "Mark Jankowski",
+        "number": 77,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 1246,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1246/CAR_11_Staal.png",
+        "sourcePlayerId": 2711,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2711/CAR_77_Jankowski.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sean Walker",
-        "number": 26,
+        "name": "Seth Jarvis",
+        "number": 24,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 4829,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4829/CAR_26_Walker.png",
+        "sourcePlayerId": 29549,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29549/CAR_24_Jarvis.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

@@ -3,9 +3,9 @@
   "teamName": "Los Angeles Kings",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T02:40:50.829Z",
-  "sourceDescription": "Zach Dooley",
-  "cachedAtUTC": "2026-12-06T14:57:34.143803+00:00",
+  "sourceUpdatedAt": "2026-12-06T15:34:47.632Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T15:52:04.683970+00:00",
   "forwards": [
     [
       {
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alex Turcotte",
-        "number": 15,
+        "name": "Joel Armia",
+        "number": 40,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 30420,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30420/LAK_15_Turcotte.png",
+        "sourcePlayerId": 1952,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1952/LAK_40_Armia.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

@@ -3,9 +3,9 @@
   "teamName": "Dallas Stars",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T02:45:50.121Z",
-  "sourceDescription": "Mike Heika",
-  "cachedAtUTC": "2026-12-06T14:57:25.861825+00:00",
+  "sourceUpdatedAt": "2026-12-06T15:39:35.209Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T15:51:56.343722+00:00",
   "forwards": [
     [
       {
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Kyle Burroughs",
-        "number": 28,
+        "name": "Esa Lindell",
+        "number": 23,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 3758,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3758/DAL_28__Burroughs.png",
+        "sourcePlayerId": 2517,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2517/DAL_23_Lindell.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

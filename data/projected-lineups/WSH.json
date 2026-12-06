@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T20:12:57.124Z",
-  "sourceDescription": "Mike Vogel",
-  "cachedAtUTC": "2026-12-06T14:58:13.759725+00:00",
+  "sourceUpdatedAt": "2026-12-06T14:58:20.323Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T15:52:44.442952+00:00",
   "forwards": [
     [
       {
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Timothy Liljegren",
-        "number": 37,
+        "name": "Cole Hutson",
+        "number": null,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2805,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2805/WSH_27__Liljegren.png",
+        "sourcePlayerId": 37137,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37137/WSH_44__Hutson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

@@ -3,9 +3,9 @@
   "teamName": "Utah Mammoth",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36879/UTH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T02:41:58.923Z",
-  "sourceDescription": "Utah Mammoth",
-  "cachedAtUTC": "2026-12-06T14:58:05.432853+00:00",
+  "sourceUpdatedAt": "2026-12-06T15:34:00.366Z",
+  "sourceDescription": "Last Game (2026-12-05)",
+  "cachedAtUTC": "2026-12-06T15:52:36.026818+00:00",
   "forwards": [
     [
       {
@@ -139,44 +139,44 @@
   "defense": [
     [
       {
-        "name": "Dmitri Simashev",
-        "number": 26,
+        "name": "MacKenzie Weegar",
+        "number": 52,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 38458,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38458/UTA_26__Simashev.png",
+        "sourcePlayerId": 2777,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2777/UTA_52__Weegar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "MacKenzie Weegar",
-        "number": 52,
+        "name": "Zac Jones",
+        "number": 15,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2777,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2777/UTA_52__Weegar.png",
+        "sourcePlayerId": 30457,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30457/UTA_15__Jones.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Zac Jones",
-        "number": 15,
+        "name": "Nick DeSimone",
+        "number": 57,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 30457,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30457/UTA_15__Jones.png",
+        "sourcePlayerId": 2886,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2886/UTH_57_DeSimone.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Andrew Peeke",
-        "number": 20,
+        "name": "Dmitri Simashev",
+        "number": 26,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 27242,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27242/UTA_20__Peeke.png",
+        "sourcePlayerId": 38458,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38458/UTA_26__Simashev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nick DeSimone",
-        "number": 57,
+        "name": "Andrew Peeke",
+        "number": 20,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2886,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2886/UTH_57_DeSimone.png",
+        "sourcePlayerId": 27242,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27242/UTA_20__Peeke.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Yegor Borikov",
-        "number": 65,
+        "name": "Lawson Crouse",
+        "number": 67,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 38905,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTA_65__Borikov.png",
+        "sourcePlayerId": 2476,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2476/UTH_67_Crouse.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
