@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:50:12.486155+00:00",
+  "updatedAt": "2026-12-06T01:03:33.212957+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -31,6 +31,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "MTL"
+    },
+    "8475343": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "VGK"
     },
     "8475690": {
       "injured": true,
@@ -152,6 +158,12 @@
       "status": "Injured Reserve",
       "team": "TOR"
     },
+    "8477488": {
+      "injured": true,
+      "description": "Pesce sustained an injury to his throat in Saturday's game versus the Penguins, and he was taken to the hospital after the contest, Amanda Stein of the Devils' official site reports.",
+      "status": "Day-To-Day",
+      "team": "NJD"
+    },
     "8477492": {
       "injured": true,
       "description": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site.",
@@ -230,6 +242,12 @@
       "status": "Injured Reserve",
       "team": "UTA"
     },
+    "8478508": {
+      "injured": true,
+      "description": "Trenin (lower body) won't play against Philadelphia on Saturday.",
+      "status": "Out",
+      "team": "MIN"
+    },
     "8478519": {
       "injured": true,
       "description": "Cirelli (undisclosed) will not play in Saturday's road clash against the Senators, per Gabby Shirley of the Lightning's official site.",
@@ -250,8 +268,8 @@
     },
     "8479323": {
       "injured": true,
-      "description": "Fox didn't participate in Friday's practice session due to an upper-body injury, Vince Z. Mercogliano of The Athletic reports.",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "NYR"
     },
     "8479345": {
@@ -298,8 +316,8 @@
     },
     "8479977": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "UTA"
     },
     "8479981": {
@@ -313,12 +331,6 @@
       "description": "out",
       "status": "Out",
       "team": "DET"
-    },
-    "8480039": {
-      "injured": true,
-      "description": "out",
-      "status": "Out",
-      "team": "COL"
     },
     "8480078": {
       "injured": true,
@@ -334,8 +346,8 @@
     },
     "8480807": {
       "injured": true,
-      "description": "Samuelsson (lower body) won't play Friday versus the Canucks and is slated to miss at least one month, Mike Harrington of The Buffalo News reports.",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "BUF"
     },
     "8480830": {
@@ -400,7 +412,7 @@
     },
     "8481604": {
       "injured": true,
-      "description": "Dorofeyev (lower body) was put on injured reserve Saturday, per Mollie Walker of the New York Post.",
+      "description": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post.",
       "status": "Injured Reserve",
       "team": "NYR"
     },
@@ -448,20 +460,14 @@
     },
     "8482747": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "CGY"
-    },
-    "8482765": {
-      "injured": true,
-      "description": "Rosen is slated to be a game-time decision Saturday versus Vegas, per Mitchell Clinton of the Jets' official site.",
-      "status": "Injured Reserve",
-      "team": "WPG"
     },
     "8482768": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "COL"
     },
     "8482896": {
@@ -520,7 +526,7 @@
     },
     "8483695": {
       "injured": true,
-      "description": "out",
+      "description": "Lombardi will miss some time due to a concussion, the team announced Saturday.",
       "status": "Out",
       "team": "NJD"
     },
@@ -574,8 +580,8 @@
     },
     "8486067": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "McKenna (upper body) won't play against Carolina on Saturday.",
+      "status": "Out",
       "team": "TOR"
     }
   }
