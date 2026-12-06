@@ -3,9 +3,9 @@
   "teamName": "Montreal Canadiens",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T13:47:10.879Z",
-  "sourceDescription": "Last Game (2026-12-06)",
-  "cachedAtUTC": "2026-12-06T22:51:42.396986+00:00",
+  "sourceUpdatedAt": "2026-12-06T23:42:10.700Z",
+  "sourceDescription": "J-F Chaumont",
+  "cachedAtUTC": "2026-12-06T23:49:46.833957+00:00",
   "forwards": [
     [
       {
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ivan Demidov",
-        "number": null,
+        "name": "Alexandre Texier",
+        "number": 85,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38445,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38445/MTL_93_Demidov.png",
+        "sourcePlayerId": 4759,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4759/MTL_85__Texier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Owen Beck",
-        "number": null,
+        "name": "Florian Xhekaj",
+        "number": 63,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 33212,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33212/MTL_62_Beck_2_.png",
+        "sourcePlayerId": 37772,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37772/MTL_63__Xhekaj.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alexandre Texier",
-        "number": 85,
+        "name": "Owen Beck",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4759,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4759/MTL_85__Texier.png",
+        "sourcePlayerId": 33212,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33212/MTL_62_Beck_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ivan Demidov",
-        "number": null,
+        "name": "Juraj Slafkovsky",
+        "number": 20,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 38445,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38445/MTL_93_Demidov.png",
+        "sourcePlayerId": 35721,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35721/MTL_20_Slafkovsky.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -269,22 +269,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Oliver Kapanen",
-        "number": null,
+        "name": "Phillip Danault",
+        "number": 24,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 34678,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34678/MTL_91__Kapanen.png",
+        "sourcePlayerId": 1846,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1846/MTL_24__Danault.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Juraj Slafkovsky",
-        "number": 20,
+        "name": "Oliver Kapanen",
+        "number": null,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 35721,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35721/MTL_20_Slafkovsky.png",
+        "sourcePlayerId": 34678,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34678/MTL_91__Kapanen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -456,6 +456,16 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 31240,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31240/MTL_76_Bolduc.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Ivan Demidov",
+      "number": null,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 38445,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38445/MTL_93_Demidov.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

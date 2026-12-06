@@ -3,9 +3,9 @@
   "teamName": "Chicago Blackhawks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2174/CHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T15:54:30.124Z",
-  "sourceDescription": "Charlie Roumeliotis",
-  "cachedAtUTC": "2026-12-06T22:51:25.614201+00:00",
+  "sourceUpdatedAt": "2026-12-06T23:38:54.073Z",
+  "sourceDescription": "Mark Lazerus",
+  "cachedAtUTC": "2026-12-06T23:49:29.440802+00:00",
   "forwards": [
     [
       {
@@ -149,34 +149,34 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Wyatt Kaiser",
-        "number": null,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 37913,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37913/CHI_44_Kaiser.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Ian Cole",
-        "number": 28,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 1313,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1313/CHI_28__Cole.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Sam Rinzel",
         "number": 6,
         "position": "RD",
         "positionName": "Right Defense",
         "sourcePlayerId": 34789,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34789/CHI_6_Rinzel.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Wyatt Kaiser",
+        "number": null,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 37913,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37913/CHI_44_Kaiser.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Ian Cole",
+        "number": 28,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 1313,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1313/CHI_28__Cole.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
