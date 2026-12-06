@@ -3,9 +3,9 @@
   "teamName": "San Jose Sharks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35083/SJS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-04T21:44:50.428Z",
-  "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-12-06T19:58:48.652023+00:00",
+  "sourceUpdatedAt": "2026-12-06T20:08:42.896Z",
+  "sourceDescription": "San Jose Sharks",
+  "cachedAtUTC": "2026-12-06T20:54:26.102514+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Mason Marchment",
-        "number": 27,
+        "name": "Cameron Lund",
+        "number": 46,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2855,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2855/SJS_27__Marchment.png",
+        "sourcePlayerId": 33773,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33773/SJS_46_Lund.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Cameron Lund",
-        "number": 46,
+        "name": "Adam Gaudette",
+        "number": 81,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 33773,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33773/SJS_46_Lund.png",
+        "sourcePlayerId": 4646,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4646/SJS_81_Gaudette.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Mason Marchment",
-        "number": 27,
+        "name": "Kiefer Sherwood",
+        "number": 44,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2855,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2855/SJS_27__Marchment.png",
+        "sourcePlayerId": 4675,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4675/SJS_44__Sherwood.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Kiefer Sherwood",
-        "number": 44,
+        "name": "Adam Gaudette",
+        "number": 81,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 4675,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4675/SJS_44__Sherwood.png",
+        "sourcePlayerId": 4646,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4646/SJS_81_Gaudette.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -437,6 +437,16 @@
       "sourcePlayerId": 35083,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35083/SJS_Frnt.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Mason Marchment",
+      "number": 27,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 2855,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2855/SJS_27__Marchment.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
