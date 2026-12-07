@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:48:50.428725+00:00",
+  "updatedAt": "2026-12-07T01:06:09.028881+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -52,8 +52,8 @@
     },
     "8475799": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "NSH"
     },
     "8475848": {
@@ -136,13 +136,13 @@
     },
     "8477402": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Buchnevich (upper body) won't play against Nashville on Sunday, according to Lou Korac of NHL.com.",
+      "status": "Out",
       "team": "STL"
     },
     "8477406": {
       "injured": true,
-      "description": "Janmark (undisclosed) does not have a timetable for his return from injury.",
+      "description": "Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint.",
       "status": "Injured Reserve",
       "team": "EDM"
     },
@@ -220,7 +220,7 @@
     },
     "8477998": {
       "injured": true,
-      "description": "out",
+      "description": "Foegele is out indefinitely due to a fractured jaw, according to Bruce Garrioch of Postmedia on Sunday.",
       "status": "Out",
       "team": "OTT"
     },
@@ -229,12 +229,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "TBL"
-    },
-    "8478421": {
-      "injured": true,
-      "description": "Greer (upper body) was spotted in a non-contact jersey during Tuesday's morning skate, per Derek Lee of The Hockey News.",
-      "status": "Injured Reserve",
-      "team": "ANA"
     },
     "8478465": {
       "injured": true,
@@ -283,6 +277,12 @@
       "description": "Appleton (undisclosed) was placed on injured reserve Friday.",
       "status": "Injured Reserve",
       "team": "DET"
+    },
+    "8478975": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "SJS"
     },
     "8479323": {
       "injured": true,
@@ -607,6 +607,12 @@
       "description": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months.",
       "status": "Injured Reserve",
       "team": "SEA"
+    },
+    "8484984": {
+      "injured": true,
+      "description": "Demidov is being held out of Sunday's game against the Senators as a precautionary measure, Marco D'Amico of BPM Sports reports.",
+      "status": "Out",
+      "team": "MTL"
     },
     "8484994": {
       "injured": true,
