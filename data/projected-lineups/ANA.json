@@ -3,9 +3,9 @@
   "teamName": "Anaheim Ducks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38136/ANA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-07T00:39:06.475Z",
+  "sourceUpdatedAt": "2026-12-07T05:20:36.931Z",
   "sourceDescription": "Derek Lee",
-  "cachedAtUTC": "2026-12-07T02:42:04.464781+00:00",
+  "cachedAtUTC": "2026-12-07T07:40:37.523122+00:00",
   "forwards": [
     [
       {
@@ -90,7 +90,7 @@
         "sourcePlayerId": 32021,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32021/ANA_42_Washe_2_.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Judd Caulfield",
@@ -320,7 +320,7 @@
         "sourcePlayerId": 32021,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32021/ANA_42_Washe_2_.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Alex Killorn",
@@ -418,5 +418,16 @@
       "gameTimeDecision": false
     }
   ],
-  "injuries": []
+  "injuries": [
+    {
+      "name": "Tim Washe",
+      "number": null,
+      "position": "IR1",
+      "positionName": "Injured Reserve 1",
+      "sourcePlayerId": 32021,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32021/ANA_42_Washe_2_.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    }
+  ]
 }
