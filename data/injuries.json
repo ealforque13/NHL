@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:06:09.028881+00:00",
+  "updatedAt": "2026-12-07T07:35:14.295153+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -356,6 +356,12 @@
       "status": "Day-To-Day",
       "team": "DET"
     },
+    "8480064": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "BUF"
+    },
     "8480078": {
       "injured": true,
       "description": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
@@ -610,7 +616,7 @@
     },
     "8484984": {
       "injured": true,
-      "description": "Demidov is being held out of Sunday's game against the Senators as a precautionary measure, Marco D'Amico of BPM Sports reports.",
+      "description": "Head coach Martin St-Louis said after Sunday's game against the Senators that Demidov (undisclosed) is dealing with a minor injury and is considered day-to-day, Marco D'Amico of BPM Sports reports.",
       "status": "Out",
       "team": "MTL"
     },
@@ -619,6 +625,12 @@
       "description": "Head coach Ryan Warsofsky said Sunday that Chernyshov (upper body) is not close to returning to game action, per Curtis Pashelka of The San Jose Mercury News.",
       "status": "Injured Reserve",
       "team": "SJS"
+    },
+    "8485512": {
+      "injured": true,
+      "description": "Washe was limited to one shift in the third period during Sunday's game against the Jets due to a cut on his leg, Zach Cavanagh of The Sporting Tribune reports.",
+      "status": "Day-To-Day",
+      "team": "ANA"
     },
     "8485957": {
       "injured": true,
