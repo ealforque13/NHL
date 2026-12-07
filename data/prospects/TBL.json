@@ -1,6 +1,6 @@
 {
   "team": "TBL",
-  "updatedAt": "2026-12-06T11:03:14.228326+00:00",
+  "updatedAt": "2026-12-07T11:21:09.004252+00:00",
   "players": [
     {
       "id": 8476883,
@@ -64,14 +64,6 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8483752.png",
       "number": 17,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8482663,
-      "name": "Dylan Duke",
-      "position": "L",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482663.png",
-      "number": 53,
       "organizationGroup": "NHL"
     },
     {
@@ -252,6 +244,14 @@
       "number": "",
       "organizationGroup": "Prospects",
       "currentClub": "Dynamo Moskva"
+    },
+    {
+      "id": 8482663,
+      "name": "Dylan Duke",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482663.png",
+      "number": 53,
+      "organizationGroup": "Prospects"
     },
     {
       "id": 8483692,

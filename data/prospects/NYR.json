@@ -1,6 +1,6 @@
 {
   "team": "NYR",
-  "updatedAt": "2026-12-06T11:03:08.569131+00:00",
+  "updatedAt": "2026-12-07T11:21:02.045180+00:00",
   "players": [
     {
       "id": 8479323,
@@ -216,6 +216,14 @@
       "position": "L",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481789.png",
       "number": 24,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8475765,
+      "name": "Vladimir Tarasenko",
+      "position": "R",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475765.png",
+      "number": 91,
       "organizationGroup": "NHL"
     },
     {
