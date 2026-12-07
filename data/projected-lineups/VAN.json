@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-06T15:40:16.394Z",
   "sourceDescription": "Last Game (2026-12-05)",
-  "cachedAtUTC": "2026-12-07T12:04:25.798548+00:00",
+  "cachedAtUTC": "2026-12-07T13:26:14.813308+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Kevin Lankinen",
-      "number": 32,
+      "name": "Leevi Merilainen",
+      "number": 31,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 4757,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4757/VAN_32_Lankinen.png",
+      "sourcePlayerId": 34600,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34600/VAN_31__Merilainen.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Leevi Merilainen",
-      "number": 31,
+      "name": "Kevin Lankinen",
+      "number": 32,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 34600,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34600/VAN_31__Merilainen.png",
+      "sourcePlayerId": 4757,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4757/VAN_32_Lankinen.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
