@@ -3,9 +3,9 @@
   "teamName": "Seattle Kraken",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31585/SEA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T02:58:07.702Z",
-  "sourceDescription": "Seattle Kraken",
-  "cachedAtUTC": "2026-12-06T23:50:04.293191+00:00",
+  "sourceUpdatedAt": "2026-12-07T00:58:22.448Z",
+  "sourceDescription": "@EmeraldCityHky",
+  "cachedAtUTC": "2026-12-07T01:16:27.496169+00:00",
   "forwards": [
     [
       {
@@ -104,6 +104,16 @@
       }
     ],
     [
+      {
+        "name": "Jani Nyman",
+        "number": 38,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 36373,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36373/SEA_38__Nyman.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
       {
         "name": "Ben Meyers",
         "number": 59,
@@ -388,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Joey Daccord",
-      "number": 35,
+      "name": "Nikke Kokko",
+      "number": null,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 23589,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23589/SEA_35_Daccord.png",
+      "sourcePlayerId": 36358,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36358/SEA_Frnt.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Nikke Kokko",
-      "number": null,
+      "name": "Joey Daccord",
+      "number": 35,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 36358,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36358/SEA_Frnt.png",
+      "sourcePlayerId": 23589,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23589/SEA_35_Daccord.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
