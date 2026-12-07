@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-07T13:13:57.889962+00:00",
+  "updatedAt": "2026-12-07T19:06:24.216804+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
       "injured": true,
-      "description": "Kane (foot) was placed on injured reserve Friday, per the NHL media site.",
+      "description": "Kane (lower body) will not be with the Blackhawks for their upcoming two-game road trip, CHGO Blackhawks reports Monday.",
       "status": "Injured Reserve",
       "team": "CHI"
     },
@@ -14,15 +14,9 @@
       "status": "Injured Reserve",
       "team": "NYI"
     },
-    "8475167": {
-      "injured": true,
-      "description": "Hedman (undisclosed) isn't expected to play Saturday versus Ottawa, per Gabby Shirley of the Lightning's official site.",
-      "status": "Injured Reserve",
-      "team": "TBL"
-    },
     "8475168": {
       "injured": true,
-      "description": "Duchene will be out for approximately three months after undergoing surgery to repair a core injury, the team announced Monday.",
+      "description": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
       "status": "Injured Reserve",
       "team": "DAL"
     },
@@ -52,13 +46,13 @@
     },
     "8475799": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "NSH"
     },
     "8475848": {
       "injured": true,
-      "description": "Gallagher (lower body) was placed on injured reserve Saturday.",
+      "description": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
       "status": "Injured Reserve",
       "team": "VAN"
     },
@@ -82,8 +76,8 @@
     },
     "8476453": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Kucherov (upper body) will not play in Monday's clash with Columbus, Benjamin Pierce of the Lightning's official site reports.",
+      "status": "Out",
       "team": "TBL"
     },
     "8476456": {
@@ -112,7 +106,7 @@
     },
     "8476889": {
       "injured": true,
-      "description": "Faksa (lower body) was placed on injured reserve Wednesday, retroactive to Dec. 1.",
+      "description": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
       "status": "Injured Reserve",
       "team": "DAL"
     },
@@ -136,8 +130,8 @@
     },
     "8477402": {
       "injured": true,
-      "description": "Buchnevich (upper body) won't play against Nashville on Sunday, according to Lou Korac of NHL.com.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "STL"
     },
     "8477406": {
@@ -166,8 +160,8 @@
     },
     "8477488": {
       "injured": true,
-      "description": "Pesce sustained an injury to his throat in Saturday's game versus the Penguins, and he was taken to the hospital after the contest, Amanda Stein of the Devils' official site reports.",
-      "status": "Day-To-Day",
+      "description": "Pesce (throat) won't play against the Rangers on Monday.",
+      "status": "Out",
       "team": "NJD"
     },
     "8477492": {
@@ -196,7 +190,7 @@
     },
     "8477903": {
       "injured": true,
-      "description": "Hathaway (lower body) is expected to miss the next 1-3 weeks, George Richards of Florida Hockey Now reports Saturday.",
+      "description": "Head coach Paul Maurice said Monday that Hathaway (lower body) is closing in on a return, Jameson Olive of the Panthers' official site reports.",
       "status": "Out",
       "team": "FLA"
     },
@@ -244,8 +238,8 @@
     },
     "8478498": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "DeBrusk (upper body) is day-to-day and won't play against Washington on Monday, per Canucks play-by-play announcer Brendan Batchelor.",
+      "status": "Out",
       "team": "VAN"
     },
     "8478507": {
@@ -262,8 +256,8 @@
     },
     "8478519": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8478569": {
@@ -280,15 +274,9 @@
     },
     "8478975": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
-      "team": "SJS"
-    },
-    "8479323": {
-      "injured": true,
       "description": "day-to-day",
       "status": "Day-To-Day",
-      "team": "NYR"
+      "team": "SJS"
     },
     "8479345": {
       "injured": true,
@@ -298,14 +286,14 @@
     },
     "8479346": {
       "injured": true,
-      "description": "ir",
+      "description": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
       "status": "Injured Reserve",
       "team": "STL"
     },
     "8479378": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "NYI"
     },
     "8479385": {
@@ -352,8 +340,8 @@
     },
     "8479992": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Rasmussen (lower body) will miss at least one week, per Ansar Khan of MLive.com on Monday.",
+      "status": "Out",
       "team": "DET"
     },
     "8480064": {
@@ -418,7 +406,7 @@
     },
     "8481006": {
       "injured": true,
-      "description": "Tucker had arthroscopic knee surgery and will be re-assessed in six weeks, the team announced Wednesday.",
+      "description": "Tucker (knee) is considered week-to-week, per Lou Korac of NHL.com on Monday.",
       "status": "Injured Reserve",
       "team": "STL"
     },
@@ -430,7 +418,7 @@
     },
     "8481524": {
       "injured": true,
-      "description": "Byram (upper body) didn't accompany his teammates on Chicago's three-game road trip, per Mark Lazerus of The Athletic on Saturday.",
+      "description": "Byram (upper body) will not be with the Blackhawks for their upcoming two-game road trip, Tracey Myers of NHL.com reports Monday.",
       "status": "Injured Reserve",
       "team": "CHI"
     },
@@ -454,21 +442,15 @@
     },
     "8482087": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "MTL"
     },
     "8482148": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
-      "team": "PIT"
-    },
-    "8482171": {
-      "injured": true,
       "description": "day-to-day",
       "status": "Day-To-Day",
-      "team": "DET"
+      "team": "PIT"
     },
     "8482259": {
       "injured": true,
@@ -502,8 +484,8 @@
     },
     "8482768": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Svechkov (lower body) won't play against the Islanders on Monday, according to Corey Masisak of The Denver Post.",
+      "status": "Out",
       "team": "COL"
     },
     "8482896": {
@@ -514,13 +496,13 @@
     },
     "8482929": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "TBL"
     },
     "8483425": {
       "injured": true,
-      "description": "Bichsel (lower body) was placed on injured reserve Saturday.",
+      "description": "Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports.",
       "status": "Injured Reserve",
       "team": "DAL"
     },
@@ -532,13 +514,13 @@
     },
     "8483450": {
       "injured": true,
-      "description": "Greene (illness) likely won't play against Edmonton Sunday, per Mark Lazerus of The Athletic.",
-      "status": "Out",
+      "description": "The Blackhawks announced Monday that Greene is still dealing with an illness but will travel with the team ahead of Tuesday's game against Pittsburgh, Tracey Myers of NHL.com reports.",
+      "status": "Day-To-Day",
       "team": "CHI"
     },
     "8483466": {
       "injured": true,
-      "description": "Korchinski (undisclosed) will miss some time with the injury he sustained Friday against the Blues, Ben Pope of the Chicago Sun-Times reports.",
+      "description": "Korchinski (upper body) was placed on injured reserve Monday.",
       "status": "Out",
       "team": "CHI"
     },
@@ -596,16 +578,22 @@
       "status": "Injured Reserve",
       "team": "NYR"
     },
+    "8484287": {
+      "injured": true,
+      "description": "McWard (lower body) is considered day-to-day, per David Alter of The Hockey News on Saturday.",
+      "status": "Injured Reserve",
+      "team": "TOR"
+    },
     "8484770": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8484798": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's Day, Thomas Drance of The Athletic reports.",
+      "status": "Injured Reserve",
       "team": "VAN"
     },
     "8484800": {
@@ -616,8 +604,8 @@
     },
     "8484984": {
       "injured": true,
-      "description": "Head coach Martin St-Louis said after Sunday's game against the Senators that Demidov (undisclosed) is dealing with a minor injury and is considered day-to-day, Marco D'Amico of BPM Sports reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "MTL"
     },
     "8484994": {
