@@ -1,15 +1,7 @@
 {
   "team": "STL",
-  "updatedAt": "2026-12-07T11:21:08.388873+00:00",
+  "updatedAt": "2026-12-08T11:12:44.764937+00:00",
   "players": [
-    {
-      "id": 8484790,
-      "name": "Adam Jiricek",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8484790.png",
-      "number": 36,
-      "organizationGroup": "NHL"
-    },
     {
       "id": 8483463,
       "name": "Aleksanteri Kaskimaki",
@@ -35,6 +27,14 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8480157,
+      "name": "Calle Rosen",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8480157.png",
+      "number": 43,
+      "organizationGroup": "NHL"
+    },
+    {
       "id": 8475764,
       "name": "Cam Fowler",
       "position": "D",
@@ -56,14 +56,6 @@
       "position": "L",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8481580.png",
       "number": 77,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8484164,
-      "name": "Dalibor Dvorsky",
-      "position": "R",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8484164.png",
-      "number": 15,
       "organizationGroup": "NHL"
     },
     {
@@ -212,15 +204,6 @@
       "currentClub": "Springfield Thunderbirds"
     },
     {
-      "id": 8480157,
-      "name": "Calle Rosen",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8480157.png",
-      "number": 43,
-      "organizationGroup": "AHL",
-      "currentClub": "Springfield Thunderbirds"
-    },
-    {
       "id": 8484865,
       "name": "Colin Ralph",
       "position": "D",
@@ -347,6 +330,14 @@
       "currentClub": "Worcester Railers"
     },
     {
+      "id": 8484790,
+      "name": "Adam Jiricek",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8484790.png",
+      "number": 36,
+      "organizationGroup": "Prospects"
+    },
+    {
       "id": 8485086,
       "name": "Antoine Dorion",
       "position": "C",
@@ -372,6 +363,15 @@
       "number": "",
       "organizationGroup": "Prospects",
       "currentClub": "Soo Greyhounds"
+    },
+    {
+      "id": 8484164,
+      "name": "Dalibor Dvorsky",
+      "position": "R",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8484164.png",
+      "number": 15,
+      "organizationGroup": "Prospects",
+      "currentClub": "St. Louis Blues"
     },
     {
       "id": 8483667,

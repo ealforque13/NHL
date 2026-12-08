@@ -1,6 +1,6 @@
 {
   "team": "NJD",
-  "updatedAt": "2026-12-07T11:20:59.361002+00:00",
+  "updatedAt": "2026-12-08T11:12:31.012376+00:00",
   "players": [
     {
       "id": 8483695,
@@ -179,6 +179,14 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8479362,
+      "name": "Riley Tufte",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8479362.png",
+      "number": 10,
+      "organizationGroup": "NHL"
+    },
+    {
       "id": 8476474,
       "name": "Stefan Noesen",
       "position": "R",
@@ -254,15 +262,6 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8484616.png",
       "number": 57,
-      "organizationGroup": "AHL",
-      "currentClub": "Utica Comets"
-    },
-    {
-      "id": 8479362,
-      "name": "Riley Tufte",
-      "position": "L",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8479362.png",
-      "number": 10,
       "organizationGroup": "AHL",
       "currentClub": "Utica Comets"
     },

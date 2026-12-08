@@ -1,15 +1,7 @@
 {
   "team": "TOR",
-  "updatedAt": "2026-12-07T11:21:09.578129+00:00",
+  "updatedAt": "2026-12-08T11:12:46.396081+00:00",
   "players": [
-    {
-      "id": 8482691,
-      "name": "Aatu Räty",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482691.png",
-      "number": 26,
-      "organizationGroup": "NHL"
-    },
     {
       "id": 8476932,
       "name": "Anthony Stolarz",
@@ -40,6 +32,14 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8475690.png",
       "number": 8,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8484287,
+      "name": "Cole McWard",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484287.png",
+      "number": 82,
       "organizationGroup": "NHL"
     },
     {
