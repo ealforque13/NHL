@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:44:57.795562+00:00",
+  "updatedAt": "2026-12-08T23:27:45.923480+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -20,17 +20,17 @@
       "status": "Injured Reserve",
       "team": "DAL"
     },
+    "8475171": {
+      "injured": true,
+      "description": "Ekman-Larsson is day-to-day with an upper-body injury ahead of Wednesday's clash with Dallas, David Alter of The Hockey News reports.",
+      "status": "Day-To-Day",
+      "team": "TOR"
+    },
     "8475184": {
       "injured": true,
       "description": "ir",
       "status": "Injured Reserve",
       "team": "MTL"
-    },
-    "8475343": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "VGK"
     },
     "8475690": {
       "injured": true,
@@ -44,23 +44,11 @@
       "status": "Injured Reserve",
       "team": "EDM"
     },
-    "8475799": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "NSH"
-    },
     "8475848": {
       "injured": true,
       "description": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
       "status": "Injured Reserve",
       "team": "VAN"
-    },
-    "8475913": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "VGK"
     },
     "8476312": {
       "injured": true,
@@ -76,8 +64,8 @@
     },
     "8476453": {
       "injured": true,
-      "description": "Kucherov (upper body) will not play in Monday's clash with Columbus, Benjamin Pierce of the Lightning's official site reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8476456": {
@@ -86,11 +74,11 @@
       "status": "Injured Reserve",
       "team": "CGY"
     },
-    "8476480": {
+    "8476459": {
       "injured": true,
-      "description": "ir",
+      "description": "ir-nr",
       "status": "Injured Reserve",
-      "team": "WPG"
+      "team": "NYR"
     },
     "8476874": {
       "injured": true,
@@ -124,15 +112,9 @@
     },
     "8477220": {
       "injured": true,
-      "description": "Schmidt (upper body) was skating in a regular sweater ahead of Wednesday's matchup with Winnipeg, Brogan Houston of the Deseret News reports.",
+      "description": "Schmidt (upper body) is considered day-to-day ahead of Thursday's contest against the Blues, per Brogan Houston of the Deseret News.",
       "status": "Injured Reserve",
       "team": "UTA"
-    },
-    "8477402": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "STL"
     },
     "8477406": {
       "injured": true,
@@ -160,8 +142,8 @@
     },
     "8477488": {
       "injured": true,
-      "description": "Pesce (throat) won't play against the Rangers on Monday.",
-      "status": "Out",
+      "description": "Pesce (throat) was placed on injured reserve Tuesday.",
+      "status": "Injured Reserve",
       "team": "NJD"
     },
     "8477492": {
@@ -178,8 +160,8 @@
     },
     "8477506": {
       "injured": true,
-      "description": "Pulock (shoulder) will not return in Monday's home clash against the Avalanche, per Andrew Gross of Newsday.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "NYI"
     },
     "8477511": {
@@ -196,13 +178,13 @@
     },
     "8477940": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "CAR"
     },
     "8477951": {
       "injured": true,
-      "description": "ir",
+      "description": "Schmaltz (lower body) is considered day-to-day ahead of Thursday's contest against the Blues, per Brogan Houston of the Deseret News.",
       "status": "Injured Reserve",
       "team": "UTA"
     },
@@ -232,39 +214,39 @@
     },
     "8478476": {
       "injured": true,
-      "description": "Capobianco (leg) was moved to long-term injured reserve Saturday.",
+      "description": "Capobianco (leg) won't play in the Stars' next two games, but is expected to make his return in the near future, per Robert Tiffin of NHL.com.",
       "status": "Injured Reserve",
       "team": "DAL"
     },
     "8478498": {
       "injured": true,
-      "description": "DeBrusk (upper body) is day-to-day and won't play against Washington on Monday, per Canucks play-by-play announcer Brendan Batchelor.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VAN"
     },
     "8478507": {
       "injured": true,
-      "description": "Marino (upper body) likely won't return during Utah's four-game road trip, per Brogan Houston of the Deseret News on Monday.",
+      "description": "Marino (upper body) is still considered day-to-day, according to Brogan Houston of the Deseret News on Tuesday.",
       "status": "Injured Reserve",
       "team": "UTA"
     },
     "8478508": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "MIN"
     },
     "8478519": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
-    "8478569": {
+    "8478542": {
       "injured": true,
       "description": "day-to-day",
       "status": "Day-To-Day",
-      "team": "PHI"
+      "team": "NJD"
     },
     "8478891": {
       "injured": true,
@@ -274,8 +256,8 @@
     },
     "8478975": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "SJS"
     },
     "8479345": {
@@ -292,8 +274,8 @@
     },
     "8479378": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "NYI"
     },
     "8479385": {
@@ -328,7 +310,7 @@
     },
     "8479977": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Yamamoto, in addition to battling an illness, is also being hampered by an undisclosed injury, Brogan Houston of the Deseret News reports Tuesday.",
       "status": "Day-To-Day",
       "team": "UTA"
     },
@@ -352,13 +334,13 @@
     },
     "8480009": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "NYR"
     },
     "8480064": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Norris (illness) will not practice Tuesday or Wednesday, which makes his status questionable for Thursday's clash against the Oilers, per Paul Hamilton of WGR Sports Radio 550.",
       "status": "Day-To-Day",
       "team": "BUF"
     },
@@ -379,12 +361,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "BUF"
-    },
-    "8480830": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "CAR"
     },
     "8480831": {
       "injured": true,
@@ -448,21 +424,21 @@
     },
     "8482087": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Guhle (upper body) is considered a game-time decision for Tuesday's home game against the Golden Knights, per Marco D'Amico of BPM Sports.",
       "status": "Day-To-Day",
       "team": "MTL"
     },
     "8482148": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Lapierre (lower body) is considered a game-time decision for Tuesday's home clash against the Blackhawks, per Penguins' studio host Dan Potash.",
       "status": "Day-To-Day",
       "team": "PIT"
     },
-    "8482259": {
+    "8482245": {
       "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "SEA"
+      "description": "out",
+      "status": "Out",
+      "team": "OTT"
     },
     "8482475": {
       "injured": true,
@@ -478,7 +454,7 @@
     },
     "8482742": {
       "injured": true,
-      "description": "L'Heureux (upper body) still has no timeline to return to the lineup but is \"skating regularly,\" according to head coach Jared Bednar, Corey Masisak of The Denver Post reports Tuesday.",
+      "description": "L'Heureux was loaned to AHL Colorado on Tuesday for the purpose of conditioning.",
       "status": "Injured Reserve",
       "team": "COL"
     },
@@ -490,8 +466,8 @@
     },
     "8482768": {
       "injured": true,
-      "description": "Svechkov (lower body) won't play against the Islanders on Monday, according to Corey Masisak of The Denver Post.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "COL"
     },
     "8482896": {
@@ -518,16 +494,10 @@
       "status": "Injured Reserve",
       "team": "TBL"
     },
-    "8483450": {
-      "injured": true,
-      "description": "The Blackhawks announced Monday that Greene is still dealing with an illness but will travel with the team ahead of Tuesday's game against Pittsburgh, Tracey Myers of NHL.com reports.",
-      "status": "Day-To-Day",
-      "team": "CHI"
-    },
     "8483466": {
       "injured": true,
-      "description": "Korchinski (upper body) was placed on injured reserve Monday.",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "CHI"
     },
     "8483472": {
@@ -544,7 +514,7 @@
     },
     "8483525": {
       "injured": true,
-      "description": "ir",
+      "description": "Yurov (upper body) could be ready to return as early as Saturday against Winnipeg, Michael Russo of The Athletic reports.",
       "status": "Injured Reserve",
       "team": "MIN"
     },
@@ -562,8 +532,8 @@
     },
     "8483695": {
       "injured": true,
-      "description": "Lombardi will miss some time due to a concussion, the team announced Saturday.",
-      "status": "Out",
+      "description": "Lombardi (concussion) was placed on injured reserve Tuesday.",
+      "status": "Injured Reserve",
       "team": "NJD"
     },
     "8483733": {
@@ -586,14 +556,14 @@
     },
     "8484287": {
       "injured": true,
-      "description": "McWard (lower body) is considered day-to-day, per David Alter of The Hockey News on Saturday.",
+      "description": "McWard (lower body) was on the ice for Tuesday's practice session, Mark Masters of TSN reports.",
       "status": "Injured Reserve",
       "team": "TOR"
     },
     "8484770": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8484798": {
@@ -610,7 +580,7 @@
     },
     "8484984": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Demidov (undisclosed) is considered a game-time decision for Tuesday's home clash against the Golden Knights, per Marco D'Amico of BPM Sports.",
       "status": "Day-To-Day",
       "team": "MTL"
     },
@@ -634,8 +604,8 @@
     },
     "8486067": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "TOR"
     }
   }
