@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:06:24.216804+00:00",
+  "updatedAt": "2026-12-08T10:44:57.795562+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -214,8 +214,8 @@
     },
     "8477998": {
       "injured": true,
-      "description": "Foegele is out indefinitely due to a fractured jaw, according to Bruce Garrioch of Postmedia on Sunday.",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "OTT"
     },
     "8478416": {
@@ -344,6 +344,18 @@
       "status": "Out",
       "team": "DET"
     },
+    "8479996": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "NJD"
+    },
+    "8480009": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "NYR"
+    },
     "8480064": {
       "injured": true,
       "description": "day-to-day",
@@ -391,12 +403,6 @@
       "description": "Bahl will undergo surgery for a ruptured Achilles tendon and won't play again in the 2026-27 season, the Flames announced Sunday.",
       "status": "Injured Reserve",
       "team": "CGY"
-    },
-    "8480873": {
-      "injured": true,
-      "description": "Sandin (knee) won't be activated from long-term injured reserve to play in Tuesday's home clash against the Canucks, per Tom Gulitti of NHL.com.",
-      "status": "Injured Reserve",
-      "team": "WSH"
     },
     "8480995": {
       "injured": true,
@@ -478,8 +484,8 @@
     },
     "8482747": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "CGY"
     },
     "8482768": {
