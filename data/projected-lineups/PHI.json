@@ -3,18 +3,18 @@
   "teamName": "Philadelphia Flyers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T15:30:21.294Z",
-  "sourceDescription": "Last Game (2026-12-05)",
-  "cachedAtUTC": "2026-12-07T14:48:38.414418+00:00",
+  "sourceUpdatedAt": "2026-12-08T23:42:26.104Z",
+  "sourceDescription": "Ken Wiebe",
+  "cachedAtUTC": "2026-12-09T01:49:50.410607+00:00",
   "forwards": [
     [
       {
-        "name": "Tyson Foerster",
-        "number": 71,
+        "name": "Trevor Zegras",
+        "number": 46,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29750,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
+        "sourcePlayerId": 30202,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30202/PHI_46_Zegras.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Porter Martone",
-        "number": null,
+        "name": "Owen Tippett",
+        "number": 74,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 37366,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
+        "sourcePlayerId": 2786,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2786/PHI_74_Tippett.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Trevor Zegras",
-        "number": 46,
+        "name": "Cole Knuble",
+        "number": 54,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30202,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30202/PHI_46_Zegras.png",
+        "sourcePlayerId": 33787,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33787/PHI_54__Knuble.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Owen Tippett",
-        "number": 74,
+        "name": "Tyson Foerster",
+        "number": 71,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2786,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2786/PHI_74_Tippett.png",
+        "sourcePlayerId": 29750,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Cole Knuble",
-        "number": 54,
+        "name": "Noel Acciari",
+        "number": 52,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 33787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33787/PHI_54__Knuble.png",
+        "sourcePlayerId": 2589,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2589/PHI_52__Acciari.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Matvei Michkov",
-        "number": 39,
+        "name": "Michael Bunting",
+        "number": 58,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 33997,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33997/PHI_39_Michkov.png",
+        "sourcePlayerId": 3778,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3778/PHI_58__Bunting.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Porter Martone",
-        "number": null,
+        "name": "Matvei Michkov",
+        "number": 39,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 37366,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
+        "sourcePlayerId": 33997,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33997/PHI_39_Michkov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -440,12 +440,12 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Noel Acciari",
-      "number": 52,
+      "name": "Porter Martone",
+      "number": null,
       "position": "IR3",
       "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 2589,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2589/PHI_52__Acciari.png",
+      "sourcePlayerId": 37366,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

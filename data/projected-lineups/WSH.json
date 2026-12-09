@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T14:58:20.323Z",
-  "sourceDescription": "Last Game (2026-12-05)",
-  "cachedAtUTC": "2026-12-07T14:49:02.081411+00:00",
+  "sourceUpdatedAt": "2026-12-08T14:48:37.360Z",
+  "sourceDescription": "Last Game (2026-12-07)",
+  "cachedAtUTC": "2026-12-09T01:50:13.872655+00:00",
   "forwards": [
     [
       {
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Timothy Liljegren",
-        "number": 37,
+        "name": "Rasmus Sandin",
+        "number": 38,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2805,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2805/WSH_27__Liljegren.png",
+        "sourcePlayerId": 4806,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4806/WSH_38_Sandin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Cole Hutson",
-        "number": null,
+        "name": "Matt Roy",
+        "number": 3,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 37137,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37137/WSH_44__Hutson.png",
+        "sourcePlayerId": 4512,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4512/WSH_3_Roy.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -375,22 +375,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Timothy Liljegren",
-        "number": 37,
+        "name": "Jack St. Ivany",
+        "number": 6,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2805,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2805/WSH_27__Liljegren.png",
+        "sourcePlayerId": 25428,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25428/WSH_29_St._Ivany.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Jack St. Ivany",
-        "number": 6,
+        "name": "Vincent Desharnais",
+        "number": 73,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 25428,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25428/WSH_29_St._Ivany.png",
+        "sourcePlayerId": 25716,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25716/WSH_73__Desharnais.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -419,16 +419,6 @@
     }
   ],
   "injuries": [
-    {
-      "name": "Rasmus Sandin",
-      "number": 38,
-      "position": "IR1",
-      "positionName": "Injured Reserve 1",
-      "sourcePlayerId": 4806,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4806/WSH_38_Sandin.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
     {
       "name": "Jakob Chychrun",
       "number": 6,

@@ -1,11 +1,11 @@
 {
   "team": "DET",
   "teamName": "Detroit Red Wings",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29585/DET_Frnt.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4479/DET_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-05T17:56:44.618Z",
-  "sourceDescription": "Detroit Red Wings",
-  "cachedAtUTC": "2026-12-07T14:48:15.332755+00:00",
+  "sourceUpdatedAt": "2026-12-08T17:18:08.214Z",
+  "sourceDescription": "Ansar Khan",
+  "cachedAtUTC": "2026-12-09T01:49:27.032283+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Kirby Dach",
-        "number": 77,
+        "name": "Marco Kasper",
+        "number": null,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29585,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29585/DET_Frnt.png",
+        "sourcePlayerId": 36364,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36364/DET_92_Kasper.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -115,12 +115,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Marco Kasper",
-        "number": null,
+        "name": "Kirby Dach",
+        "number": 17,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 36364,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36364/DET_92_Kasper.png",
+        "sourcePlayerId": 29585,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29585/DET_17_Dach.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,6 +161,28 @@
     ],
     [
       {
+        "name": "Simon Edvinsson",
+        "number": 77,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 34667,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34667/DET_77_Edvinsson.png",
+        "injuryStatus": null,
+        "gameTimeDecision": true
+      },
+      {
+        "name": "Anton Johansson",
+        "number": 42,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 36465,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36465/DET_42__Johansson.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
         "name": "Albert Johansson",
         "number": 20,
         "position": "LD",
@@ -177,28 +199,6 @@
         "positionName": "Right Defense",
         "sourcePlayerId": 1651,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1651/DET_72__Faulk.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Andreas Englund",
-        "number": 24,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 2716,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2716/DET_24__Englund.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Anton Johansson",
-        "number": 42,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 36465,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36465/DET_42__Johansson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Michael Brandsegg-Nygård",
+        "name": "Marco Kasper",
         "number": null,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 38141,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38141/DET_28_Brandsegg_Nygard.png",
+        "sourcePlayerId": 36364,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36364/DET_92_Kasper.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -290,11 +290,11 @@
       },
       {
         "name": "Kirby Dach",
-        "number": 77,
+        "number": 17,
         "position": "SK4",
         "positionName": "Skater 4",
         "sourcePlayerId": 29585,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29585/DET_Frnt.png",
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29585/DET_17_Dach.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -375,14 +375,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Andreas Englund",
-        "number": 24,
+        "name": "Simon Edvinsson",
+        "number": 77,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2716,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2716/DET_24__Englund.png",
+        "sourcePlayerId": 34667,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34667/DET_77_Edvinsson.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Justin Faulk",
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "John Gibson",
-      "number": 36,
+      "name": "Daniil Tarasov",
+      "number": 80,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 1870,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1870/DET_36_Gibson.png",
+      "sourcePlayerId": 28133,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28133/DET_80__Tarasov.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Daniil Tarasov",
-      "number": 80,
+      "name": "John Gibson",
+      "number": 36,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 28133,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28133/DET_80__Tarasov.png",
+      "sourcePlayerId": 1870,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1870/DET_36_Gibson.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -426,7 +426,7 @@
       "positionName": "Injured Reserve 1",
       "sourcePlayerId": 34667,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34667/DET_77_Edvinsson.png",
-      "injuryStatus": "out",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     },
     {
@@ -456,7 +456,7 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 4582,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4582/DET_22_Appleton.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     },
     {
@@ -466,7 +466,7 @@
       "positionName": "Injured Reserve 5",
       "sourcePlayerId": 2784,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2784/DET_27_Rasmussen.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     }
   ]

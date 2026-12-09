@@ -3,9 +3,9 @@
   "teamName": "Edmonton Oilers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34347/EDM-Front_2024_.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T16:47:38.600Z",
-  "sourceDescription": "Bob Stauffer",
-  "cachedAtUTC": "2026-12-07T14:48:17.508437+00:00",
+  "sourceUpdatedAt": "2026-12-07T15:09:53.279Z",
+  "sourceDescription": "Last Game (2026-12-06)",
+  "cachedAtUTC": "2026-12-09T01:49:29.182932+00:00",
   "forwards": [
     [
       {
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Kasperi Kapanen",
-        "number": 42,
+        "name": "Vasily Podkolzin",
+        "number": 92,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2385,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2385/EDM_42_Kapanen.png",
+        "sourcePlayerId": 30606,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30606/EDM_92_Podkolzin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Vasily Podkolzin",
-        "number": 92,
+        "name": "Kasperi Kapanen",
+        "number": 42,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 30606,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30606/EDM_92_Podkolzin.png",
+        "sourcePlayerId": 2385,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2385/EDM_42_Kapanen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mattias Ekholm",
-        "number": 14,
+        "name": "Viljami Marjala",
+        "number": null,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 1675,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1675/EDM_14_Ekholm.png",
+        "sourcePlayerId": 34347,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34347/EDM-Front_2024_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -436,16 +436,6 @@
       "positionName": "Injured Reserve 2",
       "sourcePlayerId": 1942,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1942/EDM_30_Andersen.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Mattias Janmark",
-      "number": 13,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 2447,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2447/EDM_13_Janmark.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     },

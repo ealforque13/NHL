@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T19:44:18.971Z",
-  "sourceDescription": "@penguins",
-  "cachedAtUTC": "2026-12-07T14:48:40.493543+00:00",
+  "sourceUpdatedAt": "2026-12-09T01:05:36.484Z",
+  "sourceDescription": "@PensInsideScoop",
+  "cachedAtUTC": "2026-12-09T01:49:52.547632+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Rutger McGroarty",
-        "number": 2,
+        "name": "Tommy Novak",
+        "number": 18,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 33262,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33262/PIT_2_McGroarty.png",
+        "sourcePlayerId": 26595,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -73,32 +73,32 @@
     ],
     [
       {
-        "name": "Ville Koivunen",
-        "number": 41,
+        "name": "Rutger McGroarty",
+        "number": 2,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 34677,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
+        "sourcePlayerId": 33262,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33262/PIT_2_McGroarty.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Tommy Novak",
-        "number": 18,
+        "name": "Hendrix Lapierre",
+        "number": 22,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 26595,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
+        "sourcePlayerId": 29894,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29894/PIT_22__Lapierre.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Avery Hayes",
-        "number": null,
+        "name": "Ville Koivunen",
+        "number": 41,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29767,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29767/PIT_85_Hayes.png",
+        "sourcePlayerId": 34677,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -259,22 +259,22 @@
     ],
     [
       {
-        "name": "Rutger McGroarty",
-        "number": 2,
+        "name": "Ben Kindel",
+        "number": 81,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 33262,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33262/PIT_2_McGroarty.png",
+        "sourcePlayerId": 37573,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37573/PIT_81__Kindel.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Ben Kindel",
-        "number": 81,
+        "name": "Hendrix Lapierre",
+        "number": 22,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 37573,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37573/PIT_81__Kindel.png",
+        "sourcePlayerId": 29894,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29894/PIT_22__Lapierre.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -457,16 +457,6 @@
       "sourcePlayerId": 29254,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29254/PIT_14__Robertson.png",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Hendrix Lapierre",
-      "number": 22,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 29894,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29894/PIT_22__Lapierre.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

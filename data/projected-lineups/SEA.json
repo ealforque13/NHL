@@ -3,9 +3,9 @@
   "teamName": "Seattle Kraken",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31585/SEA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-07T00:58:22.448Z",
-  "sourceDescription": "@EmeraldCityHky",
-  "cachedAtUTC": "2026-12-07T14:48:42.578624+00:00",
+  "sourceUpdatedAt": "2026-12-08T19:41:32.278Z",
+  "sourceDescription": "Mike Benton",
+  "cachedAtUTC": "2026-12-09T01:49:54.746615+00:00",
   "forwards": [
     [
       {
@@ -105,14 +105,14 @@
     ],
     [
       {
-        "name": "Jani Nyman",
-        "number": 38,
+        "name": "Bobby McMann",
+        "number": 74,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 36373,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36373/SEA_38__Nyman.png",
+        "sourcePlayerId": 32922,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32922/SEA_74__McMann.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Ben Meyers",
@@ -227,42 +227,10 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jordan Eberle",
-        "number": 7,
-        "position": "SK3",
-        "positionName": "Skater 3",
-        "sourcePlayerId": 530,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/530/SEA_7_Eberle.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Chandler Stephenson",
-        "number": 9,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 2538,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2538/SEA_9_Stephenson.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Vince Dunn",
-        "number": 29,
-        "position": "SK5",
-        "positionName": "Skater 5",
-        "sourcePlayerId": 2837,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2837/SEA_29_Dunn.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Mackie Samoskevich",
         "number": 11,
-        "position": "SK1",
-        "positionName": "Skater 1",
+        "position": "SK3",
+        "positionName": "Skater 3",
         "sourcePlayerId": 31226,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31226/SEA_11__Samoskevich.png",
         "injuryStatus": null,
@@ -271,20 +239,52 @@
       {
         "name": "Jagger Firkus",
         "number": null,
-        "position": "SK2",
-        "positionName": "Skater 2",
+        "position": "SK4",
+        "positionName": "Skater 4",
         "sourcePlayerId": 31585,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31585/SEA_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Frederick Gaudreau",
-        "number": 89,
+        "name": "Brandon Montour",
+        "number": 62,
+        "position": "SK5",
+        "positionName": "Skater 5",
+        "sourcePlayerId": 2724,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2724/SEA_62_Montour.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Bobby McMann",
+        "number": 74,
+        "position": "SK1",
+        "positionName": "Skater 1",
+        "sourcePlayerId": 32922,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32922/SEA_74__McMann.png",
+        "injuryStatus": null,
+        "gameTimeDecision": true
+      },
+      {
+        "name": "Chandler Stephenson",
+        "number": 9,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 2538,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2538/SEA_9_Stephenson.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Jordan Eberle",
+        "number": 7,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2701,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2701/SEA_89_Gaudreau.png",
+        "sourcePlayerId": 530,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/530/SEA_7_Eberle.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brandon Montour",
-        "number": 62,
+        "name": "Vince Dunn",
+        "number": 29,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2724,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2724/SEA_62_Montour.png",
+        "sourcePlayerId": 2837,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2837/SEA_29_Dunn.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

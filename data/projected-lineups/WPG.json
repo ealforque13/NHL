@@ -1,11 +1,11 @@
 {
   "team": "WPG",
   "teamName": "Winnipeg Jets",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29186/WPG_Frnt.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2107/WPG_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-07T00:39:30.803Z",
-  "sourceDescription": "Mitchell Clinton",
-  "cachedAtUTC": "2026-12-07T14:48:59.397597+00:00",
+  "sourceUpdatedAt": "2026-12-08T23:41:11.975Z",
+  "sourceDescription": "Ken Wiebe",
+  "cachedAtUTC": "2026-12-09T01:50:11.740936+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Gabriel Vilardi",
-        "number": 13,
+        "name": "Viggo Björck",
+        "number": 61,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2783,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2783/WPG_13_Vilardi.png",
+        "sourcePlayerId": 38960,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38960/WPG_61__Bjorck.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Viggo Björck",
-        "number": 61,
+        "name": "Gabriel Vilardi",
+        "number": 13,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38960,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38960/WPG_61__Bjorck.png",
+        "sourcePlayerId": 2783,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2783/WPG_13_Vilardi.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -115,22 +115,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brayden Yager",
-        "number": 29,
+        "name": "Vladislav Namestnikov",
+        "number": 7,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 33533,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33533/WPG_29_Yager.png",
+        "sourcePlayerId": 1865,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1865/WPG_7_Namestnikov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Isak Rosen",
-        "number": 63,
+        "name": "Tyrel Bauer",
+        "number": 77,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34670,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34670/WPG_27_Rosen.png",
+        "sourcePlayerId": 29948,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29948/WPG_77__Bauer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brayden Yager",
-        "number": 29,
+        "name": "Vladislav Namestnikov",
+        "number": 7,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 33533,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33533/WPG_29_Yager.png",
+        "sourcePlayerId": 1865,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1865/WPG_7_Namestnikov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -409,11 +409,11 @@
     },
     {
       "name": "Nico Daws",
-      "number": 50,
+      "number": 35,
       "position": "G2",
       "positionName": "Backup Goalie",
       "sourcePlayerId": 29186,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29186/WPG_Frnt.png",
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29186/WPG_35_Daws.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -426,16 +426,6 @@
       "positionName": "Injured Reserve 1",
       "sourcePlayerId": 2107,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2107/WPG_Frnt.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Vladislav Namestnikov",
-      "number": 7,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 1865,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1865/WPG_7_Namestnikov.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     },

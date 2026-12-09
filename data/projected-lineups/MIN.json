@@ -3,9 +3,9 @@
   "teamName": "Minnesota Wild",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T15:31:05.482Z",
-  "sourceDescription": "Last Game (2026-12-05)",
-  "cachedAtUTC": "2026-12-07T14:48:23.775623+00:00",
+  "sourceUpdatedAt": "2026-12-08T17:48:44.931Z",
+  "sourceDescription": "Dylan Loucks",
+  "cachedAtUTC": "2026-12-09T01:49:35.567319+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Nick Foligno",
+        "name": "Marcus Foligno",
         "number": 17,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1081,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1081/MIN_71_Foligno.png",
+        "sourcePlayerId": 1689,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1689/MIN_17_Foligno.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Marcus Foligno",
+        "name": "Nick Foligno",
         "number": 17,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1689,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1689/MIN_17_Foligno.png",
+        "sourcePlayerId": 1081,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1081/MIN_71_Foligno.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -427,6 +427,26 @@
       "sourcePlayerId": 1792,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1792/MIN_3_Maatta.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Danila Yurov",
+      "number": 22,
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 36363,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36363/MIN_22__Yurov.png",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Yakov Trenin",
+      "number": 13,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 3775,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3775/MIN_13_Trenin.png",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     }
   ]

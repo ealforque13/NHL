@@ -3,9 +3,9 @@
   "teamName": "St Louis Blues",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T21:39:02.858Z",
-  "sourceDescription": "Matthew DeFranks",
-  "cachedAtUTC": "2026-12-07T14:48:46.771573+00:00",
+  "sourceUpdatedAt": "2026-12-08T17:08:31.697Z",
+  "sourceDescription": "Lou Korac",
+  "cachedAtUTC": "2026-12-09T01:49:58.969592+00:00",
   "forwards": [
     [
       {
@@ -83,12 +83,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Connor McMichael",
-        "number": 77,
+        "name": "Pavel Buchnevich",
+        "number": 89,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 29203,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29203/STL_77__McMichael.png",
+        "sourcePlayerId": 2673,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -149,12 +149,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Logan Mailloux",
-        "number": 23,
+        "name": "Colton Parayko",
+        "number": 55,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 30862,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30862/STL_23_Mailloux.png",
+        "sourcePlayerId": 2531,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2531/STL_55_Parayko.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Colton Parayko",
-        "number": 55,
+        "name": "Logan Mailloux",
+        "number": 23,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2531,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2531/STL_55_Parayko.png",
+        "sourcePlayerId": 30862,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30862/STL_23_Mailloux.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Mason McTavish",
-        "number": 83,
+        "name": "Jake Neighbours",
+        "number": 63,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 30834,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30834/STL_83__McTavish.png",
+        "sourcePlayerId": 29498,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29498/STL_63_Neighbours.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jake Neighbours",
-        "number": 63,
+        "name": "Mason McTavish",
+        "number": 83,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29498,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29498/STL_63_Neighbours.png",
+        "sourcePlayerId": 30834,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30834/STL_83__McTavish.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,52 +259,52 @@
     ],
     [
       {
-        "name": "Dylan Holloway",
-        "number": 81,
-        "position": "SK1",
-        "positionName": "Skater 1",
-        "sourcePlayerId": 32948,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32948/STL_81_Holloway.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Connor McMichael",
-        "number": 77,
-        "position": "SK2",
-        "positionName": "Skater 2",
-        "sourcePlayerId": 29203,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29203/STL_77__McMichael.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Jonatan Berggren",
         "number": 29,
-        "position": "SK3",
-        "positionName": "Skater 3",
+        "position": "SK1",
+        "positionName": "Skater 1",
         "sourcePlayerId": 29107,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29107/STL_29__Berggren.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Logan Mailloux",
-        "number": 23,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 30862,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30862/STL_23_Mailloux.png",
+        "name": "Pavel Buchnevich",
+        "number": 89,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 2673,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Cam Fowler",
-        "number": 17,
+        "name": "Dylan Holloway",
+        "number": 81,
+        "position": "SK3",
+        "positionName": "Skater 3",
+        "sourcePlayerId": 32948,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32948/STL_81_Holloway.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Justin Barron",
+        "number": 72,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 29338,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29338/STL_72__Barron.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Logan Mailloux",
+        "number": 23,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 16,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/16/STL_17_Fowler.png",
+        "sourcePlayerId": 30862,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30862/STL_23_Mailloux.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -355,12 +355,12 @@
     ],
     [
       {
-        "name": "Pius Suter",
-        "number": 24,
+        "name": "Pavel Buchnevich",
+        "number": 89,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 32940,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32940/STL_22_Suter.png",
+        "sourcePlayerId": 2673,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Jordan Binnington",
-      "number": 50,
+      "name": "Joel Hofer",
+      "number": 30,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 1984,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1984/STL_50_Binnington.png",
+      "sourcePlayerId": 28910,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28910/STL_30_Hofer.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Joel Hofer",
-      "number": 30,
+      "name": "Jordan Binnington",
+      "number": 50,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 28910,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28910/STL_30_Hofer.png",
+      "sourcePlayerId": 1984,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1984/STL_50_Binnington.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -437,16 +437,6 @@
       "sourcePlayerId": 27631,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27631/STL_75_Tucker.png",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Pavel Buchnevich",
-      "number": 89,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 2673,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
-      "injuryStatus": "none",
       "gameTimeDecision": false
     }
   ]

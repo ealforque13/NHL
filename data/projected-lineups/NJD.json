@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T14:17:00.137Z",
-  "sourceDescription": "Last Game (2026-12-05)",
-  "cachedAtUTC": "2026-12-07T14:48:27.964583+00:00",
+  "sourceUpdatedAt": "2026-12-08T14:46:55.949Z",
+  "sourceDescription": "Last Game (2026-12-07)",
+  "cachedAtUTC": "2026-12-09T01:49:39.788871+00:00",
   "forwards": [
     [
       {
@@ -73,6 +73,38 @@
     ],
     [
       {
+        "name": "Riley Tufte",
+        "number": 10,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 2658,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2658/NJD_10__Tufte.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Evan Rodrigues",
+        "number": 17,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 2620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2620/NJD_17__Rodrigues.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Stefan Noesen",
+        "number": 11,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 1842,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1842/NJD_11_Noesen.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
         "name": "Jesper Boqvist",
         "number": 70,
         "position": "LW",
@@ -90,29 +122,7 @@
         "sourcePlayerId": 2785,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2785/NJD_12_Glass.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Evan Rodrigues",
-        "number": 17,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 2620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2620/NJD_17__Rodrigues.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Stefan Noesen",
-        "number": 11,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 1842,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1842/NJD_11_Noesen.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Lenni Hameenaho",
@@ -129,34 +139,34 @@
   "defense": [
     [
       {
-        "name": "Luke Hughes",
-        "number": 43,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 31110,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31110/NJD_43_Hughes.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Brett Pesce",
-        "number": 22,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 2541,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2541/NJD_22_Pesce.png",
-        "injuryStatus": null,
-        "gameTimeDecision": true
-      }
-    ],
-    [
-      {
         "name": "Jonas Siegenthaler",
         "number": 71,
         "position": "LD",
         "positionName": "Left Defense",
         "sourcePlayerId": 3782,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3782/NJD_71_Siegenthaler.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Luke Hughes",
+        "number": 43,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 31110,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31110/NJD_43_Hughes.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Anton Silaev",
+        "number": 30,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 38914,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38914/NJD_52__Silaev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -173,22 +183,22 @@
     ],
     [
       {
-        "name": "Anton Silayev",
-        "number": null,
+        "name": "Declan Chisholm",
+        "number": 47,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 38914,
-        "jerseyUrl": null,
+        "sourcePlayerId": 28803,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28803/NJD_47__Chisholm.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Declan Chisholm",
-        "number": 47,
+        "name": "Brenden Dillon",
+        "number": 5,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 28803,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28803/NJD_47__Chisholm.png",
+        "sourcePlayerId": 1575,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1575/NJD_5_Dillon.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -310,7 +320,7 @@
         "sourcePlayerId": 2785,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2785/NJD_12_Glass.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Connor Brown",
@@ -365,24 +375,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brenden Dillon",
-        "number": 5,
+        "name": "Declan Chisholm",
+        "number": 47,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1575,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1575/NJD_5_Dillon.png",
+        "sourcePlayerId": 28803,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28803/NJD_47__Chisholm.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Brett Pesce",
-        "number": 22,
+        "name": "Brenden Dillon",
+        "number": 5,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2541,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2541/NJD_22_Pesce.png",
+        "sourcePlayerId": 1575,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1575/NJD_5_Dillon.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ]
   ],
@@ -446,7 +456,7 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 31074,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31074/NJD_93__Lombardi.png",
-      "injuryStatus": "out",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     },
     {
@@ -456,6 +466,16 @@
       "positionName": "Injured Reserve 5",
       "sourcePlayerId": 2541,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2541/NJD_22_Pesce.png",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Cody Glass",
+      "number": 12,
+      "position": "IR6",
+      "positionName": "Injured Reserve 6",
+      "sourcePlayerId": 2785,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2785/NJD_12_Glass.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

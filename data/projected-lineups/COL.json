@@ -3,9 +3,9 @@
   "teamName": "Colorado Avalanche",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T15:25:28.566Z",
-  "sourceDescription": "Last Game (2026-12-05)",
-  "cachedAtUTC": "2026-12-07T14:48:11.144727+00:00",
+  "sourceUpdatedAt": "2026-12-08T17:47:36.668Z",
+  "sourceDescription": "Aarif Deen",
+  "cachedAtUTC": "2026-12-09T01:49:22.793933+00:00",
   "forwards": [
     [
       {
@@ -94,11 +94,11 @@
       },
       {
         "name": "Adam Beckman",
-        "number": null,
+        "number": 34,
         "position": "RW",
         "positionName": "Right Wing",
         "sourcePlayerId": 30436,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_Frnt.png",
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30436/COL_34__Beckman.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Noah Juulsen",
-        "number": 47,
+        "name": "Mike Reilly",
+        "number": 5,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2500,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2500/COL_47__Juulsen.png",
+        "sourcePlayerId": 2469,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2469/COL_5__Reilly.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -343,12 +343,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brent Burns",
-        "number": 84,
+        "name": "Cale Makar",
+        "number": 8,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 792,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/792/COL_84_Burns.png",
+        "sourcePlayerId": 2788,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2788/COL_8_Makar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sam Malinski",
-        "number": 70,
+        "name": "Brent Burns",
+        "number": 84,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 37993,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37993/COL_70_Malinski.png",
+        "sourcePlayerId": 792,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/792/COL_84_Burns.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -409,11 +409,11 @@
     },
     {
       "name": "Ilya Nabokov",
-      "number": null,
+      "number": 30,
       "position": "G2",
       "positionName": "Backup Goalie",
       "sourcePlayerId": 38460,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38460/COL-Front_2024_.png",
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38460/COL_30__Nabokov.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -446,7 +446,7 @@
       "positionName": "Injured Reserve 3",
       "sourcePlayerId": 2130,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2130/COL_29_MacKinnon.png",
-      "injuryStatus": "out",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     },
     {
@@ -457,16 +457,6 @@
       "sourcePlayerId": 3792,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3792/COL_39_Blackwood.png",
       "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Gavin Brindley",
-      "number": 54,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 33176,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33176/COL_54__Brindley.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

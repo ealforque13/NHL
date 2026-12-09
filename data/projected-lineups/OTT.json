@@ -3,18 +3,18 @@
   "teamName": "Ottawa Senators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T23:42:51.263Z",
-  "sourceDescription": "@Senators",
-  "cachedAtUTC": "2026-12-07T14:48:36.333225+00:00",
+  "sourceUpdatedAt": "2026-12-08T16:24:59.783Z",
+  "sourceDescription": "Bruce Garrioch",
+  "cachedAtUTC": "2026-12-09T01:49:48.293761+00:00",
   "forwards": [
     [
       {
-        "name": "Fabian Zetterlund",
-        "number": 20,
+        "name": "Andre Burakovsky",
+        "number": 28,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 28130,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28130/OTT_20_Zetterlund.png",
+        "sourcePlayerId": 2154,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Andre Burakovsky",
-        "number": 28,
+        "name": "Fabian Zetterlund",
+        "number": 20,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2154,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
+        "sourcePlayerId": 28130,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28130/OTT_20_Zetterlund.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -149,12 +149,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Artem Zub",
-        "number": 2,
+        "name": "Nikolas Matinpalo",
+        "number": 33,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 27678,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27678/OTT_2_Zub.png",
+        "sourcePlayerId": 37937,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37937/OTT_33_Matinpalo.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nikolas Matinpalo",
-        "number": 33,
+        "name": "Carter Yakemchuk",
+        "number": 26,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 37937,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37937/OTT_33_Matinpalo.png",
+        "sourcePlayerId": 33595,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33595/OTT_26__Yakemchuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tim Stützle",
-        "number": 18,
+        "name": "Andre Burakovsky",
+        "number": 28,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 31746,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31746/OTT_18_Stutzle.png",
+        "sourcePlayerId": 2154,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -343,12 +343,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Artem Zub",
-        "number": 2,
+        "name": "Tyler Kleven",
+        "number": 43,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 27678,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27678/OTT_2_Zub.png",
+        "sourcePlayerId": 30802,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30802/OTT_43_Kleven.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tyler Kleven",
-        "number": 43,
+        "name": "Carter Yakemchuk",
+        "number": 26,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 30802,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30802/OTT_43_Kleven.png",
+        "sourcePlayerId": 33595,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33595/OTT_26__Yakemchuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Samuel Ersson",
-      "number": 33,
+      "name": "Linus Ullmark",
+      "number": 35,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 29149,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29149/OTT_30__Ersson.png",
+      "sourcePlayerId": 2534,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2534/OTT_35_Ullmark.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Linus Ullmark",
-      "number": 35,
+      "name": "Samuel Ersson",
+      "number": 33,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2534,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2534/OTT_35_Ullmark.png",
+      "sourcePlayerId": 29149,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29149/OTT_30__Ersson.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -437,6 +437,16 @@
       "sourcePlayerId": 3911,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3911/OTT_37__Foegele.png",
       "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Artem Zub",
+      "number": 2,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 27678,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27678/OTT_2_Zub.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
