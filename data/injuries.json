@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:27:45.923480+00:00",
+  "updatedAt": "2026-12-09T10:59:46.005181+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -7,6 +7,12 @@
       "description": "Kane (lower body) will not be with the Blackhawks for their upcoming two-game road trip, CHGO Blackhawks reports Monday.",
       "status": "Injured Reserve",
       "team": "CHI"
+    },
+    "8474189": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "FLA"
     },
     "8475151": {
       "injured": true,
@@ -52,7 +58,7 @@
     },
     "8476312": {
       "injured": true,
-      "description": "ir",
+      "description": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports.",
       "status": "Injured Reserve",
       "team": "COL"
     },
@@ -73,12 +79,6 @@
       "description": "Huberdeau (undisclosed) is considered week-to-week after sustaining an injury unrelated to his hip surgery, per Eric Francis of Sportsnet.",
       "status": "Injured Reserve",
       "team": "CGY"
-    },
-    "8476459": {
-      "injured": true,
-      "description": "ir-nr",
-      "status": "Injured Reserve",
-      "team": "NYR"
     },
     "8476874": {
       "injured": true,
@@ -140,6 +140,12 @@
       "status": "Injured Reserve",
       "team": "TOR"
     },
+    "8477478": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "CAR"
+    },
     "8477488": {
       "injured": true,
       "description": "Pesce (throat) was placed on injured reserve Tuesday.",
@@ -178,8 +184,8 @@
     },
     "8477940": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CAR"
     },
     "8477951": {
@@ -350,6 +356,12 @@
       "status": "Injured Reserve",
       "team": "VAN"
     },
+    "8480113": {
+      "injured": true,
+      "description": "Iafallo (undisclosed) won't play Tuesday versus the Flyers, Ken Wiebe of The Winnipeg Free Press reports.",
+      "status": "Out",
+      "team": "WPG"
+    },
     "8480192": {
       "injured": true,
       "description": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
@@ -422,17 +434,11 @@
       "status": "Injured Reserve",
       "team": "PIT"
     },
-    "8482087": {
+    "8482145": {
       "injured": true,
-      "description": "Guhle (upper body) is considered a game-time decision for Tuesday's home game against the Golden Knights, per Marco D'Amico of BPM Sports.",
+      "description": "day-to-day",
       "status": "Day-To-Day",
-      "team": "MTL"
-    },
-    "8482148": {
-      "injured": true,
-      "description": "Lapierre (lower body) is considered a game-time decision for Tuesday's home clash against the Blackhawks, per Penguins' studio host Dan Potash.",
-      "status": "Day-To-Day",
-      "team": "PIT"
+      "team": "NSH"
     },
     "8482245": {
       "injured": true,
@@ -452,6 +458,12 @@
       "status": "Injured Reserve",
       "team": "OTT"
     },
+    "8482713": {
+      "injured": true,
+      "description": "Samoskevich (upper body) won't return to Tuesday's game versus the Sharks.",
+      "status": "Day-To-Day",
+      "team": "SEA"
+    },
     "8482742": {
       "injured": true,
       "description": "L'Heureux was loaned to AHL Colorado on Tuesday for the purpose of conditioning.",
@@ -466,8 +478,8 @@
     },
     "8482768": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "COL"
     },
     "8482896": {
@@ -580,7 +592,7 @@
     },
     "8484984": {
       "injured": true,
-      "description": "Demidov (undisclosed) is considered a game-time decision for Tuesday's home clash against the Golden Knights, per Marco D'Amico of BPM Sports.",
+      "description": "day-to-day",
       "status": "Day-To-Day",
       "team": "MTL"
     },
@@ -590,10 +602,16 @@
       "status": "Injured Reserve",
       "team": "SJS"
     },
+    "8485406": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "PHI"
+    },
     "8485512": {
       "injured": true,
-      "description": "Washe was limited to one shift in the third period during Sunday's game against the Jets due to a cut on his leg, Zach Cavanagh of The Sporting Tribune reports.",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "ANA"
     },
     "8485957": {
