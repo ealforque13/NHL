@@ -1,6 +1,6 @@
 {
   "team": "MIN",
-  "updatedAt": "2026-12-08T11:12:27.571912+00:00",
+  "updatedAt": "2026-12-10T00:55:52.546418+00:00",
   "players": [
     {
       "id": 8476399,
@@ -40,6 +40,14 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8483766.png",
       "number": 82,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8479580,
+      "name": "Dylan Gambrell",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8479580.png",
+      "number": 23,
       "organizationGroup": "NHL"
     },
     {
@@ -168,14 +176,6 @@
       "position": "R",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8477451.png",
       "number": 38,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8475752,
-      "name": "Tyler Pitlick",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8475752.png",
-      "number": 19,
       "organizationGroup": "NHL"
     },
     {

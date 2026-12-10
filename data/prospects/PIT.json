@@ -1,6 +1,6 @@
 {
   "team": "PIT",
-  "updatedAt": "2026-12-08T11:12:39.405555+00:00",
+  "updatedAt": "2026-12-10T00:56:02.920036+00:00",
   "players": [
     {
       "id": 8481668,
@@ -16,14 +16,6 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483833.png",
       "number": 84,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8482993,
-      "name": "Avery Hayes",
-      "position": "R",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482993.png",
-      "number": 85,
       "organizationGroup": "NHL"
     },
     {
@@ -360,6 +352,14 @@
       "position": "L",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483808.png",
       "number": 62,
+      "organizationGroup": "Prospects"
+    },
+    {
+      "id": 8482993,
+      "name": "Avery Hayes",
+      "position": "R",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482993.png",
+      "number": 85,
       "organizationGroup": "Prospects"
     },
     {

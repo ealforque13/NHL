@@ -1,6 +1,6 @@
 {
   "team": "OTT",
-  "updatedAt": "2026-12-08T11:12:37.118509+00:00",
+  "updatedAt": "2026-12-10T00:56:00.143324+00:00",
   "players": [
     {
       "id": 8477444,
@@ -16,6 +16,14 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8482245.png",
       "number": 2,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8484759,
+      "name": "Carter Yakemchuk",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8484759.png",
+      "number": 26,
       "organizationGroup": "NHL"
     },
     {
@@ -291,15 +299,6 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8481576.png",
       "number": "",
-      "organizationGroup": "AHL",
-      "currentClub": "Belleville Senators"
-    },
-    {
-      "id": 8483683,
-      "name": "Tomas Hamara",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8483683.png",
-      "number": 98,
       "organizationGroup": "AHL",
       "currentClub": "Belleville Senators"
     },

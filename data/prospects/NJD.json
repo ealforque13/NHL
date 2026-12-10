@@ -1,6 +1,6 @@
 {
   "team": "NJD",
-  "updatedAt": "2026-12-08T11:12:31.012376+00:00",
+  "updatedAt": "2026-12-10T00:55:55.613281+00:00",
   "players": [
     {
       "id": 8483695,
@@ -32,6 +32,14 @@
       "position": "R",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8481721.png",
       "number": 81,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8484834,
+      "name": "Ben Steeves",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8484834.png",
+      "number": 68,
       "organizationGroup": "NHL"
     },
     {
@@ -88,6 +96,14 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8476462.png",
       "number": 7,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8482194,
+      "name": "Ethan Edwards",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482194.png",
+      "number": 73,
       "organizationGroup": "NHL"
     },
     {
@@ -171,6 +187,14 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8483397,
+      "name": "Marc McLaughlin",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8483397.png",
+      "number": 21,
+      "organizationGroup": "NHL"
+    },
+    {
       "id": 8480002,
       "name": "Nico Hischier",
       "position": "C",
@@ -221,15 +245,6 @@
       "currentClub": "Utica Comets"
     },
     {
-      "id": 8482194,
-      "name": "Ethan Edwards",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482194.png",
-      "number": 73,
-      "organizationGroup": "AHL",
-      "currentClub": "Utica Comets"
-    },
-    {
       "id": 8482867,
       "name": "Jakub Malek",
       "position": "G",
@@ -244,15 +259,6 @@
       "position": "L",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8483439.png",
       "number": 89,
-      "organizationGroup": "AHL",
-      "currentClub": "Utica Comets"
-    },
-    {
-      "id": 8483397,
-      "name": "Marc McLaughlin",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8483397.png",
-      "number": 21,
       "organizationGroup": "AHL",
       "currentClub": "Utica Comets"
     },

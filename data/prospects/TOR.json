@@ -1,6 +1,6 @@
 {
   "team": "TOR",
-  "updatedAt": "2026-12-08T11:12:46.396081+00:00",
+  "updatedAt": "2026-12-10T00:56:09.365326+00:00",
   "players": [
     {
       "id": 8476932,
@@ -123,6 +123,14 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8485467,
+      "name": "Luke Haymes",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8485467.png",
+      "number": 37,
+      "organizationGroup": "NHL"
+    },
+    {
       "id": 8483546,
       "name": "Marshall Rifai",
       "position": "D",
@@ -160,6 +168,14 @@
       "position": "L",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8477426.png",
       "number": 20,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8484464,
+      "name": "Noah Chadwick",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484464.png",
+      "number": 58,
       "organizationGroup": "NHL"
     },
     {

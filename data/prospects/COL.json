@@ -1,15 +1,7 @@
 {
   "team": "COL",
-  "updatedAt": "2026-12-08T11:12:21.916252+00:00",
+  "updatedAt": "2026-12-10T00:55:47.580483+00:00",
   "players": [
-    {
-      "id": 8481550,
-      "name": "Adam Beckman",
-      "position": "L",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8481550.png",
-      "number": 34,
-      "organizationGroup": "NHL"
-    },
     {
       "id": 8477476,
       "name": "Artturi Lehkonen",
@@ -195,14 +187,6 @@
       "organizationGroup": "NHL"
     },
     {
-      "id": 8482953,
-      "name": "Taylor Makar",
-      "position": "L",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8482953.png",
-      "number": 16,
-      "organizationGroup": "NHL"
-    },
-    {
       "id": 8482742,
       "name": "Zachary L'Heureux",
       "position": "L",
@@ -295,6 +279,14 @@
       "position": "G",
       "headshot": "https://assets.nhle.com/mugs/nhl/latest/8481007.png",
       "number": "",
+      "organizationGroup": "Prospects"
+    },
+    {
+      "id": 8482953,
+      "name": "Taylor Makar",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8482953.png",
+      "number": 16,
       "organizationGroup": "Prospects"
     }
   ]

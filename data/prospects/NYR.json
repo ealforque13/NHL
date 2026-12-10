@@ -1,6 +1,6 @@
 {
   "team": "NYR",
-  "updatedAt": "2026-12-08T11:12:35.047048+00:00",
+  "updatedAt": "2026-12-10T00:55:58.431608+00:00",
   "players": [
     {
       "id": 8479323,
@@ -32,6 +32,14 @@
       "position": "L",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482109.png",
       "number": 13,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8477320,
+      "name": "Anton Blidh",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477320.png",
+      "number": 25,
       "organizationGroup": "NHL"
     },
     {
@@ -115,11 +123,11 @@
       "organizationGroup": "NHL"
     },
     {
-      "id": 8481743,
-      "name": "Marc Del Gaizo",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481743.png",
-      "number": 27,
+      "id": 8475413,
+      "name": "Justin Dowling",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475413.png",
+      "number": 37,
       "organizationGroup": "NHL"
     },
     {
@@ -243,15 +251,6 @@
       "organizationGroup": "NHL"
     },
     {
-      "id": 8477320,
-      "name": "Anton Blidh",
-      "position": "L",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477320.png",
-      "number": 25,
-      "organizationGroup": "AHL",
-      "currentClub": "Hartford Wolf Pack"
-    },
-    {
       "id": 8482928,
       "name": "Brody Lamb",
       "position": "R",
@@ -275,15 +274,6 @@
       "position": "G",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8485489.png",
       "number": "",
-      "organizationGroup": "AHL",
-      "currentClub": "Hartford Wolf Pack"
-    },
-    {
-      "id": 8484236,
-      "name": "Carey Terrance",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8484236.png",
-      "number": 62,
       "organizationGroup": "AHL",
       "currentClub": "Hartford Wolf Pack"
     },
@@ -347,6 +337,15 @@
       "position": "R",
       "headshot": "https://assets.nhle.com/mugs/nhl/latest/8484802.png",
       "number": 85,
+      "organizationGroup": "AHL",
+      "currentClub": "Hartford Wolf Pack"
+    },
+    {
+      "id": 8481743,
+      "name": "Marc Del Gaizo",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481743.png",
+      "number": 27,
       "organizationGroup": "AHL",
       "currentClub": "Hartford Wolf Pack"
     },
@@ -481,14 +480,6 @@
       "number": "",
       "organizationGroup": "Prospects",
       "currentClub": "CSKA Moskva"
-    },
-    {
-      "id": 8475413,
-      "name": "Justin Dowling",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475413.png",
-      "number": 37,
-      "organizationGroup": "Prospects"
     },
     {
       "id": 8481548,
