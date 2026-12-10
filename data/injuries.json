@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:51:15.830294+00:00",
+  "updatedAt": "2026-12-10T22:22:44.630406+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -10,8 +10,8 @@
     },
     "8474189": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "FLA"
     },
     "8475151": {
@@ -28,13 +28,13 @@
     },
     "8475171": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TOR"
     },
     "8475184": {
       "injured": true,
-      "description": "ir",
+      "description": "Kreider (lower body) was moved to long-term injured reserve Thursday, per PuckPedia.",
       "status": "Injured Reserve",
       "team": "MTL"
     },
@@ -64,7 +64,7 @@
     },
     "8476331": {
       "injured": true,
-      "description": "DeMelo (lower body) is expected to be out of action for 4-6 weeks, Mitchell Clinton of the Jets' official site reports Thursday.",
+      "description": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnipeg Free Press reports.",
       "status": "Injured Reserve",
       "team": "WPG"
     },
@@ -80,17 +80,17 @@
       "status": "Injured Reserve",
       "team": "CGY"
     },
+    "8476463": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "MIN"
+    },
     "8476874": {
       "injured": true,
       "description": "Maatta (upper body) is expected to miss Saturday's game against Philadelphia, per Michael Russo of The Athletic.",
       "status": "Injured Reserve",
       "team": "MIN"
-    },
-    "8476875": {
-      "injured": true,
-      "description": "Matheson (lower body) was placed on long-term injured reserve Tuesday, Renaud Lavoie of TVA Sports reports.",
-      "status": "Injured Reserve",
-      "team": "MTL"
     },
     "8476889": {
       "injured": true,
@@ -103,12 +103,6 @@
       "description": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
       "status": "Injured Reserve",
       "team": "BUF"
-    },
-    "8476917": {
-      "injured": true,
-      "description": "Pelech didn't participate in Wednesday's practice session due to personal reasons.",
-      "status": "Day-To-Day",
-      "team": "NYI"
     },
     "8476979": {
       "injured": true,
@@ -166,8 +160,8 @@
     },
     "8477506": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Pulock (shoulder) will not play in each of the Islanders' next two games, Stefen Rosner of NHL.com reports Thursday.",
+      "status": "Out",
       "team": "NYI"
     },
     "8477511": {
@@ -250,9 +244,21 @@
     },
     "8478542": {
       "injured": true,
-      "description": "Rodrigues (illness) will miss Wednesday's game against Detroit, per Amanda Stein of the Devils' official site.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "NJD"
+    },
+    "8478840": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "BOS"
+    },
+    "8478873": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "ANA"
     },
     "8478891": {
       "injured": true,
@@ -302,6 +308,12 @@
       "status": "Injured Reserve",
       "team": "UTA"
     },
+    "8479661": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "BOS"
+    },
     "8479977": {
       "injured": true,
       "description": "Yamamoto, in addition to battling an illness, is also being hampered by an undisclosed injury, Brogan Houston of the Deseret News reports Tuesday.",
@@ -328,14 +340,14 @@
     },
     "8480009": {
       "injured": true,
-      "description": "ir",
+      "description": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",
       "status": "Injured Reserve",
       "team": "NYR"
     },
     "8480064": {
       "injured": true,
-      "description": "Norris (illness) will not practice Tuesday or Wednesday, which makes his status questionable for Thursday's clash against the Oilers, per Paul Hamilton of WGR Sports Radio 550.",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "BUF"
     },
     "8480078": {
@@ -346,8 +358,8 @@
     },
     "8480113": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Iafallo (lower body) will not play in Thursday's home clash against the Blackhawks, per Ken Wiebe of The Winnipeg Free Press.",
+      "status": "Out",
       "team": "WPG"
     },
     "8480192": {
@@ -388,7 +400,7 @@
     },
     "8481006": {
       "injured": true,
-      "description": "Tucker (knee) is considered week-to-week, per Lou Korac of NHL.com on Monday.",
+      "description": "Tucker (knee) was assigned to AHL Springfield on Thursday for conditioning purposes.",
       "status": "Injured Reserve",
       "team": "STL"
     },
@@ -404,12 +416,6 @@
       "status": "Injured Reserve",
       "team": "CHI"
     },
-    "8481582": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "PIT"
-    },
     "8481604": {
       "injured": true,
       "description": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post.",
@@ -421,18 +427,6 @@
       "description": "Soderblom (upper body) practiced in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports.",
       "status": "Injured Reserve",
       "team": "PIT"
-    },
-    "8482145": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "NSH"
-    },
-    "8482245": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "OTT"
     },
     "8482475": {
       "injured": true,
@@ -448,8 +442,8 @@
     },
     "8482713": {
       "injured": true,
-      "description": "Samoskevich (upper body) won't return to Tuesday's game versus the Sharks.",
-      "status": "Day-To-Day",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "SEA"
     },
     "8482742": {
@@ -463,12 +457,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "CGY"
-    },
-    "8482768": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "COL"
     },
     "8482896": {
       "injured": true,
@@ -554,6 +542,12 @@
       "status": "Injured Reserve",
       "team": "NYR"
     },
+    "8484220": {
+      "injured": true,
+      "description": "Reinbacher is slated to miss Thursday's game against Anaheim due to an illness, Marc Antoine Godin of Radio-Canada reports.",
+      "status": "Out",
+      "team": "MTL"
+    },
     "8484287": {
       "injured": true,
       "description": "McWard (lower body) was on the ice for Tuesday's practice session, Mark Masters of TSN reports.",
@@ -562,8 +556,8 @@
     },
     "8484770": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8484798": {
