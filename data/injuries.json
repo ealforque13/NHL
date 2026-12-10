@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:59:46.005181+00:00",
+  "updatedAt": "2026-12-10T02:51:15.830294+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -28,8 +28,8 @@
     },
     "8475171": {
       "injured": true,
-      "description": "Ekman-Larsson is day-to-day with an upper-body injury ahead of Wednesday's clash with Dallas, David Alter of The Hockey News reports.",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TOR"
     },
     "8475184": {
@@ -70,13 +70,13 @@
     },
     "8476453": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Kucherov (upper body) is expected to remain out of the lineup Thursday versus Boston, per Eduardo A. Encina of the Tampa Bay Times.",
+      "status": "Out",
       "team": "TBL"
     },
     "8476456": {
       "injured": true,
-      "description": "Huberdeau (undisclosed) is considered week-to-week after sustaining an injury unrelated to his hip surgery, per Eric Francis of Sportsnet.",
+      "description": "Huberdeau (hip/undisclosed) joined the Flames for their six-game road trip, which begins Thursday versus the Islanders, Pat Steinberg of QR Calgary 770 AM reports.",
       "status": "Injured Reserve",
       "team": "CGY"
     },
@@ -104,17 +104,17 @@
       "status": "Injured Reserve",
       "team": "BUF"
     },
+    "8476917": {
+      "injured": true,
+      "description": "Pelech didn't participate in Wednesday's practice session due to personal reasons.",
+      "status": "Day-To-Day",
+      "team": "NYI"
+    },
     "8476979": {
       "injured": true,
       "description": "Gustafsson (upper body) was placed on injured reserve Monday, per the NHL media site.",
       "status": "Injured Reserve",
       "team": "LAK"
-    },
-    "8477220": {
-      "injured": true,
-      "description": "Schmidt (upper body) is considered day-to-day ahead of Thursday's contest against the Blues, per Brogan Houston of the Deseret News.",
-      "status": "Injured Reserve",
-      "team": "UTA"
     },
     "8477406": {
       "injured": true,
@@ -154,7 +154,7 @@
     },
     "8477492": {
       "injured": true,
-      "description": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site.",
+      "description": "MacKinnon (lower body) has begun skating without any gear, Evan Rawal of the Denver Gazette reports Wednesday.",
       "status": "Injured Reserve",
       "team": "COL"
     },
@@ -200,17 +200,17 @@
       "status": "Injured Reserve",
       "team": "SEA"
     },
+    "8477956": {
+      "injured": true,
+      "description": "ir",
+      "status": "Injured Reserve",
+      "team": "BOS"
+    },
     "8477998": {
       "injured": true,
       "description": "ir",
       "status": "Injured Reserve",
       "team": "OTT"
-    },
-    "8478416": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "TBL"
     },
     "8478465": {
       "injured": true,
@@ -244,14 +244,14 @@
     },
     "8478519": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Cirelli (lower body) will not be in the lineup versus Boston on Thursday, Eduardo A. Encina of the Tampa Bay Times reports.",
+      "status": "Out",
       "team": "TBL"
     },
     "8478542": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Rodrigues (illness) will miss Wednesday's game against Detroit, per Amanda Stein of the Devils' official site.",
+      "status": "Out",
       "team": "NJD"
     },
     "8478891": {
@@ -259,12 +259,6 @@
       "description": "Appleton (undisclosed) was placed on injured reserve Friday.",
       "status": "Injured Reserve",
       "team": "DET"
-    },
-    "8478975": {
-      "injured": true,
-      "description": "out",
-      "status": "Out",
-      "team": "SJS"
     },
     "8479345": {
       "injured": true,
@@ -277,12 +271,6 @@
       "description": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
       "status": "Injured Reserve",
       "team": "STL"
-    },
-    "8479378": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "NYI"
     },
     "8479385": {
       "injured": true,
@@ -334,7 +322,7 @@
     },
     "8479996": {
       "injured": true,
-      "description": "out",
+      "description": "Glass (lower body) was labeled week-to-week by the Devils on Wednesday.",
       "status": "Out",
       "team": "NJD"
     },
@@ -358,8 +346,8 @@
     },
     "8480113": {
       "injured": true,
-      "description": "Iafallo (undisclosed) won't play Tuesday versus the Flyers, Ken Wiebe of The Winnipeg Free Press reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "WPG"
     },
     "8480192": {
@@ -442,8 +430,8 @@
     },
     "8482245": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "OTT"
     },
     "8482475": {
@@ -478,8 +466,8 @@
     },
     "8482768": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "COL"
     },
     "8482896": {
@@ -610,8 +598,8 @@
     },
     "8485512": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "ANA"
     },
     "8485957": {
