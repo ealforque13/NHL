@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:22:44.630406+00:00",
+  "updatedAt": "2026-12-11T14:50:12.049541+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -10,8 +10,8 @@
     },
     "8474189": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "FLA"
     },
     "8475151": {
@@ -70,8 +70,8 @@
     },
     "8476453": {
       "injured": true,
-      "description": "Kucherov (upper body) is expected to remain out of the lineup Thursday versus Boston, per Eduardo A. Encina of the Tampa Bay Times.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8476456": {
@@ -82,15 +82,27 @@
     },
     "8476463": {
       "injured": true,
-      "description": "out",
+      "description": "Brodin (lower body) isn't expected to play Saturday versus the Jets, Michael Russo of The Athletic reports.",
       "status": "Out",
       "team": "MIN"
     },
+    "8476473": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "EDM"
+    },
     "8476874": {
       "injured": true,
-      "description": "Maatta (upper body) is expected to miss Saturday's game against Philadelphia, per Michael Russo of The Athletic.",
+      "description": "Maatta (upper body) probably won't return Saturday versus the Jets but could return during the Wild's upcoming homestand, Michael Russo of The Athletic reports.",
       "status": "Injured Reserve",
       "team": "MIN"
+    },
+    "8476881": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "VGK"
     },
     "8476889": {
       "injured": true,
@@ -164,6 +176,12 @@
       "status": "Out",
       "team": "NYI"
     },
+    "8477507": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "BOS"
+    },
     "8477511": {
       "injured": true,
       "description": "Mantha (neck) is expected to miss about one month after undergoing surgery, per Kristy Flannery of The Hockey News.",
@@ -172,8 +190,8 @@
     },
     "8477903": {
       "injured": true,
-      "description": "Head coach Paul Maurice said Monday that Hathaway (lower body) is closing in on a return, Jameson Olive of the Panthers' official site reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "FLA"
     },
     "8477940": {
@@ -181,12 +199,6 @@
       "description": "day-to-day",
       "status": "Day-To-Day",
       "team": "CAR"
-    },
-    "8477951": {
-      "injured": true,
-      "description": "Schmaltz (lower body) is considered day-to-day ahead of Thursday's contest against the Blues, per Brogan Houston of the Deseret News.",
-      "status": "Injured Reserve",
-      "team": "UTA"
     },
     "8477955": {
       "injured": true,
@@ -224,12 +236,6 @@
       "status": "Day-To-Day",
       "team": "VAN"
     },
-    "8478507": {
-      "injured": true,
-      "description": "Marino (upper body) is still considered day-to-day, according to Brogan Houston of the Deseret News on Tuesday.",
-      "status": "Injured Reserve",
-      "team": "UTA"
-    },
     "8478508": {
       "injured": true,
       "description": "ir",
@@ -238,8 +244,8 @@
     },
     "8478519": {
       "injured": true,
-      "description": "Cirelli (lower body) will not be in the lineup versus Boston on Thursday, Eduardo A. Encina of the Tampa Bay Times reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8478542": {
@@ -250,8 +256,8 @@
     },
     "8478840": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "BOS"
     },
     "8478873": {
@@ -310,21 +316,21 @@
     },
     "8479661": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
-      "team": "BOS"
-    },
-    "8479977": {
-      "injured": true,
-      "description": "Yamamoto, in addition to battling an illness, is also being hampered by an undisclosed injury, Brogan Houston of the Deseret News reports Tuesday.",
+      "description": "day-to-day",
       "status": "Day-To-Day",
-      "team": "UTA"
+      "team": "BOS"
     },
     "8479981": {
       "injured": true,
       "description": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
       "status": "Injured Reserve",
       "team": "FLA"
+    },
+    "8479983": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "WPG"
     },
     "8479992": {
       "injured": true,
@@ -344,10 +350,16 @@
       "status": "Injured Reserve",
       "team": "NYR"
     },
+    "8480023": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "STL"
+    },
     "8480064": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "BUF"
     },
     "8480078": {
@@ -358,8 +370,8 @@
     },
     "8480113": {
       "injured": true,
-      "description": "Iafallo (lower body) will not play in Thursday's home clash against the Blackhawks, per Ken Wiebe of The Winnipeg Free Press.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "WPG"
     },
     "8480192": {
@@ -428,6 +440,12 @@
       "status": "Injured Reserve",
       "team": "PIT"
     },
+    "8482087": {
+      "injured": true,
+      "description": "Guhle (undisclosed) is getting evaluated for an injury after leaving Thursday's game versus the Ducks, Eric Engels of Sportsnet reports.",
+      "status": "Day-To-Day",
+      "team": "MTL"
+    },
     "8482475": {
       "injured": true,
       "description": "ir",
@@ -457,12 +475,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "CGY"
-    },
-    "8482896": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "BUF"
     },
     "8482929": {
       "injured": true,
@@ -544,8 +556,8 @@
     },
     "8484220": {
       "injured": true,
-      "description": "Reinbacher is slated to miss Thursday's game against Anaheim due to an illness, Marc Antoine Godin of Radio-Canada reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "MTL"
     },
     "8484287": {
@@ -556,8 +568,8 @@
     },
     "8484770": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "TBL"
     },
     "8484798": {
