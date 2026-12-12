@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-11T14:50:12.049541+00:00",
+  "updatedAt": "2026-12-12T09:21:28.946510+00:00",
   "source": "Realtime Sports API",
   "players": {
+    "8473422": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "MIN"
+    },
     "8474141": {
       "injured": true,
       "description": "Kane (lower body) will not be with the Blackhawks for their upcoming two-game road trip, CHGO Blackhawks reports Monday.",
@@ -70,8 +76,8 @@
     },
     "8476453": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8476456": {
@@ -116,12 +122,6 @@
       "status": "Injured Reserve",
       "team": "BUF"
     },
-    "8476979": {
-      "injured": true,
-      "description": "Gustafsson (upper body) was placed on injured reserve Monday, per the NHL media site.",
-      "status": "Injured Reserve",
-      "team": "LAK"
-    },
     "8477406": {
       "injured": true,
       "description": "Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint.",
@@ -146,15 +146,15 @@
       "status": "Injured Reserve",
       "team": "TOR"
     },
-    "8477478": {
+    "8477479": {
       "injured": true,
       "description": "day-to-day",
       "status": "Day-To-Day",
-      "team": "CAR"
+      "team": "CHI"
     },
     "8477488": {
       "injured": true,
-      "description": "Pesce (throat) was placed on injured reserve Tuesday.",
+      "description": "Pesce (throat) was moved from regular IR to long-term injured reserve Friday.",
       "status": "Injured Reserve",
       "team": "NJD"
     },
@@ -182,11 +182,11 @@
       "status": "Day-To-Day",
       "team": "BOS"
     },
-    "8477511": {
+    "8477845": {
       "injured": true,
-      "description": "Mantha (neck) is expected to miss about one month after undergoing surgery, per Kristy Flannery of The Hockey News.",
-      "status": "Injured Reserve",
-      "team": "NJD"
+      "description": "Van Riemsdyk will not practice Friday due to an upper-body injury.",
+      "status": "Day-To-Day",
+      "team": "PIT"
     },
     "8477903": {
       "injured": true,
@@ -196,8 +196,8 @@
     },
     "8477940": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "CAR"
     },
     "8477955": {
@@ -244,14 +244,14 @@
     },
     "8478519": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8478542": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "NJD"
     },
     "8478840": {
@@ -340,8 +340,8 @@
     },
     "8479996": {
       "injured": true,
-      "description": "Glass (lower body) was labeled week-to-week by the Devils on Wednesday.",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "NJD"
     },
     "8480009": {
@@ -352,7 +352,7 @@
     },
     "8480023": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Thomas (lower body) is considered day-to-day, the team announced Friday.",
       "status": "Day-To-Day",
       "team": "STL"
     },
@@ -361,6 +361,12 @@
       "description": "day-to-day",
       "status": "Day-To-Day",
       "team": "BUF"
+    },
+    "8480074": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "MTL"
     },
     "8480078": {
       "injured": true,
@@ -385,12 +391,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "BUF"
-    },
-    "8480831": {
-      "injured": true,
-      "description": "Regula (undisclosed) was designated for long-term injured reserve Thursday.",
-      "status": "Injured Reserve",
-      "team": "EDM"
     },
     "8480842": {
       "injured": true,
@@ -442,9 +442,15 @@
     },
     "8482087": {
       "injured": true,
-      "description": "Guhle (undisclosed) is getting evaluated for an injury after leaving Thursday's game versus the Ducks, Eric Engels of Sportsnet reports.",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "MTL"
+    },
+    "8482124": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "LAK"
     },
     "8482475": {
       "injured": true,
@@ -512,12 +518,6 @@
       "status": "Injured Reserve",
       "team": "BUF"
     },
-    "8483525": {
-      "injured": true,
-      "description": "Yurov (upper body) could be ready to return as early as Saturday against Winnipeg, Michael Russo of The Athletic reports.",
-      "status": "Injured Reserve",
-      "team": "MIN"
-    },
     "8483546": {
       "injured": true,
       "description": "ir",
@@ -529,12 +529,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "NYR"
-    },
-    "8483695": {
-      "injured": true,
-      "description": "Lombardi (concussion) was placed on injured reserve Tuesday.",
-      "status": "Injured Reserve",
-      "team": "NJD"
     },
     "8483733": {
       "injured": true,
@@ -560,12 +554,6 @@
       "status": "Day-To-Day",
       "team": "MTL"
     },
-    "8484287": {
-      "injured": true,
-      "description": "McWard (lower body) was on the ice for Tuesday's practice session, Mark Masters of TSN reports.",
-      "status": "Injured Reserve",
-      "team": "TOR"
-    },
     "8484770": {
       "injured": true,
       "description": "ir",
@@ -586,20 +574,20 @@
     },
     "8484984": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "MTL"
     },
     "8484994": {
       "injured": true,
-      "description": "Head coach Ryan Warsofsky said Sunday that Chernyshov (upper body) is not close to returning to game action, per Curtis Pashelka of The San Jose Mercury News.",
+      "description": "Chernyshov (upper body) might participate in Saturday's practice, per Curtis Pashelka of The San Jose Mercury News.",
       "status": "Injured Reserve",
       "team": "SJS"
     },
     "8485406": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "PHI"
     },
     "8485512": {
@@ -613,12 +601,6 @@
       "description": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday.",
       "status": "Injured Reserve",
       "team": "NYR"
-    },
-    "8486067": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "TOR"
     }
   }
 }
