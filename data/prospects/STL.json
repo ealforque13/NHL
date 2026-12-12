@@ -1,6 +1,6 @@
 {
   "team": "STL",
-  "updatedAt": "2026-12-11T03:30:52.588570+00:00",
+  "updatedAt": "2026-12-12T03:24:24.921555+00:00",
   "players": [
     {
       "id": 8483463,
@@ -139,6 +139,14 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8477573,
+      "name": "Nathan Walker",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8477573.png",
+      "number": 26,
+      "organizationGroup": "NHL"
+    },
+    {
       "id": 8484230,
       "name": "Otto Stenberg",
       "position": "C",
@@ -193,15 +201,6 @@
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8481006.png",
       "number": 75,
       "organizationGroup": "NHL"
-    },
-    {
-      "id": 8483705,
-      "name": "Arseni Koromyslov",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8483705.png",
-      "number": 48,
-      "organizationGroup": "AHL",
-      "currentClub": "Springfield Thunderbirds"
     },
     {
       "id": 8484865,
@@ -501,14 +500,6 @@
       "number": "",
       "organizationGroup": "Prospects",
       "currentClub": "BrynÃ¤s IF"
-    },
-    {
-      "id": 8477573,
-      "name": "Nathan Walker",
-      "position": "L",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8477573.png",
-      "number": 26,
-      "organizationGroup": "Prospects"
     },
     {
       "id": 8486027,
