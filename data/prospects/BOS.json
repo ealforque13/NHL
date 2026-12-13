@@ -1,6 +1,6 @@
 {
   "team": "BOS",
-  "updatedAt": "2026-12-12T03:23:53.409310+00:00",
+  "updatedAt": "2026-12-13T02:00:47.926123+00:00",
   "players": [
     {
       "id": 8482634,
@@ -115,6 +115,14 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8480887,
+      "name": "Jordan Harris",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8480887.png",
+      "number": 43,
+      "organizationGroup": "NHL"
+    },
+    {
       "id": 8482177,
       "name": "Marat Khusnutdinov",
       "position": "C",
@@ -208,6 +216,15 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8483704.png",
       "number": 56,
+      "organizationGroup": "AHL",
+      "currentClub": "Providence Bruins"
+    },
+    {
+      "id": 8482719,
+      "name": "Ty Gallagher",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/latest/8482719.png",
+      "number": "",
       "organizationGroup": "AHL",
       "currentClub": "Providence Bruins"
     },

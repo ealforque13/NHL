@@ -1,6 +1,6 @@
 {
   "team": "VGK",
-  "updatedAt": "2026-12-12T03:24:28.155580+00:00",
+  "updatedAt": "2026-12-13T02:01:41.289119+00:00",
   "players": [
     {
       "id": 8478499,
@@ -233,15 +233,6 @@
       "currentClub": "Henderson Silver Knights"
     },
     {
-      "id": 8483451,
-      "name": "Jordan Gustafson",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8483451.png",
-      "number": 38,
-      "organizationGroup": "AHL",
-      "currentClub": "Henderson Silver Knights"
-    },
-    {
       "id": 8482141,
       "name": "Lukas Cormier",
       "position": "D",
@@ -293,6 +284,14 @@
       "number": 12,
       "organizationGroup": "Prospects",
       "currentClub": "HC Kometa Brno"
+    },
+    {
+      "id": 8483451,
+      "name": "Jordan Gustafson",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8483451.png",
+      "number": 38,
+      "organizationGroup": "Prospects"
     }
   ]
 }

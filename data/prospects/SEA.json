@@ -1,6 +1,6 @@
 {
   "team": "SEA",
-  "updatedAt": "2026-12-12T03:24:21.772263+00:00",
+  "updatedAt": "2026-12-13T02:01:35.039802+00:00",
   "players": [
     {
       "id": 8476457,
@@ -155,14 +155,6 @@
       "organizationGroup": "NHL"
     },
     {
-      "id": 8483668,
-      "name": "Nikke Kokko",
-      "position": "G",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483668.png",
-      "number": 39,
-      "organizationGroup": "NHL"
-    },
-    {
       "id": 8484168,
       "name": "Oscar Fisker Molgaard",
       "position": "C",
@@ -200,14 +192,6 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8482858.png",
       "number": 41,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8482866,
-      "name": "Ville Ottavainen",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8482866.png",
-      "number": 46,
       "organizationGroup": "NHL"
     },
     {
@@ -493,6 +477,14 @@
       "organizationGroup": "Prospects"
     },
     {
+      "id": 8483668,
+      "name": "Nikke Kokko",
+      "position": "G",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483668.png",
+      "number": 39,
+      "organizationGroup": "Prospects"
+    },
+    {
       "id": 8484789,
       "name": "Ollie Josephson",
       "position": "C",
@@ -526,6 +518,15 @@
       "number": 73,
       "organizationGroup": "Prospects",
       "currentClub": "Torpedo Nizhny Novgorod"
+    },
+    {
+      "id": 8482866,
+      "name": "Ville Ottavainen",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8482866.png",
+      "number": 46,
+      "organizationGroup": "Prospects",
+      "currentClub": "Seattle Kraken"
     },
     {
       "id": 8484451,
