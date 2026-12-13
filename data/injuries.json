@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:21:28.946510+00:00",
+  "updatedAt": "2026-12-13T04:16:48.662193+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8473422": {
@@ -10,15 +10,21 @@
     },
     "8474141": {
       "injured": true,
-      "description": "Kane (lower body) will not be with the Blackhawks for their upcoming two-game road trip, CHGO Blackhawks reports Monday.",
+      "description": "Kane (lower body) will join the Blackhawks on their trip to Germany for the NHL Global Series, Ben Pope of the Chicago Sun-Times reports Saturday.",
       "status": "Injured Reserve",
       "team": "CHI"
     },
     "8474189": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Eller (undisclosed) isn't expected to play against Detroit on Saturday, according to Rob Darragh of the Panthers' official site.",
+      "status": "Out",
       "team": "FLA"
+    },
+    "8474574": {
+      "injured": true,
+      "description": "Myers exited and won't return to Saturday's game against St. Louis because of a lower-body injury.",
+      "status": "Day-To-Day",
+      "team": "DAL"
     },
     "8475151": {
       "injured": true,
@@ -34,8 +40,8 @@
     },
     "8475171": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TOR"
     },
     "8475184": {
@@ -76,7 +82,7 @@
     },
     "8476453": {
       "injured": true,
-      "description": "out",
+      "description": "Kucherov (upper body) is not expected to return to the lineup Sunday versus the Blues, Benjamin Pierce of the Lightning's official site reports.",
       "status": "Out",
       "team": "TBL"
     },
@@ -88,27 +94,9 @@
     },
     "8476463": {
       "injured": true,
-      "description": "Brodin (lower body) isn't expected to play Saturday versus the Jets, Michael Russo of The Athletic reports.",
+      "description": "Brodin (lower body) is expected to return to the lineup against Toronto on Tuesday, Michael Russo of The Athletic reports.",
       "status": "Out",
       "team": "MIN"
-    },
-    "8476473": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "EDM"
-    },
-    "8476874": {
-      "injured": true,
-      "description": "Maatta (upper body) probably won't return Saturday versus the Jets but could return during the Wild's upcoming homestand, Michael Russo of The Athletic reports.",
-      "status": "Injured Reserve",
-      "team": "MIN"
-    },
-    "8476881": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "VGK"
     },
     "8476889": {
       "injured": true,
@@ -146,12 +134,6 @@
       "status": "Injured Reserve",
       "team": "TOR"
     },
-    "8477479": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "CHI"
-    },
     "8477488": {
       "injured": true,
       "description": "Pesce (throat) was moved from regular IR to long-term injured reserve Friday.",
@@ -160,7 +142,7 @@
     },
     "8477492": {
       "injured": true,
-      "description": "MacKinnon (lower body) has begun skating without any gear, Evan Rawal of the Denver Gazette reports Wednesday.",
+      "description": "MacKinnon (lower body) is ahead of schedule, but it remains unclear when he will be ready to return, per Jesse Montano Denver's Altitude Sports Radio on Saturday.",
       "status": "Injured Reserve",
       "team": "COL"
     },
@@ -178,26 +160,20 @@
     },
     "8477507": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site.",
+      "status": "Injured Reserve",
       "team": "BOS"
     },
     "8477845": {
       "injured": true,
-      "description": "Van Riemsdyk will not practice Friday due to an upper-body injury.",
-      "status": "Day-To-Day",
+      "description": "Van Riemsdyk (upper body) isn't expected to play Saturday.",
+      "status": "Out",
       "team": "PIT"
-    },
-    "8477903": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "FLA"
     },
     "8477940": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CAR"
     },
     "8477955": {
@@ -226,25 +202,25 @@
     },
     "8478476": {
       "injured": true,
-      "description": "Capobianco (leg) won't play in the Stars' next two games, but is expected to make his return in the near future, per Robert Tiffin of NHL.com.",
+      "description": "Capobianco (leg) was assigned to AHL Texas on Saturday for a conditioning stint.",
       "status": "Injured Reserve",
       "team": "DAL"
     },
     "8478498": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "DeBrusk (upper body) was moved to injured reserve Saturday, per Ben Kuzma of Postmedia.",
+      "status": "Injured Reserve",
       "team": "VAN"
     },
     "8478508": {
       "injured": true,
-      "description": "ir",
+      "description": "Trenin (lower body) is expected to undergo surgery and miss the next 10-12 weeks, Michael Russo of The Athletic reports Saturday.",
       "status": "Injured Reserve",
       "team": "MIN"
     },
     "8478519": {
       "injured": true,
-      "description": "out",
+      "description": "Cirelli (lower body) is slated to miss Sunday's game versus the Blues, Benjamin Pierce of the Lightning's official site reports.",
       "status": "Out",
       "team": "TBL"
     },
@@ -254,11 +230,11 @@
       "status": "Out",
       "team": "NJD"
     },
-    "8478840": {
+    "8478864": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "BOS"
+      "description": "Kaprizov (lower body) is expected to be unavailable for the next 7-14 days.",
+      "status": "Injured Reserve",
+      "team": "MIN"
     },
     "8478873": {
       "injured": true,
@@ -271,6 +247,12 @@
       "description": "Appleton (undisclosed) was placed on injured reserve Friday.",
       "status": "Injured Reserve",
       "team": "DET"
+    },
+    "8479314": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "FLA"
     },
     "8479345": {
       "injured": true,
@@ -314,23 +296,11 @@
       "status": "Injured Reserve",
       "team": "UTA"
     },
-    "8479661": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "BOS"
-    },
     "8479981": {
       "injured": true,
       "description": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
       "status": "Injured Reserve",
       "team": "FLA"
-    },
-    "8479983": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "WPG"
     },
     "8479992": {
       "injured": true,
@@ -352,21 +322,9 @@
     },
     "8480023": {
       "injured": true,
-      "description": "Thomas (lower body) is considered day-to-day, the team announced Friday.",
-      "status": "Day-To-Day",
+      "description": "Thomas (lower body) will not play in Saturday's road contest against the Stars, per Elise Butler of the Blues' official site.",
+      "status": "Out",
       "team": "STL"
-    },
-    "8480064": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "BUF"
-    },
-    "8480074": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "MTL"
     },
     "8480078": {
       "injured": true,
@@ -376,8 +334,8 @@
     },
     "8480113": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Iafallo (lower body) isn't in the lineup for Saturday's game against Minnesota, per Mitchell Clinton of the Jets' official site.",
+      "status": "Out",
       "team": "WPG"
     },
     "8480192": {
@@ -424,7 +382,7 @@
     },
     "8481524": {
       "injured": true,
-      "description": "Byram (upper body) will not be with the Blackhawks for their upcoming two-game road trip, Tracey Myers of NHL.com reports Monday.",
+      "description": "Byram (upper body) will join the Blackhawks on their trip to Germany for the NHL Global Series, Ben Pope of the Chicago Sun-Times reports Saturday.",
       "status": "Injured Reserve",
       "team": "CHI"
     },
@@ -442,8 +400,8 @@
     },
     "8482087": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "Guhle (upper body) was placed on injured reserve Saturday, according to Arpon Basu of The Athletic.",
+      "status": "Injured Reserve",
       "team": "MTL"
     },
     "8482124": {
@@ -472,7 +430,7 @@
     },
     "8482742": {
       "injured": true,
-      "description": "L'Heureux was loaned to AHL Colorado on Tuesday for the purpose of conditioning.",
+      "description": "L'Heureux has returned from his conditioning stint with AHL Colorado, per Evan Rawal of the Denver Gazette.",
       "status": "Injured Reserve",
       "team": "COL"
     },
@@ -548,12 +506,6 @@
       "status": "Injured Reserve",
       "team": "NYR"
     },
-    "8484220": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "MTL"
-    },
     "8484770": {
       "injured": true,
       "description": "ir",
@@ -586,8 +538,8 @@
     },
     "8485406": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "PHI"
     },
     "8485512": {
