@@ -3,9 +3,9 @@
   "teamName": "Florida Panthers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-08T15:33:32.234Z",
-  "sourceDescription": "George Richards",
-  "cachedAtUTC": "2026-12-09T01:49:31.284715+00:00",
+  "sourceUpdatedAt": "2026-12-13T02:06:16.278Z",
+  "sourceDescription": "Rob Darragh",
+  "cachedAtUTC": "2026-12-14T01:49:08.883795+00:00",
   "forwards": [
     [
       {
@@ -68,7 +68,7 @@
         "sourcePlayerId": 2635,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2635/FLA_19_Tkachuk_2_.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -115,22 +115,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Lars Eller",
-        "number": 20,
+        "name": "Sandis Vilmanis",
+        "number": 95,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 840,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/840/FLA_20_Eller.png",
+        "sourcePlayerId": 36428,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36428/FLA_95__Vilmanis.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Sandis Vilmanis",
-        "number": 95,
+        "name": "Garnet Hathaway",
+        "number": 21,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 36428,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36428/FLA_95__Vilmanis.png",
+        "sourcePlayerId": 2561,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2561/FLA_21_Hathaway.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Dmitry Kulikov",
-        "number": 7,
+        "name": "Uvis Balinskis",
+        "number": 26,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 593,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/593/FLA_7_Kulikov_2_.png",
+        "sourcePlayerId": 37929,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37929/FLA_26_Balinskis_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Uvis Balinskis",
-        "number": 26,
+        "name": "Dmitry Kulikov",
+        "number": 7,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 37929,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37929/FLA_26_Balinskis_2_.png",
+        "sourcePlayerId": 593,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/593/FLA_7_Kulikov_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -254,7 +254,7 @@
         "sourcePlayerId": 2635,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2635/FLA_19_Tkachuk_2_.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -430,13 +430,23 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Garnet Hathaway",
-      "number": 21,
+      "name": "Matthew Tkachuk",
+      "number": 19,
       "position": "IR2",
       "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 2561,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2561/FLA_21_Hathaway.png",
-      "injuryStatus": "out",
+      "sourcePlayerId": 2635,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2635/FLA_19_Tkachuk_2_.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Lars Eller",
+      "number": 20,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 840,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/840/FLA_20_Eller.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

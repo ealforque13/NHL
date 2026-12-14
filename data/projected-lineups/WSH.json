@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-08T14:48:37.360Z",
-  "sourceDescription": "Last Game (2026-12-07)",
-  "cachedAtUTC": "2026-12-09T01:50:13.872655+00:00",
+  "sourceUpdatedAt": "2026-12-13T01:38:15.878Z",
+  "sourceDescription": "Mike Vogel",
+  "cachedAtUTC": "2026-12-14T01:49:50.484666+00:00",
   "forwards": [
     [
       {
@@ -139,12 +139,12 @@
   "defense": [
     [
       {
-        "name": "Martin Fehervary",
-        "number": 42,
+        "name": "Rasmus Sandin",
+        "number": 38,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 29099,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29099/WSH_42_Fehervary.png",
+        "sourcePlayerId": 4806,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4806/WSH_38_Sandin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,34 +161,12 @@
     ],
     [
       {
-        "name": "Cole Hutson",
-        "number": null,
+        "name": "Martin Fehervary",
+        "number": 42,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 37137,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37137/WSH_44__Hutson.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Jack St. Ivany",
-        "number": 6,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 25428,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25428/WSH_29_St._Ivany.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Rasmus Sandin",
-        "number": 38,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 4806,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4806/WSH_38_Sandin.png",
+        "sourcePlayerId": 29099,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29099/WSH_42_Fehervary.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -199,6 +177,28 @@
         "positionName": "Right Defense",
         "sourcePlayerId": 25716,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25716/WSH_73__Desharnais.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Cole Hutson",
+        "number": null,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 37137,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37137/WSH_44__Hutson.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Timothy Liljegren",
+        "number": 37,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 2805,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2805/WSH_27__Liljegren.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matt Roy",
-        "number": 3,
+        "name": "Rasmus Sandin",
+        "number": 38,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 4512,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4512/WSH_3_Roy.png",
+        "sourcePlayerId": 4806,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4806/WSH_38_Sandin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -375,12 +375,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jack St. Ivany",
-        "number": 6,
+        "name": "Rasmus Sandin",
+        "number": 38,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 25428,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25428/WSH_29_St._Ivany.png",
+        "sourcePlayerId": 4806,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4806/WSH_38_Sandin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

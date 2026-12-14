@@ -3,9 +3,9 @@
   "teamName": "Edmonton Oilers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34347/EDM-Front_2024_.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-07T15:09:53.279Z",
-  "sourceDescription": "Last Game (2026-12-06)",
-  "cachedAtUTC": "2026-12-09T01:49:29.182932+00:00",
+  "sourceUpdatedAt": "2026-12-12T23:36:49.848Z",
+  "sourceDescription": "Edmonton Oilers",
+  "cachedAtUTC": "2026-12-14T01:49:06.812112+00:00",
   "forwards": [
     [
       {
@@ -115,22 +115,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Viljami Marjala",
-        "number": null,
+        "name": "Owen Michaels",
+        "number": 43,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 34347,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34347/EDM-Front_2024_.png",
+        "sourcePlayerId": 32239,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32239/EDM_43__Michaels.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Owen Michaels",
-        "number": 43,
+        "name": "Max Jones",
+        "number": 46,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 32239,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32239/EDM_43__Michaels.png",
+        "sourcePlayerId": 2657,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2657/EDM_46_Jones.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Vasily Podkolzin",
-        "number": 92,
+        "name": "Kasperi Kapanen",
+        "number": 42,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 30606,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30606/EDM_92_Podkolzin.png",
+        "sourcePlayerId": 2385,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2385/EDM_42_Kapanen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Kasperi Kapanen",
-        "number": 42,
+        "name": "Vasily Podkolzin",
+        "number": 92,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2385,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2385/EDM_42_Kapanen.png",
+        "sourcePlayerId": 30606,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30606/EDM_92_Podkolzin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Viljami Marjala",
-        "number": null,
+        "name": "Owen Michaels",
+        "number": 43,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 34347,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34347/EDM-Front_2024_.png",
+        "sourcePlayerId": 32239,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32239/EDM_43__Michaels.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

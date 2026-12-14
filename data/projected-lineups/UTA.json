@@ -3,9 +3,9 @@
   "teamName": "Utah Mammoth",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36879/UTH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-06T15:34:00.366Z",
-  "sourceDescription": "Last Game (2026-12-05)",
-  "cachedAtUTC": "2026-12-09T01:50:05.394746+00:00",
+  "sourceUpdatedAt": "2026-12-12T23:38:03.921Z",
+  "sourceDescription": "Utah Mammoth",
+  "cachedAtUTC": "2026-12-14T01:49:42.213031+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Lawson Crouse",
-        "number": 67,
+        "name": "Nick Schmaltz",
+        "number": 8,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2476,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2476/UTH_67_Crouse.png",
+        "sourcePlayerId": 2678,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2678/UTH_8_Schmaltz.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Yegor Borikov",
-        "number": 65,
+        "name": "Jack McBain",
+        "number": 22,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 38905,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTA_65__Borikov.png",
+        "sourcePlayerId": 28796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28796/UTH_22_McBain.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Daniil But",
-        "number": 50,
+        "name": "Lawson Crouse",
+        "number": 67,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38459,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38459/UTA_50_But.png",
+        "sourcePlayerId": 2476,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2476/UTH_67_Crouse.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Jack McBain",
-        "number": 22,
+        "name": "Yegor Borikov",
+        "number": 65,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 28796,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28796/UTH_22_McBain.png",
+        "sourcePlayerId": 38905,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTA_65__Borikov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Liam O'Brien",
-        "number": 38,
+        "name": "Kailer Yamamoto",
+        "number": 56,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2377,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2377/UTH_38_O_Brien.png",
+        "sourcePlayerId": 2796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -139,56 +139,56 @@
   "defense": [
     [
       {
-        "name": "MacKenzie Weegar",
-        "number": 52,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 2777,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2777/UTA_52__Weegar.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Zac Jones",
-        "number": 15,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 30457,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30457/UTA_15__Jones.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Nick DeSimone",
-        "number": 57,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 2886,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2886/UTH_57_DeSimone.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Dmitri Simashev",
         "number": 26,
-        "position": "RD",
-        "positionName": "Right Defense",
+        "position": "LD",
+        "positionName": "Left Defense",
         "sourcePlayerId": 38458,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38458/UTA_26__Simashev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
+      },
+      {
+        "name": "MacKenzie Weegar",
+        "number": 52,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 2777,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2777/UTA_52__Weegar.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Artem Duda",
-        "number": 84,
+        "name": "Nate Schmidt",
+        "number": 88,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 36382,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36382/UTA_84__Duda.png",
+        "sourcePlayerId": 2093,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2093/UTA_88_Schmidt.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "John Marino",
+        "number": 6,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 25570,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25570/UTH_6_Marino.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Zac Jones",
+        "number": 15,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 30457,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30457/UTA_15__Jones.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Vincent Trocheck",
-        "number": 16,
+        "name": "Nick Schmaltz",
+        "number": 8,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2006,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2006/UTA_16_Trocheck.png",
+        "sourcePlayerId": 2678,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2678/UTH_8_Schmaltz.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Lawson Crouse",
-        "number": 67,
+        "name": "Kailer Yamamoto",
+        "number": 56,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2476,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2476/UTH_67_Crouse.png",
+        "sourcePlayerId": 2796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,22 +289,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Daniil But",
-        "number": 50,
+        "name": "Zac Jones",
+        "number": 15,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 38459,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38459/UTA_50_But.png",
+        "sourcePlayerId": 30457,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30457/UTA_15__Jones.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "MacKenzie Weegar",
-        "number": 52,
+        "name": "Vincent Trocheck",
+        "number": 16,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2777,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2777/UTA_52__Weegar.png",
+        "sourcePlayerId": 2006,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2006/UTA_16_Trocheck.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -375,12 +375,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Artem Duda",
-        "number": 84,
+        "name": "Nate Schmidt",
+        "number": 88,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 36382,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36382/UTA_84__Duda.png",
+        "sourcePlayerId": 2093,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2093/UTA_88_Schmidt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -419,36 +419,6 @@
     }
   ],
   "injuries": [
-    {
-      "name": "John Marino",
-      "number": 6,
-      "position": "IR1",
-      "positionName": "Injured Reserve 1",
-      "sourcePlayerId": 25570,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25570/UTH_6_Marino.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Nate Schmidt",
-      "number": 88,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 2093,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2093/UTA_88_Schmidt.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Nick Schmaltz",
-      "number": 8,
-      "position": "IR4",
-      "positionName": "Injured Reserve 4",
-      "sourcePlayerId": 2678,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2678/UTH_8_Schmaltz.png",
-      "injuryStatus": "dtd",
-      "gameTimeDecision": false
-    },
     {
       "name": "Michael Carcone",
       "number": 53,

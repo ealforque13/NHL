@@ -3,9 +3,9 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-09T00:37:55.259Z",
+  "sourceUpdatedAt": "2026-12-13T02:36:55.673Z",
   "sourceDescription": "Brooks Bratten",
-  "cachedAtUTC": "2026-12-09T01:49:41.896262+00:00",
+  "cachedAtUTC": "2026-12-14T01:49:19.308302+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ross Colton",
-        "number": 79,
+        "name": "Mavrik Bourque",
+        "number": 22,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 27086,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
+        "sourcePlayerId": 29958,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29958/NSH_22_Bourque_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Vitali Pinchuk",
-        "number": 51,
+        "name": "Reid Schaefer",
+        "number": 49,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 31775,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31775/NSH_51__Pinchuk.png",
+        "sourcePlayerId": 32867,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32867/NSH_49__Schaefer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Reid Schaefer",
-        "number": 49,
+        "name": "Ross Colton",
+        "number": 79,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 32867,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32867/NSH_49__Schaefer.png",
+        "sourcePlayerId": 27086,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Vitali Pinchuk",
-        "number": 51,
+        "name": "Mavrik Bourque",
+        "number": 22,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 31775,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31775/NSH_51__Pinchuk.png",
+        "sourcePlayerId": 29958,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29958/NSH_22_Bourque_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -425,17 +425,7 @@
       "position": "IR1",
       "positionName": "Injured Reserve 1",
       "sourcePlayerId": 1553,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
-      "injuryStatus": "dtd",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Mavrik Bourque",
-      "number": 22,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 29958,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29958/NSH_22_Bourque_.png",
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_28__Niederreiter.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

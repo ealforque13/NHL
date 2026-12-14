@@ -3,9 +3,9 @@
   "teamName": "Ottawa Senators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-08T16:24:59.783Z",
-  "sourceDescription": "Bruce Garrioch",
-  "cachedAtUTC": "2026-12-09T01:49:48.293761+00:00",
+  "sourceUpdatedAt": "2026-12-12T15:32:03.097Z",
+  "sourceDescription": "Andrew Wilimek",
+  "cachedAtUTC": "2026-12-14T01:49:25.517235+00:00",
   "forwards": [
     [
       {
@@ -149,12 +149,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nikolas Matinpalo",
-        "number": 33,
+        "name": "Artem Zub",
+        "number": 2,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 37937,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37937/OTT_33_Matinpalo.png",
+        "sourcePlayerId": 27678,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27678/OTT_2_Zub.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Carter Yakemchuk",
-        "number": 26,
+        "name": "Nikolas Matinpalo",
+        "number": 33,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 33595,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33595/OTT_26__Yakemchuk.png",
+        "sourcePlayerId": 37937,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37937/OTT_33_Matinpalo.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Carter Yakemchuk",
-        "number": 26,
+        "name": "Artem Zub",
+        "number": 2,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 33595,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33595/OTT_26__Yakemchuk.png",
+        "sourcePlayerId": 27678,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27678/OTT_2_Zub.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -437,16 +437,6 @@
       "sourcePlayerId": 3911,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3911/OTT_37__Foegele.png",
       "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Artem Zub",
-      "number": 2,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 27678,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27678/OTT_2_Zub.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

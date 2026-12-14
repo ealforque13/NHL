@@ -3,9 +3,9 @@
   "teamName": "Winnipeg Jets",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2107/WPG_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-08T23:41:11.975Z",
-  "sourceDescription": "Ken Wiebe",
-  "cachedAtUTC": "2026-12-09T01:50:11.740936+00:00",
+  "sourceUpdatedAt": "2026-12-11T18:12:58.483Z",
+  "sourceDescription": "Mitchell Clinton",
+  "cachedAtUTC": "2026-12-14T01:49:48.426709+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Alex Iafallo",
-        "number": 9,
+        "name": "Isak Rosen",
+        "number": 63,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2888,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2888/WPG_9_Iafallo.png",
+        "sourcePlayerId": 34670,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34670/WPG_27_Rosen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alex Iafallo",
-        "number": 9,
+        "name": "Isak Rosen",
+        "number": 63,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2888,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2888/WPG_9_Iafallo.png",
+        "sourcePlayerId": 34670,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34670/WPG_27_Rosen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Stuart Skinner",
-      "number": 74,
+      "name": "Nico Daws",
+      "number": 35,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 4741,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4741/WPG_74__Skinner.png",
+      "sourcePlayerId": 29186,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29186/WPG_35_Daws.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Nico Daws",
-      "number": 35,
+      "name": "Stuart Skinner",
+      "number": 74,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 29186,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29186/WPG_35_Daws.png",
+      "sourcePlayerId": 4741,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4741/WPG_74__Skinner.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -437,6 +437,16 @@
       "sourcePlayerId": 2033,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2033/WPG_2_DeMelo.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Alex Iafallo",
+      "number": 9,
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
+      "sourcePlayerId": 2888,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2888/WPG_9_Iafallo.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

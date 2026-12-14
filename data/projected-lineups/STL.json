@@ -3,9 +3,9 @@
   "teamName": "St Louis Blues",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-08T17:08:31.697Z",
-  "sourceDescription": "Lou Korac",
-  "cachedAtUTC": "2026-12-09T01:49:58.969592+00:00",
+  "sourceUpdatedAt": "2026-12-14T00:37:30.259Z",
+  "sourceDescription": "Matthew DeFranks",
+  "cachedAtUTC": "2026-12-14T01:49:35.966925+00:00",
   "forwards": [
     [
       {
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Otto Stenberg",
-        "number": 28,
+        "name": "Connor McMichael",
+        "number": 77,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38119,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38119/STL_28_Stenberg.png",
+        "sourcePlayerId": 29203,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29203/STL_77__McMichael.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Jonatan Berggren",
-        "number": 29,
+        "name": "Dylan Holloway",
+        "number": 81,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 29107,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29107/STL_29__Berggren.png",
+        "sourcePlayerId": 32948,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32948/STL_81_Holloway.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dylan Holloway",
-        "number": 81,
+        "name": "Connor McMichael",
+        "number": 77,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 32948,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32948/STL_81_Holloway.png",
+        "sourcePlayerId": 29203,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29203/STL_77__McMichael.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -313,12 +313,12 @@
   "penaltyKill": [
     [
       {
-        "name": "Robert Thomas",
-        "number": 18,
+        "name": "Pius Suter",
+        "number": 24,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2810,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2810/STL_18_Thomas.png",
+        "sourcePlayerId": 32940,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32940/STL_22_Suter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -375,12 +375,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Justin Barron",
-        "number": 72,
+        "name": "Cam Fowler",
+        "number": 17,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29338,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29338/STL_72__Barron.png",
+        "sourcePlayerId": 16,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/16/STL_17_Fowler.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Joel Hofer",
-      "number": 30,
+      "name": "Jordan Binnington",
+      "number": 50,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 28910,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28910/STL_30_Hofer.png",
+      "sourcePlayerId": 1984,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1984/STL_50_Binnington.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Jordan Binnington",
-      "number": 50,
+      "name": "Joel Hofer",
+      "number": 30,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 1984,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1984/STL_50_Binnington.png",
+      "sourcePlayerId": 28910,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28910/STL_30_Hofer.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -426,16 +426,6 @@
       "positionName": "Injured Reserve 1",
       "sourcePlayerId": 3907,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3907/STL_65__Dube.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Tyler Tucker",
-      "number": 75,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 27631,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27631/STL_75_Tucker.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     }

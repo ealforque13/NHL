@@ -1,11 +1,11 @@
 {
   "team": "CGY",
   "teamName": "Calgary Flames",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29849/CGY-Front_2024_.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2716/CGY_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-08T17:47:07.643Z",
-  "sourceDescription": "Pat Steinberg",
-  "cachedAtUTC": "2026-12-09T01:49:18.557254+00:00",
+  "sourceUpdatedAt": "2026-12-14T00:16:00.771Z",
+  "sourceDescription": "Derek Wills",
+  "cachedAtUTC": "2026-12-14T01:48:56.401774+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,44 @@
     ],
     [
       {
-        "name": "Rory Kerins",
-        "number": 6,
+        "name": "Jonathan Huberdeau",
+        "number": 10,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29849,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29849/CGY_6__Kerins.png",
+        "sourcePlayerId": 1798,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1798/CGY_10_Huberdeau.png",
+        "injuryStatus": null,
+        "gameTimeDecision": true
+      },
+      {
+        "name": "Martin Pospisil",
+        "number": 76,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 28414,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28414/CGY_76_Pospisil.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Matvei Gridin",
+        "number": 92,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 36778,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36778/CGY_92__Gridin.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Yegor Sharangovich",
+        "number": 17,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 29637,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29637/CGY_17_Sharangovich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -57,38 +89,6 @@
         "positionName": "Center",
         "sourcePlayerId": 193,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/193/CGY_11_Backlund.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Yegor Sharangovich",
-        "number": 17,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 29637,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29637/CGY_17_Sharangovich.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Matvei Gridin",
-        "number": 92,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 36778,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36778/CGY_92__Gridin.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Martin Pospisil",
-        "number": 76,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 28414,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28414/CGY_76_Pospisil.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Maxim Tsyplakov",
-        "number": 72,
+        "name": "Rory Kerins",
+        "number": 6,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 38122,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38122/CGY_72_Tsyplakov.png",
+        "sourcePlayerId": 29849,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29849/CGY_6__Kerins.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,12 +161,12 @@
     ],
     [
       {
-        "name": "Joel Hanley",
-        "number": 44,
+        "name": "Andreas Englund",
+        "number": 24,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2605,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2605/CGY_44_Hanley.png",
+        "sourcePlayerId": 2716,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2716/CGY_Frnt.webp",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,14 +279,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Rory Kerins",
-        "number": 6,
+        "name": "Jonathan Huberdeau",
+        "number": 10,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29849,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29849/CGY_6__Kerins.png",
+        "sourcePlayerId": 1798,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1798/CGY_10_Huberdeau.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Simon Nemec",

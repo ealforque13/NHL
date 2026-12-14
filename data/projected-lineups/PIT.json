@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-09T01:05:36.484Z",
-  "sourceDescription": "@PensInsideScoop",
-  "cachedAtUTC": "2026-12-09T01:49:52.547632+00:00",
+  "sourceUpdatedAt": "2026-12-13T20:22:20.325Z",
+  "sourceDescription": "https://www.nhl.com/gamecenter/2026020516",
+  "cachedAtUTC": "2026-12-14T01:49:29.749953+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Atley Calvert",
-        "number": 23,
+        "name": "Nicholas Robertson",
+        "number": 14,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38076,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_Frnt.webp",
+        "sourcePlayerId": 29254,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29254/PIT_14__Robertson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -139,12 +139,12 @@
   "defense": [
     [
       {
-        "name": "Trevor van Riemsdyk",
-        "number": 57,
+        "name": "Spencer Stastney",
+        "number": 24,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2383,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2383/PIT_57_van_Riemsdyk.png",
+        "sourcePlayerId": 28862,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28862/PIT_24__Stastney.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -155,28 +155,6 @@
         "positionName": "Right Defense",
         "sourcePlayerId": 1087,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1087/PIT_65_Karlsson.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Declan Carlile",
-        "number": 72,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 30124,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30124/PIT_72__Carlile.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Kris Letang",
-        "number": 58,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 1233,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1233/PIT_58_Letang.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -199,6 +177,28 @@
         "positionName": "Right Defense",
         "sourcePlayerId": 28524,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28524/PIT_6__Korczak.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Declan Carlile",
+        "number": 72,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 30124,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30124/PIT_72__Carlile.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Kris Letang",
+        "number": 58,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 1233,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1233/PIT_58_Letang.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -313,22 +313,22 @@
   "penaltyKill": [
     [
       {
-        "name": "Blake Lizotte",
-        "number": 46,
+        "name": "Rutger McGroarty",
+        "number": 2,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 27482,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27482/PIT_46_Lizotte.png",
+        "sourcePlayerId": 33262,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33262/PIT_2_McGroarty.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Connor Dewar",
-        "number": 19,
+        "name": "Nicholas Robertson",
+        "number": 14,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 25396,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25396/PIT_19_Dewar.png",
+        "sourcePlayerId": 29254,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29254/PIT_14__Robertson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -355,42 +355,42 @@
     ],
     [
       {
-        "name": "Rickard Rakell",
-        "number": 67,
+        "name": "Blake Lizotte",
+        "number": 46,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 1682,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1682/PIT_67_Rakell.png",
+        "sourcePlayerId": 27482,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27482/PIT_46_Lizotte.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Bryan Rust",
-        "number": 17,
+        "name": "Connor Dewar",
+        "number": 19,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2407,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2407/PIT_17_Rust.png",
+        "sourcePlayerId": 25396,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25396/PIT_19_Dewar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Trevor van Riemsdyk",
-        "number": 57,
+        "name": "Spencer Stastney",
+        "number": 24,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2383,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2383/PIT_57_van_Riemsdyk.png",
+        "sourcePlayerId": 28862,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28862/PIT_24__Stastney.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Kris Letang",
-        "number": 58,
+        "name": "Declan Carlile",
+        "number": 72,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 1233,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1233/PIT_58_Letang.png",
+        "sourcePlayerId": 30124,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30124/PIT_72__Carlile.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -450,13 +450,13 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Nicholas Robertson",
-      "number": 14,
+      "name": "Trevor van Riemsdyk",
+      "number": 57,
       "position": "IR4",
       "positionName": "Injured Reserve 4",
-      "sourcePlayerId": 29254,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29254/PIT_14__Robertson.png",
-      "injuryStatus": "ir",
+      "sourcePlayerId": 2383,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2383/PIT_57_van_Riemsdyk.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
