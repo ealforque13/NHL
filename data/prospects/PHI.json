@@ -1,15 +1,7 @@
 {
   "team": "PHI",
-  "updatedAt": "2026-12-13T02:01:29.881634+00:00",
+  "updatedAt": "2026-12-14T01:56:46.304502+00:00",
   "players": [
-    {
-      "id": 8482783,
-      "name": "Aleksei Kolosov",
-      "position": "G",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482783.png",
-      "number": 35,
-      "organizationGroup": "NHL"
-    },
     {
       "id": 8481546,
       "name": "Cam York",
@@ -56,6 +48,14 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484142.png",
       "number": 86,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8481707,
+      "name": "Erik Portillo",
+      "position": "G",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481707.png",
+      "number": 30,
       "organizationGroup": "NHL"
     },
     {
@@ -120,6 +120,14 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478569.png",
       "number": 52,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8484148,
+      "name": "Oliver Bonk",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484148.png",
+      "number": 59,
       "organizationGroup": "NHL"
     },
     {
@@ -195,6 +203,15 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8482783,
+      "name": "Aleksei Kolosov",
+      "position": "G",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482783.png",
+      "number": 35,
+      "organizationGroup": "AHL",
+      "currentClub": "Lehigh Valley Phantoms"
+    },
+    {
       "id": 8484156,
       "name": "Alex Ciernik",
       "position": "L",
@@ -252,14 +269,6 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8483760.png",
       "number": 19,
-      "organizationGroup": "Prospects"
-    },
-    {
-      "id": 8484148,
-      "name": "Oliver Bonk",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484148.png",
-      "number": 59,
       "organizationGroup": "Prospects"
     },
     {
