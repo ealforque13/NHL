@@ -1,24 +1,12 @@
 {
-  "updatedAt": "2026-12-14T13:47:46.495632+00:00",
+  "updatedAt": "2026-12-15T13:50:32.387915+00:00",
   "source": "Realtime Sports API",
   "players": {
-    "8473422": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "MIN"
-    },
     "8474141": {
       "injured": true,
       "description": "Kane (lower body) will join the Blackhawks on their trip to Germany for the NHL Global Series, Ben Pope of the Chicago Sun-Times reports Saturday.",
       "status": "Injured Reserve",
       "team": "CHI"
-    },
-    "8474189": {
-      "injured": true,
-      "description": "Eller (undisclosed) isn't expected to play against Detroit on Saturday, according to Rob Darragh of the Panthers' official site.",
-      "status": "Out",
-      "team": "FLA"
     },
     "8474574": {
       "injured": true,
@@ -56,23 +44,17 @@
       "status": "Injured Reserve",
       "team": "TOR"
     },
-    "8475754": {
+    "8475726": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "COL"
+      "description": "Toffoli (illness) won't play against Vancouver on Monday, Curtis Pashelka of The San Jose Mercury News reports.",
+      "status": "Out",
+      "team": "SJS"
     },
     "8475786": {
       "injured": true,
       "description": "ir",
       "status": "Injured Reserve",
       "team": "EDM"
-    },
-    "8475848": {
-      "injured": true,
-      "description": "Gallagher (lower body) is expected to join the team for its three-game California road trip, Canucks play-by-play announcer Brendan Batchelor reports Monday.",
-      "status": "Injured Reserve",
-      "team": "VAN"
     },
     "8476312": {
       "injured": true,
@@ -88,8 +70,8 @@
     },
     "8476453": {
       "injured": true,
-      "description": "Kucherov (upper body) is not expected to return to the lineup Sunday versus the Blues, Benjamin Pierce of the Lightning's official site reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8476456": {
@@ -98,16 +80,10 @@
       "status": "Injured Reserve",
       "team": "CGY"
     },
-    "8476463": {
+    "8476854": {
       "injured": true,
       "description": "day-to-day",
       "status": "Day-To-Day",
-      "team": "MIN"
-    },
-    "8476854": {
-      "injured": true,
-      "description": "Lindholm (undisclosed) won't play against Carolina on Sunday, Jim McBride of The Boston Globe reports.",
-      "status": "Out",
       "team": "BOS"
     },
     "8476889": {
@@ -178,8 +154,8 @@
     },
     "8477845": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "PIT"
     },
     "8477955": {
@@ -199,12 +175,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "OTT"
-    },
-    "8478439": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "PHI"
     },
     "8478465": {
       "injured": true,
@@ -226,8 +196,8 @@
     },
     "8478519": {
       "injured": true,
-      "description": "Cirelli (lower body) is slated to miss Sunday's game versus the Blues, Benjamin Pierce of the Lightning's official site reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8478542": {
@@ -256,8 +226,8 @@
     },
     "8479314": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Tkachuk (upper body) won't play Monday against Philadelphia or Tuesday against Boston, Rob Darragh of the Panthers' official site reports.",
+      "status": "Out",
       "team": "FLA"
     },
     "8479345": {
@@ -271,6 +241,18 @@
       "description": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports.",
       "status": "Injured Reserve",
       "team": "STL"
+    },
+    "8479353": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "VGK"
+    },
+    "8479365": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "EDM"
     },
     "8479385": {
       "injured": true,
@@ -386,12 +368,6 @@
       "status": "Injured Reserve",
       "team": "CHI"
     },
-    "8481546": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "PHI"
-    },
     "8481604": {
       "injured": true,
       "description": "Dorofeyev (lower body) is week-to-week, per Mollie Walker of the New York Post.",
@@ -433,12 +409,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "SEA"
-    },
-    "8482742": {
-      "injured": true,
-      "description": "L'Heureux has returned from his conditioning stint with AHL Colorado, per Evan Rawal of the Denver Gazette.",
-      "status": "Injured Reserve",
-      "team": "COL"
     },
     "8482747": {
       "injured": true,
@@ -526,20 +496,20 @@
     },
     "8484984": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "MTL"
     },
     "8484994": {
       "injured": true,
-      "description": "Chernyshov (upper body) might participate in Saturday's practice, per Curtis Pashelka of The San Jose Mercury News.",
+      "description": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road trip, Max Miller of NHL.com reports.",
       "status": "Injured Reserve",
       "team": "SJS"
     },
     "8485406": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "PHI"
     },
     "8485512": {
