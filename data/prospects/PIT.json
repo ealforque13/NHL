@@ -1,6 +1,6 @@
 {
   "team": "PIT",
-  "updatedAt": "2026-12-14T01:56:48.317081+00:00",
+  "updatedAt": "2026-12-15T07:41:57.082345+00:00",
   "players": [
     {
       "id": 8481668,
@@ -96,6 +96,14 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482148.png",
       "number": 22,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8482470,
+      "name": "Ilya Solovyov",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482470.png",
+      "number": 7,
       "organizationGroup": "NHL"
     },
     {
@@ -377,14 +385,6 @@
       "position": "G",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8485569.png",
       "number": 35,
-      "organizationGroup": "Prospects"
-    },
-    {
-      "id": 8482470,
-      "name": "Ilya Solovyov",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482470.png",
-      "number": 7,
       "organizationGroup": "Prospects"
     },
     {

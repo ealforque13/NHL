@@ -1,6 +1,6 @@
 {
   "team": "SEA",
-  "updatedAt": "2026-12-14T01:56:50.903767+00:00",
+  "updatedAt": "2026-12-15T07:41:59.524540+00:00",
   "players": [
     {
       "id": 8476457,
@@ -203,15 +203,6 @@
       "organizationGroup": "NHL"
     },
     {
-      "id": 8484838,
-      "name": "Alexis Bernier",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8484838.png",
-      "number": 43,
-      "organizationGroup": "AHL",
-      "currentClub": "Coachella Valley Firebirds"
-    },
-    {
       "id": 8484217,
       "name": "Caden Price",
       "position": "D",
@@ -336,6 +327,14 @@
       "number": 1,
       "organizationGroup": "AHL",
       "currentClub": "Coachella Valley Firebirds"
+    },
+    {
+      "id": 8484838,
+      "name": "Alexis Bernier",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8484838.png",
+      "number": 43,
+      "organizationGroup": "Prospects"
     },
     {
       "id": 8484415,
