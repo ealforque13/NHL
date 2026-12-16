@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:28:22.557394+00:00",
+  "updatedAt": "2026-12-16T20:58:47.961974+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -58,13 +58,13 @@
     },
     "8476453": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8476456": {
       "injured": true,
-      "description": "Huberdeau sustained an upper-body injury in the third period of Tuesday's game versus the Sabres, Eric Francis of Sportsnet reports.",
+      "description": "The Flames announced Wednesday that Huberdeau (upper body) is considered day-to-day, Eric Francis of Sportsnet reports.",
       "status": "Day-To-Day",
       "team": "CGY"
     },
@@ -208,8 +208,8 @@
     },
     "8479314": {
       "injured": true,
-      "description": "Tkachuk (upper body) won't play Monday against Philadelphia or Tuesday against Boston, Rob Darragh of the Panthers' official site reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "FLA"
     },
     "8479345": {
@@ -268,8 +268,8 @@
     },
     "8479992": {
       "injured": true,
-      "description": "Rasmussen (lower body) will miss at least one week, per Ansar Khan of MLive.com on Monday.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "DET"
     },
     "8479996": {
@@ -286,8 +286,8 @@
     },
     "8480023": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "Thomas (lower body) will travel with the Blues and might be an option for Thursday's game in Boston, per Lou Korac of NHL.com.",
+      "status": "Day-To-Day",
       "team": "STL"
     },
     "8480078": {
@@ -338,6 +338,12 @@
       "status": "Injured Reserve",
       "team": "NYI"
     },
+    "8481186": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "COL"
+    },
     "8481524": {
       "injured": true,
       "description": "Byram (upper body) will join the Blackhawks on their trip to Germany for the NHL Global Series, Ben Pope of the Chicago Sun-Times reports Saturday.",
@@ -364,7 +370,7 @@
     },
     "8482475": {
       "injured": true,
-      "description": "ir",
+      "description": "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas.",
       "status": "Injured Reserve",
       "team": "PIT"
     },
@@ -472,7 +478,7 @@
     },
     "8485406": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Martone (illness) will be a game-time decision for Wednesday's matchup with the Rangers, Jackie Spiegel of The Philadelphia Inquirer reports.",
       "status": "Day-To-Day",
       "team": "PHI"
     },
