@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:50:32.387915+00:00",
+  "updatedAt": "2026-12-16T08:28:22.557394+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -26,12 +26,6 @@
       "status": "Injured Reserve",
       "team": "DAL"
     },
-    "8475171": {
-      "injured": true,
-      "description": "Ekman-Larsson (upper body) was placed on injured reserve Sunday, per David Alter of The Hockey News.",
-      "status": "Injured Reserve",
-      "team": "TOR"
-    },
     "8475184": {
       "injured": true,
       "description": "Kreider (lower body) was moved to long-term injured reserve Thursday, per PuckPedia.",
@@ -43,12 +37,6 @@
       "description": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday.",
       "status": "Injured Reserve",
       "team": "TOR"
-    },
-    "8475726": {
-      "injured": true,
-      "description": "Toffoli (illness) won't play against Vancouver on Monday, Curtis Pashelka of The San Jose Mercury News reports.",
-      "status": "Out",
-      "team": "SJS"
     },
     "8475786": {
       "injured": true,
@@ -70,20 +58,20 @@
     },
     "8476453": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8476456": {
       "injured": true,
-      "description": "Huberdeau (hip/undisclosed) joined the Flames for their six-game road trip, which begins Thursday versus the Islanders, Pat Steinberg of QR Calgary 770 AM reports.",
-      "status": "Injured Reserve",
+      "description": "Huberdeau sustained an upper-body injury in the third period of Tuesday's game versus the Sabres, Eric Francis of Sportsnet reports.",
+      "status": "Day-To-Day",
       "team": "CGY"
     },
     "8476854": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Lindholm (upper body) is expected to miss multiple weeks, per Scott McLaughlin of WEEI.",
+      "status": "Out",
       "team": "BOS"
     },
     "8476889": {
@@ -130,7 +118,7 @@
     },
     "8477492": {
       "injured": true,
-      "description": "MacKinnon (lower body) is ahead of schedule, but it remains unclear when he will be ready to return, per Jesse Montano Denver's Altitude Sports Radio on Saturday.",
+      "description": "MacKinnon (lower body) practiced Tuesday and is stringing together good days of progress, Jesse Montano of Altitude Sports Radio reports.",
       "status": "Injured Reserve",
       "team": "COL"
     },
@@ -176,6 +164,12 @@
       "status": "Injured Reserve",
       "team": "OTT"
     },
+    "8478109": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "VGK"
+    },
     "8478465": {
       "injured": true,
       "description": "ir",
@@ -193,18 +187,6 @@
       "description": "Trenin (lower body) is expected to undergo surgery and miss the next 10-12 weeks, Michael Russo of The Athletic reports Saturday.",
       "status": "Injured Reserve",
       "team": "MIN"
-    },
-    "8478519": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "TBL"
-    },
-    "8478542": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "NJD"
     },
     "8478864": {
       "injured": true,
@@ -244,8 +226,8 @@
     },
     "8479353": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "VGK"
     },
     "8479365": {
@@ -259,12 +241,6 @@
       "description": "Kyrou (upper body) was put on injured reserve Friday.",
       "status": "Injured Reserve",
       "team": "WSH"
-    },
-    "8479407": {
-      "injured": true,
-      "description": "Bratt (face) was placed on injured reserve Friday, retroactive to Dec. 1.",
-      "status": "Injured Reserve",
-      "team": "NJD"
     },
     "8479410": {
       "injured": true,
@@ -308,17 +284,17 @@
       "status": "Injured Reserve",
       "team": "NYR"
     },
+    "8480023": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "STL"
+    },
     "8480078": {
       "injured": true,
       "description": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
       "status": "Injured Reserve",
       "team": "VAN"
-    },
-    "8480113": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "WPG"
     },
     "8480192": {
       "injured": true,
@@ -385,12 +361,6 @@
       "description": "Guhle (upper body) was placed on injured reserve Saturday, according to Arpon Basu of The Athletic.",
       "status": "Injured Reserve",
       "team": "MTL"
-    },
-    "8482124": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "LAK"
     },
     "8482475": {
       "injured": true,
@@ -476,12 +446,6 @@
       "status": "Injured Reserve",
       "team": "NYR"
     },
-    "8484770": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "TBL"
-    },
     "8484798": {
       "injured": true,
       "description": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's Day, Thomas Drance of The Athletic reports.",
@@ -508,8 +472,8 @@
     },
     "8485406": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "PHI"
     },
     "8485512": {
