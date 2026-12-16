@@ -1,7 +1,15 @@
 {
   "team": "PHI",
-  "updatedAt": "2026-12-15T07:41:55.214018+00:00",
+  "updatedAt": "2026-12-16T04:46:09.026860+00:00",
   "players": [
+    {
+      "id": 8482783,
+      "name": "Aleksei Kolosov",
+      "position": "G",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482783.png",
+      "number": 35,
+      "organizationGroup": "NHL"
+    },
     {
       "id": 8481546,
       "name": "Cam York",
@@ -48,14 +56,6 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484142.png",
       "number": 86,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8481707,
-      "name": "Erik Portillo",
-      "position": "G",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481707.png",
-      "number": 30,
       "organizationGroup": "NHL"
     },
     {
@@ -201,15 +201,6 @@
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482159.png",
       "number": 71,
       "organizationGroup": "NHL"
-    },
-    {
-      "id": 8482783,
-      "name": "Aleksei Kolosov",
-      "position": "G",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482783.png",
-      "number": 35,
-      "organizationGroup": "AHL",
-      "currentClub": "Lehigh Valley Phantoms"
     },
     {
       "id": 8484156,
