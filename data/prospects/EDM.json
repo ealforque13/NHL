@@ -1,15 +1,7 @@
 {
   "team": "EDM",
-  "updatedAt": "2026-12-16T04:45:52.524609+00:00",
+  "updatedAt": "2026-12-16T19:56:24.606679+00:00",
   "players": [
-    {
-      "id": 8480831,
-      "name": "Alec Regula",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8480831.png",
-      "number": 75,
-      "organizationGroup": "NHL"
-    },
     {
       "id": 8480029,
       "name": "Alex Formenton",
@@ -112,6 +104,14 @@
       "position": "R",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8478472.png",
       "number": 21,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8483512,
+      "name": "Matt Savoie",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8483512.png",
+      "number": 22,
       "organizationGroup": "NHL"
     },
     {

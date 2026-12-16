@@ -1,6 +1,6 @@
 {
   "team": "STL",
-  "updatedAt": "2026-12-16T04:46:17.701952+00:00",
+  "updatedAt": "2026-12-16T19:56:49.895677+00:00",
   "players": [
     {
       "id": 8483463,
@@ -24,14 +24,6 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8478443.png",
       "number": 25,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8480157,
-      "name": "Calle Rosen",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8480157.png",
-      "number": 43,
       "organizationGroup": "NHL"
     },
     {
@@ -193,6 +185,15 @@
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8481006.png",
       "number": 75,
       "organizationGroup": "NHL"
+    },
+    {
+      "id": 8480157,
+      "name": "Calle Rosen",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8480157.png",
+      "number": 43,
+      "organizationGroup": "AHL",
+      "currentClub": "Springfield Thunderbirds"
     },
     {
       "id": 8484865,
