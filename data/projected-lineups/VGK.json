@@ -3,9 +3,9 @@
   "teamName": "Vegas Golden Knights",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-15T02:39:47.962Z",
-  "sourceDescription": "Danny Webster",
-  "cachedAtUTC": "2026-12-16T17:55:28.190634+00:00",
+  "sourceUpdatedAt": "2026-12-16T19:37:23.535Z",
+  "sourceDescription": "SinBin Vegas",
+  "cachedAtUTC": "2026-12-16T23:58:59.865858+00:00",
   "forwards": [
     [
       {
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Victor Olofsson",
-        "number": 95,
+        "name": "Raphael Lavoie",
+        "number": 36,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4718,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4718/VGK_95_Olofsson.png",
+        "sourcePlayerId": 27948,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27948/VGK_36__Lavoie.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Raphael Lavoie",
-        "number": 36,
+        "name": "Jonas Rondbjerg",
+        "number": 46,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 27948,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27948/VGK_36__Lavoie.png",
+        "sourcePlayerId": 28111,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28111/VGK_46_Rondbjerg.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -247,12 +247,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Victor Olofsson",
-        "number": 95,
+        "name": "Shea Theodore",
+        "number": 27,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 4718,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4718/VGK_95_Olofsson.png",
+        "sourcePlayerId": 2157,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2157/VGK_27_Theodore.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Shea Theodore",
-        "number": 27,
+        "name": "Noah Hanifin",
+        "number": 15,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2157,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2157/VGK_27_Theodore.png",
+        "sourcePlayerId": 2473,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2473/VGK_15_Hanifin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Carter Hart",
-      "number": 79,
+      "name": "Adin Hill",
+      "number": 33,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 3874,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3874/VGK_79_Hart.png",
+      "sourcePlayerId": 2906,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2906/VGK_33_Hill.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Adin Hill",
-      "number": 33,
+      "name": "Carter Hart",
+      "number": 79,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2906,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2906/VGK_33_Hill.png",
+      "sourcePlayerId": 3874,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3874/VGK_79_Hart.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -427,6 +427,16 @@
       "sourcePlayerId": 2660,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2660/VGK_21_Howden.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Victor Olofsson",
+      "number": 95,
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 4718,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4718/VGK_95_Olofsson.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

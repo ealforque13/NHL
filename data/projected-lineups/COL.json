@@ -1,11 +1,11 @@
 {
   "team": "COL",
   "teamName": "Colorado Avalanche",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34760/COL_Frnt.webp",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33777/COL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-15T15:11:55.246Z",
-  "sourceDescription": "Last Game (2026-12-14)",
-  "cachedAtUTC": "2026-12-16T17:54:42.648569+00:00",
+  "sourceUpdatedAt": "2026-12-16T19:18:53.072Z",
+  "sourceDescription": "Aarif Deen",
+  "cachedAtUTC": "2026-12-16T23:58:13.834255+00:00",
   "forwards": [
     [
       {
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nicolas Roy",
-        "number": 10,
+        "name": "Martin Necas",
+        "number": 88,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 3818,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3818/COL_10_Roy.png",
+        "sourcePlayerId": 2804,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2804/COL_88_Necas.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Martin Necas",
-        "number": 88,
+        "name": "Nicolas Roy",
+        "number": 10,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2804,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2804/COL_88_Necas.png",
+        "sourcePlayerId": 3818,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3818/COL_10_Roy.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Logan O'Connor",
-        "number": 25,
+        "name": "Matthew DiMarsico",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 24994,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/24994/COL_25_O_Connor.png",
+        "sourcePlayerId": 33777,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33777/COL_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -323,12 +323,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Logan O'Connor",
-        "number": 25,
+        "name": "Artturi Lehkonen",
+        "number": 62,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 24994,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/24994/COL_25_O_Connor.png",
+        "sourcePlayerId": 2679,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2679/COL_62_Lehkonen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -365,12 +365,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Artturi Lehkonen",
-        "number": 62,
+        "name": "Zachary L'Heureux",
+        "number": 68,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2679,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2679/COL_62_Lehkonen.png",
+        "sourcePlayerId": 31229,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31229/COL_68_L_Heureux_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Scott Wedgewood",
-      "number": 41,
+      "name": "Ilya Nabokov",
+      "number": 30,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 1873,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1873/COL_41_Wedgewood.png",
+      "sourcePlayerId": 38460,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38460/COL_30__Nabokov.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Ilya Nabokov",
-      "number": 30,
+      "name": "Scott Wedgewood",
+      "number": 41,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 38460,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38460/COL_30__Nabokov.png",
+      "sourcePlayerId": 1873,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1873/COL_41_Wedgewood.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -446,6 +446,16 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 3792,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3792/COL_39_Blackwood.png",
+      "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Logan O'Connor",
+      "number": 25,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 24994,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/24994/COL_25_O_Connor.png",
       "injuryStatus": "out",
       "gameTimeDecision": false
     }
