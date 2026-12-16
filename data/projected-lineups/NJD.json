@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-12T17:54:34.975Z",
-  "sourceDescription": "Kristy Flannery",
-  "cachedAtUTC": "2026-12-14T01:49:17.245699+00:00",
+  "sourceUpdatedAt": "2026-12-16T16:24:12.914Z",
+  "sourceDescription": "Last Game (2026-12-15)",
+  "cachedAtUTC": "2026-12-16T17:54:59.155296+00:00",
   "forwards": [
     [
       {
@@ -83,22 +83,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Amadeus Lombardi",
-        "number": 93,
+        "name": "Evan Rodrigues",
+        "number": 17,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 31074,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31074/NJD_93__Lombardi.png",
+        "sourcePlayerId": 2620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2620/NJD_17__Rodrigues.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Jesper Boqvist",
-        "number": 70,
+        "name": "Jesper Bratt",
+        "number": 63,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 28107,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28107/NJD_70__Boqvist.png",
+        "sourcePlayerId": 2845,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2845/NJD_63_Bratt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -115,22 +115,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Marc McLaughlin",
-        "number": 21,
+        "name": "Amadeus Lombardi",
+        "number": 93,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 26533,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26533/NJD_21_McLaughlin.png",
+        "sourcePlayerId": 31074,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31074/NJD_93__Lombardi.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Lenni Hameenaho",
-        "number": 29,
+        "name": "Jesper Boqvist",
+        "number": 70,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38454,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38454/NJD_29__Hameenaho.png",
+        "sourcePlayerId": 28107,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28107/NJD_70__Boqvist.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -269,32 +269,32 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jesper Boqvist",
-        "number": 70,
-        "position": "SK2",
-        "positionName": "Skater 2",
-        "sourcePlayerId": 28107,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28107/NJD_70__Boqvist.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Luke Evangelista",
         "number": 77,
-        "position": "SK3",
-        "positionName": "Skater 3",
+        "position": "SK2",
+        "positionName": "Skater 2",
         "sourcePlayerId": 29787,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29787/NJD_77__Evangelista.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Arseny Gritsyuk",
-        "number": 81,
+        "name": "Jesper Bratt",
+        "number": 63,
+        "position": "SK3",
+        "positionName": "Skater 3",
+        "sourcePlayerId": 2845,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2845/NJD_63_Bratt.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Evan Rodrigues",
+        "number": 17,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 30695,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30695/NJD_81_Gritsyuk.png",
+        "sourcePlayerId": 2620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2620/NJD_17__Rodrigues.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -313,12 +313,12 @@
   "penaltyKill": [
     [
       {
-        "name": "Marc McLaughlin",
-        "number": 21,
+        "name": "Nico Hischier",
+        "number": 13,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 26533,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26533/NJD_21_McLaughlin.png",
+        "sourcePlayerId": 2781,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2781/NJD_13_Hischier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -355,22 +355,22 @@
     ],
     [
       {
-        "name": "Jesper Boqvist",
-        "number": 70,
+        "name": "Evan Rodrigues",
+        "number": 17,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 28107,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28107/NJD_70__Boqvist.png",
+        "sourcePlayerId": 2620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2620/NJD_17__Rodrigues.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Lenni Hameenaho",
-        "number": 29,
+        "name": "Jesper Boqvist",
+        "number": 70,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 38454,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38454/NJD_29__Hameenaho.png",
+        "sourcePlayerId": 28107,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28107/NJD_70__Boqvist.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -430,20 +430,10 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Jesper Bratt",
-      "number": 63,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 2845,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2845/NJD_63_Bratt.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
       "name": "Brett Pesce",
       "number": 22,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
       "sourcePlayerId": 2541,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2541/NJD_22_Pesce.png",
       "injuryStatus": "ir",
@@ -452,21 +442,11 @@
     {
       "name": "Cody Glass",
       "number": 12,
-      "position": "IR6",
-      "positionName": "Injured Reserve 6",
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
       "sourcePlayerId": 2785,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2785/NJD_12_Glass.png",
-      "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Evan Rodrigues",
-      "number": 17,
-      "position": "IR7",
-      "positionName": "Injured Reserve 7",
-      "sourcePlayerId": 2620,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2620/NJD_17__Rodrigues.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     }
   ]

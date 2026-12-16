@@ -3,9 +3,9 @@
   "teamName": "Vegas Golden Knights",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-13T20:17:19.674Z",
-  "sourceDescription": "Last Game (2026-12-12)",
-  "cachedAtUTC": "2026-12-14T01:49:46.357302+00:00",
+  "sourceUpdatedAt": "2026-12-15T02:39:47.962Z",
+  "sourceDescription": "Danny Webster",
+  "cachedAtUTC": "2026-12-16T17:55:28.190634+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Brett Howden",
-        "number": 21,
+        "name": "Braeden Bowman",
+        "number": 42,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2660,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2660/VGK_21_Howden.png",
+        "sourcePlayerId": 30925,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30925/VGK_42__Bowman.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Marc Gatcomb",
-        "number": 17,
+        "name": "Raphael Lavoie",
+        "number": 36,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 37866,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37866/VGK_17__Gatcomb.png",
+        "sourcePlayerId": 27948,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27948/VGK_36__Lavoie.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Braeden Bowman",
-        "number": 42,
+        "name": "Marc Gatcomb",
+        "number": 17,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 30925,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30925/VGK_42__Bowman.png",
+        "sourcePlayerId": 37866,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37866/VGK_17__Gatcomb.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -418,5 +418,16 @@
       "gameTimeDecision": false
     }
   ],
-  "injuries": []
+  "injuries": [
+    {
+      "name": "Brett Howden",
+      "number": 21,
+      "position": "IR1",
+      "positionName": "Injured Reserve 1",
+      "sourcePlayerId": 2660,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2660/VGK_21_Howden.png",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    }
+  ]
 }

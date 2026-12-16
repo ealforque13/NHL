@@ -3,18 +3,18 @@
   "teamName": "New York Rangers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4810/NYR_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-13T23:41:30.825Z",
-  "sourceDescription": "Jonny Lazarus",
-  "cachedAtUTC": "2026-12-14T01:49:23.457068+00:00",
+  "sourceUpdatedAt": "2026-12-16T16:23:16.346Z",
+  "sourceDescription": "Last Game (2026-12-15)",
+  "cachedAtUTC": "2026-12-16T17:55:05.451175+00:00",
   "forwards": [
     [
       {
-        "name": "Tye Kartye",
-        "number": 24,
+        "name": "Vladimir Tarasenko",
+        "number": 91,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29846,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29846/NYR_24__Kartye.png",
+        "sourcePlayerId": 1983,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1983/NYR_91__Tarasenko.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Will Cuylle",
-        "number": 50,
+        "name": "Tye Kartye",
+        "number": 24,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29725,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29725/NYR_50_Cuylle.png",
+        "sourcePlayerId": 29846,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29846/NYR_24__Kartye.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Vladimir Tarasenko",
-        "number": 91,
+        "name": "Will Cuylle",
+        "number": 50,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1983,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1983/NYR_91__Tarasenko.png",
+        "sourcePlayerId": 29725,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29725/NYR_50_Cuylle.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,22 +279,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tye Kartye",
-        "number": 24,
+        "name": "Taylor Raddysh",
+        "number": 14,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29846,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29846/NYR_24__Kartye.png",
+        "sourcePlayerId": 3922,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3922/NYR_14_Raddysh.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Sean Durzi",
-        "number": 5,
+        "name": "Vladislav Gavrikov",
+        "number": 44,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 27104,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27104/NYR_5__Durzi.png",
+        "sourcePlayerId": 25250,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25250/NYR_44_Gavrikov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

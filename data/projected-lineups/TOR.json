@@ -3,9 +3,9 @@
   "teamName": "Toronto Maple Leafs",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36680/TOR-Front_2024.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-13T23:40:50.534Z",
-  "sourceDescription": "David Alter",
-  "cachedAtUTC": "2026-12-14T01:49:40.141401+00:00",
+  "sourceUpdatedAt": "2026-12-16T16:37:19.992Z",
+  "sourceDescription": "Last Game (2026-12-15)",
+  "cachedAtUTC": "2026-12-16T17:55:21.996214+00:00",
   "forwards": [
     [
       {
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Dakota Mermis",
-        "number": 36,
+        "name": "Oliver Ekman-Larsson",
+        "number": 95,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2914,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2914/TOR_36_Mermis.png",
+        "sourcePlayerId": 1172,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1172/TOR_95_Ekman-Larsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -313,22 +313,22 @@
   "penaltyKill": [
     [
       {
-        "name": "Brandon Duhaime",
-        "number": 24,
+        "name": "Colton Sissons",
+        "number": 10,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 26984,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26984/TOR_24_Duhaime.png",
+        "sourcePlayerId": 2030,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2030/TOR_15_Sissons.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Dakota Joshua",
-        "number": 81,
+        "name": "Teddy Blueger",
+        "number": 73,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 25020,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
+        "sourcePlayerId": 3798,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3798/TOR_73_Blueger.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -355,42 +355,42 @@
     ],
     [
       {
-        "name": "Auston Matthews",
-        "number": 34,
+        "name": "Dakota Joshua",
+        "number": 81,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2433,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2433/TOR_34_Matthews.png",
+        "sourcePlayerId": 25020,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Nick Paul",
-        "number": 20,
+        "name": "Easton Cowan",
+        "number": 53,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2357,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2357/TOR_20_Paul.png",
+        "sourcePlayerId": 35106,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35106/TOR_53__Cowan.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Morgan Rielly",
-        "number": 44,
+        "name": "Oliver Ekman-Larsson",
+        "number": 95,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1935,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1935/TOR_44_Rielly.png",
+        "sourcePlayerId": 1172,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1172/TOR_95_Ekman-Larsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Dakota Mermis",
-        "number": 36,
+        "name": "Darren Raddysh",
+        "number": 43,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2914,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2914/TOR_36_Mermis.png",
+        "sourcePlayerId": 4756,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4756/TOR_43_Raddysh.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Sergei Bobrovsky",
-      "number": 72,
+      "name": "Anthony Stolarz",
+      "number": 41,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 1117,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1117/TOR_72_Bobrovsky.png",
+      "sourcePlayerId": 2432,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2432/TOR_41_Stolarz.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Artur Akhtyamov",
-      "number": null,
+      "name": "Sergei Bobrovsky",
+      "number": 72,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 38626,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38626/TOR_Frnt.png",
+      "sourcePlayerId": 1117,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1117/TOR_72_Bobrovsky.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -467,16 +467,6 @@
       "sourcePlayerId": 2623,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2623/TOR_Frnt.webp",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Oliver Ekman-Larsson",
-      "number": 95,
-      "position": "IR7",
-      "positionName": "Injured Reserve 7",
-      "sourcePlayerId": 1172,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1172/TOR_95_Ekman-Larsson.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

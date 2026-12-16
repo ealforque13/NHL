@@ -3,9 +3,9 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-13T02:36:55.673Z",
-  "sourceDescription": "Brooks Bratten",
-  "cachedAtUTC": "2026-12-14T01:49:19.308302+00:00",
+  "sourceUpdatedAt": "2026-12-16T16:36:35.994Z",
+  "sourceDescription": "Last Game (2026-12-15)",
+  "cachedAtUTC": "2026-12-16T17:55:01.220324+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Reid Schaefer",
-        "number": 49,
+        "name": "Nino Niederreiter",
+        "number": 62,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 32867,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32867/NSH_49__Schaefer.png",
+        "sourcePlayerId": 1553,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_28__Niederreiter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -418,16 +418,5 @@
       "gameTimeDecision": false
     }
   ],
-  "injuries": [
-    {
-      "name": "Nino Niederreiter",
-      "number": 62,
-      "position": "IR1",
-      "positionName": "Injured Reserve 1",
-      "sourcePlayerId": 1553,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_28__Niederreiter.png",
-      "injuryStatus": "dtd",
-      "gameTimeDecision": false
-    }
-  ]
+  "injuries": []
 }

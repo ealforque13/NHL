@@ -3,9 +3,9 @@
   "teamName": "Dallas Stars",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-13T21:01:46.853Z",
-  "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-12-14T01:49:02.653318+00:00",
+  "sourceUpdatedAt": "2026-12-16T16:41:13.562Z",
+  "sourceDescription": "Last Game (2026-12-15)",
+  "cachedAtUTC": "2026-12-16T17:54:44.714643+00:00",
   "forwards": [
     [
       {
@@ -139,12 +139,12 @@
   "defense": [
     [
       {
-        "name": "Esa Lindell",
-        "number": 23,
+        "name": "Thomas Harley",
+        "number": 55,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2517,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2517/DAL_23_Lindell.png",
+        "sourcePlayerId": 29213,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29213/DAL_55_Harley.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,12 +161,12 @@
     ],
     [
       {
-        "name": "Thomas Harley",
-        "number": 55,
+        "name": "Esa Lindell",
+        "number": 23,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 29213,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29213/DAL_55_Harley.png",
+        "sourcePlayerId": 2517,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2517/DAL_23_Lindell.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Kyle Burroughs",
-        "number": 28,
+        "name": "Kyle Capobianco",
+        "number": 20,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 3758,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3758/DAL_28__Burroughs.png",
+        "sourcePlayerId": 2921,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2921/DAL_20__Capobianco.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Kyle Capobianco",
-        "number": 20,
+        "name": "Kyle Burroughs",
+        "number": 28,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2921,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2921/DAL_20__Capobianco.png",
+        "sourcePlayerId": 3758,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3758/DAL_28__Burroughs.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

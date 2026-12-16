@@ -3,9 +3,9 @@
   "teamName": "Calgary Flames",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2716/CGY_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-14T00:16:00.771Z",
-  "sourceDescription": "Derek Wills",
-  "cachedAtUTC": "2026-12-14T01:48:56.401774+00:00",
+  "sourceUpdatedAt": "2026-12-16T16:45:00.665Z",
+  "sourceDescription": "Last Game (2026-12-15)",
+  "cachedAtUTC": "2026-12-16T17:54:38.521722+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Rory Kerins",
-        "number": 6,
+        "name": "Aydar Suniev",
+        "number": 61,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29849,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29849/CGY_6__Kerins.png",
+        "sourcePlayerId": 34016,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34016/CGY_61__Suniev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,12 +161,12 @@
     ],
     [
       {
-        "name": "Andreas Englund",
-        "number": 24,
+        "name": "Joel Hanley",
+        "number": 44,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2716,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2716/CGY_Frnt.webp",
+        "sourcePlayerId": 2605,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2605/CGY_44_Hanley.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,14 +259,14 @@
     ],
     [
       {
-        "name": "Adam Klapka",
-        "number": 43,
+        "name": "Jonathan Huberdeau",
+        "number": 10,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 34398,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34398/CGY_43__Klapka.png",
+        "sourcePlayerId": 1798,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1798/CGY_10_Huberdeau.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Ryan Strome",
@@ -279,32 +279,32 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jonathan Huberdeau",
-        "number": 10,
+        "name": "Yegor Sharangovich",
+        "number": 17,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1798,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1798/CGY_10_Huberdeau.png",
-        "injuryStatus": null,
-        "gameTimeDecision": true
-      },
-      {
-        "name": "Simon Nemec",
-        "number": 71,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 35669,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35669/CGY_71_Nemec.png",
+        "sourcePlayerId": 29637,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29637/CGY_17_Sharangovich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Yegor Sharangovich",
-        "number": 17,
+        "name": "Aydar Suniev",
+        "number": 61,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 34016,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34016/CGY_61__Suniev.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Simon Nemec",
+        "number": 71,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 29637,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29637/CGY_17_Sharangovich.png",
+        "sourcePlayerId": 35669,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35669/CGY_71_Nemec.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Devin Cooley",
-      "number": null,
+      "name": "Dustin Wolf",
+      "number": 32,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 32944,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32944/CGY_1__Cooley.png",
+      "sourcePlayerId": 29507,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29507/CGY_32_Wolf.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Dustin Wolf",
-      "number": 32,
+      "name": "Devin Cooley",
+      "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 29507,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29507/CGY_32_Wolf.png",
+      "sourcePlayerId": 32944,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32944/CGY_1__Cooley.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -426,16 +426,6 @@
       "positionName": "Injured Reserve 1",
       "sourcePlayerId": 27807,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27807/CGY_7_Bahl.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Jonathan Huberdeau",
-      "number": 10,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 1798,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1798/CGY_10_Huberdeau.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     },
@@ -456,6 +446,16 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 25331,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25331/CGY_94_Pachal.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Jonathan Huberdeau",
+      "number": 10,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 1798,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1798/CGY_10_Huberdeau.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
