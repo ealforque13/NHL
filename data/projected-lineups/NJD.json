@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-16T16:24:12.914Z",
-  "sourceDescription": "Last Game (2026-12-15)",
-  "cachedAtUTC": "2026-12-17T12:52:51.165774+00:00",
+  "sourceUpdatedAt": "2026-12-17T16:16:58.060Z",
+  "sourceDescription": "Amanda Stein",
+  "cachedAtUTC": "2026-12-17T18:21:12.143729+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Ben Steeves",
-        "number": 68,
+        "name": "Jesper Boqvist",
+        "number": 70,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 36159,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36159/NJD_68_Steeves.png",
+        "sourcePlayerId": 28107,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28107/NJD_70__Boqvist.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jesper Boqvist",
-        "number": 70,
+        "name": "Lenni Hameenaho",
+        "number": 29,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 28107,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28107/NJD_70__Boqvist.png",
+        "sourcePlayerId": 38454,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38454/NJD_29__Hameenaho.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

@@ -1,11 +1,11 @@
 {
   "team": "TBL",
   "teamName": "Tampa Bay Lightning",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30877/TBL-Front_2024_.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28925/TBL-Front_2024_.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-16T16:28:42.353Z",
-  "sourceDescription": "Last Game (2026-12-15)",
-  "cachedAtUTC": "2026-12-17T12:53:12.288844+00:00",
+  "sourceUpdatedAt": "2026-12-17T16:11:05.727Z",
+  "sourceDescription": "Projected",
+  "cachedAtUTC": "2026-12-17T18:21:32.892692+00:00",
   "forwards": [
     [
       {
@@ -29,14 +29,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ilya Mikheyev",
-        "number": 95,
+        "name": "Nikita Kucherov",
+        "number": 86,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 30651,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30651/TBL_95__Mikheyev.png",
+        "sourcePlayerId": 2031,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2031/TBL_86_Kucherov.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Victor Hedman",
-        "number": 77,
+        "name": "Ilya Mikheyev",
+        "number": 95,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1369,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1369/TBL_77_Hedman.png",
+        "sourcePlayerId": 30651,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30651/TBL_95__Mikheyev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -121,16 +121,6 @@
         "positionName": "Center",
         "sourcePlayerId": 32315,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32315/TBL_75__Mercuri.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Scott Sabourin",
-        "number": 46,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 2171,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2171/TBL_46__Sabourin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +183,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Maxwell Crozier",
-        "number": 24,
+        "name": "Victor Hedman",
+        "number": 77,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 28863,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28863/TBL_24__Crozier.png",
+        "sourcePlayerId": 1369,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1369/TBL_77_Hedman.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -227,14 +217,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Gage Goncalves",
-        "number": 93,
+        "name": "Nikita Kucherov",
+        "number": 86,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 32521,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32521/TBL_93_Goncalves.png",
+        "sourcePlayerId": 2031,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2031/TBL_86_Kucherov.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Brayden Point",
@@ -259,12 +249,12 @@
     ],
     [
       {
-        "name": "Ilya Mikheyev",
-        "number": 95,
+        "name": "Yanni Gourde",
+        "number": 37,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 30651,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30651/TBL_95__Mikheyev.png",
+        "sourcePlayerId": 2566,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2566/TBL_37_Gourde.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Yanni Gourde",
-        "number": 37,
+        "name": "Gage Goncalves",
+        "number": 93,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2566,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2566/TBL_37_Gourde.png",
+        "sourcePlayerId": 32521,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32521/TBL_93_Goncalves.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +388,22 @@
   ],
   "goalies": [
     {
-      "name": "Andrei Vasilevskiy",
-      "number": 88,
+      "name": "Dennis Hildeby",
+      "number": null,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 2413,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2413/TBL_88_Vasilevskiy.png",
+      "sourcePlayerId": 36477,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36477/TBL_35__Hildeby.png",
       "injuryStatus": null,
-      "gameTimeDecision": true
+      "gameTimeDecision": false
     },
     {
-      "name": "Dennis Hildeby",
+      "name": "Mads Sogaard",
       "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 36477,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36477/TBL_35__Hildeby.png",
+      "sourcePlayerId": 28925,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28925/TBL-Front_2024_.webp",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -476,7 +466,7 @@
       "positionName": "Injured Reserve 7",
       "sourcePlayerId": 2413,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2413/TBL_88_Vasilevskiy.png",
-      "injuryStatus": "none",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

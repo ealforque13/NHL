@@ -3,9 +3,9 @@
   "teamName": "Vancouver Canucks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28075/VAN_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T01:51:12.024Z",
-  "sourceDescription": "Brendan Batchelor",
-  "cachedAtUTC": "2026-12-17T12:53:18.677206+00:00",
+  "sourceUpdatedAt": "2026-12-17T15:10:33.709Z",
+  "sourceDescription": "Last Game (2026-12-16)",
+  "cachedAtUTC": "2026-12-17T18:21:39.088186+00:00",
   "forwards": [
     [
       {
@@ -26,7 +26,7 @@
         "sourcePlayerId": 2801,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2801/VAN_40_Pettersson.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Brock Boeser",
@@ -254,7 +254,7 @@
         "sourcePlayerId": 2801,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2801/VAN_40_Pettersson.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -457,6 +457,16 @@
       "sourcePlayerId": 2490,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2490/VAN_74_DeBrusk.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Elias Pettersson",
+      "number": 40,
+      "position": "IR6",
+      "positionName": "Injured Reserve 6",
+      "sourcePlayerId": 2801,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2801/VAN_40_Pettersson.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

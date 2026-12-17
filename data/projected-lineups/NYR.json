@@ -3,9 +3,9 @@
   "teamName": "New York Rangers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4810/NYR_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-16T16:23:16.346Z",
-  "sourceDescription": "Last Game (2026-12-15)",
-  "cachedAtUTC": "2026-12-17T12:52:57.569263+00:00",
+  "sourceUpdatedAt": "2026-12-17T15:03:34.420Z",
+  "sourceDescription": "Last Game (2026-12-16)",
+  "cachedAtUTC": "2026-12-17T18:21:18.360369+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matt Rempe",
-        "number": 73,
+        "name": "Anton Blidh",
+        "number": 25,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 32523,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32523/NYR_73_Rempe.png",
+        "sourcePlayerId": 2604,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2604/NYR_25__Blidh.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Taylor Raddysh",
-        "number": 14,
+        "name": "Tye Kartye",
+        "number": 24,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 3922,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3922/NYR_14_Raddysh.png",
+        "sourcePlayerId": 29846,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29846/NYR_24__Kartye.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Scott Morrow",
-        "number": 60,
+        "name": "Sean Durzi",
+        "number": 5,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 34620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34620/NYR_60__Morrow.png",
+        "sourcePlayerId": 27104,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27104/NYR_5__Durzi.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -333,48 +333,6 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Vladislav Gavrikov",
-        "number": 44,
-        "position": "SK3",
-        "positionName": "Skater 3",
-        "sourcePlayerId": 25250,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25250/NYR_44_Gavrikov.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Sean Durzi",
-        "number": 5,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 27104,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27104/NYR_5__Durzi.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Mika Zibanejad",
-        "number": 93,
-        "position": "SK1",
-        "positionName": "Skater 1",
-        "sourcePlayerId": 1751,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1751/NYR_93_Zibanejad.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Ryan McLeod",
-        "number": 71,
-        "position": "SK2",
-        "positionName": "Skater 2",
-        "sourcePlayerId": 4810,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4810/NYR_Frnt.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Marcus Pettersson",
         "number": 26,
         "position": "SK3",
@@ -391,6 +349,48 @@
         "positionName": "Skater 4",
         "sourcePlayerId": 29499,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29499/NYR_29__Robertson.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Mika Zibanejad",
+        "number": 93,
+        "position": "SK1",
+        "positionName": "Skater 1",
+        "sourcePlayerId": 1751,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1751/NYR_93_Zibanejad.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Noah Laba",
+        "number": 42,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 34399,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34399/NYR_42_Laba.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Vladislav Gavrikov",
+        "number": 44,
+        "position": "SK3",
+        "positionName": "Skater 3",
+        "sourcePlayerId": 25250,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25250/NYR_44_Gavrikov.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Adam Fox",
+        "number": 23,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 27251,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27251/NYR_23_Fox.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

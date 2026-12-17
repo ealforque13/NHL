@@ -3,9 +3,9 @@
   "teamName": "Colorado Avalanche",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33777/COL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T01:52:30.827Z",
-  "sourceDescription": "Colleen Flynn",
-  "cachedAtUTC": "2026-12-17T12:52:34.213675+00:00",
+  "sourceUpdatedAt": "2026-12-17T15:07:54.615Z",
+  "sourceDescription": "Last Game (2026-12-16)",
+  "cachedAtUTC": "2026-12-17T18:20:55.530962+00:00",
   "forwards": [
     [
       {
@@ -313,12 +313,12 @@
   "penaltyKill": [
     [
       {
-        "name": "Parker Kelly",
-        "number": 17,
+        "name": "Brock Nelson",
+        "number": 11,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 4600,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4600/COL_17_Kelly.png",
+        "sourcePlayerId": 1921,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1921/COL_11_Nelson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -355,12 +355,12 @@
     ],
     [
       {
-        "name": "Nicolas Roy",
-        "number": 10,
+        "name": "Parker Kelly",
+        "number": 17,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 3818,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3818/COL_10_Roy.png",
+        "sourcePlayerId": 4600,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4600/COL_17_Kelly.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Ilya Nabokov",
-      "number": 30,
+      "name": "Scott Wedgewood",
+      "number": 41,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 38460,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38460/COL_30__Nabokov.png",
+      "sourcePlayerId": 1873,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1873/COL_41_Wedgewood.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Scott Wedgewood",
-      "number": 41,
+      "name": "Ilya Nabokov",
+      "number": 30,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 1873,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1873/COL_41_Wedgewood.png",
+      "sourcePlayerId": 38460,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38460/COL_30__Nabokov.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
