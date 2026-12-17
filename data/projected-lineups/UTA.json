@@ -3,9 +3,9 @@
   "teamName": "Utah Mammoth",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36879/UTH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-16T16:39:49.302Z",
-  "sourceDescription": "Last Game (2026-12-15)",
-  "cachedAtUTC": "2026-12-17T18:21:37.030838+00:00",
+  "sourceUpdatedAt": "2026-12-17T18:30:35.156Z",
+  "sourceDescription": "Cole Bagley",
+  "cachedAtUTC": "2026-12-17T22:27:43.842381+00:00",
   "forwards": [
     [
       {
@@ -125,18 +125,40 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Kailer Yamamoto",
-        "number": 56,
+        "name": "Liam O'Brien",
+        "number": 38,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2796,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
+        "sourcePlayerId": 2377,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2377/UTH_38_O_Brien.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ]
   ],
   "defense": [
+    [
+      {
+        "name": "Mikhail Sergachev",
+        "number": 98,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 2639,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2639/UTH_98_Sergachev.png",
+        "injuryStatus": null,
+        "gameTimeDecision": true
+      },
+      {
+        "name": "MacKenzie Weegar",
+        "number": 52,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 2777,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2777/UTA_52__Weegar.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
     [
       {
         "name": "Dmitri Simashev",
@@ -149,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "MacKenzie Weegar",
-        "number": 52,
+        "name": "Andrew Peeke",
+        "number": 20,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2777,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2777/UTA_52__Weegar.png",
+        "sourcePlayerId": 27242,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27242/UTA_20__Peeke.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -177,28 +199,6 @@
         "positionName": "Right Defense",
         "sourcePlayerId": 25570,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25570/UTH_6_Marino.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Zac Jones",
-        "number": 15,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 30457,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30457/UTA_15__Jones.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Andrew Peeke",
-        "number": 20,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 27242,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27242/UTA_20__Peeke.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -237,34 +237,34 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Clayton Keller",
-        "number": 9,
+        "name": "Mikhail Sergachev",
+        "number": 98,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2642,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2642/UTH_9_Keller.png",
+        "sourcePlayerId": 2639,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2639/UTH_98_Sergachev.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
-        "name": "Dmitri Simashev",
-        "number": 26,
+        "name": "Clayton Keller",
+        "number": 9,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 38458,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38458/UTA_26__Simashev.png",
+        "sourcePlayerId": 2642,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2642/UTH_9_Keller.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Kailer Yamamoto",
-        "number": 56,
+        "name": "Anders Lee",
+        "number": 72,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2796,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
+        "sourcePlayerId": 2071,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2071/UTA_72__Lee.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,32 +279,32 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Anders Lee",
-        "number": 72,
-        "position": "SK3",
-        "positionName": "Skater 3",
-        "sourcePlayerId": 2071,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2071/UTA_72__Lee.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Zac Jones",
-        "number": 15,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 30457,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30457/UTA_15__Jones.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Vincent Trocheck",
         "number": 16,
-        "position": "SK5",
-        "positionName": "Skater 5",
+        "position": "SK3",
+        "positionName": "Skater 3",
         "sourcePlayerId": 2006,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2006/UTA_16_Trocheck.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "John Marino",
+        "number": 6,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 25570,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25570/UTH_6_Marino.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Dmitri Simashev",
+        "number": 26,
+        "position": "SK5",
+        "positionName": "Skater 5",
+        "sourcePlayerId": 38458,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38458/UTA_26__Simashev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -333,14 +333,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dmitri Simashev",
-        "number": 26,
+        "name": "Mikhail Sergachev",
+        "number": 98,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 38458,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38458/UTA_26__Simashev.png",
+        "sourcePlayerId": 2639,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2639/UTH_98_Sergachev.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "MacKenzie Weegar",
@@ -375,12 +375,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nate Schmidt",
-        "number": 88,
+        "name": "Dmitri Simashev",
+        "number": 26,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2093,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2093/UTA_88_Schmidt.png",
+        "sourcePlayerId": 38458,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38458/UTA_26__Simashev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

@@ -3,9 +3,9 @@
   "teamName": "Los Angeles Kings",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-16T16:21:30.050Z",
-  "sourceDescription": "Last Game (2026-12-15)",
-  "cachedAtUTC": "2026-12-17T18:21:05.914758+00:00",
+  "sourceUpdatedAt": "2026-12-17T18:38:47.137Z",
+  "sourceDescription": "Zach Dooley",
+  "cachedAtUTC": "2026-12-17T22:27:12.084206+00:00",
   "forwards": [
     [
       {
@@ -125,40 +125,18 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Corey Perry",
-        "number": 90,
+        "name": "Alex Turcotte",
+        "number": 15,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 36,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36/LAK_90__Perry.png",
+        "sourcePlayerId": 30420,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30420/LAK_15_Turcotte.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ]
   ],
   "defense": [
-    [
-      {
-        "name": "Mikey Anderson",
-        "number": 44,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 25509,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25509/LAK_44_Anderson.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Drew Doughty",
-        "number": 8,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 744,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/744/LAK_8_Doughty.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
     [
       {
         "name": "Erik Gustafsson",
@@ -189,6 +167,28 @@
         "positionName": "Left Defense",
         "sourcePlayerId": 2532,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2532/LAK_6_Edmundson.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Drew Doughty",
+        "number": 8,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 744,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/744/LAK_8_Doughty.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Mikey Anderson",
+        "number": 44,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 25509,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25509/LAK_44_Anderson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Corey Perry",
-        "number": 90,
+        "name": "Alex Turcotte",
+        "number": 15,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 36,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36/LAK_90__Perry.png",
+        "sourcePlayerId": 30420,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30420/LAK_15_Turcotte.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

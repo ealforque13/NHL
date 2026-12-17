@@ -3,9 +3,9 @@
   "teamName": "Ottawa Senators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-15T15:05:40.172Z",
-  "sourceDescription": "Last Game (2026-12-14)",
-  "cachedAtUTC": "2026-12-17T18:21:20.422440+00:00",
+  "sourceUpdatedAt": "2026-12-17T18:39:12.592Z",
+  "sourceDescription": "Jackson Starr",
+  "cachedAtUTC": "2026-12-17T22:27:27.007231+00:00",
   "forwards": [
     [
       {
@@ -207,30 +207,20 @@
   "powerPlay": [
     [
       {
-        "name": "Dylan Cozens",
-        "number": 24,
+        "name": "Ridly Greig",
+        "number": 71,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 28444,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28444/OTT_24_Cozens.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Stephen Halliday",
-        "number": 34,
-        "position": "SK2",
-        "positionName": "Skater 2",
-        "sourcePlayerId": 30030,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30030/OTT_34__Halliday.png",
+        "sourcePlayerId": 30383,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30383/OTT_71_Greig.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Tim Stützle",
         "number": 18,
-        "position": "SK3",
-        "positionName": "Skater 3",
+        "position": "SK2",
+        "positionName": "Skater 2",
         "sourcePlayerId": 31746,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31746/OTT_18_Stutzle.png",
         "injuryStatus": null,
@@ -239,10 +229,20 @@
       {
         "name": "Drake Batherson",
         "number": 19,
-        "position": "SK4",
-        "positionName": "Skater 4",
+        "position": "SK3",
+        "positionName": "Skater 3",
         "sourcePlayerId": 4831,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4831/OTT_19_Batherson.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Andre Burakovsky",
+        "number": 28,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 2154,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Michael Amadio",
-        "number": 22,
+        "name": "Stephen Halliday",
+        "number": 34,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2910,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2910/OTT_22_Amadio.png",
+        "sourcePlayerId": 30030,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30030/OTT_34__Halliday.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,32 +279,32 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Andre Burakovsky",
+        "name": "Claude Giroux",
         "number": 28,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2154,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2154/OTT_95__Burakovsky.png",
+        "sourcePlayerId": 1126,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1126/OTT_28_Giroux.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Dylan Cozens",
+        "number": 24,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 28444,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28444/OTT_24_Cozens.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Thomas Chabot",
         "number": 72,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 2492,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2492/OTT_72_Chabot.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Claude Giroux",
-        "number": 28,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 1126,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1126/OTT_28_Giroux.png",
+        "sourcePlayerId": 2492,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2492/OTT_72_Chabot.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
