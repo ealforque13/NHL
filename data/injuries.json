@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:58:47.961974+00:00",
+  "updatedAt": "2026-12-17T05:36:27.431033+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -166,8 +166,8 @@
     },
     "8478109": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "VGK"
     },
     "8478465": {
@@ -368,6 +368,12 @@
       "status": "Injured Reserve",
       "team": "MTL"
     },
+    "8482408": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "ANA"
+    },
     "8482475": {
       "injured": true,
       "description": "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas.",
@@ -452,6 +458,12 @@
       "status": "Injured Reserve",
       "team": "NYR"
     },
+    "8484240": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "VAN"
+    },
     "8484798": {
       "injured": true,
       "description": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's Day, Thomas Drance of The Athletic reports.",
@@ -475,12 +487,6 @@
       "description": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road trip, Max Miller of NHL.com reports.",
       "status": "Injured Reserve",
       "team": "SJS"
-    },
-    "8485406": {
-      "injured": true,
-      "description": "Martone (illness) will be a game-time decision for Wednesday's matchup with the Rangers, Jackie Spiegel of The Philadelphia Inquirer reports.",
-      "status": "Day-To-Day",
-      "team": "PHI"
     },
     "8485512": {
       "injured": true,
