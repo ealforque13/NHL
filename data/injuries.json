@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:48:59.894077+00:00",
+  "updatedAt": "2026-12-17T21:57:26.664182+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -28,7 +28,7 @@
     },
     "8475184": {
       "injured": true,
-      "description": "Kreider (lower body) was moved to long-term injured reserve Thursday, per PuckPedia.",
+      "description": "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
       "status": "Injured Reserve",
       "team": "MTL"
     },
@@ -56,22 +56,22 @@
       "status": "Injured Reserve",
       "team": "WPG"
     },
+    "8476432": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "WSH"
+    },
     "8476453": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Kucherov (upper body) is considered a game-time decision for Thursday's game against Calgary, Erik Erlendsson of LightningInsider.com reports.",
       "status": "Day-To-Day",
       "team": "TBL"
     },
-    "8476456": {
-      "injured": true,
-      "description": "The Flames announced Wednesday that Huberdeau (upper body) is considered day-to-day, Eric Francis of Sportsnet reports.",
-      "status": "Day-To-Day",
-      "team": "CGY"
-    },
     "8476854": {
       "injured": true,
-      "description": "Lindholm (upper body) is expected to miss multiple weeks, per Scott McLaughlin of WEEI.",
-      "status": "Out",
+      "description": "Lindholm (upper body) was designated for injured reserve Thursday, per the NHL media site.",
+      "status": "Injured Reserve",
       "team": "BOS"
     },
     "8476889": {
@@ -88,7 +88,7 @@
     },
     "8477406": {
       "injured": true,
-      "description": "Janmark (undisclosed) was loaned to AHL Bakersfield on Sunday for a conditioning stint.",
+      "description": "Janmark (undisclosed) was recalled from his conditioning loan Thursday but will remain on long-term injured reserve.",
       "status": "Injured Reserve",
       "team": "EDM"
     },
@@ -152,12 +152,6 @@
       "status": "Injured Reserve",
       "team": "SEA"
     },
-    "8477956": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "BOS"
-    },
     "8477998": {
       "injured": true,
       "description": "ir",
@@ -166,8 +160,8 @@
     },
     "8478109": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VGK"
     },
     "8478465": {
@@ -232,19 +226,13 @@
     },
     "8479365": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "EDM"
-    },
-    "8479385": {
-      "injured": true,
-      "description": "Kyrou (upper body) was put on injured reserve Friday.",
+      "description": "Frederic (undisclosed) was put on injured reserve Thursday.",
       "status": "Injured Reserve",
-      "team": "WSH"
+      "team": "EDM"
     },
     "8479410": {
       "injured": true,
-      "description": "Sergachev (lower body) was placed on injured reserve Monday, per the NHL Media Site.",
+      "description": "Sergachev (lower body) is considered a game-time decision for Thursday's matchup against the Hurricanes, Cole Bagley of KSL Sports reports.",
       "status": "Injured Reserve",
       "team": "UTA"
     },
@@ -268,8 +256,8 @@
     },
     "8479992": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "DET"
     },
     "8479996": {
@@ -344,6 +332,12 @@
       "status": "Out",
       "team": "COL"
     },
+    "8481481": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "PIT"
+    },
     "8481524": {
       "injured": true,
       "description": "Byram (upper body) will join the Blackhawks on their trip to Germany for the NHL Global Series, Ben Pope of the Chicago Sun-Times reports Saturday.",
@@ -364,14 +358,14 @@
     },
     "8482087": {
       "injured": true,
-      "description": "Guhle (upper body) was placed on injured reserve Saturday, according to Arpon Basu of The Athletic.",
+      "description": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday.",
       "status": "Injured Reserve",
       "team": "MTL"
     },
     "8482408": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "ANA"
     },
     "8482475": {
@@ -434,12 +428,6 @@
       "status": "Injured Reserve",
       "team": "TOR"
     },
-    "8483669": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "NYR"
-    },
     "8483733": {
       "injured": true,
       "description": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
@@ -460,8 +448,8 @@
     },
     "8484240": {
       "injured": true,
-      "description": "Willander is dealing with a lower-body injury, which kept him out of Wednesday's game versus the Ducks, Canucks play-by-play announcer Brendan Batchelor reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VAN"
     },
     "8484798": {
