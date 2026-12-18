@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T16:32:44.419Z",
-  "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-12-17T22:27:52.390603+00:00",
+  "sourceUpdatedAt": "2026-12-17T23:41:23.620Z",
+  "sourceDescription": "Sammi Silber",
+  "cachedAtUTC": "2026-12-18T01:44:54.583234+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alex Tuch",
-        "number": 89,
+        "name": "Jordan Kyrou",
+        "number": 25,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2739,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2739/WSH_89_Tuch.png",
+        "sourcePlayerId": 3867,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3867/WSH_25_Kyrou.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tom Wilson",
-        "number": 43,
+        "name": "Alex Tuch",
+        "number": 89,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1930,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1930/WSH_43_Wilson.png",
+        "sourcePlayerId": 2739,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2739/WSH_89_Tuch.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jordan Kyrou",
-        "number": 25,
+        "name": "Tom Wilson",
+        "number": 43,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 3867,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3867/WSH_25_Kyrou.png",
+        "sourcePlayerId": 1930,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1930/WSH_43_Wilson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

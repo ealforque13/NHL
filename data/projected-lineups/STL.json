@@ -3,9 +3,9 @@
   "teamName": "St Louis Blues",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-16T21:17:12.740Z",
-  "sourceDescription": "Lou Korac",
-  "cachedAtUTC": "2026-12-17T22:27:37.553141+00:00",
+  "sourceUpdatedAt": "2026-12-17T23:51:46.252Z",
+  "sourceDescription": "Jeremy Rutherford",
+  "cachedAtUTC": "2026-12-18T01:44:40.060571+00:00",
   "forwards": [
     [
       {
@@ -19,12 +19,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dylan Holloway",
-        "number": 81,
+        "name": "Robert Thomas",
+        "number": 18,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 32948,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32948/STL_81_Holloway.png",
+        "sourcePlayerId": 2810,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2810/STL_18_Thomas.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -83,22 +83,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pavel Buchnevich",
-        "number": 89,
+        "name": "Dylan Holloway",
+        "number": 81,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 2673,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
+        "sourcePlayerId": 32948,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32948/STL_81_Holloway.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Otto Stenberg",
-        "number": 28,
+        "name": "Pavel Buchnevich",
+        "number": 89,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38119,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38119/STL_28_Stenberg.png",
+        "sourcePlayerId": 2673,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pavel Buchnevich",
-        "number": 89,
+        "name": "Robert Thomas",
+        "number": 18,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2673,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
+        "sourcePlayerId": 2810,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2810/STL_18_Thomas.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Dylan Holloway",
-        "number": 81,
+        "name": "Pavel Buchnevich",
+        "number": 89,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 32948,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32948/STL_81_Holloway.png",
+        "sourcePlayerId": 2673,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Justin Barron",
-        "number": 72,
+        "name": "Dylan Holloway",
+        "number": 81,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 29338,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29338/STL_72__Barron.png",
+        "sourcePlayerId": 32948,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32948/STL_81_Holloway.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -427,16 +427,6 @@
       "sourcePlayerId": 3907,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3907/STL_65__Dube.png",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Robert Thomas",
-      "number": 18,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 2810,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2810/STL_18_Thomas.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
