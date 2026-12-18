@@ -3,9 +3,9 @@
   "teamName": "Chicago Blackhawks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2174/CHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-16T15:41:15.128Z",
+  "sourceUpdatedAt": "2026-12-18T12:49:04.974Z",
   "sourceDescription": "Ben Pope",
-  "cachedAtUTC": "2026-12-18T08:05:14.446169+00:00",
+  "cachedAtUTC": "2026-12-18T14:58:10.967918+00:00",
   "forwards": [
     [
       {
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dillon Boucher",
-        "number": 36,
+        "name": "Teuvo Teravainen",
+        "number": 86,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 23668,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23668/CHI_36__Boucher.png",
+        "sourcePlayerId": 2128,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2128/CHI_86_Teravainen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -161,14 +161,14 @@
     ],
     [
       {
-        "name": "Bowen Byram",
-        "number": 24,
+        "name": "Wyatt Kaiser",
+        "number": null,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 28523,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28523/CHI_24__Byram.png",
+        "sourcePlayerId": 37913,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37913/CHI_44_Kaiser.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Ian Cole",
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Wyatt Kaiser",
-        "number": null,
+        "name": "Ethan Del Mastro",
+        "number": 38,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 37913,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37913/CHI_44_Kaiser.png",
+        "sourcePlayerId": 30841,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30841/CHI_38_Del_Mastro.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -237,14 +237,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Bowen Byram",
-        "number": 24,
+        "name": "Sam Rinzel",
+        "number": 6,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 28523,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28523/CHI_24__Byram.png",
+        "sourcePlayerId": 34789,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34789/CHI_6_Rinzel.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Anton Frondell",
@@ -289,22 +289,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sam Rinzel",
-        "number": 6,
+        "name": "Artyom Levshunov",
+        "number": 55,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 34789,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34789/CHI_6_Rinzel.png",
+        "sourcePlayerId": 38138,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38138/CHI_55_Levshunov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Artyom Levshunov",
-        "number": 55,
+        "name": "Teuvo Teravainen",
+        "number": 86,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 38138,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38138/CHI_55_Levshunov.png",
+        "sourcePlayerId": 2128,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2128/CHI_86_Teravainen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -375,22 +375,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ian Cole",
-        "number": 28,
+        "name": "Ethan Del Mastro",
+        "number": 38,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1313,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1313/CHI_28__Cole.png",
+        "sourcePlayerId": 30841,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30841/CHI_38_Del_Mastro.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Artyom Levshunov",
-        "number": 55,
+        "name": "Ian Cole",
+        "number": 28,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 38138,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38138/CHI_55_Levshunov.png",
+        "sourcePlayerId": 1313,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1313/CHI_28__Cole.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
