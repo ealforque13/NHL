@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-17T23:38:09.551Z",
   "sourceDescription": "Benjamin Pierce",
-  "cachedAtUTC": "2026-12-18T01:44:42.128843+00:00",
+  "cachedAtUTC": "2026-12-18T08:05:54.210099+00:00",
   "forwards": [
     [
       {
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Anthony Cirelli",
-        "number": 71,
+        "name": "Sam O'Reilly",
+        "number": 23,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 3842,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3842/TBL_71_Cirelli.png",
+        "sourcePlayerId": 36872,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sam O'Reilly",
-        "number": 23,
+        "name": "Anthony Cirelli",
+        "number": 71,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 36872,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
+        "sourcePlayerId": 3842,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3842/TBL_71_Cirelli.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

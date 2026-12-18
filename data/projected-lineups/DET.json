@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-16T16:22:28.242Z",
   "sourceDescription": "Last Game (2026-12-15)",
-  "cachedAtUTC": "2026-12-18T01:44:09.135019+00:00",
+  "cachedAtUTC": "2026-12-18T08:05:20.770641+00:00",
   "forwards": [
     [
       {
@@ -398,37 +398,27 @@
   ],
   "goalies": [
     {
-      "name": "Michal Postava",
-      "number": 35,
+      "name": "Daniil Tarasov",
+      "number": 80,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 38462,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38462/DET_35__Postava.png",
+      "sourcePlayerId": 28133,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28133/DET_80__Tarasov.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Daniil Tarasov",
-      "number": 80,
+      "name": "Michal Postava",
+      "number": 35,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 28133,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28133/DET_80__Tarasov.png",
+      "sourcePlayerId": 38462,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38462/DET_35__Postava.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
   ],
   "injuries": [
-    {
-      "name": "Sam Montembeault",
-      "number": 32,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 4479,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4479/DET_32__Montembeault.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
     {
       "name": "Mason Appleton",
       "number": 22,

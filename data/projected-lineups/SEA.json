@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-17T23:43:33.914Z",
   "sourceDescription": "@sound_hockey",
-  "cachedAtUTC": "2026-12-18T01:44:35.941951+00:00",
+  "cachedAtUTC": "2026-12-18T08:05:47.869223+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Philipp Grubauer",
-      "number": 31,
+      "name": "Joey Daccord",
+      "number": 35,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 2065,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2065/SEA_31_Grubauer.png",
+      "sourcePlayerId": 23589,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23589/SEA_35_Daccord.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Joey Daccord",
-      "number": 35,
+      "name": "Philipp Grubauer",
+      "number": 31,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 23589,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23589/SEA_35_Daccord.png",
+      "sourcePlayerId": 2065,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2065/SEA_31_Grubauer.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
