@@ -3,9 +3,9 @@
   "teamName": "New York Islanders",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T15:06:36.707Z",
-  "sourceDescription": "Last Game (2026-12-16)",
-  "cachedAtUTC": "2026-12-18T14:58:33.827535+00:00",
+  "sourceUpdatedAt": "2026-12-18T19:03:57.773Z",
+  "sourceDescription": "Andrew Gross",
+  "cachedAtUTC": "2026-12-18T19:42:57.055686+00:00",
   "forwards": [
     [
       {
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Quinn Finley",
-        "number": 12,
+        "name": "Matias Maccelli",
+        "number": 63,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 33764,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33764/NYI_12_Finley.png",
+        "sourcePlayerId": 30063,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Matias Maccelli",
-        "number": 63,
+        "name": "Quinn Finley",
+        "number": 12,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30063,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
+        "sourcePlayerId": 33764,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33764/NYI_12_Finley.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

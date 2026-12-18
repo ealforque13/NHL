@@ -1,11 +1,11 @@
 {
   "team": "EDM",
   "teamName": "Edmonton Oilers",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34347/EDM-Front_2024_.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28622/EDM_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-16T17:17:10.444Z",
-  "sourceDescription": "Bob Stauffer",
-  "cachedAtUTC": "2026-12-18T14:58:19.309404+00:00",
+  "sourceUpdatedAt": "2026-12-18T18:30:31.134Z",
+  "sourceDescription": "DFO Projections",
+  "cachedAtUTC": "2026-12-18T19:42:42.017994+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Max Jones",
-        "number": 46,
+        "name": "Justin Brazeau",
+        "number": 15,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2657,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2657/EDM_46_Jones.png",
+        "sourcePlayerId": 28622,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28622/EDM_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -132,7 +132,7 @@
         "sourcePlayerId": 31504,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31504/EDM_22_Savoie.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ]
   ],
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Kasperi Kapanen",
-        "number": 42,
+        "name": "Justin Brazeau",
+        "number": 15,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2385,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2385/EDM_42_Kapanen.png",
+        "sourcePlayerId": 28622,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28622/EDM_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -286,7 +286,7 @@
         "sourcePlayerId": 31504,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31504/EDM_22_Savoie.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Owen Michaels",

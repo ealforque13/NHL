@@ -3,9 +3,9 @@
   "teamName": "Detroit Red Wings",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4479/DET_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-16T16:22:28.242Z",
-  "sourceDescription": "Last Game (2026-12-15)",
-  "cachedAtUTC": "2026-12-18T14:58:17.243326+00:00",
+  "sourceUpdatedAt": "2026-12-18T17:17:07.933Z",
+  "sourceDescription": "Last Game (2026-12-17)",
+  "cachedAtUTC": "2026-12-18T19:42:39.876464+00:00",
   "forwards": [
     [
       {
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Emmitt Finnie",
-        "number": null,
+        "name": "Andrew Copp",
+        "number": 18,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 33612,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33612/DET_58_Finnie.png",
+        "sourcePlayerId": 2457,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2457/DET_18_Copp.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Marco Kasper",
+        "name": "Emmitt Finnie",
         "number": null,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 36364,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36364/DET_92_Kasper.png",
+        "sourcePlayerId": 33612,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33612/DET_58_Finnie.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Andrew Copp",
-        "number": 18,
+        "name": "Marco Kasper",
+        "number": null,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2457,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2457/DET_18_Copp.png",
+        "sourcePlayerId": 36364,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36364/DET_92_Kasper.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

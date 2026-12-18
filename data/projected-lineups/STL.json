@@ -3,9 +3,9 @@
   "teamName": "St Louis Blues",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T23:51:46.252Z",
-  "sourceDescription": "Jeremy Rutherford",
-  "cachedAtUTC": "2026-12-18T14:58:48.534558+00:00",
+  "sourceUpdatedAt": "2026-12-18T16:28:00.950Z",
+  "sourceDescription": "Last Game (2026-12-16)",
+  "cachedAtUTC": "2026-12-18T19:43:12.036713+00:00",
   "forwards": [
     [
       {
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pius Suter",
-        "number": 24,
+        "name": "Pavel Buchnevich",
+        "number": 89,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 32940,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32940/STL_22_Suter.png",
+        "sourcePlayerId": 2673,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Pavel Buchnevich",
-        "number": 89,
+        "name": "Dylan Holloway",
+        "number": 81,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2673,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
+        "sourcePlayerId": 32948,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32948/STL_81_Holloway.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dylan Holloway",
-        "number": 81,
+        "name": "Jonatan Berggren",
+        "number": 29,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 32948,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32948/STL_81_Holloway.png",
+        "sourcePlayerId": 29107,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29107/STL_29__Berggren.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

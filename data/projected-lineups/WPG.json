@@ -3,9 +3,9 @@
   "teamName": "Winnipeg Jets",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2107/WPG_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-16T16:34:09.426Z",
-  "sourceDescription": "Last Game (2026-12-15)",
-  "cachedAtUTC": "2026-12-18T14:59:01.186381+00:00",
+  "sourceUpdatedAt": "2026-12-18T19:04:30.949Z",
+  "sourceDescription": "Mitchell Clinton",
+  "cachedAtUTC": "2026-12-18T19:43:24.881597+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Vladislav Namestnikov",
-        "number": 7,
+        "name": "Tyrel Bauer",
+        "number": 77,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1865,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1865/WPG_7_Namestnikov.png",
+        "sourcePlayerId": 29948,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29948/WPG_77__Bauer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Vladislav Namestnikov",
-        "number": 7,
+        "name": "Dawson Mercer",
+        "number": 19,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 1865,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1865/WPG_7_Namestnikov.png",
+        "sourcePlayerId": 29327,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29327/WPG_19__Mercer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dawson Mercer",
-        "number": 19,
+        "name": "Elias Salomonsson",
+        "number": 57,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 29327,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29327/WPG_19__Mercer.png",
+        "sourcePlayerId": 36380,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36380/WPG_57__Salomonsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

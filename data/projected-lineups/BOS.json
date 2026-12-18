@@ -1,52 +1,20 @@
 {
   "team": "BOS",
   "teamName": "Boston Bruins",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32977/BOS_Frnt.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29624/BOS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T16:13:37.039Z",
-  "sourceDescription": "Scott McLaughlin",
-  "cachedAtUTC": "2026-12-18T14:58:00.554153+00:00",
+  "sourceUpdatedAt": "2026-12-18T19:03:28.266Z",
+  "sourceDescription": "Jack Studley",
+  "cachedAtUTC": "2026-12-18T19:42:22.385828+00:00",
   "forwards": [
     [
       {
-        "name": "Casey Mittelstadt",
-        "number": 11,
+        "name": "Marat Khusnutdinov",
+        "number": 92,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2782,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2782/BOS_11_Mittelstadt.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Pavel Zacha",
-        "number": 18,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 2481,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2481/BOS_18_Zacha.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "David Pastrnak",
-        "number": 88,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 2376,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2376/BOS_88_Pastrnak.png",
-        "injuryStatus": null,
-        "gameTimeDecision": true
-      }
-    ],
-    [
-      {
-        "name": "JJ Peterka",
-        "number": 10,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 31777,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31777/BOS_10_Peterka.png",
+        "sourcePlayerId": 31738,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31738/BOS_92_Khusnutdinov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -61,44 +29,76 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Marat Khusnutdinov",
-        "number": 92,
+        "name": "David Pastrnak",
+        "number": 88,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 31738,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31738/BOS_92_Khusnutdinov.png",
+        "sourcePlayerId": 2376,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2376/BOS_88_Pastrnak.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "James Hagens",
-        "number": 44,
+        "name": "Morgan Geekie",
+        "number": 39,
         "position": "LW",
         "positionName": "Left Wing",
+        "sourcePlayerId": 28001,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28001/BOS_39_Geekie.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Pavel Zacha",
+        "number": 18,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 2481,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2481/BOS_18_Zacha.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "James Hagens",
+        "number": 44,
+        "position": "RW",
+        "positionName": "Right Wing",
         "sourcePlayerId": 37375,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37375/BOS_44__Hagens.png",
         "injuryStatus": null,
         "gameTimeDecision": false
-      },
+      }
+    ],
+    [
       {
-        "name": "Matthew Poitras",
-        "number": 51,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 33196,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33196/BOS_51_Poitras.png",
+        "name": "Casey Mittelstadt",
+        "number": 11,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 2782,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2782/BOS_11_Mittelstadt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Morgan Geekie",
-        "number": 39,
+        "name": "Ivan Ivan",
+        "number": 49,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 31757,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31757/BOS_49_Ivan.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "JJ Peterka",
+        "number": 10,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 28001,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28001/BOS_39_Geekie.png",
+        "sourcePlayerId": 31777,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31777/BOS_10_Peterka.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -115,12 +115,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sean Kuraly",
-        "number": 7,
+        "name": "Matthew Poitras",
+        "number": 51,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 2585,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2585/BOS_52_Kuraly.png",
+        "sourcePlayerId": 33196,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33196/BOS_51_Poitras.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -156,29 +156,7 @@
         "sourcePlayerId": 2645,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2645/BOS_73_McAvoy.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Mason Lohrei",
-        "number": 6,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 37934,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37934/BOS_6_Lohrei.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Will Borgen",
-        "number": 17,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 4680,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4680/BOS_17_Borgen.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -199,6 +177,28 @@
         "positionName": "Right Defense",
         "sourcePlayerId": 4833,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4833/BOS_75_Clifton.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Jordan Harris",
+        "number": 43,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 29624,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29624/BOS_Frnt.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Mason Lohrei",
+        "number": 6,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 37934,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37934/BOS_6_Lohrei.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -244,7 +244,7 @@
         "sourcePlayerId": 2376,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2376/BOS_88_Pastrnak.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Charlie McAvoy",
@@ -254,7 +254,7 @@
         "sourcePlayerId": 2645,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2645/BOS_73_McAvoy.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -313,32 +313,32 @@
   "penaltyKill": [
     [
       {
-        "name": "Tanner Jeannot",
-        "number": 84,
-        "position": "SK1",
-        "positionName": "Skater 1",
-        "sourcePlayerId": 4695,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4695/BOS_84_Jeannot.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Pavel Zacha",
         "number": 18,
-        "position": "SK2",
-        "positionName": "Skater 2",
+        "position": "SK1",
+        "positionName": "Skater 1",
         "sourcePlayerId": 2481,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2481/BOS_18_Zacha.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Will Borgen",
-        "number": 17,
+        "name": "Tanner Jeannot",
+        "number": 84,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 4695,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4695/BOS_84_Jeannot.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Jonathan Aspirot",
+        "number": 45,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 4680,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4680/BOS_17_Borgen.png",
+        "sourcePlayerId": 26475,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26475/BOS_45__Aspirot.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -350,37 +350,37 @@
         "sourcePlayerId": 2645,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2645/BOS_73_McAvoy.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
       {
-        "name": "Sean Kuraly",
-        "number": 7,
-        "position": "SK1",
-        "positionName": "Skater 1",
-        "sourcePlayerId": 2585,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2585/BOS_52_Kuraly.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Mark Kastelic",
         "number": 47,
-        "position": "SK2",
-        "positionName": "Skater 2",
+        "position": "SK1",
+        "positionName": "Skater 1",
         "sourcePlayerId": 2904,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2904/BOS_47_Kastelic.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Jonathan Aspirot",
-        "number": 45,
+        "name": "Marat Khusnutdinov",
+        "number": 92,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 31738,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31738/BOS_92_Khusnutdinov.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Jordan Harris",
+        "number": 43,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 26475,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26475/BOS_45__Aspirot.png",
+        "sourcePlayerId": 29624,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29624/BOS_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -430,16 +430,6 @@
       "gameTimeDecision": false
     },
     {
-      "name": "David Pastrnak",
-      "number": 88,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 2376,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2376/BOS_88_Pastrnak.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
       "name": "Nikita Zadorov",
       "number": 91,
       "position": "IR3",
@@ -456,6 +446,16 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 1947,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1947/BOS_27_Lindholm.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Will Borgen",
+      "number": 17,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 4680,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4680/BOS_17_Borgen.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

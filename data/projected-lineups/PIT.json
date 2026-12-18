@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T23:49:05.679Z",
-  "sourceDescription": "@penguins",
-  "cachedAtUTC": "2026-12-18T14:58:42.242835+00:00",
+  "sourceUpdatedAt": "2026-12-18T18:23:00.118Z",
+  "sourceDescription": "Last Game (2026-12-17)",
+  "cachedAtUTC": "2026-12-18T19:43:05.610831+00:00",
   "forwards": [
     [
       {
@@ -16,7 +16,7 @@
         "sourcePlayerId": 1682,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1682/PIT_67_Rakell.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Sidney Crosby",
@@ -234,7 +234,7 @@
         "sourcePlayerId": 1682,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1682/PIT_67_Rakell.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Erik Karlsson",
@@ -450,22 +450,32 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Trevor van Riemsdyk",
-      "number": 57,
+      "name": "Blake Lizotte",
+      "number": 46,
       "position": "IR4",
       "positionName": "Injured Reserve 4",
-      "sourcePlayerId": 2383,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2383/PIT_57_van_Riemsdyk.png",
-      "injuryStatus": "dtd",
+      "sourcePlayerId": 27482,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27482/PIT_46_Lizotte.png",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     },
     {
-      "name": "Blake Lizotte",
-      "number": 46,
+      "name": "Rickard Rakell",
+      "number": 67,
       "position": "IR5",
       "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 27482,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27482/PIT_46_Lizotte.png",
+      "sourcePlayerId": 1682,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1682/PIT_67_Rakell.png",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Trevor van Riemsdyk",
+      "number": 57,
+      "position": "IR6",
+      "positionName": "Injured Reserve 6",
+      "sourcePlayerId": 2383,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2383/PIT_57_van_Riemsdyk.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

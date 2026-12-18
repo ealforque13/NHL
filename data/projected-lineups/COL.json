@@ -1,11 +1,11 @@
 {
   "team": "COL",
   "teamName": "Colorado Avalanche",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33777/COL_Frnt.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34357/COL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T15:07:54.615Z",
-  "sourceDescription": "Last Game (2026-12-16)",
-  "cachedAtUTC": "2026-12-18T14:58:13.039471+00:00",
+  "sourceUpdatedAt": "2026-12-18T19:07:10.688Z",
+  "sourceDescription": "Projected",
+  "cachedAtUTC": "2026-12-18T19:42:35.340045+00:00",
   "forwards": [
     [
       {
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Parker Kelly",
-        "number": 17,
+        "name": "Fabian Lysell",
+        "number": 23,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4600,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4600/COL_17_Kelly.png",
+        "sourcePlayerId": 34357,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34357/COL_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Matthew DiMarsico",
-        "number": null,
+        "name": "Zachary L'Heureux",
+        "number": 68,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 33777,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33777/COL_Frnt.png",
+        "sourcePlayerId": 31229,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31229/COL_68_L_Heureux_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Zachary L'Heureux",
-        "number": 68,
+        "name": "Parker Kelly",
+        "number": 17,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 31229,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31229/COL_68_L_Heureux_.png",
+        "sourcePlayerId": 4600,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4600/COL_17_Kelly.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -217,42 +217,42 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nazem Kadri",
-        "number": 91,
-        "position": "SK2",
-        "positionName": "Skater 2",
-        "sourcePlayerId": 1425,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1425/COL_91_Kadri.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Nicolas Roy",
         "number": 10,
-        "position": "SK3",
-        "positionName": "Skater 3",
+        "position": "SK2",
+        "positionName": "Skater 2",
         "sourcePlayerId": 3818,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3818/COL_10_Roy.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Cale Makar",
-        "number": 8,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 2788,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2788/COL_8_Makar.png",
+        "name": "Nazem Kadri",
+        "number": 91,
+        "position": "SK3",
+        "positionName": "Skater 3",
+        "sourcePlayerId": 1425,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1425/COL_91_Kadri.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Martin Necas",
         "number": 88,
-        "position": "SK5",
-        "positionName": "Skater 5",
+        "position": "SK4",
+        "positionName": "Skater 4",
         "sourcePlayerId": 2804,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2804/COL_88_Necas.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Cale Makar",
+        "number": 8,
+        "position": "SK5",
+        "positionName": "Skater 5",
+        "sourcePlayerId": 2788,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2788/COL_8_Makar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

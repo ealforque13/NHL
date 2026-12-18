@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T16:16:58.060Z",
-  "sourceDescription": "Amanda Stein",
-  "cachedAtUTC": "2026-12-18T14:58:29.675042+00:00",
+  "sourceUpdatedAt": "2026-12-18T16:33:39.953Z",
+  "sourceDescription": "Last Game (2026-12-17)",
+  "cachedAtUTC": "2026-12-18T19:42:52.791517+00:00",
   "forwards": [
     [
       {
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Evan Rodrigues",
-        "number": 17,
+        "name": "Arseny Gritsyuk",
+        "number": 81,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2620/NJD_17__Rodrigues.png",
+        "sourcePlayerId": 30695,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30695/NJD_81_Gritsyuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

@@ -3,9 +3,9 @@
   "teamName": "New York Rangers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4810/NYR_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T15:03:34.420Z",
-  "sourceDescription": "Last Game (2026-12-16)",
-  "cachedAtUTC": "2026-12-18T14:58:35.901864+00:00",
+  "sourceUpdatedAt": "2026-12-18T18:59:59.359Z",
+  "sourceDescription": "Vince Mercogliano",
+  "cachedAtUTC": "2026-12-18T19:42:59.185194+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Anton Blidh",
-        "number": 25,
+        "name": "Matt Rempe",
+        "number": 73,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2604,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2604/NYR_25__Blidh.png",
+        "sourcePlayerId": 32523,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32523/NYR_73_Rempe.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

@@ -3,9 +3,9 @@
   "teamName": "Los Angeles Kings",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T18:38:47.137Z",
-  "sourceDescription": "Zach Dooley",
-  "cachedAtUTC": "2026-12-18T14:58:23.462137+00:00",
+  "sourceUpdatedAt": "2026-12-18T18:31:44.386Z",
+  "sourceDescription": "Last Game (2026-12-17)",
+  "cachedAtUTC": "2026-12-18T19:42:46.375986+00:00",
   "forwards": [
     [
       {
@@ -269,20 +269,30 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alex Turcotte",
-        "number": 15,
+        "name": "Erik Haula",
+        "number": 56,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 30420,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30420/LAK_15_Turcotte.png",
+        "sourcePlayerId": 2135,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2135/LAK_56__Haula.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Joel Armia",
+        "number": 40,
+        "position": "SK3",
+        "positionName": "Skater 3",
+        "sourcePlayerId": 1952,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1952/LAK_40_Armia.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Mats Zuccarello",
         "number": 36,
-        "position": "SK3",
-        "positionName": "Skater 3",
+        "position": "SK4",
+        "positionName": "Skater 4",
         "sourcePlayerId": 1065,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1065/LAK_36__Zuccarello.png",
         "injuryStatus": null,
@@ -291,20 +301,10 @@
       {
         "name": "Erik Gustafsson",
         "number": 64,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 2550,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2550/LAK_64__Gustafsson.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Drew Doughty",
-        "number": 8,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 744,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/744/LAK_8_Doughty.png",
+        "sourcePlayerId": 2550,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2550/LAK_64__Gustafsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,25 +398,36 @@
   ],
   "goalies": [
     {
-      "name": "Darcy Kuemper",
-      "number": 35,
-      "position": "G1",
-      "positionName": "Starting Goalie",
-      "sourcePlayerId": 1692,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1692/LAK_35_Kuemper.png",
-      "injuryStatus": null,
-      "gameTimeDecision": false
-    },
-    {
       "name": "Anton Forsberg",
       "number": 31,
-      "position": "G2",
-      "positionName": "Backup Goalie",
+      "position": "G1",
+      "positionName": "Starting Goalie",
       "sourcePlayerId": 2394,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2394/LAK_31_Forsberg.png",
       "injuryStatus": null,
       "gameTimeDecision": false
+    },
+    {
+      "name": "Carter George",
+      "number": null,
+      "position": "G2",
+      "positionName": "Backup Goalie",
+      "sourcePlayerId": 37038,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37038/LAK_40_George.png",
+      "injuryStatus": null,
+      "gameTimeDecision": false
     }
   ],
-  "injuries": []
+  "injuries": [
+    {
+      "name": "Darcy Kuemper",
+      "number": 35,
+      "position": "IR1",
+      "positionName": "Injured Reserve 1",
+      "sourcePlayerId": 1692,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1692/LAK_35_Kuemper.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    }
+  ]
 }
