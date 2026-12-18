@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-18T18:30:31.134Z",
   "sourceDescription": "DFO Projections",
-  "cachedAtUTC": "2026-12-18T19:42:42.017994+00:00",
+  "cachedAtUTC": "2026-12-18T23:37:56.209284+00:00",
   "forwards": [
     [
       {
@@ -279,22 +279,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matthew Savoie",
-        "number": 22,
+        "name": "Kasperi Kapanen",
+        "number": 42,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 31504,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31504/EDM_22_Savoie.png",
+        "sourcePlayerId": 2385,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2385/EDM_42_Kapanen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Owen Michaels",
-        "number": 43,
+        "name": "Matthew Savoie",
+        "number": 22,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 32239,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32239/EDM_43__Michaels.png",
+        "sourcePlayerId": 31504,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31504/EDM_22_Savoie.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

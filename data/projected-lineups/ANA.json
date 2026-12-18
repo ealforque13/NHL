@@ -3,9 +3,9 @@
   "teamName": "Anaheim Ducks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38824/ANA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T15:11:17.676Z",
-  "sourceDescription": "Last Game (2026-12-16)",
-  "cachedAtUTC": "2026-12-18T19:42:20.251427+00:00",
+  "sourceUpdatedAt": "2026-12-18T20:16:13.944Z",
+  "sourceDescription": "Zach Cavanagh",
+  "cachedAtUTC": "2026-12-18T23:37:35.351739+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Jeff Malott",
-        "number": 39,
+        "name": "Nico Myatovic",
+        "number": 48,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 34555,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34555/ANA_39_Malott.png",
+        "sourcePlayerId": 31622,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31622/ANA_48_Myatovic.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tristan Luneau",
-        "number": 67,
+        "name": "Nico Myatovic",
+        "number": 48,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 34070,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34070/ANA_67__Luneau_2_.png",
+        "sourcePlayerId": 31622,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31622/ANA_48_Myatovic.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -437,6 +437,16 @@
       "sourcePlayerId": 4645,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4645/ANA_19_Terry_2_.png",
       "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Jeff Malott",
+      "number": 39,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 34555,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34555/ANA_39_Malott.png",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     }
   ]
