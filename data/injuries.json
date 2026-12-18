@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:57:26.664182+00:00",
+  "updatedAt": "2026-12-18T04:59:53.732769+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -62,11 +62,11 @@
       "status": "Out",
       "team": "WSH"
     },
-    "8476453": {
+    "8476483": {
       "injured": true,
-      "description": "Kucherov (upper body) is considered a game-time decision for Thursday's game against Calgary, Erik Erlendsson of LightningInsider.com reports.",
+      "description": "day-to-day",
       "status": "Day-To-Day",
-      "team": "TBL"
+      "team": "PIT"
     },
     "8476854": {
       "injured": true,
@@ -85,6 +85,12 @@
       "description": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
       "status": "Injured Reserve",
       "team": "BUF"
+    },
+    "8477402": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "STL"
     },
     "8477406": {
       "injured": true,
@@ -230,12 +236,6 @@
       "status": "Injured Reserve",
       "team": "EDM"
     },
-    "8479410": {
-      "injured": true,
-      "description": "Sergachev (lower body) is considered a game-time decision for Thursday's matchup against the Hurricanes, Cole Bagley of KSL Sports reports.",
-      "status": "Injured Reserve",
-      "team": "UTA"
-    },
     "8479542": {
       "injured": true,
       "description": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
@@ -271,12 +271,6 @@
       "description": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",
       "status": "Injured Reserve",
       "team": "NYR"
-    },
-    "8480023": {
-      "injured": true,
-      "description": "Thomas (lower body) will travel with the Blues and might be an option for Thursday's game in Boston, per Lou Korac of NHL.com.",
-      "status": "Day-To-Day",
-      "team": "STL"
     },
     "8480078": {
       "injured": true,
@@ -362,6 +356,12 @@
       "status": "Injured Reserve",
       "team": "MTL"
     },
+    "8482166": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "EDM"
+    },
     "8482408": {
       "injured": true,
       "description": "ir",
@@ -439,6 +439,12 @@
       "description": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced.",
       "status": "Injured Reserve",
       "team": "CHI"
+    },
+    "8484160": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "DET"
     },
     "8484210": {
       "injured": true,
