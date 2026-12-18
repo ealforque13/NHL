@@ -1,6 +1,6 @@
 {
   "team": "NYR",
-  "updatedAt": "2026-12-17T16:36:38.051145+00:00",
+  "updatedAt": "2026-12-18T16:16:00.736521+00:00",
   "players": [
     {
       "id": 8479323,
@@ -359,6 +359,15 @@
       "currentClub": "Hartford Wolf Pack"
     },
     {
+      "id": 8484396,
+      "name": "Yegor Sidorov",
+      "position": "R",
+      "headshot": "https://assets.nhle.com/mugs/nhl/latest/8484396.png",
+      "number": "",
+      "organizationGroup": "AHL",
+      "currentClub": "San Diego Gulls"
+    },
+    {
       "id": 8483685,
       "name": "Aidan Thompson",
       "position": "C",
@@ -383,6 +392,14 @@
       "number": "",
       "organizationGroup": "Prospects",
       "currentClub": "Sudbury Wolves"
+    },
+    {
+      "id": 8482821,
+      "name": "Arvid Soderblom",
+      "position": "G",
+      "headshot": "https://assets.nhle.com/mugs/nhl/latest/8482821.png",
+      "number": "",
+      "organizationGroup": "Prospects"
     },
     {
       "id": 8486064,
