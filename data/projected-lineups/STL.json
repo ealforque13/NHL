@@ -3,9 +3,9 @@
   "teamName": "St Louis Blues",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-18T22:29:50.049Z",
-  "sourceDescription": "Last Game (2026-12-16)",
-  "cachedAtUTC": "2026-12-19T19:47:45.017904+00:00",
+  "sourceUpdatedAt": "2026-12-19T22:50:07.252Z",
+  "sourceDescription": "Chris Pinkert",
+  "cachedAtUTC": "2026-12-19T22:58:45.317904+00:00",
   "forwards": [
     [
       {
@@ -93,14 +93,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pavel Buchnevich",
-        "number": 89,
+        "name": "Otto Stenberg",
+        "number": 28,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2673,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
+        "sourcePlayerId": 38119,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38119/STL_28_Stenberg.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
@@ -227,14 +227,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pavel Buchnevich",
-        "number": 89,
+        "name": "Mason McTavish",
+        "number": 83,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2673,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
+        "sourcePlayerId": 30834,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30834/STL_83__McTavish.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Jimmy Snuggerud",
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mason McTavish",
-        "number": 83,
+        "name": "Pius Suter",
+        "number": 24,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 30834,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30834/STL_83__McTavish.png",
+        "sourcePlayerId": 32940,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32940/STL_22_Suter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -355,14 +355,14 @@
     ],
     [
       {
-        "name": "Pavel Buchnevich",
-        "number": 89,
+        "name": "Ross Johnston",
+        "number": 49,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2673,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
+        "sourcePlayerId": 3759,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3759/STL_49__Johnston.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Aleksanteri Kaskimaki",

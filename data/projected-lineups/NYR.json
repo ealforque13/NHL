@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-19T18:17:34.080Z",
   "sourceDescription": "Andrew Crane",
-  "cachedAtUTC": "2026-12-19T19:47:32.478480+00:00",
+  "cachedAtUTC": "2026-12-19T22:58:32.556185+00:00",
   "forwards": [
     [
       {
@@ -450,12 +450,12 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Gabriel Perreault",
-      "number": 94,
+      "name": "Oliver Bjorkstrand",
+      "number": 28,
       "position": "IR4",
       "positionName": "Injured Reserve 4",
-      "sourcePlayerId": 35165,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35165/NYR_94_Perreault.png",
+      "sourcePlayerId": 2603,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2603/NYR_28__Bjorkstrand.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     },
@@ -470,13 +470,13 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Oliver Bjorkstrand",
-      "number": 28,
+      "name": "Gabriel Perreault",
+      "number": 94,
       "position": "IR6",
       "positionName": "Injured Reserve 6",
-      "sourcePlayerId": 2603,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2603/NYR_28__Bjorkstrand.png",
-      "injuryStatus": "ir",
+      "sourcePlayerId": 35165,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35165/NYR_94_Perreault.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     },
     {
@@ -486,7 +486,7 @@
       "positionName": "Injured Reserve 7",
       "sourcePlayerId": 30622,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30622/NYR_16__Dorofeyev.png",
-      "injuryStatus": "ir",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
