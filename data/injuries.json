@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:53:53.081971+00:00",
+  "updatedAt": "2026-12-19T21:08:52.002002+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
@@ -56,6 +56,12 @@
       "status": "Injured Reserve",
       "team": "EDM"
     },
+    "8475794": {
+      "injured": true,
+      "description": "ir",
+      "status": "Injured Reserve",
+      "team": "DAL"
+    },
     "8476312": {
       "injured": true,
       "description": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports.",
@@ -79,6 +85,12 @@
       "description": "Rakell (upper body) was placed on injured reserve Friday and is considered week-to-week.",
       "status": "Injured Reserve",
       "team": "PIT"
+    },
+    "8476826": {
+      "injured": true,
+      "description": "Gourde (undisclosed) is not expected to play in Saturday's road contest against the Maple Leafs, per Gabby Shirley of the Lightning's official site.",
+      "status": "Out",
+      "team": "TBL"
     },
     "8476854": {
       "injured": true,
@@ -154,8 +166,8 @@
     },
     "8477506": {
       "injured": true,
-      "description": "Pulock (shoulder) will not travel with the Islanders during the team's upcoming three-game road trip, per Andrew Gross of Newsday.",
-      "status": "Out",
+      "description": "Pulock (shoulder) was placed on injured reserve Saturday, retroactive to Nov. 19.",
+      "status": "Injured Reserve",
       "team": "NYI"
     },
     "8477507": {
@@ -184,7 +196,7 @@
     },
     "8478498": {
       "injured": true,
-      "description": "DeBrusk (upper body) was moved to injured reserve Saturday, per Ben Kuzma of Postmedia.",
+      "description": "DeBrusk (upper body) is week-to-week, according to Sportsnet on Saturday.",
       "status": "Injured Reserve",
       "team": "VAN"
     },
@@ -200,12 +212,6 @@
       "status": "Out",
       "team": "BOS"
     },
-    "8478864": {
-      "injured": true,
-      "description": "Kaprizov (lower body) will skate Saturday morning, and a determination on his status for that night's game versus the Canadiens will be made afterward, Dylan Loucks of The Hockey News reports.",
-      "status": "Injured Reserve",
-      "team": "MIN"
-    },
     "8478873": {
       "injured": true,
       "description": "out",
@@ -217,12 +223,6 @@
       "description": "Appleton (undisclosed) was placed on injured reserve Friday.",
       "status": "Injured Reserve",
       "team": "DET"
-    },
-    "8479314": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "FLA"
     },
     "8479345": {
       "injured": true,
@@ -292,7 +292,7 @@
     },
     "8480434": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Durzi (undisclosed) is considered a game-time decision for Sunday's road contest against the Islanders, per Vince Z. Mercogliano of The Athletic.",
       "status": "Day-To-Day",
       "team": "NYR"
     },
@@ -352,7 +352,7 @@
     },
     "8481604": {
       "injured": true,
-      "description": "Dorofeyev (lower body) was on the ice Friday in a regular sweater, Vince Z. Mercogliano of The Athletic reports.",
+      "description": "Dorofeyev (lower body) is expected to be a game-time decision against the Islanders on Sunday, Vince Z. Mercogliano of The Athletic reports.",
       "status": "Injured Reserve",
       "team": "NYR"
     },
@@ -370,8 +370,8 @@
     },
     "8482166": {
       "injured": true,
-      "description": "Head coach Mike Babcock said Friday that Mukhamadullin (undisclosed) is considered day-to-day, Oilers play-by-play announcer Jack Michaels reports.",
-      "status": "Day-To-Day",
+      "description": "Mukhamadullin (undisclosed) won't play against Utah on Saturday, per Janson Duench of The Athletic.",
+      "status": "Out",
       "team": "EDM"
     },
     "8482408": {
@@ -416,6 +416,12 @@
       "status": "Injured Reserve",
       "team": "DAL"
     },
+    "8483431": {
+      "injured": true,
+      "description": "Cooley (lower body) won't play against Edmonton on Saturday.",
+      "status": "Out",
+      "team": "UTA"
+    },
     "8483447": {
       "injured": true,
       "description": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.",
@@ -457,18 +463,6 @@
       "description": "out",
       "status": "Out",
       "team": "DET"
-    },
-    "8484210": {
-      "injured": true,
-      "description": "Perreault (lower body) was put on injured reserve Thursday, per Mollie Walker of the New York Post.",
-      "status": "Injured Reserve",
-      "team": "NYR"
-    },
-    "8484240": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "VAN"
     },
     "8484768": {
       "injured": true,
