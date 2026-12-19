@@ -3,9 +3,9 @@
   "teamName": "Buffalo Sabres",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29483/BUF_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T16:36:42.717Z",
+  "sourceUpdatedAt": "2026-12-19T04:55:53.355Z",
   "sourceDescription": "Paul Hamilton",
-  "cachedAtUTC": "2026-12-18T23:37:39.495042+00:00",
+  "cachedAtUTC": "2026-12-19T04:58:50.031355+00:00",
   "forwards": [
     [
       {
@@ -48,7 +48,7 @@
         "sourcePlayerId": 1898,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1898/BUF_17_Zucker.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Jiri Kulich",
@@ -266,7 +266,7 @@
         "sourcePlayerId": 1898,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1898/BUF_17_Zucker.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Konsta Helenius",
@@ -437,6 +437,16 @@
       "sourcePlayerId": 28792,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28792/BUF_23_Samuelsson.png",
       "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Jason Zucker",
+      "number": 17,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 1898,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1898/BUF_17_Zucker.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     },
     {

@@ -3,20 +3,20 @@
   "teamName": "Seattle Kraken",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31585/SEA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-18T19:59:28.712Z",
-  "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-12-18T23:38:21.055979+00:00",
+  "sourceUpdatedAt": "2026-12-18T23:39:51.759Z",
+  "sourceDescription": "@sound_hockey",
+  "cachedAtUTC": "2026-12-19T04:59:31.902545+00:00",
   "forwards": [
     [
       {
-        "name": "Jared McCann",
-        "number": 19,
+        "name": "Kaapo Kakko",
+        "number": 84,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2488,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2488/SEA_19_McCann.png",
+        "sourcePlayerId": 30605,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30605/SEA_84_Kakko.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Matty Beniers",
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Bobby McMann",
-        "number": 74,
+        "name": "Jared McCann",
+        "number": 19,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 32922,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32922/SEA_74__McMann.png",
+        "sourcePlayerId": 2488,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2488/SEA_19_McCann.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Kaapo Kakko",
-        "number": 84,
+        "name": "Frederick Gaudreau",
+        "number": 89,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 30605,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30605/SEA_84_Kakko.png",
+        "sourcePlayerId": 2701,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2701/SEA_89_Gaudreau.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -105,22 +105,22 @@
     ],
     [
       {
-        "name": "Ben Meyers",
-        "number": 59,
+        "name": "Bobby McMann",
+        "number": 74,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30084,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30084/SEA_59_Meyers.png",
+        "sourcePlayerId": 32922,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32922/SEA_74__McMann.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Frederick Gaudreau",
-        "number": 89,
+        "name": "Ben Meyers",
+        "number": 59,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 2701,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2701/SEA_89_Gaudreau.png",
+        "sourcePlayerId": 30084,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30084/SEA_59_Meyers.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -234,7 +234,7 @@
         "sourcePlayerId": 2488,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2488/SEA_19_McCann.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Jagger Firkus",
