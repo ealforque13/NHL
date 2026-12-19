@@ -3,9 +3,9 @@
   "teamName": "New York Islanders",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T02:38:52.021Z",
+  "sourceUpdatedAt": "2026-12-19T06:25:03.818Z",
   "sourceDescription": "Stefen Rosner",
-  "cachedAtUTC": "2026-12-19T04:59:21.472752+00:00",
+  "cachedAtUTC": "2026-12-19T10:41:39.732556+00:00",
   "forwards": [
     [
       {
@@ -26,7 +26,7 @@
         "sourcePlayerId": 2141,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2141/NYI_14_Horvat.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Mathew Barzal",
@@ -132,7 +132,7 @@
         "sourcePlayerId": 32923,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32923/NYI_26__Chaffee.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ]
   ],
@@ -224,7 +224,7 @@
         "sourcePlayerId": 2141,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2141/NYI_14_Horvat.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Matias Maccelli",
@@ -372,7 +372,7 @@
         "sourcePlayerId": 32923,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32923/NYI_26__Chaffee.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Ben Hutton",
@@ -466,6 +466,26 @@
       "positionName": "Injured Reserve 5",
       "sourcePlayerId": 2664,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2664/NYI_77_DeAngelo.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Bo Horvat",
+      "number": 14,
+      "position": "IR6",
+      "positionName": "Injured Reserve 6",
+      "sourcePlayerId": 2141,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2141/NYI_14_Horvat.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Mitchell Chaffee",
+      "number": 41,
+      "position": "IR7",
+      "positionName": "Injured Reserve 7",
+      "sourcePlayerId": 32923,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32923/NYI_26__Chaffee.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
