@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T21:49:47.469279+00:00",
+  "updatedAt": "2026-12-19T04:54:15.473143+00:00",
   "source": "Realtime Sports API",
   "players": {
+    "8471215": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "PIT"
+    },
     "8474141": {
       "injured": true,
       "description": "Kane (lower body) will not be in the lineup versus Ottawa on Friday, Scott Powers of The Athletic reports.",
@@ -37,6 +43,12 @@
       "description": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday.",
       "status": "Injured Reserve",
       "team": "TOR"
+    },
+    "8475722": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "BUF"
     },
     "8475786": {
       "injured": true,
@@ -184,7 +196,7 @@
     },
     "8478864": {
       "injured": true,
-      "description": "Kaprizov (lower body) is expected to be unavailable for the next 7-14 days.",
+      "description": "Kaprizov (lower body) will skate Saturday morning, and a determination on his status for that night's game versus the Canadiens will be made afterward, Dylan Loucks of The Hockey News reports.",
       "status": "Injured Reserve",
       "team": "MIN"
     },
@@ -254,12 +266,6 @@
       "status": "Injured Reserve",
       "team": "FLA"
     },
-    "8479992": {
-      "injured": true,
-      "description": "out",
-      "status": "Out",
-      "team": "DET"
-    },
     "8479996": {
       "injured": true,
       "description": "ir",
@@ -283,6 +289,12 @@
       "description": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
       "status": "Injured Reserve",
       "team": "NJD"
+    },
+    "8480434": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "NYR"
     },
     "8480807": {
       "injured": true,
@@ -343,6 +355,12 @@
       "description": "Dorofeyev (lower body) was on the ice Friday in a regular sweater, Vince Z. Mercogliano of The Athletic reports.",
       "status": "Injured Reserve",
       "team": "NYR"
+    },
+    "8482070": {
+      "injured": true,
+      "description": "Chaffee (lower body) won't return to Friday's game versus the Golden Knights.",
+      "status": "Day-To-Day",
+      "team": "NYI"
     },
     "8482087": {
       "injured": true,
@@ -436,8 +454,8 @@
     },
     "8484160": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "DET"
     },
     "8484210": {
