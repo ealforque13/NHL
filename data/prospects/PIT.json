@@ -1,6 +1,6 @@
 {
   "team": "PIT",
-  "updatedAt": "2026-12-18T16:16:05.063253+00:00",
+  "updatedAt": "2026-12-19T15:29:10.961411+00:00",
   "players": [
     {
       "id": 8481668,
@@ -203,15 +203,6 @@
       "organizationGroup": "NHL"
     },
     {
-      "id": 8485351,
-      "name": "Bill Zonnon",
-      "position": "R",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20252026/PIT/8485351.png",
-      "number": 72,
-      "organizationGroup": "AHL",
-      "currentClub": "Wilkes-Barre/Scranton Penguins"
-    },
-    {
       "id": 8485019,
       "name": "Chase Pietila",
       "position": "D",
@@ -360,6 +351,14 @@
       "position": "R",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482993.png",
       "number": 85,
+      "organizationGroup": "Prospects"
+    },
+    {
+      "id": 8485351,
+      "name": "Bill Zonnon",
+      "position": "R",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20252026/PIT/8485351.png",
+      "number": 72,
       "organizationGroup": "Prospects"
     },
     {
