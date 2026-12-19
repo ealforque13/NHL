@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:50:17.216799+00:00",
+  "updatedAt": "2026-12-19T16:53:53.081971+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
@@ -10,7 +10,7 @@
     },
     "8474141": {
       "injured": true,
-      "description": "Kane (lower body) will not be in the lineup versus Ottawa on Friday, Scott Powers of The Athletic reports.",
+      "description": "Kane (lower body) is doubtful for Sunday's matchup against Ottawa, per Ben Pope of the Chicago Sun-Times.",
       "status": "Injured Reserve",
       "team": "CHI"
     },
@@ -40,7 +40,7 @@
     },
     "8475690": {
       "injured": true,
-      "description": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday.",
+      "description": "Tanev (lower body) is day-to-day, according to Mark Masters of TSN on Saturday.",
       "status": "Injured Reserve",
       "team": "TOR"
     },
@@ -224,12 +224,6 @@
       "status": "Day-To-Day",
       "team": "FLA"
     },
-    "8479325": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "BOS"
-    },
     "8479345": {
       "injured": true,
       "description": "Chychrun (upper body) was placed on injured reserve Monday.",
@@ -352,7 +346,7 @@
     },
     "8481524": {
       "injured": true,
-      "description": "Byram (upper body) will not be in action against the Senators on Friday, Scott Powers of The Athletic reports.",
+      "description": "Byram (upper body) still has no timeline for his return, Ben Pope of the Chicago Sun-Times reports Saturday.",
       "status": "Injured Reserve",
       "team": "CHI"
     },
