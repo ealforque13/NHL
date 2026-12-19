@@ -3,9 +3,9 @@
   "teamName": "Dallas Stars",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-18T21:10:49.914Z",
-  "sourceDescription": "Last Game (2026-12-17)",
-  "cachedAtUTC": "2026-12-19T10:41:20.985083+00:00",
+  "sourceUpdatedAt": "2026-12-19T17:24:59.316Z",
+  "sourceDescription": "Owen Newkirk",
+  "cachedAtUTC": "2026-12-19T19:47:11.543144+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Tyler Seguin",
-        "number": 91,
+        "name": "Jamie Benn",
+        "number": 14,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 139,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/139/DAL_91_Seguin.png",
+        "sourcePlayerId": 425,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/425/DAL_14_Benn.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jamie Benn",
-        "number": 14,
+        "name": "Joel Kiviranta",
+        "number": 94,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 425,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/425/DAL_14_Benn.png",
+        "sourcePlayerId": 31187,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31187/DAL_22_Kiviranta.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Joel Kiviranta",
-        "number": 94,
+        "name": "David Perron",
+        "number": 16,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 31187,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31187/DAL_22_Kiviranta.png",
+        "sourcePlayerId": 1338,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1338/DAL_16__Perron.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tyler Seguin",
-        "number": 91,
+        "name": "David Perron",
+        "number": 16,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 139,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/139/DAL_91_Seguin.png",
+        "sourcePlayerId": 1338,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1338/DAL_16__Perron.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -426,6 +426,16 @@
       "positionName": "Injured Reserve 1",
       "sourcePlayerId": 341,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/341/DAL_95_Duchene.png",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Tyler Seguin",
+      "number": 91,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 139,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/139/DAL_91_Seguin.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     },

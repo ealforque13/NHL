@@ -3,18 +3,18 @@
   "teamName": "Toronto Maple Leafs",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36680/TOR-Front_2024.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-18T16:32:55.071Z",
-  "sourceDescription": "Last Game (2026-12-17)",
-  "cachedAtUTC": "2026-12-19T10:41:58.412788+00:00",
+  "sourceUpdatedAt": "2026-12-19T15:46:47.133Z",
+  "sourceDescription": "David Alter",
+  "cachedAtUTC": "2026-12-19T19:47:49.163466+00:00",
   "forwards": [
     [
       {
-        "name": "Easton Cowan",
-        "number": 53,
+        "name": "Jack Roslovic",
+        "number": 96,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 35106,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35106/TOR_53__Cowan.png",
+        "sourcePlayerId": 2499,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2499/TOR_96_Roslovic.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Gavin McKenna",
-        "number": 92,
+        "name": "Nick Paul",
+        "number": 20,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 37717,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37717/TOR_92_McKenna.png",
+        "sourcePlayerId": 2357,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2357/TOR_20_Paul.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -61,24 +61,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jack Roslovic",
-        "number": 96,
+        "name": "Easton Cowan",
+        "number": 53,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2499,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2499/TOR_96_Roslovic.png",
+        "sourcePlayerId": 35106,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35106/TOR_53__Cowan.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Nick Paul",
-        "number": 20,
+        "name": "Gavin McKenna",
+        "number": 92,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2357,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2357/TOR_20_Paul.png",
+        "sourcePlayerId": 37717,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37717/TOR_92_McKenna.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dakota Joshua",
-        "number": 81,
+        "name": "Zack MacEwen",
+        "number": 19,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 25020,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
+        "sourcePlayerId": 4489,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4489/TOR_19__MacEwen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "John Tavares",
-        "number": 91,
+        "name": "William Nylander",
+        "number": 88,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 1016,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1016/TOR_91_Tavares.png",
+        "sourcePlayerId": 2375,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2375/TOR_88_Nylander.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,30 +259,40 @@
     ],
     [
       {
-        "name": "Easton Cowan",
-        "number": 53,
-        "position": "SK1",
-        "positionName": "Skater 1",
-        "sourcePlayerId": 35106,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35106/TOR_53__Cowan.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Nick Paul",
         "number": 20,
-        "position": "SK2",
-        "positionName": "Skater 2",
+        "position": "SK1",
+        "positionName": "Skater 1",
         "sourcePlayerId": 2357,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2357/TOR_20_Paul.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Jack Roslovic",
-        "number": 96,
+        "name": "John Tavares",
+        "number": 91,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 1016,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1016/TOR_91_Tavares.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Easton Cowan",
+        "number": 53,
         "position": "SK3",
         "positionName": "Skater 3",
+        "sourcePlayerId": 35106,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35106/TOR_53__Cowan.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Jack Roslovic",
+        "number": 96,
+        "position": "SK4",
+        "positionName": "Skater 4",
         "sourcePlayerId": 2499,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2499/TOR_96_Roslovic.png",
         "injuryStatus": null,
@@ -291,20 +301,10 @@
       {
         "name": "Morgan Rielly",
         "number": 44,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 1935,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1935/TOR_44_Rielly.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "William Nylander",
-        "number": 88,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2375,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2375/TOR_88_Nylander.png",
+        "sourcePlayerId": 1935,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1935/TOR_44_Rielly.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -355,12 +355,12 @@
     ],
     [
       {
-        "name": "Dakota Joshua",
-        "number": 81,
+        "name": "Nick Paul",
+        "number": 20,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 25020,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
+        "sourcePlayerId": 2357,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2357/TOR_20_Paul.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

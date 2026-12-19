@@ -3,9 +3,9 @@
   "teamName": "New York Islanders",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T06:25:03.818Z",
-  "sourceDescription": "Stefen Rosner",
-  "cachedAtUTC": "2026-12-19T10:41:39.732556+00:00",
+  "sourceUpdatedAt": "2026-12-19T16:28:54.629Z",
+  "sourceDescription": "Last Game (2026-12-18)",
+  "cachedAtUTC": "2026-12-19T19:47:30.391662+00:00",
   "forwards": [
     [
       {
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matthew Kessel",
-        "number": 4,
+        "name": "Matthew Schaefer",
+        "number": 48,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 30737,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30737/NYI_4__Kessel.png",
+        "sourcePlayerId": 38474,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38474/NYI_48_Schaefer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -446,7 +446,7 @@
       "positionName": "Injured Reserve 3",
       "sourcePlayerId": 2146,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2146/NYI_6_Pulock.png",
-      "injuryStatus": "out",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     },
     {

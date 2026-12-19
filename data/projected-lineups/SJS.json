@@ -3,9 +3,9 @@
   "teamName": "San Jose Sharks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35083/SJS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T15:12:22.623Z",
-  "sourceDescription": "Last Game (2026-12-16)",
-  "cachedAtUTC": "2026-12-19T10:41:52.164121+00:00",
+  "sourceUpdatedAt": "2026-12-19T12:58:50.398Z",
+  "sourceDescription": "Sheng Peng",
+  "cachedAtUTC": "2026-12-19T19:47:42.892397+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ty Dellandrea",
-        "number": 10,
+        "name": "Cameron Lund",
+        "number": 46,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4813,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4813/SJS_10_Dellandrea.png",
+        "sourcePlayerId": 33773,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33773/SJS_46_Lund.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tyler Toffoli",
-        "number": 73,
+        "name": "Will Smith",
+        "number": 2,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1656,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1656/SJS_73_Toffoli.png",
+        "sourcePlayerId": 38126,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38126/SJS_2_Smith.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Will Smith",
-        "number": 2,
+        "name": "Tyler Toffoli",
+        "number": 73,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 38126,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38126/SJS_2_Smith.png",
+        "sourcePlayerId": 1656,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1656/SJS_73_Toffoli.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

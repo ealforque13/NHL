@@ -3,9 +3,9 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-16T16:36:35.994Z",
-  "sourceDescription": "Last Game (2026-12-15)",
-  "cachedAtUTC": "2026-12-19T10:41:37.653020+00:00",
+  "sourceUpdatedAt": "2026-12-19T16:17:08.016Z",
+  "sourceDescription": "Last Game (2026-12-18)",
+  "cachedAtUTC": "2026-12-19T19:47:28.300972+00:00",
   "forwards": [
     [
       {
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nick Perbix",
-        "number": 48,
+        "name": "Daemon Hunt",
+        "number": 52,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 28161,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28161/NSH_48_Perbix.png",
+        "sourcePlayerId": 29543,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29543/NSH_52_Hunt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -343,12 +343,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nick Perbix",
-        "number": 48,
+        "name": "Jayden Struble",
+        "number": 3,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 28161,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28161/NSH_48_Perbix.png",
+        "sourcePlayerId": 30435,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30435/NSH_3__Struble.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

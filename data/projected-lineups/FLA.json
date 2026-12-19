@@ -3,9 +3,9 @@
   "teamName": "Florida Panthers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-16T16:16:19.502Z",
-  "sourceDescription": "Last Game (2026-12-15)",
-  "cachedAtUTC": "2026-12-19T10:41:27.207753+00:00",
+  "sourceUpdatedAt": "2026-12-19T17:40:12.065Z",
+  "sourceDescription": "Jameson Coop",
+  "cachedAtUTC": "2026-12-19T19:47:17.860681+00:00",
   "forwards": [
     [
       {
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sandis Vilmanis",
-        "number": 95,
+        "name": "Matthew Tkachuk",
+        "number": 19,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 36428,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36428/FLA_95__Vilmanis.png",
+        "sourcePlayerId": 2635,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2635/FLA_19_Tkachuk_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Bokondji Imama",
-        "number": 14,
+        "name": "Sandis Vilmanis",
+        "number": 95,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 3925,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3925/FLA_14__Imama.png",
+        "sourcePlayerId": 36428,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36428/FLA_95__Vilmanis.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -237,22 +237,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Carter Verhaeghe",
-        "number": 23,
+        "name": "Seth Jones",
+        "number": 3,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2818,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
+        "sourcePlayerId": 2137,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2137/FLA_3_Jones_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Seth Jones",
-        "number": 3,
+        "name": "Matthew Tkachuk",
+        "number": 19,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2137,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2137/FLA_3_Jones_2_.png",
+        "sourcePlayerId": 2635,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2635/FLA_19_Tkachuk_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Lars Eller",
-        "number": 20,
+        "name": "Brad Marchand",
+        "number": 63,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 840,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/840/FLA_20_Eller.png",
+        "sourcePlayerId": 124,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/124/FLA_63_Marchand_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -427,16 +427,6 @@
       "sourcePlayerId": 4612,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4612/FLA_12_Gadjovich_2_.png",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Matthew Tkachuk",
-      "number": 19,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 2635,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2635/FLA_19_Tkachuk_2_.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

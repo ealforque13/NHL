@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-18T19:03:28.266Z",
   "sourceDescription": "Jack Studley",
-  "cachedAtUTC": "2026-12-19T10:41:06.411376+00:00",
+  "cachedAtUTC": "2026-12-19T19:46:56.986740+00:00",
   "forwards": [
     [
       {
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Jordan Harris",
-        "number": 43,
+        "name": "Mason Lohrei",
+        "number": 6,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 29624,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29624/BOS_Frnt.png",
+        "sourcePlayerId": 37934,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37934/BOS_6_Lohrei.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Mason Lohrei",
-        "number": 6,
+        "name": "Henri Jokiharju",
+        "number": 20,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 37934,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37934/BOS_6_Lohrei.png",
+        "sourcePlayerId": 2798,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2798/BOS_20_Jokiharju.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -375,12 +375,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jordan Harris",
-        "number": 43,
+        "name": "Henri Jokiharju",
+        "number": 20,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29624,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29624/BOS_Frnt.png",
+        "sourcePlayerId": 2798,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2798/BOS_20_Jokiharju.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

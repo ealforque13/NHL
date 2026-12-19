@@ -3,9 +3,9 @@
   "teamName": "Anaheim Ducks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38824/ANA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-18T20:16:13.944Z",
-  "sourceDescription": "Zach Cavanagh",
-  "cachedAtUTC": "2026-12-19T10:41:04.333146+00:00",
+  "sourceUpdatedAt": "2026-12-19T16:25:18.853Z",
+  "sourceDescription": "Last Game (2026-12-18)",
+  "cachedAtUTC": "2026-12-19T19:46:54.913534+00:00",
   "forwards": [
     [
       {
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nico Myatovic",
-        "number": 48,
+        "name": "Tristan Luneau",
+        "number": 67,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 31622,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31622/ANA_48_Myatovic.png",
+        "sourcePlayerId": 34070,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34070/ANA_67__Luneau_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

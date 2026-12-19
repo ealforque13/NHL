@@ -3,9 +3,9 @@
   "teamName": "Buffalo Sabres",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29483/BUF_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T04:55:53.355Z",
-  "sourceDescription": "Paul Hamilton",
-  "cachedAtUTC": "2026-12-19T10:41:08.491709+00:00",
+  "sourceUpdatedAt": "2026-12-19T16:13:14.225Z",
+  "sourceDescription": "Last Game (2026-12-18)",
+  "cachedAtUTC": "2026-12-19T19:46:59.063051+00:00",
   "forwards": [
     [
       {
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Louis Crevier",
-        "number": 46,
+        "name": "Zach Metsa",
+        "number": 73,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 29897,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29897/BUF_46_Crevier.png",
+        "sourcePlayerId": 28387,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28387/BUF_73__Metsa.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

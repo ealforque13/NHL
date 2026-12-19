@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-18T16:33:39.953Z",
-  "sourceDescription": "Last Game (2026-12-17)",
-  "cachedAtUTC": "2026-12-19T10:41:35.521998+00:00",
+  "sourceUpdatedAt": "2026-12-19T16:58:22.429Z",
+  "sourceDescription": "New Jersey Devils",
+  "cachedAtUTC": "2026-12-19T19:47:26.164819+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Lenni Hameenaho",
-        "number": 29,
+        "name": "Stefan Noesen",
+        "number": 11,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38454,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38454/NJD_29__Hameenaho.png",
+        "sourcePlayerId": 1842,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1842/NJD_11_Noesen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

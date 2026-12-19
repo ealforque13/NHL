@@ -3,9 +3,9 @@
   "teamName": "Montreal Canadiens",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-15T15:09:34.960Z",
-  "sourceDescription": "Last Game (2026-12-14)",
-  "cachedAtUTC": "2026-12-19T10:41:33.432104+00:00",
+  "sourceUpdatedAt": "2026-12-19T16:11:53.890Z",
+  "sourceDescription": "Last Game (2026-12-18)",
+  "cachedAtUTC": "2026-12-19T19:47:24.082390+00:00",
   "forwards": [
     [
       {
@@ -139,12 +139,12 @@
   "defense": [
     [
       {
-        "name": "Lane Hutson",
-        "number": 48,
+        "name": "Mike Matheson",
+        "number": 8,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 33307,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33307/MTL_48_Hutson.png",
+        "sourcePlayerId": 2583,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2583/MTL_8_Matheson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,22 +161,22 @@
     ],
     [
       {
-        "name": "Mike Matheson",
-        "number": 8,
+        "name": "Lane Hutson",
+        "number": 48,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2583,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2583/MTL_8_Matheson.png",
+        "sourcePlayerId": 33307,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33307/MTL_48_Hutson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Alexandre Carrier",
-        "number": 45,
+        "name": "David Reinbacher",
+        "number": 64,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2732,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2732/MTL_45_Carrier.png",
+        "sourcePlayerId": 37747,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37747/MTL_64__Reinbacher.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Engstrom",
-        "number": 42,
+        "name": "Alexandre Carrier",
+        "number": 45,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 36434,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36434/MTL_42__Engstrom.png",
+        "sourcePlayerId": 2732,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2732/MTL_45_Carrier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Jakub Dobes",
-      "number": 75,
+      "name": "Jacob Fowler",
+      "number": 32,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 31895,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31895/MTL_75_Dobes.png",
+      "sourcePlayerId": 38444,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38444/MTL_32__Fowler.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Jacob Fowler",
-      "number": 32,
+      "name": "Jakub Dobes",
+      "number": 75,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 38444,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38444/MTL_32__Fowler.png",
+      "sourcePlayerId": 31895,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31895/MTL_75_Dobes.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

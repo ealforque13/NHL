@@ -3,9 +3,9 @@
   "teamName": "Colorado Avalanche",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34357/COL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T01:44:10.598Z",
-  "sourceDescription": "Evan Rawal",
-  "cachedAtUTC": "2026-12-19T10:41:18.896635+00:00",
+  "sourceUpdatedAt": "2026-12-19T16:08:27.109Z",
+  "sourceDescription": "Last Game (2026-12-18)",
+  "cachedAtUTC": "2026-12-19T19:47:09.478296+00:00",
   "forwards": [
     [
       {
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Fabian Lysell",
-        "number": 23,
+        "name": "Parker Kelly",
+        "number": 17,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34357,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34357/COL_Frnt.png",
+        "sourcePlayerId": 4600,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4600/COL_17_Kelly.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Parker Kelly",
-        "number": 17,
+        "name": "Fabian Lysell",
+        "number": 23,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4600,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4600/COL_17_Kelly.png",
+        "sourcePlayerId": 34357,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34357/COL_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

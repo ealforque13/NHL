@@ -1,44 +1,12 @@
 {
   "team": "VAN",
   "teamName": "Vancouver Canucks",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28075/VAN_Frnt.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28385/VAN_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-17T15:10:33.709Z",
-  "sourceDescription": "Last Game (2026-12-16)",
-  "cachedAtUTC": "2026-12-19T10:42:02.545645+00:00",
+  "sourceUpdatedAt": "2026-12-19T12:58:24.958Z",
+  "sourceDescription": "Jeff Paterson",
+  "cachedAtUTC": "2026-12-19T19:47:53.330632+00:00",
   "forwards": [
-    [
-      {
-        "name": "Paul Cotter",
-        "number": 47,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 27620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Elias Pettersson",
-        "number": 40,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 2801,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2801/VAN_40_Pettersson.png",
-        "injuryStatus": null,
-        "gameTimeDecision": true
-      },
-      {
-        "name": "Brock Boeser",
-        "number": 6,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 2497,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2497/VAN_6_Boeser.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
     [
       {
         "name": "Liam Ohgren",
@@ -61,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jonathan Lekkerimaki",
-        "number": 88,
+        "name": "Brock Boeser",
+        "number": 6,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 36365,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36365/VAN_88__Lekkerimaki.png",
+        "sourcePlayerId": 2497,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2497/VAN_6_Boeser.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -93,24 +61,56 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Linus Karlsson",
-        "number": 94,
+        "name": "Jonathan Lekkerimaki",
+        "number": 88,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29135,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29135/VAN_94_Karlsson.png",
+        "sourcePlayerId": 36365,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36365/VAN_88__Lekkerimaki.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Jacob Quillan",
-        "number": 62,
+        "name": "Linus Karlsson",
+        "number": 94,
         "position": "LW",
         "positionName": "Left Wing",
+        "sourcePlayerId": 29135,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29135/VAN_94_Karlsson.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Jacob Quillan",
+        "number": 62,
+        "position": "C",
+        "positionName": "Center",
         "sourcePlayerId": 32458,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32458/VAN_62__Quillan.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Brendan Gallagher",
+        "number": 11,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 1791,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1791/VAN_7__Gallagher.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Paul Cotter",
+        "number": 47,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 27620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brendan Gallagher",
-        "number": 11,
+        "name": "Cole Reinhardt",
+        "number": 23,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1791,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1791/VAN_7__Gallagher.png",
+        "sourcePlayerId": 28385,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28385/VAN_Frnt.webp",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -161,28 +161,6 @@
     ],
     [
       {
-        "name": "Jamie Oleksiak",
-        "number": 4,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 1790,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1790/VAN_4__Oleksiak.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Cameron Crotty",
-        "number": 5,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 28075,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28075/VAN_Frnt.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Kirill Kudryavtsev",
         "number": 59,
         "position": "LD",
@@ -199,6 +177,28 @@
         "positionName": "Right Defense",
         "sourcePlayerId": 1442,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1442/VAN_2__Schenn.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Jamie Oleksiak",
+        "number": 4,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 1790,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1790/VAN_4__Oleksiak.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Tom Willander",
+        "number": 5,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 38455,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38455/VAN_5__Willander.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -247,24 +247,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Elias Pettersson",
-        "number": 40,
+        "name": "Liam Ohgren",
+        "number": 92,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2801,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2801/VAN_40_Pettersson.png",
+        "sourcePlayerId": 36367,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36367/VAN_92__Ohgren.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Paul Cotter",
-        "number": 47,
+        "name": "Brendan Gallagher",
+        "number": 11,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 27620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
+        "sourcePlayerId": 1791,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1791/VAN_7__Gallagher.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,22 +289,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Kirill Kudryavtsev",
-        "number": 59,
+        "name": "Paul Cotter",
+        "number": 47,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 35671,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35671/Kudryavtsev-Kirill_VAN-59_.png",
+        "sourcePlayerId": 27620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Liam Ohgren",
-        "number": 92,
+        "name": "Kirill Kudryavtsev",
+        "number": 59,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 36367,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36367/VAN_92__Ohgren.png",
+        "sourcePlayerId": 35671,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35671/Kudryavtsev-Kirill_VAN-59_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -466,7 +466,7 @@
       "positionName": "Injured Reserve 6",
       "sourcePlayerId": 2801,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2801/VAN_40_Pettersson.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     }
   ]

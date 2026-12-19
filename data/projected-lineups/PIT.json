@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37326/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-18T23:41:32.227Z",
-  "sourceDescription": "@penguins",
-  "cachedAtUTC": "2026-12-19T10:41:48.026191+00:00",
+  "sourceUpdatedAt": "2026-12-19T16:23:13.341Z",
+  "sourceDescription": "Last Game (2026-12-18)",
+  "cachedAtUTC": "2026-12-19T19:47:38.694004+00:00",
   "forwards": [
     [
       {
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Elmer Soderblom",
+        "name": "Bill Zonnon",
         "number": null,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 30683,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30683/PIT_25__Soderblom.png",
+        "sourcePlayerId": 37326,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37326/PIT_Frnt.webp",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
