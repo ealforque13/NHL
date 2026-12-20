@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-19T16:19:44.079Z",
   "sourceDescription": "Last Game (2026-12-18)",
-  "cachedAtUTC": "2026-12-20T07:58:15.803898+00:00",
+  "cachedAtUTC": "2026-12-20T14:25:12.646214+00:00",
   "forwards": [
     [
       {
@@ -398,12 +398,12 @@
   ],
   "goalies": [
     {
-      "name": "John Gibson",
-      "number": 36,
+      "name": "Michal Postava",
+      "number": 35,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 1870,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1870/DET_36_Gibson.png",
+      "sourcePlayerId": 38462,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38462/DET_35__Postava.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },

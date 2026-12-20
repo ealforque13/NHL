@@ -3,9 +3,9 @@
   "teamName": "Ottawa Senators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T16:15:45.568Z",
-  "sourceDescription": "Last Game (2026-12-18)",
-  "cachedAtUTC": "2026-12-20T07:58:36.659083+00:00",
+  "sourceUpdatedAt": "2026-12-20T12:40:28.712Z",
+  "sourceDescription": "@Senators",
+  "cachedAtUTC": "2026-12-20T14:25:33.744995+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Fabian Zetterlund",
-        "number": 20,
+        "name": "Philip Tomasino",
+        "number": 53,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 28130,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28130/OTT_20_Zetterlund.png",
+        "sourcePlayerId": 29220,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29220/OTT_62__Tomasino.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Hayden Hodgson",
-        "number": 42,
+        "name": "Fabian Zetterlund",
+        "number": 20,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 23173,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23173/OTT_42_Hodgson.png",
+        "sourcePlayerId": 28130,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28130/OTT_20_Zetterlund.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

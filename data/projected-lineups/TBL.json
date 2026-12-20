@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-19T23:43:24.093Z",
   "sourceDescription": "Gabby Shirley",
-  "cachedAtUTC": "2026-12-20T07:58:49.102933+00:00",
+  "cachedAtUTC": "2026-12-20T14:25:46.438317+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Dennis Hildeby",
+      "name": "Mads Sogaard",
       "number": null,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 36477,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36477/TBL_35__Hildeby.png",
+      "sourcePlayerId": 28925,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28925/TBL-Front_2024_.webp",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Mads Sogaard",
+      "name": "Dennis Hildeby",
       "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 28925,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28925/TBL-Front_2024_.webp",
+      "sourcePlayerId": 36477,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36477/TBL_35__Hildeby.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
