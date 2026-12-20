@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:09:58.654074+00:00",
+  "updatedAt": "2026-12-20T21:24:54.529620+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
@@ -46,8 +46,8 @@
     },
     "8475722": {
       "injured": true,
-      "description": "Zucker (upper body) is week-to-week, per Heather Engel of NHL.com on Sunday.",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "BUF"
     },
     "8475786": {
@@ -146,12 +146,6 @@
       "status": "Injured Reserve",
       "team": "NJD"
     },
-    "8477492": {
-      "injured": true,
-      "description": "MacKinnon (lower body) practiced Tuesday and is stringing together good days of progress, Jesse Montano of Altitude Sports Radio reports.",
-      "status": "Injured Reserve",
-      "team": "COL"
-    },
     "8477496": {
       "injured": true,
       "description": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.",
@@ -190,8 +184,8 @@
     },
     "8478420": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "DAL"
     },
     "8478465": {
@@ -214,8 +208,8 @@
     },
     "8478840": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "BOS"
     },
     "8478873": {
@@ -421,12 +415,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "TBL"
-    },
-    "8483425": {
-      "injured": true,
-      "description": "Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports.",
-      "status": "Injured Reserve",
-      "team": "DAL"
     },
     "8483431": {
       "injured": true,
