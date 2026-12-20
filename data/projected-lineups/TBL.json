@@ -3,10 +3,42 @@
   "teamName": "Tampa Bay Lightning",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28925/TBL-Front_2024_.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T23:43:24.093Z",
+  "sourceUpdatedAt": "2026-12-20T21:44:51.829Z",
   "sourceDescription": "Gabby Shirley",
-  "cachedAtUTC": "2026-12-20T18:48:42.076573+00:00",
+  "cachedAtUTC": "2026-12-20T22:18:29.551493+00:00",
   "forwards": [
+    [
+      {
+        "name": "Gage Goncalves",
+        "number": 93,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 32521,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32521/TBL_93_Goncalves.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Brayden Point",
+        "number": 21,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 2456,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2456/TBL_21_Point.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Nikita Kucherov",
+        "number": 86,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 2031,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2031/TBL_86_Kucherov.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
     [
       {
         "name": "Jake Guentzel",
@@ -29,44 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nikita Kucherov",
-        "number": 86,
+        "name": "Jakob Pelletier",
+        "number": 22,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2031,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2031/TBL_86_Kucherov.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Gage Goncalves",
-        "number": 93,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 32521,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32521/TBL_93_Goncalves.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Sam O'Reilly",
-        "number": 23,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 36872,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Brayden Point",
-        "number": 21,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 2456,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2456/TBL_21_Point.png",
+        "sourcePlayerId": 28670,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28670/TBL_22__Pelletier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -115,12 +115,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Lucas Mercuri",
-        "number": 75,
+        "name": "Sam O'Reilly",
+        "number": 23,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 32315,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32315/TBL_75__Mercuri.png",
+        "sourcePlayerId": 36872,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

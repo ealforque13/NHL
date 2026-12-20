@@ -3,9 +3,9 @@
   "teamName": "Detroit Red Wings",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4479/DET_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T16:19:44.079Z",
-  "sourceDescription": "Last Game (2026-12-18)",
-  "cachedAtUTC": "2026-12-20T18:48:08.665514+00:00",
+  "sourceUpdatedAt": "2026-12-20T21:43:41.985Z",
+  "sourceDescription": "Ansar Khan",
+  "cachedAtUTC": "2026-12-20T22:17:55.643234+00:00",
   "forwards": [
     [
       {
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Ben Chiarot",
-        "number": 8,
+        "name": "William Wallinder",
+        "number": 54,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 1587,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1587/DET_8_Chiarot.png",
+        "sourcePlayerId": 33029,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33029/DET_54__Wallinder.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -333,12 +333,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ben Chiarot",
-        "number": 8,
+        "name": "William Wallinder",
+        "number": 54,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1587,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1587/DET_8_Chiarot.png",
+        "sourcePlayerId": 33029,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33029/DET_54__Wallinder.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -419,6 +419,16 @@
     }
   ],
   "injuries": [
+    {
+      "name": "Ben Chiarot",
+      "number": 8,
+      "position": "IR1",
+      "positionName": "Injured Reserve 1",
+      "sourcePlayerId": 1587,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1587/DET_8_Chiarot.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
     {
       "name": "Mason Appleton",
       "number": 22,

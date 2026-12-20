@@ -1,11 +1,11 @@
 {
   "team": "WPG",
   "teamName": "Winnipeg Jets",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2107/WPG_Frnt.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32888/WPG-Front_2024_.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T23:47:36.018Z",
-  "sourceDescription": "Connor Hrabchak",
-  "cachedAtUTC": "2026-12-20T18:48:52.537087+00:00",
+  "sourceUpdatedAt": "2026-12-20T21:38:01.224Z",
+  "sourceDescription": "Mitchell Clinton",
+  "cachedAtUTC": "2026-12-20T22:18:40.155517+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brayden Yager",
-        "number": 29,
+        "name": "Isak Rosen",
+        "number": 63,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 33533,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33533/WPG_29_Yager.png",
+        "sourcePlayerId": 34670,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34670/WPG_27_Rosen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Haydn Fleury",
-        "number": 24,
+        "name": "Henry Thrun",
+        "number": 8,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2369,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2369/WPG_24_Fleury.png",
+        "sourcePlayerId": 30428,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30428/WPG_8_Thrun.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Nico Daws",
-      "number": 35,
+      "name": "Stuart Skinner",
+      "number": 74,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 29186,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29186/WPG_35_Daws.png",
+      "sourcePlayerId": 4741,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4741/WPG_74__Skinner.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Stuart Skinner",
-      "number": 74,
+      "name": "Isaac Poulter",
+      "number": 65,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 4741,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4741/WPG_74__Skinner.png",
+      "sourcePlayerId": 32888,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32888/WPG-Front_2024_.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -437,6 +437,16 @@
       "sourcePlayerId": 2033,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2033/WPG_2_DeMelo.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Nico Daws",
+      "number": 35,
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
+      "sourcePlayerId": 29186,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29186/WPG_35_Daws.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
