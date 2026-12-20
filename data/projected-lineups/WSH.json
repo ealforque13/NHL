@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-18T17:17:54.821Z",
-  "sourceDescription": "Last Game (2026-12-17)",
-  "cachedAtUTC": "2026-12-19T22:59:00.014989+00:00",
+  "sourceUpdatedAt": "2026-12-19T23:38:07.650Z",
+  "sourceDescription": "Sammi Silber",
+  "cachedAtUTC": "2026-12-20T01:52:18.552698+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Ethen Frank",
-        "number": 53,
+        "name": "Ivan Miroshnichenko",
+        "number": 63,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 27817,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27817/WSH_53_Frank.png",
+        "sourcePlayerId": 33184,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33184/WSH_63__Miroshnichenko.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Timothy Liljegren",
-        "number": 37,
+        "name": "Jack St. Ivany",
+        "number": 6,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2805,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2805/WSH_27__Liljegren.png",
+        "sourcePlayerId": 25428,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25428/WSH_29_St._Ivany.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

@@ -3,9 +3,9 @@
   "teamName": "Winnipeg Jets",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2107/WPG_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-18T19:04:30.949Z",
-  "sourceDescription": "Mitchell Clinton",
-  "cachedAtUTC": "2026-12-19T22:58:57.905598+00:00",
+  "sourceUpdatedAt": "2026-12-19T23:47:36.018Z",
+  "sourceDescription": "Connor Hrabchak",
+  "cachedAtUTC": "2026-12-20T01:52:16.425168+00:00",
   "forwards": [
     [
       {
@@ -115,22 +115,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brayden Yager",
-        "number": 29,
+        "name": "Vladislav Namestnikov",
+        "number": 7,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 33533,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33533/WPG_29_Yager.png",
+        "sourcePlayerId": 1865,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1865/WPG_7_Namestnikov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Tyrel Bauer",
-        "number": 77,
+        "name": "Brayden Yager",
+        "number": 29,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29948,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29948/WPG_77__Bauer.png",
+        "sourcePlayerId": 33533,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33533/WPG_29_Yager.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Haydn Fleury",
-        "number": 24,
+        "name": "Mario Ferraro",
+        "number": 38,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2369,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2369/WPG_24_Fleury.png",
+        "sourcePlayerId": 27666,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27666/WPG_38__Ferraro.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Mario Ferraro",
-        "number": 38,
+        "name": "Haydn Fleury",
+        "number": 24,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 27666,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27666/WPG_38__Ferraro.png",
+        "sourcePlayerId": 2369,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2369/WPG_24_Fleury.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

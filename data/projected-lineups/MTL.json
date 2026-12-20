@@ -3,9 +3,9 @@
   "teamName": "Montreal Canadiens",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T16:11:53.890Z",
-  "sourceDescription": "Last Game (2026-12-18)",
-  "cachedAtUTC": "2026-12-19T22:58:24.154240+00:00",
+  "sourceUpdatedAt": "2026-12-20T00:01:31.110Z",
+  "sourceDescription": "Montreal Canadiens",
+  "cachedAtUTC": "2026-12-20T01:51:42.758231+00:00",
   "forwards": [
     [
       {
@@ -149,12 +149,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Noah Dobson",
-        "number": 8,
+        "name": "Alexandre Carrier",
+        "number": 45,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 4789,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4789/MTL_53_Dobson.png",
+        "sourcePlayerId": 2732,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2732/MTL_45_Carrier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "David Reinbacher",
-        "number": 64,
+        "name": "Noah Dobson",
+        "number": 8,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 37747,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37747/MTL_64__Reinbacher.png",
+        "sourcePlayerId": 4789,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4789/MTL_53_Dobson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alexandre Carrier",
-        "number": 45,
+        "name": "Adam Engstrom",
+        "number": 42,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2732,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2732/MTL_45_Carrier.png",
+        "sourcePlayerId": 36434,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36434/MTL_42__Engstrom.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

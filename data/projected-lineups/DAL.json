@@ -3,9 +3,9 @@
   "teamName": "Dallas Stars",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T17:24:59.316Z",
-  "sourceDescription": "Owen Newkirk",
-  "cachedAtUTC": "2026-12-19T22:58:11.413900+00:00",
+  "sourceUpdatedAt": "2026-12-19T23:46:58.586Z",
+  "sourceDescription": "Mike Heika",
+  "cachedAtUTC": "2026-12-20T01:51:30.068202+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Jamie Benn",
-        "number": 14,
+        "name": "Joel Kiviranta",
+        "number": 94,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 425,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/425/DAL_14_Benn.png",
+        "sourcePlayerId": 31187,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31187/DAL_22_Kiviranta.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Joel Kiviranta",
-        "number": 94,
+        "name": "Jamie Benn",
+        "number": 14,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 31187,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31187/DAL_22_Kiviranta.png",
+        "sourcePlayerId": 425,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/425/DAL_14_Benn.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "David Perron",
-        "number": 16,
+        "name": "Colin Blackwell",
+        "number": 15,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1338,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1338/DAL_16__Perron.png",
+        "sourcePlayerId": 4822,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4822/DAL_15_Blackwell.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Colin Blackwell",
-        "number": 15,
+        "name": "David Perron",
+        "number": 16,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4822,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4822/DAL_15_Blackwell.png",
+        "sourcePlayerId": 1338,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1338/DAL_16__Perron.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -139,12 +139,12 @@
   "defense": [
     [
       {
-        "name": "Thomas Harley",
-        "number": 55,
+        "name": "Esa Lindell",
+        "number": 23,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 29213,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29213/DAL_55_Harley.png",
+        "sourcePlayerId": 2517,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2517/DAL_23_Lindell.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,12 +161,12 @@
     ],
     [
       {
-        "name": "Esa Lindell",
-        "number": 23,
+        "name": "Thomas Harley",
+        "number": 55,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2517,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2517/DAL_23_Lindell.png",
+        "sourcePlayerId": 29213,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29213/DAL_55_Harley.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
