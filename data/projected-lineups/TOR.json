@@ -3,9 +3,9 @@
   "teamName": "Toronto Maple Leafs",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36680/TOR-Front_2024.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T23:46:26.554Z",
-  "sourceDescription": "Dave McCarthy",
-  "cachedAtUTC": "2026-12-20T14:25:48.540361+00:00",
+  "sourceUpdatedAt": "2026-12-20T17:17:07.646Z",
+  "sourceDescription": "Andre Leal",
+  "cachedAtUTC": "2026-12-20T18:48:44.183979+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Zack MacEwen",
-        "number": 19,
+        "name": "Dakota Joshua",
+        "number": 81,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4489,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4489/TOR_19__MacEwen.png",
+        "sourcePlayerId": 25020,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

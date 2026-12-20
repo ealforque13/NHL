@@ -1,11 +1,11 @@
 {
   "team": "DAL",
   "teamName": "Dallas Stars",
-  "teamFrontJerseyUrl": null,
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34235/DAL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T23:46:58.586Z",
-  "sourceDescription": "Mike Heika",
-  "cachedAtUTC": "2026-12-20T14:25:10.531089+00:00",
+  "sourceUpdatedAt": "2026-12-20T17:13:52.226Z",
+  "sourceDescription": "DFO Projections",
+  "cachedAtUTC": "2026-12-20T18:48:06.512145+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mikko Rantanen",
-        "number": 96,
+        "name": "Jamie Benn",
+        "number": 14,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2477,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2477/DAL_96_Rantanen.png",
+        "sourcePlayerId": 425,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/425/DAL_14_Benn.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jamie Benn",
-        "number": 14,
+        "name": "David Perron",
+        "number": 16,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 425,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/425/DAL_14_Benn.png",
+        "sourcePlayerId": 1338,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1338/DAL_16__Perron.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "David Perron",
-        "number": 16,
+        "name": "Dylan Hryckowian",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1338,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1338/DAL_16__Perron.png",
+        "sourcePlayerId": 34235,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34235/DAL_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mikko Rantanen",
-        "number": 96,
+        "name": "Jamie Benn",
+        "number": 14,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2477,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2477/DAL_96_Rantanen.png",
+        "sourcePlayerId": 425,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/425/DAL_14_Benn.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Jamie Benn",
-        "number": 14,
+        "name": "Arttu Hyry",
+        "number": 25,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 425,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/425/DAL_14_Benn.png",
+        "sourcePlayerId": 38114,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38114/DAL_25__Hyry.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -467,6 +467,16 @@
       "sourcePlayerId": 176,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/176/DAL_57_Myers.png",
       "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Mikko Rantanen",
+      "number": 96,
+      "position": "IR7",
+      "positionName": "Injured Reserve 7",
+      "sourcePlayerId": 2477,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2477/DAL_96_Rantanen.png",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     }
   ]
