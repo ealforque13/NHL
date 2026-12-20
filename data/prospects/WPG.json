@@ -1,6 +1,6 @@
 {
   "team": "WPG",
-  "updatedAt": "2026-12-19T15:29:17.596644+00:00",
+  "updatedAt": "2026-12-20T15:42:19.361546+00:00",
   "players": [
     {
       "id": 8476392,
@@ -16,14 +16,6 @@
       "position": "L",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480113.png",
       "number": 9,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8484242,
-      "name": "Brayden Yager",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8484242.png",
-      "number": 29,
       "organizationGroup": "NHL"
     },
     {
@@ -96,6 +88,14 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8481567.png",
       "number": 8,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8483659,
+      "name": "Isaac Poulter",
+      "position": "G",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483659.png",
+      "number": 30,
       "organizationGroup": "NHL"
     },
     {
@@ -311,6 +311,14 @@
       "organizationGroup": "Prospects"
     },
     {
+      "id": 8484242,
+      "name": "Brayden Yager",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8484242.png",
+      "number": 29,
+      "organizationGroup": "Prospects"
+    },
+    {
       "id": 8484483,
       "name": "Connor Levis",
       "position": "R",
@@ -326,15 +334,6 @@
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483526.png",
       "number": 53,
       "organizationGroup": "Prospects"
-    },
-    {
-      "id": 8483659,
-      "name": "Isaac Poulter",
-      "position": "G",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483659.png",
-      "number": 30,
-      "organizationGroup": "Prospects",
-      "currentClub": "Bloomington Bison"
     },
     {
       "id": 8485070,

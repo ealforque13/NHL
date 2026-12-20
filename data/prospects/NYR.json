@@ -1,6 +1,6 @@
 {
   "team": "NYR",
-  "updatedAt": "2026-12-19T15:29:08.113505+00:00",
+  "updatedAt": "2026-12-20T15:42:11.156034+00:00",
   "players": [
     {
       "id": 8479323,
@@ -35,14 +35,6 @@
       "organizationGroup": "NHL"
     },
     {
-      "id": 8477320,
-      "name": "Anton Blidh",
-      "position": "L",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477320.png",
-      "number": 25,
-      "organizationGroup": "NHL"
-    },
-    {
       "id": 8482193,
       "name": "Dylan Garand",
       "position": "G",
@@ -64,14 +56,6 @@
       "position": "R",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8484210.png",
       "number": 94,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8478446,
-      "name": "Glenn Gawdin",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8478446.png",
-      "number": 15,
       "organizationGroup": "NHL"
     },
     {
@@ -364,8 +348,7 @@
       "position": "R",
       "headshot": "https://assets.nhle.com/mugs/nhl/latest/8484396.png",
       "number": "",
-      "organizationGroup": "AHL",
-      "currentClub": "San Diego Gulls"
+      "organizationGroup": "AHL"
     },
     {
       "id": 8483685,
@@ -383,6 +366,14 @@
       "number": "",
       "organizationGroup": "Prospects",
       "currentClub": "Kingston Frontenacs"
+    },
+    {
+      "id": 8477320,
+      "name": "Anton Blidh",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477320.png",
+      "number": 25,
+      "organizationGroup": "Prospects"
     },
     {
       "id": 8485573,
@@ -470,6 +461,14 @@
       "number": "",
       "organizationGroup": "Prospects",
       "currentClub": "Muskegon Lumberjacks"
+    },
+    {
+      "id": 8478446,
+      "name": "Glenn Gawdin",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8478446.png",
+      "number": 15,
+      "organizationGroup": "Prospects"
     },
     {
       "id": 8486321,

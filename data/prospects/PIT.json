@@ -1,6 +1,6 @@
 {
   "team": "PIT",
-  "updatedAt": "2026-12-19T15:29:10.961411+00:00",
+  "updatedAt": "2026-12-20T15:42:13.729371+00:00",
   "players": [
     {
       "id": 8481668,
@@ -24,6 +24,14 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8485414.png",
       "number": 81,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8485351,
+      "name": "Bill Zonnon",
+      "position": "R",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8485351.png",
+      "number": 23,
       "organizationGroup": "NHL"
     },
     {
@@ -120,6 +128,14 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471724.png",
       "number": 58,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8483565,
+      "name": "Nick Blankenburg",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483565.png",
+      "number": "",
       "organizationGroup": "NHL"
     },
     {
@@ -351,14 +367,6 @@
       "position": "R",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482993.png",
       "number": 85,
-      "organizationGroup": "Prospects"
-    },
-    {
-      "id": 8485351,
-      "name": "Bill Zonnon",
-      "position": "R",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20252026/PIT/8485351.png",
-      "number": 72,
       "organizationGroup": "Prospects"
     },
     {

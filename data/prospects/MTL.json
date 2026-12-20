@@ -1,15 +1,7 @@
 {
   "team": "MTL",
-  "updatedAt": "2026-12-19T15:29:03.910330+00:00",
+  "updatedAt": "2026-12-20T15:42:06.607644+00:00",
   "players": [
-    {
-      "id": 8483686,
-      "name": "Adam Engstrom",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483686.png",
-      "number": 42,
-      "organizationGroup": "NHL"
-    },
     {
       "id": 8481618,
       "name": "Alex Newhook",
@@ -72,14 +64,6 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8477946.png",
       "number": 89,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8484403,
-      "name": "Florian Xhekaj",
-      "position": "L",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8484403.png",
-      "number": 63,
       "organizationGroup": "NHL"
     },
     {
@@ -266,6 +250,15 @@
       "currentClub": "TPS"
     },
     {
+      "id": 8483686,
+      "name": "Adam Engstrom",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483686.png",
+      "number": 42,
+      "organizationGroup": "Prospects",
+      "currentClub": "Montréal Canadiens"
+    },
+    {
       "id": 8482497,
       "name": "Alexander Gordin",
       "position": "R",
@@ -370,6 +363,14 @@
       "number": "",
       "organizationGroup": "Prospects",
       "currentClub": "LuleÃ¥ HF"
+    },
+    {
+      "id": 8484403,
+      "name": "Florian Xhekaj",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8484403.png",
+      "number": 63,
+      "organizationGroup": "Prospects"
     },
     {
       "id": 8485380,
