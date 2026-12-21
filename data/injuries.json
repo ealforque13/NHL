@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:12:59.583597+00:00",
+  "updatedAt": "2026-12-21T14:53:36.541380+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
@@ -16,8 +16,8 @@
     },
     "8474574": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "DAL"
     },
     "8475151": {
@@ -187,6 +187,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "OTT"
+    },
+    "8478109": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "VGK"
     },
     "8478398": {
       "injured": true,
@@ -382,8 +388,8 @@
     },
     "8482166": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "EDM"
     },
     "8482408": {
