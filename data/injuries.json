@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:24:54.529620+00:00",
+  "updatedAt": "2026-12-21T05:12:59.583597+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
@@ -16,8 +16,8 @@
     },
     "8474574": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "DAL"
     },
     "8475151": {
@@ -37,6 +37,12 @@
       "description": "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
       "status": "Injured Reserve",
       "team": "MTL"
+    },
+    "8475279": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "DET"
     },
     "8475690": {
       "injured": true,
@@ -154,8 +160,8 @@
     },
     "8477500": {
       "injured": true,
-      "description": "Horvat left Friday's game versus the Golden Knights due to an undisclosed injury, and there was no update on his status after the contest, Stefen Rosner of NHL.com reports.",
-      "status": "Day-To-Day",
+      "description": "Horvat (lower body) will be out for 4-6 weeks, the Islanders announced Sunday.",
+      "status": "Out",
       "team": "NYI"
     },
     "8477506": {
@@ -181,6 +187,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "OTT"
+    },
+    "8478398": {
+      "injured": true,
+      "description": "Connor (undisclosed) exited Sunday's 5-3 loss to the Stars late in the third period, and there was no update on his status after the game, according to Ken Wiebe of The Winnipeg Free Press.",
+      "status": "Day-To-Day",
+      "team": "WPG"
     },
     "8478420": {
       "injured": true,
@@ -242,6 +254,12 @@
       "status": "Injured Reserve",
       "team": "VGK"
     },
+    "8479359": {
+      "injured": true,
+      "description": "Malenstyn is dealing with an illness, according to Joe Yerdon of Bleacher Report on Sunday.",
+      "status": "Day-To-Day",
+      "team": "BUF"
+    },
     "8479365": {
       "injured": true,
       "description": "Frederic (undisclosed) was put on injured reserve Thursday.",
@@ -266,12 +284,6 @@
       "status": "Injured Reserve",
       "team": "FLA"
     },
-    "8479996": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "NJD"
-    },
     "8480009": {
       "injured": true,
       "description": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",
@@ -284,6 +296,12 @@
       "status": "Out",
       "team": "PHI"
     },
+    "8480068": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "ANA"
+    },
     "8480078": {
       "injured": true,
       "description": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
@@ -295,12 +313,6 @@
       "description": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
       "status": "Injured Reserve",
       "team": "NJD"
-    },
-    "8480434": {
-      "injured": true,
-      "description": "Durzi (undisclosed) is considered a game-time decision for Sunday's road contest against the Islanders, per Vince Z. Mercogliano of The Athletic.",
-      "status": "Day-To-Day",
-      "team": "NYR"
     },
     "8480807": {
       "injured": true,
@@ -319,12 +331,6 @@
       "description": "Bahl will undergo surgery for a ruptured Achilles tendon and won't play again in the 2026-27 season, the Flames announced Sunday.",
       "status": "Injured Reserve",
       "team": "CGY"
-    },
-    "8480878": {
-      "injured": true,
-      "description": "Lundkvist left Saturday's game against the Jets due to an illness, per Mike Heika of the Stars' official site.",
-      "status": "Day-To-Day",
-      "team": "DAL"
     },
     "8480995": {
       "injured": true,
@@ -364,8 +370,8 @@
     },
     "8482070": {
       "injured": true,
-      "description": "Chaffee (lower body) won't return to Friday's game versus the Golden Knights.",
-      "status": "Day-To-Day",
+      "description": "Chaffee (lower body) will miss 1-2 weeks, the Islanders announced Sunday.",
+      "status": "Out",
       "team": "NYI"
     },
     "8482087": {
@@ -376,8 +382,8 @@
     },
     "8482166": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "EDM"
     },
     "8482408": {
@@ -428,6 +434,12 @@
       "status": "Injured Reserve",
       "team": "TBL"
     },
+    "8483468": {
+      "injured": true,
+      "description": "Head coach Lindy Ruff said that Kulich played through a lower-body injury during Sunday's 5-2 win over the Kings and is doubtful for Tuesday's game in Pittsburgh, Joe Yerdon of Bleacher Report reports.",
+      "status": "Out",
+      "team": "BUF"
+    },
     "8483472": {
       "injured": true,
       "description": "ir",
@@ -439,6 +451,12 @@
       "description": "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday.",
       "status": "Injured Reserve",
       "team": "BUF"
+    },
+    "8483510": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "WPG"
     },
     "8483546": {
       "injured": true,
@@ -457,12 +475,6 @@
       "description": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced.",
       "status": "Injured Reserve",
       "team": "CHI"
-    },
-    "8484160": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "DET"
     },
     "8484768": {
       "injured": true,
