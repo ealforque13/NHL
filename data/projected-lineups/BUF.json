@@ -3,9 +3,9 @@
   "teamName": "Buffalo Sabres",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29483/BUF_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-20T22:39:44.341Z",
-  "sourceDescription": "Rachel Lenzi",
-  "cachedAtUTC": "2026-12-21T07:50:31.008056+00:00",
+  "sourceUpdatedAt": "2026-12-21T15:28:08.305Z",
+  "sourceDescription": "Last Game (2026-12-20)",
+  "cachedAtUTC": "2026-12-21T17:51:21.959017+00:00",
   "forwards": [
     [
       {
@@ -176,7 +176,7 @@
         "position": "RD",
         "positionName": "Right Defense",
         "sourcePlayerId": 29483,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29483/BUF_Frnt.png",
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29483/BUF_4__Schneider.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -348,7 +348,7 @@
         "position": "SK4",
         "positionName": "Skater 4",
         "sourcePlayerId": 29483,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29483/BUF_Frnt.png",
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29483/BUF_4__Schneider.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -425,7 +425,7 @@
       "position": "IR1",
       "positionName": "Injured Reserve 1",
       "sourcePlayerId": 2723,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2723/BUF_Frnt.webp",
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2723/BUF_24__Grzelcyk.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     },

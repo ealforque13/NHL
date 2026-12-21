@@ -3,9 +3,9 @@
   "teamName": "Tampa Bay Lightning",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28925/TBL-Front_2024_.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-20T21:44:51.829Z",
-  "sourceDescription": "Gabby Shirley",
-  "cachedAtUTC": "2026-12-21T07:51:19.551140+00:00",
+  "sourceUpdatedAt": "2026-12-21T15:25:34.748Z",
+  "sourceDescription": "Last Game (2026-12-20)",
+  "cachedAtUTC": "2026-12-21T17:52:12.155254+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Mads Sogaard",
+      "name": "Dennis Hildeby",
       "number": null,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 28925,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28925/TBL-Front_2024_.webp",
+      "sourcePlayerId": 36477,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36477/TBL_35__Hildeby.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Dennis Hildeby",
-      "number": null,
+      "name": "Mads Sogaard",
+      "number": 30,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 36477,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36477/TBL_35__Hildeby.png",
+      "sourcePlayerId": 28925,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28925/TBL_30_Sogaard.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

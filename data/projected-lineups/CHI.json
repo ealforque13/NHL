@@ -3,9 +3,9 @@
   "teamName": "Chicago Blackhawks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2174/CHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-20T12:53:47.543Z",
-  "sourceDescription": "@CHGO_Blackhawks",
-  "cachedAtUTC": "2026-12-21T07:50:39.501211+00:00",
+  "sourceUpdatedAt": "2026-12-21T15:24:34.530Z",
+  "sourceDescription": "Last Game (2026-12-20)",
+  "cachedAtUTC": "2026-12-21T17:51:30.733938+00:00",
   "forwards": [
     [
       {
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ian Cole",
-        "number": 28,
+        "name": "Artyom Levshunov",
+        "number": 55,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 1313,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1313/CHI_28__Cole.png",
+        "sourcePlayerId": 38138,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38138/CHI_55_Levshunov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Artyom Levshunov",
-        "number": 55,
+        "name": "Ian Cole",
+        "number": 28,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 38138,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38138/CHI_55_Levshunov.png",
+        "sourcePlayerId": 1313,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1313/CHI_28__Cole.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

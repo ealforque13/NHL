@@ -3,9 +3,9 @@
   "teamName": "New York Islanders",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-20T23:40:57.995Z",
-  "sourceDescription": "Stefen Rosner",
-  "cachedAtUTC": "2026-12-21T07:51:02.798827+00:00",
+  "sourceUpdatedAt": "2026-12-21T15:40:17.850Z",
+  "sourceDescription": "Last Game (2026-12-20)",
+  "cachedAtUTC": "2026-12-21T17:51:54.770316+00:00",
   "forwards": [
     [
       {
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brayden Schenn",
-        "number": 10,
+        "name": "Ondrej Palat",
+        "number": 18,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 773,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/773/NYI_10_Schenn.png",
+        "sourcePlayerId": 1830,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1830/NYI_81__Palat.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jean-Gabriel Pageau",
-        "number": 44,
+        "name": "Brayden Schenn",
+        "number": 10,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2057,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2057/NYI_44_Pageau.png",
+        "sourcePlayerId": 773,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/773/NYI_10_Schenn.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

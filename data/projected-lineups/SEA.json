@@ -3,9 +3,9 @@
   "teamName": "Seattle Kraken",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31585/SEA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-21T00:51:57.624Z",
-  "sourceDescription": "Seattle Kraken",
-  "cachedAtUTC": "2026-12-21T07:51:13.268435+00:00",
+  "sourceUpdatedAt": "2026-12-21T15:43:55.841Z",
+  "sourceDescription": "Last Game (2026-12-20)",
+  "cachedAtUTC": "2026-12-21T17:52:05.628883+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Ryan Winterton",
-        "number": 26,
+        "name": "Bobby McMann",
+        "number": 74,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30837,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30837/SEA_26__Winterton.png",
+        "sourcePlayerId": 32922,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32922/SEA_74__McMann.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Bobby McMann",
-        "number": 74,
+        "name": "Ryan Winterton",
+        "number": 26,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 32922,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32922/SEA_74__McMann.png",
+        "sourcePlayerId": 30837,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30837/SEA_26__Winterton.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

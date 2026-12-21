@@ -3,9 +3,9 @@
   "teamName": "Detroit Red Wings",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4479/DET_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-20T21:43:41.985Z",
-  "sourceDescription": "Ansar Khan",
-  "cachedAtUTC": "2026-12-21T07:50:45.781782+00:00",
+  "sourceUpdatedAt": "2026-12-21T15:26:35.224Z",
+  "sourceDescription": "Last Game (2026-12-20)",
+  "cachedAtUTC": "2026-12-21T17:51:37.235000+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Michael Rasmussen",
-        "number": 27,
+        "name": "Nate Danielson",
+        "number": 29,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2784,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2784/DET_27_Rasmussen.png",
+        "sourcePlayerId": 31508,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31508/DET_29_Danielson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Kirby Dach",
-        "number": 17,
+        "name": "Michael Brandsegg-Nygård",
+        "number": null,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 29585,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29585/DET_17_Dach.png",
+        "sourcePlayerId": 38141,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38141/DET_28_Brandsegg_Nygard.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

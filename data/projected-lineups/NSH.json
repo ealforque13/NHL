@@ -3,9 +3,9 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-20T23:37:55.394Z",
-  "sourceDescription": "Brooks Bratten",
-  "cachedAtUTC": "2026-12-21T07:51:00.669842+00:00",
+  "sourceUpdatedAt": "2026-12-21T15:31:50.987Z",
+  "sourceDescription": "Last Game (2026-12-20)",
+  "cachedAtUTC": "2026-12-21T17:51:52.600180+00:00",
   "forwards": [
     [
       {
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nils Hoglander",
-        "number": 21,
+        "name": "Ross Colton",
+        "number": 79,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 30614,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30614/NSH_21__Hoglander.png",
+        "sourcePlayerId": 27086,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

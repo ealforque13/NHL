@@ -1,11 +1,11 @@
 {
   "team": "WPG",
   "teamName": "Winnipeg Jets",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32888/WPG-Front_2024_.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2107/WPG_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-20T21:38:01.224Z",
-  "sourceDescription": "Mitchell Clinton",
-  "cachedAtUTC": "2026-12-21T07:51:30.070022+00:00",
+  "sourceUpdatedAt": "2026-12-21T15:30:55.423Z",
+  "sourceDescription": "Last Game (2026-12-20)",
+  "cachedAtUTC": "2026-12-21T17:52:22.990611+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Viggo Björck",
-        "number": 61,
+        "name": "Gabriel Vilardi",
+        "number": 13,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38960,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38960/WPG_61__Bjorck.png",
+        "sourcePlayerId": 2783,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2783/WPG_13_Vilardi.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Gabriel Vilardi",
-        "number": 13,
+        "name": "Viggo Björck",
+        "number": 61,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2783,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2783/WPG_13_Vilardi.png",
+        "sourcePlayerId": 38960,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38960/WPG_61__Bjorck.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Elias Salomonsson",
-        "number": 57,
+        "name": "Vladislav Namestnikov",
+        "number": 7,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 36380,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36380/WPG_57__Salomonsson.png",
+        "sourcePlayerId": 1865,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1865/WPG_7_Namestnikov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -409,11 +409,11 @@
     },
     {
       "name": "Isaac Poulter",
-      "number": 65,
+      "number": 30,
       "position": "G2",
       "positionName": "Backup Goalie",
       "sourcePlayerId": 32888,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32888/WPG-Front_2024_.png",
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32888/WPG_30__Poulter.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

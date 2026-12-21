@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-20T23:43:59.641Z",
-  "sourceDescription": "New Jersey Devils",
-  "cachedAtUTC": "2026-12-21T07:50:58.521280+00:00",
+  "sourceUpdatedAt": "2026-12-21T15:37:12.923Z",
+  "sourceDescription": "Last Game (2026-12-20)",
+  "cachedAtUTC": "2026-12-21T17:51:50.428074+00:00",
   "forwards": [
     [
       {
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Timo Meier",
-        "number": 28,
+        "name": "Jesper Bratt",
+        "number": 63,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2480,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2480/NJD_28_Meier.png",
+        "sourcePlayerId": 2845,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2845/NJD_63_Bratt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jesper Bratt",
-        "number": 63,
+        "name": "Timo Meier",
+        "number": 28,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2845,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2845/NJD_63_Bratt.png",
+        "sourcePlayerId": 2480,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2480/NJD_28_Meier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

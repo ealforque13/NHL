@@ -3,9 +3,9 @@
   "teamName": "Los Angeles Kings",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-20T22:46:14.742Z",
-  "sourceDescription": "Zach Dooley",
-  "cachedAtUTC": "2026-12-21T07:50:52.197010+00:00",
+  "sourceUpdatedAt": "2026-12-21T15:27:22.698Z",
+  "sourceDescription": "Last Game (2026-12-20)",
+  "cachedAtUTC": "2026-12-21T17:51:43.865315+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Carter George",
-      "number": null,
+      "name": "Anton Forsberg",
+      "number": 31,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 37038,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37038/LAK_40_George.png",
+      "sourcePlayerId": 2394,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2394/LAK_31_Forsberg.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Anton Forsberg",
-      "number": 31,
+      "name": "Carter George",
+      "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2394,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2394/LAK_31_Forsberg.png",
+      "sourcePlayerId": 37038,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37038/LAK_40_George.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

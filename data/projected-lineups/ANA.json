@@ -3,18 +3,18 @@
   "teamName": "Anaheim Ducks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38824/ANA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-20T23:56:52.469Z",
-  "sourceDescription": "NHL.com",
-  "cachedAtUTC": "2026-12-21T07:50:26.830974+00:00",
+  "sourceUpdatedAt": "2026-12-21T15:42:21.614Z",
+  "sourceDescription": "Last Game (2026-12-20)",
+  "cachedAtUTC": "2026-12-21T17:51:17.545599+00:00",
   "forwards": [
     [
       {
         "name": "Anton Wahlberg",
-        "number": null,
+        "number": 24,
         "position": "LW",
         "positionName": "Left Wing",
         "sourcePlayerId": 38824,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38824/ANA_Frnt.png",
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38824/ANA_24__Wahlberg.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
