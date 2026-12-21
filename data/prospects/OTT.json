@@ -1,6 +1,6 @@
 {
   "team": "OTT",
-  "updatedAt": "2026-12-20T15:42:12.459473+00:00",
+  "updatedAt": "2026-12-21T19:50:35.341609+00:00",
   "players": [
     {
       "id": 8477444,
@@ -80,14 +80,6 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8481606.png",
       "number": 10,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8483435,
-      "name": "Jorian Donovan",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8483435.png",
-      "number": 56,
       "organizationGroup": "NHL"
     },
     {
@@ -445,6 +437,14 @@
       "position": "R",
       "headshot": "https://assets.nhle.com/mugs/nhl/latest/8486057.png",
       "number": "",
+      "organizationGroup": "Prospects"
+    },
+    {
+      "id": 8483435,
+      "name": "Jorian Donovan",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8483435.png",
+      "number": 56,
       "organizationGroup": "Prospects"
     },
     {

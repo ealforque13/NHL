@@ -1,6 +1,6 @@
 {
   "team": "MIN",
-  "updatedAt": "2026-12-20T15:42:05.299154+00:00",
+  "updatedAt": "2026-12-21T19:50:25.576110+00:00",
   "players": [
     {
       "id": 8476399,
@@ -27,6 +27,14 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8484231,
+      "name": "Charlie Stramel",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8484231.png",
+      "number": 15,
+      "organizationGroup": "NHL"
+    },
+    {
       "id": 8483525,
       "name": "Danila Yurov",
       "position": "R",
@@ -40,14 +48,6 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8483766.png",
       "number": 82,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8479580,
-      "name": "Dylan Gambrell",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8479580.png",
-      "number": 23,
       "organizationGroup": "NHL"
     },
     {
@@ -209,15 +209,6 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8482781.png",
       "number": 55,
-      "organizationGroup": "AHL",
-      "currentClub": "Iowa Wild"
-    },
-    {
-      "id": 8484231,
-      "name": "Charlie Stramel",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8484231.png",
-      "number": "",
       "organizationGroup": "AHL",
       "currentClub": "Iowa Wild"
     },

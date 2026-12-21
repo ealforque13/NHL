@@ -1,6 +1,6 @@
 {
   "team": "WPG",
-  "updatedAt": "2026-12-20T15:42:19.361546+00:00",
+  "updatedAt": "2026-12-21T19:50:47.764499+00:00",
   "players": [
     {
       "id": 8476392,
@@ -40,6 +40,14 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482110.png",
       "number": 19,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8483711,
+      "name": "Domenic DiVincentiis",
+      "position": "G",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483711.png",
+      "number": 50,
       "organizationGroup": "NHL"
     },
     {
@@ -88,14 +96,6 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8481567.png",
       "number": 8,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8483659,
-      "name": "Isaac Poulter",
-      "position": "G",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483659.png",
-      "number": 30,
       "organizationGroup": "NHL"
     },
     {
@@ -171,14 +171,6 @@
       "organizationGroup": "NHL"
     },
     {
-      "id": 8482459,
-      "name": "Tyrel Bauer",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482459.png",
-      "number": 77,
-      "organizationGroup": "NHL"
-    },
-    {
       "id": 8486025,
       "name": "Viggo Björck",
       "position": "C",
@@ -209,15 +201,6 @@
       "position": "L",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8484143.png",
       "number": 39,
-      "organizationGroup": "AHL",
-      "currentClub": "Manitoba Moose"
-    },
-    {
-      "id": 8483711,
-      "name": "Domenic DiVincentiis",
-      "position": "G",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483711.png",
-      "number": 50,
       "organizationGroup": "AHL",
       "currentClub": "Manitoba Moose"
     },
@@ -336,12 +319,30 @@
       "organizationGroup": "Prospects"
     },
     {
+      "id": 8483659,
+      "name": "Isaac Poulter",
+      "position": "G",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483659.png",
+      "number": 30,
+      "organizationGroup": "Prospects",
+      "currentClub": "Bloomington Bison"
+    },
+    {
       "id": 8485070,
       "name": "Kieron Walton",
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8485070.png",
       "number": 76,
       "organizationGroup": "Prospects"
+    },
+    {
+      "id": 8482459,
+      "name": "Tyrel Bauer",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482459.png",
+      "number": 77,
+      "organizationGroup": "Prospects",
+      "currentClub": "Winnipeg Jets"
     },
     {
       "id": 8484204,

@@ -1,6 +1,6 @@
 {
   "team": "DAL",
-  "updatedAt": "2026-12-20T15:42:02.267430+00:00",
+  "updatedAt": "2026-12-21T19:50:20.826311+00:00",
   "players": [
     {
       "id": 8484938,
@@ -32,6 +32,14 @@
       "position": "L",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8474102.png",
       "number": 16,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8486130,
+      "name": "Dylan Hryckowian",
+      "position": "R",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8486130.png",
+      "number": 46,
       "organizationGroup": "NHL"
     },
     {
@@ -112,6 +120,14 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8475168.png",
       "number": 95,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8483514,
+      "name": "Matthew Seminoff",
+      "position": "R",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8483514.png",
+      "number": 43,
       "organizationGroup": "NHL"
     },
     {
@@ -338,27 +354,11 @@
       "currentClub": "Idaho Steelheads"
     },
     {
-      "id": 8486130,
-      "name": "Dylan Hryckowian",
-      "position": "R",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8486130.png",
-      "number": 46,
-      "organizationGroup": "Prospects"
-    },
-    {
       "id": 8485691,
       "name": "Jaxon Fuder",
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8485691.png",
       "number": 48,
-      "organizationGroup": "Prospects"
-    },
-    {
-      "id": 8483514,
-      "name": "Matthew Seminoff",
-      "position": "R",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8483514.png",
-      "number": 43,
       "organizationGroup": "Prospects"
     },
     {

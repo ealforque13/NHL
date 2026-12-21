@@ -1,6 +1,6 @@
 {
   "team": "PIT",
-  "updatedAt": "2026-12-20T15:42:13.729371+00:00",
+  "updatedAt": "2026-12-21T19:50:37.701263+00:00",
   "players": [
     {
       "id": 8481668,
@@ -107,14 +107,6 @@
       "organizationGroup": "NHL"
     },
     {
-      "id": 8482470,
-      "name": "Ilya Solovyov",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482470.png",
-      "number": 7,
-      "organizationGroup": "NHL"
-    },
-    {
       "id": 8481527,
       "name": "Kaedan Korczak",
       "position": "D",
@@ -135,7 +127,7 @@
       "name": "Nick Blankenburg",
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483565.png",
-      "number": "",
+      "number": 77,
       "organizationGroup": "NHL"
     },
     {
@@ -392,6 +384,14 @@
       "position": "G",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8485569.png",
       "number": 35,
+      "organizationGroup": "Prospects"
+    },
+    {
+      "id": 8482470,
+      "name": "Ilya Solovyov",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482470.png",
+      "number": 7,
       "organizationGroup": "Prospects"
     },
     {
