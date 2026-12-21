@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-20T23:40:57.995Z",
   "sourceDescription": "Stefen Rosner",
-  "cachedAtUTC": "2026-12-21T01:32:34.334232+00:00",
+  "cachedAtUTC": "2026-12-21T07:51:02.798827+00:00",
   "forwards": [
     [
       {
@@ -405,7 +405,7 @@
       "sourcePlayerId": 25264,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25264/NYI_30_Sorokin.png",
       "injuryStatus": null,
-      "gameTimeDecision": false
+      "gameTimeDecision": true
     },
     {
       "name": "Semyon Varlamov",
@@ -486,6 +486,16 @@
       "positionName": "Injured Reserve 7",
       "sourcePlayerId": 32923,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32923/NYI_26__Chaffee.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Ilya Sorokin",
+      "number": 30,
+      "position": "IR8",
+      "positionName": "Injured Reserve 8",
+      "sourcePlayerId": 25264,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25264/NYI_30_Sorokin.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
