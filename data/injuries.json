@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:22:06.078829+00:00",
+  "updatedAt": "2026-12-22T13:50:45.197339+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
@@ -176,6 +176,12 @@
       "status": "Injured Reserve",
       "team": "OTT"
     },
+    "8478109": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "VGK"
+    },
     "8478398": {
       "injured": true,
       "description": "Connor (undisclosed) exited Sunday's 5-3 loss to the Stars late in the third period, and there was no update on his status after the game, according to Ken Wiebe of The Winnipeg Free Press.",
@@ -280,8 +286,8 @@
     },
     "8480015": {
       "injured": true,
-      "description": "Tippett (undisclosed) will not play in Sunday's road clash against the Bruins and is also expected to miss Monday's home contest against the Blue Jackets, per Gabriela Carroll of The Philadelphia Inquirer.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "PHI"
     },
     "8480068": {
@@ -404,12 +410,6 @@
       "status": "Injured Reserve",
       "team": "TBL"
     },
-    "8483431": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "UTA"
-    },
     "8483447": {
       "injured": true,
       "description": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.",
@@ -460,8 +460,8 @@
     },
     "8484387": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "PHI"
     },
     "8484768": {
