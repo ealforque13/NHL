@@ -3,18 +3,18 @@
   "teamName": "Florida Panthers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-21T23:40:09.571Z",
-  "sourceDescription": "Jameson Olive",
-  "cachedAtUTC": "2026-12-22T14:56:24.699694+00:00",
+  "sourceUpdatedAt": "2026-12-22T15:13:51.692Z",
+  "sourceDescription": "Last Game (2026-12-21)",
+  "cachedAtUTC": "2026-12-22T20:48:47.578299+00:00",
   "forwards": [
     [
       {
-        "name": "Carter Verhaeghe",
-        "number": 23,
+        "name": "Brady Tkachuk",
+        "number": 8,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2818,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
+        "sourcePlayerId": 4790,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4790/FLA_8_Tkachuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Brady Tkachuk",
-        "number": 8,
+        "name": "Carter Verhaeghe",
+        "number": 23,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 4790,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4790/FLA_8_Tkachuk.png",
+        "sourcePlayerId": 2818,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Uvis Balinskis",
-        "number": 26,
+        "name": "Carter Verhaeghe",
+        "number": 23,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 37929,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37929/FLA_26_Balinskis_2_.png",
+        "sourcePlayerId": 2818,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

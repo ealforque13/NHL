@@ -1,11 +1,11 @@
 {
   "team": "NYI",
   "teamName": "New York Islanders",
-  "teamFrontJerseyUrl": null,
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38871/NYI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-21T15:40:17.850Z",
-  "sourceDescription": "Last Game (2026-12-20)",
-  "cachedAtUTC": "2026-12-22T14:56:37.365053+00:00",
+  "sourceUpdatedAt": "2026-12-22T17:38:40.791Z",
+  "sourceDescription": "Stefen Rosner",
+  "cachedAtUTC": "2026-12-22T20:49:00.180216+00:00",
   "forwards": [
     [
       {
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matthew Schaefer",
-        "number": 48,
+        "name": "Matthew Kessel",
+        "number": 4,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 38474,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38474/NYI_48_Schaefer.png",
+        "sourcePlayerId": 30737,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30737/NYI_4__Kessel.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Ilya Sorokin",
-      "number": 30,
-      "position": "G1",
-      "positionName": "Starting Goalie",
-      "sourcePlayerId": 25264,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25264/NYI_30_Sorokin.png",
-      "injuryStatus": null,
-      "gameTimeDecision": true
-    },
-    {
       "name": "Semyon Varlamov",
       "number": 40,
-      "position": "G2",
-      "positionName": "Backup Goalie",
+      "position": "G1",
+      "positionName": "Starting Goalie",
       "sourcePlayerId": 1545,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1545/NYI_40_Varlamov.png",
+      "injuryStatus": null,
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Joshua Kotai",
+      "number": null,
+      "position": "G2",
+      "positionName": "Backup Goalie",
+      "sourcePlayerId": 38871,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38871/NYI_Frnt.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -457,16 +457,6 @@
       "sourcePlayerId": 2380,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2380/NYI_11_Duclair.png",
       "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Tony DeAngelo",
-      "number": 77,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 2664,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2664/NYI_77_DeAngelo.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     },
     {

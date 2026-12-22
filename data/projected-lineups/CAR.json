@@ -3,9 +3,9 @@
   "teamName": "Carolina Hurricanes",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-22T02:39:55.930Z",
-  "sourceDescription": "Walt Ruff",
-  "cachedAtUTC": "2026-12-22T14:56:07.751113+00:00",
+  "sourceUpdatedAt": "2026-12-22T15:19:08.856Z",
+  "sourceDescription": "Last Game (2026-12-21)",
+  "cachedAtUTC": "2026-12-22T20:48:30.722571+00:00",
   "forwards": [
     [
       {
@@ -237,12 +237,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nikolaj Ehlers",
-        "number": 27,
+        "name": "Seth Jarvis",
+        "number": 24,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2370,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2370/CAR_27_Ehlers.png",
+        "sourcePlayerId": 29549,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29549/CAR_24_Jarvis.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Seth Jarvis",
-        "number": 24,
+        "name": "Nikolaj Ehlers",
+        "number": 27,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29549,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29549/CAR_24_Jarvis.png",
+        "sourcePlayerId": 2370,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2370/CAR_27_Ehlers.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Brandon Bussi",
-      "number": 32,
+      "name": "Pyotr Kochetkov",
+      "number": 52,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 30153,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30153/CAR_32__Bussi.png",
+      "sourcePlayerId": 30486,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30486/CAR_52_Kochetkov.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Pyotr Kochetkov",
-      "number": 52,
+      "name": "Brandon Bussi",
+      "number": 32,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 30486,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30486/CAR_52_Kochetkov.png",
+      "sourcePlayerId": 30153,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30153/CAR_32__Bussi.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

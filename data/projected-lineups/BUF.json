@@ -1,11 +1,11 @@
 {
   "team": "BUF",
   "teamName": "Buffalo Sabres",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29483/BUF_Frnt.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29746/BUF_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-21T15:28:08.305Z",
-  "sourceDescription": "Last Game (2026-12-20)",
-  "cachedAtUTC": "2026-12-22T14:56:05.645863+00:00",
+  "sourceUpdatedAt": "2026-12-22T16:36:02.959Z",
+  "sourceDescription": "Heather Engel",
+  "cachedAtUTC": "2026-12-22T20:48:28.636390+00:00",
   "forwards": [
     [
       {
@@ -51,12 +51,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jiri Kulich",
-        "number": 20,
+        "name": "Konsta Helenius",
+        "number": 94,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 36381,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
+        "sourcePlayerId": 38139,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38139/BUF_94__Helenius.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Konsta Helenius",
-        "number": 94,
+        "name": "Justin Danforth",
+        "number": 15,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38139,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38139/BUF_94__Helenius.png",
+        "sourcePlayerId": 28122,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28122/BUF_15_Danforth.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -115,22 +115,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Justin Danforth",
-        "number": 15,
+        "name": "Sam Carrick",
+        "number": 39,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 28122,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28122/BUF_15_Danforth.png",
+        "sourcePlayerId": 1914,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1914/BUF_10_Carrick.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Sam Carrick",
-        "number": 39,
+        "name": "Jason Polin",
+        "number": 14,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1914,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1914/BUF_10_Carrick.png",
+        "sourcePlayerId": 29746,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29746/BUF_Frnt.webp",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jiri Kulich",
-        "number": 20,
+        "name": "Jason Polin",
+        "number": 14,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 36381,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
+        "sourcePlayerId": 29746,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29746/BUF_Frnt.webp",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -408,12 +408,12 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Ukko-Pekka Luukkonen",
-      "number": 1,
+      "name": "Alex Lyon",
+      "number": 34,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 4783,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4783/BUF_1_Luukkonen.png",
+      "sourcePlayerId": 2873,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2873/BUF_34_Lyon.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -452,10 +452,30 @@
     {
       "name": "Noah Ostlund",
       "number": 86,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
       "sourcePlayerId": 36383,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36383/BUF_86__Ostlund.png",
+      "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Jiri Kulich",
+      "number": 20,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 36381,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Ukko-Pekka Luukkonen",
+      "number": 1,
+      "position": "IR6",
+      "positionName": "Injured Reserve 6",
+      "sourcePlayerId": 4783,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4783/BUF_1_Luukkonen.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

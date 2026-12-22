@@ -3,9 +3,9 @@
   "teamName": "Vancouver Canucks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28385/VAN_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-22T01:41:33.776Z",
-  "sourceDescription": "Brendan Batchelor",
-  "cachedAtUTC": "2026-12-22T14:57:00.765058+00:00",
+  "sourceUpdatedAt": "2026-12-22T15:18:09.862Z",
+  "sourceDescription": "Last Game (2026-12-21)",
+  "cachedAtUTC": "2026-12-22T20:49:23.216184+00:00",
   "forwards": [
     [
       {
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tom Willander",
-        "number": 5,
+        "name": "Luke Schenn",
+        "number": 2,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 38455,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38455/VAN_5__Willander.png",
+        "sourcePlayerId": 1442,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1442/VAN_2__Schenn.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Luke Schenn",
-        "number": 2,
+        "name": "Tom Willander",
+        "number": 5,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 1442,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1442/VAN_2__Schenn.png",
+        "sourcePlayerId": 38455,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38455/VAN_5__Willander.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

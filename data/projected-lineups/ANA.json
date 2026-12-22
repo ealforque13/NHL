@@ -3,18 +3,18 @@
   "teamName": "Anaheim Ducks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38824/ANA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-21T15:42:21.614Z",
-  "sourceDescription": "Last Game (2026-12-20)",
-  "cachedAtUTC": "2026-12-22T14:56:01.401407+00:00",
+  "sourceUpdatedAt": "2026-12-22T17:45:24.083Z",
+  "sourceDescription": "Zach Cavanagh",
+  "cachedAtUTC": "2026-12-22T20:48:24.447668+00:00",
   "forwards": [
     [
       {
-        "name": "Anton Wahlberg",
-        "number": 24,
+        "name": "Nikita Nesterenko",
+        "number": 13,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 38824,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38824/ANA_24__Wahlberg.png",
+        "sourcePlayerId": 30726,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30726/ANA_13_Nesterenko.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -115,22 +115,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nikita Nesterenko",
-        "number": 13,
+        "name": "Anton Wahlberg",
+        "number": 24,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 30726,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30726/ANA_13_Nesterenko.png",
+        "sourcePlayerId": 38824,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38824/ANA_24__Wahlberg.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Frank Vatrano",
-        "number": 77,
+        "name": "Sam Colangelo",
+        "number": 12,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2545,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2545/ANA_77_Vatrano_2_.png",
+        "sourcePlayerId": 32857,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32857/ANA_12_Colangelo.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

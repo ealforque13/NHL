@@ -3,9 +3,9 @@
   "teamName": "Philadelphia Flyers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31263/PHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-21T23:38:51.611Z",
-  "sourceDescription": "Jordan Hall",
-  "cachedAtUTC": "2026-12-22T14:56:43.891760+00:00",
+  "sourceUpdatedAt": "2026-12-22T15:16:36.579Z",
+  "sourceDescription": "Last Game (2026-12-21)",
+  "cachedAtUTC": "2026-12-22T20:49:06.491502+00:00",
   "forwards": [
     [
       {
@@ -197,12 +197,12 @@
   "powerPlay": [
     [
       {
-        "name": "Michael Bunting",
-        "number": 58,
+        "name": "Tyson Foerster",
+        "number": 71,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 3778,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3778/PHI_58__Bunting.png",
+        "sourcePlayerId": 29750,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Porter Martone",
-        "number": null,
+        "name": "Travis Konecny",
+        "number": 11,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 37366,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
+        "sourcePlayerId": 2498,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2498/PHI_11_Konecny.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,22 +259,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Noah Cates",
-        "number": 27,
+        "name": "Christian Dvorak",
+        "number": 22,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 28087,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28087/PHI_27_Cates.png",
+        "sourcePlayerId": 2682,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2682/PHI_22_Dvorak.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Travis Konecny",
-        "number": 11,
+        "name": "Porter Martone",
+        "number": null,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2498,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2498/PHI_11_Konecny.png",
+        "sourcePlayerId": 37366,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tyson Foerster",
-        "number": 71,
+        "name": "David Jiricek",
+        "number": null,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 29750,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
+        "sourcePlayerId": 34374,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34374/PHI_5_Jiricek.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
