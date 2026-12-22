@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T13:50:45.197339+00:00",
+  "updatedAt": "2026-12-22T22:55:31.029206+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Malkin (upper body) won't play against Buffalo on Tuesday, per Michelle Crechiolo of the Penguins' official site.",
+      "status": "Out",
       "team": "PIT"
     },
     "8474141": {
@@ -13,12 +13,6 @@
       "description": "Kane (lower body) is doubtful for Sunday's matchup against Ottawa, per Ben Pope of the Chicago Sun-Times.",
       "status": "Injured Reserve",
       "team": "CHI"
-    },
-    "8474574": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "DAL"
     },
     "8475151": {
       "injured": true,
@@ -32,16 +26,10 @@
       "status": "Injured Reserve",
       "team": "DAL"
     },
-    "8475184": {
-      "injured": true,
-      "description": "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
-      "status": "Injured Reserve",
-      "team": "MTL"
-    },
     "8475279": {
       "injured": true,
-      "description": "Chiarot (upper body) is considered questionable heading into Tuesday's matchup with Toronto, Ansar Khan of MLive.com reports.",
-      "status": "Day-To-Day",
+      "description": "Chiarot (upper body) won't play against Toronto on Tuesday, according to Michael Whitaker of The Hockey News.",
+      "status": "Out",
       "team": "DET"
     },
     "8475690": {
@@ -64,7 +52,7 @@
     },
     "8475794": {
       "injured": true,
-      "description": "ir",
+      "description": "Seguin (lower body) is expected to miss several weeks, Stars radio analyst Bruce LeVine reports Tuesday.",
       "status": "Injured Reserve",
       "team": "DAL"
     },
@@ -170,6 +158,12 @@
       "status": "Injured Reserve",
       "team": "PIT"
     },
+    "8477942": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "LAK"
+    },
     "8477998": {
       "injured": true,
       "description": "ir",
@@ -181,12 +175,6 @@
       "description": "day-to-day",
       "status": "Day-To-Day",
       "team": "VGK"
-    },
-    "8478398": {
-      "injured": true,
-      "description": "Connor (undisclosed) exited Sunday's 5-3 loss to the Stars late in the third period, and there was no update on his status after the game, according to Ken Wiebe of The Winnipeg Free Press.",
-      "status": "Day-To-Day",
-      "team": "WPG"
     },
     "8478420": {
       "injured": true,
@@ -248,21 +236,21 @@
       "status": "Injured Reserve",
       "team": "VGK"
     },
-    "8479359": {
-      "injured": true,
-      "description": "Malenstyn is dealing with an illness, according to Joe Yerdon of Bleacher Report on Sunday.",
-      "status": "Day-To-Day",
-      "team": "BUF"
-    },
     "8479365": {
       "injured": true,
       "description": "Frederic (undisclosed) was put on injured reserve Thursday.",
       "status": "Injured Reserve",
       "team": "EDM"
     },
+    "8479398": {
+      "injured": true,
+      "description": "Girard (lower body) won't play against Buffalo on Tuesday, Michelle Crechiolo of the Penguins' official site reports.",
+      "status": "Out",
+      "team": "PIT"
+    },
     "8479542": {
       "injured": true,
-      "description": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
+      "description": "Hagel (lower body) is hoping to play against the Panthers on Saturday, Erik Erlendsson of LightningInsider.com reports.",
       "status": "Injured Reserve",
       "team": "TBL"
     },
@@ -286,15 +274,9 @@
     },
     "8480015": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "PHI"
-    },
-    "8480068": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "ANA"
     },
     "8480078": {
       "injured": true,
@@ -418,7 +400,7 @@
     },
     "8483468": {
       "injured": true,
-      "description": "Head coach Lindy Ruff said that Kulich played through a lower-body injury during Sunday's 5-2 win over the Kings and is doubtful for Tuesday's game in Pittsburgh, Joe Yerdon of Bleacher Report reports.",
+      "description": "Kulich (lower body) won't play against Pittsburgh on Tuesday, Rachel Lenzi of The Buffalo News reports.",
       "status": "Out",
       "team": "BUF"
     },
@@ -436,8 +418,8 @@
     },
     "8483510": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Salomonsson (undisclosed) is not expected to be in the lineup against the Predators on Tuesday.",
+      "status": "Out",
       "team": "WPG"
     },
     "8483546": {
@@ -466,8 +448,8 @@
     },
     "8484768": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Parekh  (upper body) is slated to miss Tuesday's matchup against Dallas, according to Pat Steinberg of QR Calgary 770 AM.",
+      "status": "Out",
       "team": "CGY"
     },
     "8484798": {
