@@ -3,18 +3,18 @@
   "teamName": "Toronto Maple Leafs",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25263/TOR_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-20T17:17:07.646Z",
-  "sourceDescription": "Andre Leal",
-  "cachedAtUTC": "2026-12-21T17:52:14.328366+00:00",
+  "sourceUpdatedAt": "2026-12-21T18:40:33.027Z",
+  "sourceDescription": "David Alter",
+  "cachedAtUTC": "2026-12-22T00:26:30.991835+00:00",
   "forwards": [
     [
       {
-        "name": "Jack Roslovic",
-        "number": 96,
+        "name": "Kirill Marchenko",
+        "number": 86,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2499,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2499/TOR_96_Roslovic.png",
+        "sourcePlayerId": 29119,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29119/TOR_86__Marchenko.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Kirill Marchenko",
-        "number": 86,
+        "name": "Jack Roslovic",
+        "number": 96,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29119,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29119/TOR_86__Marchenko.png",
+        "sourcePlayerId": 2499,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2499/TOR_96_Roslovic.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Brandon Duhaime",
-        "number": 24,
+        "name": "Dakota Joshua",
+        "number": 81,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 26984,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26984/TOR_24_Duhaime.png",
+        "sourcePlayerId": 25020,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dakota Joshua",
-        "number": 81,
+        "name": "Brandon Duhaime",
+        "number": 24,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 25020,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25020/TOR_81_Joshua.png",
+        "sourcePlayerId": 26984,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26984/TOR_24_Duhaime.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Anthony Stolarz",
-      "number": 41,
+      "name": "Sergei Bobrovsky",
+      "number": 72,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 2432,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2432/TOR_41_Stolarz.png",
+      "sourcePlayerId": 1117,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1117/TOR_72_Bobrovsky.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Sergei Bobrovsky",
-      "number": 72,
+      "name": "Anthony Stolarz",
+      "number": 41,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 1117,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1117/TOR_72_Bobrovsky.png",
+      "sourcePlayerId": 2432,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2432/TOR_41_Stolarz.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

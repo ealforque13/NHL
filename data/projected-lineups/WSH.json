@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T23:38:07.650Z",
-  "sourceDescription": "Sammi Silber",
-  "cachedAtUTC": "2026-12-21T17:52:25.154297+00:00",
+  "sourceUpdatedAt": "2026-12-21T18:42:28.816Z",
+  "sourceDescription": "Mike Vogel",
+  "cachedAtUTC": "2026-12-22T00:26:41.964365+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jordan Kyrou",
-        "number": 25,
+        "name": "Tom Wilson",
+        "number": 43,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 3867,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3867/WSH_25_Kyrou.png",
+        "sourcePlayerId": 1930,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1930/WSH_43_Wilson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Alex Ovechkin",
-        "number": 8,
+        "name": "Anthony Beauvillier",
+        "number": 72,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1534,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1534/WSH_8_Ovechkin.png",
+        "sourcePlayerId": 2487,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2487/WSH_72_Beauvillier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Anthony Beauvillier",
-        "number": 72,
+        "name": "Jordan Kyrou",
+        "number": 25,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2487,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2487/WSH_72_Beauvillier.png",
+        "sourcePlayerId": 3867,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3867/WSH_25_Kyrou.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Ivan Miroshnichenko",
-        "number": 63,
+        "name": "Alex Ovechkin",
+        "number": 8,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 33184,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33184/WSH_63__Miroshnichenko.png",
+        "sourcePlayerId": 1534,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1534/WSH_8_Ovechkin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tom Wilson",
-        "number": 43,
+        "name": "Ivan Miroshnichenko",
+        "number": 63,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1930,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1930/WSH_43_Wilson.png",
+        "sourcePlayerId": 33184,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33184/WSH_63__Miroshnichenko.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jack St. Ivany",
-        "number": 6,
+        "name": "Timothy Liljegren",
+        "number": 37,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 25428,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25428/WSH_29_St._Ivany.png",
+        "sourcePlayerId": 2805,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2805/WSH_27__Liljegren.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

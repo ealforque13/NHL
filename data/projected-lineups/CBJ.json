@@ -3,9 +3,9 @@
   "teamName": "Columbus Blue Jackets",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-21T14:48:21.759Z",
-  "sourceDescription": "Mark Scheig",
-  "cachedAtUTC": "2026-12-21T17:51:26.312785+00:00",
+  "sourceUpdatedAt": "2026-12-21T19:33:47.389Z",
+  "sourceDescription": "Projected",
+  "cachedAtUTC": "2026-12-22T00:25:42.730168+00:00",
   "forwards": [
     [
       {
@@ -26,7 +26,7 @@
         "sourcePlayerId": 33179,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33179/CBJ_19_Fantilli.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Charlie Coyle",
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Dmitri Voronkov",
-        "number": 10,
+        "name": "Valeri Nichushkin",
+        "number": 43,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 31266,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31266/CBJ_10_Voronkov.png",
+        "sourcePlayerId": 2142,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2142/CBJ_43_Nichushkin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -90,15 +90,15 @@
         "sourcePlayerId": 2138,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2138/CBJ_23_Monahan.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
-        "name": "Valeri Nichushkin",
-        "number": 43,
+        "name": "Conor Garland",
+        "number": 8,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2142,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2142/CBJ_43_Nichushkin.png",
+        "sourcePlayerId": 3791,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3791/CBJ_83_Garland.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -276,15 +276,15 @@
         "sourcePlayerId": 33179,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33179/CBJ_19_Fantilli.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
-        "name": "Dmitri Voronkov",
-        "number": 10,
+        "name": "Conor Garland",
+        "number": 8,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 31266,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31266/CBJ_10_Voronkov.png",
+        "sourcePlayerId": 3791,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3791/CBJ_83_Garland.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -306,7 +306,7 @@
         "sourcePlayerId": 2138,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2138/CBJ_23_Monahan.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ]
   ],
@@ -362,7 +362,7 @@
         "sourcePlayerId": 2138,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2138/CBJ_23_Monahan.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Valeri Nichushkin",
@@ -427,26 +427,6 @@
       "sourcePlayerId": 23595,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/23595/CBJ_24_Olivier.png",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Adam Fantilli",
-      "number": 19,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 33179,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33179/CBJ_19_Fantilli.png",
-      "injuryStatus": "dtd",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Sean Monahan",
-      "number": 23,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 2138,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2138/CBJ_23_Monahan.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

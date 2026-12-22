@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37326/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-19T16:23:13.341Z",
-  "sourceDescription": "Last Game (2026-12-18)",
-  "cachedAtUTC": "2026-12-21T17:52:03.464197+00:00",
+  "sourceUpdatedAt": "2026-12-21T18:12:12.604Z",
+  "sourceDescription": "@PensInsideScoop",
+  "cachedAtUTC": "2026-12-22T00:26:19.919273+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Rutger McGroarty",
-        "number": 2,
+        "name": "Ville Koivunen",
+        "number": 41,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 33262,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33262/PIT_2_McGroarty.png",
+        "sourcePlayerId": 34677,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -61,14 +61,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ville Koivunen",
-        "number": 41,
+        "name": "Evgeni Malkin",
+        "number": 71,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34677,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
+        "sourcePlayerId": 1236,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1236/PIT_71_Malkin.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nicholas Robertson",
-        "number": 14,
+        "name": "Rutger McGroarty",
+        "number": 2,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29254,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29254/PIT_14__Robertson.png",
+        "sourcePlayerId": 33262,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33262/PIT_2_McGroarty.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -115,22 +115,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Bill Zonnon",
-        "number": 23,
+        "name": "Atley Calvert",
+        "number": 84,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 37326,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37326/PIT_23__Zonnon.png",
+        "sourcePlayerId": 38076,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_84__Calvert.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Atley Calvert",
-        "number": 84,
+        "name": "Nicholas Robertson",
+        "number": 14,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38076,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_84__Calvert.png",
+        "sourcePlayerId": 29254,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29254/PIT_14__Robertson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Bill Zonnon",
-        "number": 23,
+        "name": "Rutger McGroarty",
+        "number": 2,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 37326,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37326/PIT_23__Zonnon.png",
+        "sourcePlayerId": 33262,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33262/PIT_2_McGroarty.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Rutger McGroarty",
-        "number": 2,
+        "name": "Ville Koivunen",
+        "number": 41,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 33262,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33262/PIT_2_McGroarty.png",
+        "sourcePlayerId": 34677,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,14 +299,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ville Koivunen",
-        "number": 41,
+        "name": "Evgeni Malkin",
+        "number": 71,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 34677,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34677/PIT_41__Koivunen.png",
+        "sourcePlayerId": 1236,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1236/PIT_71_Malkin.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ]
   ],
