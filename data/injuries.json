@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T14:53:36.541380+00:00",
+  "updatedAt": "2026-12-22T00:22:06.078829+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "PIT"
     },
     "8474141": {
@@ -40,7 +40,7 @@
     },
     "8475279": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Chiarot (upper body) is considered questionable heading into Tuesday's matchup with Toronto, Ansar Khan of MLive.com reports.",
       "status": "Day-To-Day",
       "team": "DET"
     },
@@ -116,18 +116,6 @@
       "status": "Injured Reserve",
       "team": "BUF"
     },
-    "8477402": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "STL"
-    },
-    "8477406": {
-      "injured": true,
-      "description": "Janmark (undisclosed) was recalled from his conditioning loan Thursday but will remain on long-term injured reserve.",
-      "status": "Injured Reserve",
-      "team": "EDM"
-    },
     "8477407": {
       "injured": true,
       "description": "Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks.",
@@ -160,8 +148,8 @@
     },
     "8477500": {
       "injured": true,
-      "description": "Horvat (lower body) will be out for 4-6 weeks, the Islanders announced Sunday.",
-      "status": "Out",
+      "description": "Horvat (lower body) was placed on injured reserve Monday.",
+      "status": "Injured Reserve",
       "team": "NYI"
     },
     "8477506": {
@@ -187,12 +175,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "OTT"
-    },
-    "8478109": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "VGK"
     },
     "8478398": {
       "injured": true,
@@ -344,12 +326,6 @@
       "status": "Injured Reserve",
       "team": "TBL"
     },
-    "8481006": {
-      "injured": true,
-      "description": "Tucker (knee) was assigned to AHL Springfield on Thursday for conditioning purposes.",
-      "status": "Injured Reserve",
-      "team": "STL"
-    },
     "8481014": {
       "injured": true,
       "description": "ir",
@@ -481,6 +457,12 @@
       "description": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks announced.",
       "status": "Injured Reserve",
       "team": "CHI"
+    },
+    "8484387": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "PHI"
     },
     "8484768": {
       "injured": true,
