@@ -1,6 +1,6 @@
 {
   "team": "WSH",
-  "updatedAt": "2026-12-21T19:50:49.398954+00:00",
+  "updatedAt": "2026-12-22T17:34:36.852861+00:00",
   "players": [
     {
       "id": 8471214,
@@ -163,14 +163,6 @@
       "organizationGroup": "NHL"
     },
     {
-      "id": 8483430,
-      "name": "Ryan Chesley",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8483430.png",
-      "number": 41,
-      "organizationGroup": "NHL"
-    },
-    {
       "id": 8484186,
       "name": "Ryan Leonard",
       "position": "R",
@@ -316,6 +308,15 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8485080.png",
       "number": "",
+      "organizationGroup": "AHL",
+      "currentClub": "Hershey Bears"
+    },
+    {
+      "id": 8483430,
+      "name": "Ryan Chesley",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8483430.png",
+      "number": 41,
       "organizationGroup": "AHL",
       "currentClub": "Hershey Bears"
     },
