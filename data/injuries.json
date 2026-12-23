@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T05:47:07.583894+00:00",
+  "updatedAt": "2026-12-23T13:32:52.443091+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
       "injured": true,
-      "description": "Malkin (upper body) won't play against Buffalo on Tuesday, per Michelle Crechiolo of the Penguins' official site.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "PIT"
     },
     "8474141": {
@@ -28,8 +28,8 @@
     },
     "8475279": {
       "injured": true,
-      "description": "Chiarot (upper body) won't play against Toronto on Tuesday, according to Michael Whitaker of The Hockey News.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "DET"
     },
     "8475690": {
@@ -160,8 +160,8 @@
     },
     "8477942": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "LAK"
     },
     "8477998": {
@@ -172,8 +172,14 @@
     },
     "8478109": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "VGK"
+    },
+    "8478397": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VGK"
     },
     "8478420": {
@@ -202,14 +208,14 @@
     },
     "8478840": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "BOS"
     },
     "8478873": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "ANA"
     },
     "8478891": {
@@ -244,8 +250,8 @@
     },
     "8479398": {
       "injured": true,
-      "description": "Girard (lower body) won't play against Buffalo on Tuesday, Michelle Crechiolo of the Penguins' official site reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "PIT"
     },
     "8479542": {
@@ -418,8 +424,8 @@
     },
     "8483468": {
       "injured": true,
-      "description": "Kulich (lower body) won't play against Pittsburgh on Tuesday, Rachel Lenzi of The Buffalo News reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "BUF"
     },
     "8483472": {
@@ -436,8 +442,8 @@
     },
     "8483510": {
       "injured": true,
-      "description": "Salomonsson (undisclosed) is not expected to be in the lineup against the Predators on Tuesday.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "WPG"
     },
     "8483546": {
@@ -458,6 +464,12 @@
       "status": "Injured Reserve",
       "team": "CHI"
     },
+    "8484166": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "CBJ"
+    },
     "8484387": {
       "injured": true,
       "description": "day-to-day",
@@ -466,8 +478,8 @@
     },
     "8484768": {
       "injured": true,
-      "description": "Parekh  (upper body) is slated to miss Tuesday's matchup against Dallas, according to Pat Steinberg of QR Calgary 770 AM.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CGY"
     },
     "8484798": {
@@ -484,8 +496,8 @@
     },
     "8484984": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "MTL"
     },
     "8484994": {
@@ -514,8 +526,8 @@
     },
     "8486103": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "SJS"
     }
   }
