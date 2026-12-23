@@ -3,9 +3,9 @@
   "teamName": "Tampa Bay Lightning",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28925/TBL-Front_2024_.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-21T15:25:34.748Z",
-  "sourceDescription": "Last Game (2026-12-20)",
-  "cachedAtUTC": "2026-12-22T20:49:16.938361+00:00",
+  "sourceUpdatedAt": "2026-12-22T23:35:13.206Z",
+  "sourceDescription": "Gabby Shirley",
+  "cachedAtUTC": "2026-12-23T01:17:44.122708+00:00",
   "forwards": [
     [
       {
@@ -41,32 +41,32 @@
     ],
     [
       {
-        "name": "Jake Guentzel",
-        "number": 59,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 2707,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2707/TBL_59_Guentzel.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Anthony Cirelli",
         "number": 71,
-        "position": "C",
-        "positionName": "Center",
+        "position": "LW",
+        "positionName": "Left Wing",
         "sourcePlayerId": 3842,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3842/TBL_71_Cirelli.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Jakob Pelletier",
-        "number": 22,
+        "name": "Sam O'Reilly",
+        "number": 23,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 36872,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Jake Guentzel",
+        "number": 59,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 28670,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28670/TBL_22__Pelletier.png",
+        "sourcePlayerId": 2707,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2707/TBL_59_Guentzel.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -115,12 +115,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sam O'Reilly",
-        "number": 23,
+        "name": "Lucas Mercuri",
+        "number": 75,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 36872,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
+        "sourcePlayerId": 32315,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32315/TBL_75__Mercuri.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

@@ -3,9 +3,9 @@
   "teamName": "Boston Bruins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29624/BOS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-22T19:30:24.034Z",
-  "sourceDescription": "Belle Fraser",
-  "cachedAtUTC": "2026-12-22T20:48:26.543830+00:00",
+  "sourceUpdatedAt": "2026-12-22T23:39:41.532Z",
+  "sourceDescription": "Russ Macias",
+  "cachedAtUTC": "2026-12-23T01:16:54.060685+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Michael DiPietro",
-      "number": 80,
+      "name": "Jeremy Swayman",
+      "number": 1,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 4771,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4771/BOS_80_DiPietro.png",
+      "sourcePlayerId": 28098,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28098/BOS_1_Swayman.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Jeremy Swayman",
-      "number": 1,
+      "name": "Michael DiPietro",
+      "number": 80,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 28098,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28098/BOS_1_Swayman.png",
+      "sourcePlayerId": 4771,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4771/BOS_80_DiPietro.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

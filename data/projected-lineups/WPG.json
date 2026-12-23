@@ -3,9 +3,9 @@
   "teamName": "Winnipeg Jets",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33298/WPG_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-22T18:00:13.858Z",
-  "sourceDescription": "Mitchell Clinton",
-  "cachedAtUTC": "2026-12-22T20:49:27.421576+00:00",
+  "sourceUpdatedAt": "2026-12-23T00:39:18.750Z",
+  "sourceDescription": "Ken Wiebe",
+  "cachedAtUTC": "2026-12-23T01:17:54.520716+00:00",
   "forwards": [
     [
       {
@@ -16,7 +16,7 @@
         "sourcePlayerId": 2483,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2483/WPG_81_Connor.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Mark Scheifele",
@@ -254,7 +254,7 @@
         "sourcePlayerId": 2483,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2483/WPG_81_Connor.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
@@ -372,7 +372,7 @@
         "sourcePlayerId": 2483,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2483/WPG_81_Connor.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Mario Ferraro",
@@ -446,16 +446,6 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 29186,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29186/WPG_35_Daws.png",
-      "injuryStatus": "dtd",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Kyle Connor",
-      "number": 81,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 2483,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2483/WPG_81_Connor.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     },

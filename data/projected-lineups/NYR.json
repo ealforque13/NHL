@@ -3,9 +3,9 @@
   "teamName": "New York Rangers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4810/NYR_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-21T15:39:03.786Z",
-  "sourceDescription": "Last Game (2026-12-20)",
-  "cachedAtUTC": "2026-12-22T20:49:02.271367+00:00",
+  "sourceUpdatedAt": "2026-12-22T23:37:20.024Z",
+  "sourceDescription": "Vince Mercogliano",
+  "cachedAtUTC": "2026-12-23T01:17:29.551444+00:00",
   "forwards": [
     [
       {
@@ -171,34 +171,34 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Scott Morrow",
-        "number": 60,
+        "name": "Sean Durzi",
+        "number": 5,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 34620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34620/NYR_60__Morrow.png",
+        "sourcePlayerId": 27104,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27104/NYR_5__Durzi.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Sean Durzi",
-        "number": 5,
+        "name": "Matthew Robertson",
+        "number": 29,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 27104,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27104/NYR_5__Durzi.png",
+        "sourcePlayerId": 29499,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29499/NYR_29__Robertson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Matthew Robertson",
-        "number": 29,
+        "name": "Scott Morrow",
+        "number": 60,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 29499,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29499/NYR_29__Robertson.png",
+        "sourcePlayerId": 34620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34620/NYR_60__Morrow.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
