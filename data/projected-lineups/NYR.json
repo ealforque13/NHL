@@ -3,9 +3,9 @@
   "teamName": "New York Rangers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4810/NYR_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-22T23:37:20.024Z",
-  "sourceDescription": "Vince Mercogliano",
-  "cachedAtUTC": "2026-12-23T15:44:30.538166+00:00",
+  "sourceUpdatedAt": "2026-12-23T18:32:04.217Z",
+  "sourceDescription": "Last Game (2026-12-22)",
+  "cachedAtUTC": "2026-12-23T21:17:22.367655+00:00",
   "forwards": [
     [
       {
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sean Durzi",
-        "number": 5,
+        "name": "Scott Morrow",
+        "number": 60,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 27104,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27104/NYR_5__Durzi.png",
+        "sourcePlayerId": 34620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34620/NYR_60__Morrow.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Scott Morrow",
-        "number": 60,
+        "name": "Sean Durzi",
+        "number": 5,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 34620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34620/NYR_60__Morrow.png",
+        "sourcePlayerId": 27104,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27104/NYR_5__Durzi.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

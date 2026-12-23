@@ -3,9 +3,9 @@
   "teamName": "Los Angeles Kings",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-23T00:45:10.937Z",
-  "sourceDescription": "Zach Dooley",
-  "cachedAtUTC": "2026-12-23T15:44:18.078701+00:00",
+  "sourceUpdatedAt": "2026-12-23T18:49:10.999Z",
+  "sourceDescription": "Last Game (2026-12-22)",
+  "cachedAtUTC": "2026-12-23T21:17:09.814921+00:00",
   "forwards": [
     [
       {
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Corey Perry",
-        "number": 90,
+        "name": "Joel Armia",
+        "number": 40,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 36,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36/LAK_90__Perry.png",
+        "sourcePlayerId": 1952,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1952/LAK_40_Armia.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Joel Armia",
-        "number": 40,
+        "name": "Corey Perry",
+        "number": 90,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1952,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1952/LAK_40_Armia.png",
+        "sourcePlayerId": 36,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36/LAK_90__Perry.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
