@@ -3,18 +3,18 @@
   "teamName": "San Jose Sharks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35083/SJS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-20T02:43:30.355Z",
-  "sourceDescription": "Sheng Peng",
-  "cachedAtUTC": "2026-12-23T01:17:39.946781+00:00",
+  "sourceUpdatedAt": "2026-12-23T05:18:06.908Z",
+  "sourceDescription": "San Jose Sharks",
+  "cachedAtUTC": "2026-12-23T07:49:20.359868+00:00",
   "forwards": [
     [
       {
-        "name": "Ivar Stenberg",
-        "number": 41,
+        "name": "Collin Graf",
+        "number": 51,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 38939,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38939/SJS_41__Stenberg.png",
+        "sourcePlayerId": 38105,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38105/SJS_51__Graf.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Collin Graf",
-        "number": 51,
+        "name": "Kiefer Sherwood",
+        "number": 44,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38105,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38105/SJS_51__Graf.png",
+        "sourcePlayerId": 4675,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4675/SJS_44__Sherwood.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -90,15 +90,15 @@
         "sourcePlayerId": 37508,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37508/SJS_77_Misa.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
-        "name": "Kiefer Sherwood",
-        "number": 44,
+        "name": "Cameron Lund",
+        "number": 46,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4675,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4675/SJS_44__Sherwood.png",
+        "sourcePlayerId": 33773,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33773/SJS_46_Lund.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Cameron Lund",
-        "number": 46,
+        "name": "Adam Gaudette",
+        "number": 81,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 33773,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33773/SJS_46_Lund.png",
+        "sourcePlayerId": 4646,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4646/SJS_81_Gaudette.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -207,14 +207,14 @@
   "powerPlay": [
     [
       {
-        "name": "Ivar Stenberg",
-        "number": 41,
+        "name": "Michael Misa",
+        "number": 77,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 38939,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38939/SJS_41__Stenberg.png",
+        "sourcePlayerId": 37508,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37508/SJS_77_Misa.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Alexander Wennberg",
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Michael Misa",
-        "number": 77,
+        "name": "Adam Gaudette",
+        "number": 81,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 37508,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37508/SJS_77_Misa.png",
+        "sourcePlayerId": 4646,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4646/SJS_81_Gaudette.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -447,6 +447,26 @@
       "sourcePlayerId": 33018,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33018/SJS_30__Askarov.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Ivar Stenberg",
+      "number": 41,
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
+      "sourcePlayerId": 38939,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38939/SJS_41__Stenberg.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Michael Misa",
+      "number": 77,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 37508,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37508/SJS_77_Misa.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

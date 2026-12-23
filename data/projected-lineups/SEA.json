@@ -3,9 +3,9 @@
   "teamName": "Seattle Kraken",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31585/SEA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-21T15:43:55.841Z",
-  "sourceDescription": "Last Game (2026-12-20)",
-  "cachedAtUTC": "2026-12-23T01:17:37.872120+00:00",
+  "sourceUpdatedAt": "2026-12-23T05:18:58.070Z",
+  "sourceDescription": "Seattle Kraken",
+  "cachedAtUTC": "2026-12-23T07:49:18.137526+00:00",
   "forwards": [
     [
       {
@@ -156,7 +156,7 @@
         "sourcePlayerId": 32988,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32988/SEA_41_Evans.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -382,7 +382,7 @@
         "sourcePlayerId": 32988,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32988/SEA_41_Evans.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Brandon Montour",
@@ -437,6 +437,16 @@
       "sourcePlayerId": 31226,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31226/SEA_11__Samoskevich.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Ryker Evans",
+      "number": 41,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 32988,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32988/SEA_41_Evans.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

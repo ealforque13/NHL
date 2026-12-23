@@ -3,9 +3,9 @@
   "teamName": "Vegas Golden Knights",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-22T15:19:48.746Z",
-  "sourceDescription": "Last Game (2026-12-21)",
-  "cachedAtUTC": "2026-12-23T01:17:52.445605+00:00",
+  "sourceUpdatedAt": "2026-12-23T02:44:09.332Z",
+  "sourceDescription": "Danny Webster",
+  "cachedAtUTC": "2026-12-23T07:49:33.618944+00:00",
   "forwards": [
     [
       {
@@ -161,28 +161,6 @@
     ],
     [
       {
-        "name": "Parker Wotherspoon",
-        "number": 29,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 3836,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3836/VGK_29__Wotherspoon.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Rasmus Andersson",
-        "number": 4,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 2762,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2762/VGK_4__Andersson.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Jeremy Lauzon",
         "number": 3,
         "position": "LD",
@@ -199,6 +177,28 @@
         "positionName": "Right Defense",
         "sourcePlayerId": 2473,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2473/VGK_15_Hanifin.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Parker Wotherspoon",
+        "number": 29,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 3836,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3836/VGK_29__Wotherspoon.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Dylan Coghlan",
+        "number": 52,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 4601,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4601/VGK_52__Coghlan.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Rasmus Andersson",
-        "number": 4,
+        "name": "Noah Hanifin",
+        "number": 15,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2762,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2762/VGK_4__Andersson.png",
+        "sourcePlayerId": 2473,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2473/VGK_15_Hanifin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Rasmus Andersson",
-        "number": 4,
+        "name": "Noah Hanifin",
+        "number": 15,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2762,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2762/VGK_4__Andersson.png",
+        "sourcePlayerId": 2473,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2473/VGK_15_Hanifin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -436,6 +436,16 @@
       "positionName": "Injured Reserve 2",
       "sourcePlayerId": 4718,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4718/VGK_95_Olofsson.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Rasmus Andersson",
+      "number": 4,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 2762,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2762/VGK_4__Andersson.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
