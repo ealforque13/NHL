@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:55:31.029206+00:00",
+  "updatedAt": "2026-12-23T05:47:07.583894+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
@@ -172,8 +172,8 @@
     },
     "8478109": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "VGK"
     },
     "8478420": {
@@ -278,6 +278,12 @@
       "status": "Injured Reserve",
       "team": "PHI"
     },
+    "8480027": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "DAL"
+    },
     "8480078": {
       "injured": true,
       "description": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
@@ -338,6 +344,12 @@
       "status": "Injured Reserve",
       "team": "CHI"
     },
+    "8481716": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "CBJ"
+    },
     "8482070": {
       "injured": true,
       "description": "Chaffee (lower body) will miss 1-2 weeks, the Islanders announced Sunday.",
@@ -385,6 +397,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "CGY"
+    },
+    "8482858": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "SEA"
     },
     "8482929": {
       "injured": true,
@@ -476,6 +494,12 @@
       "status": "Injured Reserve",
       "team": "SJS"
     },
+    "8485402": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "SJS"
+    },
     "8485512": {
       "injured": true,
       "description": "ir",
@@ -487,6 +511,12 @@
       "description": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday.",
       "status": "Injured Reserve",
       "team": "NYR"
+    },
+    "8486103": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "SJS"
     }
   }
 }
