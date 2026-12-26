@@ -3,9 +3,9 @@
   "teamName": "Tampa Bay Lightning",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28925/TBL-Front_2024_.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-26T15:38:32.047Z",
-  "sourceDescription": "Gabby Shirley",
-  "cachedAtUTC": "2026-12-26T19:41:16.845849+00:00",
+  "sourceUpdatedAt": "2026-12-26T22:39:08.241Z",
+  "sourceDescription": "Eduardo Encina",
+  "cachedAtUTC": "2026-12-26T23:37:30.313912+00:00",
   "forwards": [
     [
       {
@@ -48,7 +48,7 @@
         "sourcePlayerId": 27046,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27046/TBL_38_Hagel.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Anthony Cirelli",
@@ -244,7 +244,7 @@
         "sourcePlayerId": 27046,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27046/TBL_38_Hagel.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "John Carlson",
@@ -365,12 +365,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jake Guentzel",
-        "number": 59,
+        "name": "Brandon Hagel",
+        "number": 38,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2707,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2707/TBL_59_Guentzel.png",
+        "sourcePlayerId": 27046,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27046/TBL_38_Hagel.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -419,16 +419,6 @@
     }
   ],
   "injuries": [
-    {
-      "name": "Brandon Hagel",
-      "number": 38,
-      "position": "IR1",
-      "positionName": "Injured Reserve 1",
-      "sourcePlayerId": 27046,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27046/TBL_38_Hagel.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
     {
       "name": "Emil Lilleberg",
       "number": null,
