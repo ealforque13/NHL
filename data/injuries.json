@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:43:12.413701+00:00",
+  "updatedAt": "2026-12-26T05:36:40.460645+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
@@ -277,6 +277,12 @@
       "description": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic.",
       "status": "Injured Reserve",
       "team": "NYR"
+    },
+    "8480014": {
+      "injured": true,
+      "description": "ir",
+      "status": "Injured Reserve",
+      "team": "WPG"
     },
     "8480015": {
       "injured": true,
