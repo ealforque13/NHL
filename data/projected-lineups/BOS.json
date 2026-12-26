@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-23T18:27:44.964Z",
   "sourceDescription": "Last Game (2026-12-22)",
-  "cachedAtUTC": "2026-12-26T08:32:56.596870+00:00",
+  "cachedAtUTC": "2026-12-26T15:14:41.937672+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Jeremy Swayman",
-      "number": 1,
+      "name": "Michael DiPietro",
+      "number": 80,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 28098,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28098/BOS_1_Swayman.png",
+      "sourcePlayerId": 4771,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4771/BOS_80_DiPietro.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Michael DiPietro",
-      "number": 80,
+      "name": "Jeremy Swayman",
+      "number": 1,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 4771,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4771/BOS_80_DiPietro.png",
+      "sourcePlayerId": 28098,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28098/BOS_1_Swayman.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
