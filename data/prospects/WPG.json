@@ -1,6 +1,6 @@
 {
   "team": "WPG",
-  "updatedAt": "2026-12-25T17:15:10.159761+00:00",
+  "updatedAt": "2026-12-26T16:27:19.732919+00:00",
   "players": [
     {
       "id": 8476392,
@@ -163,11 +163,27 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8479393,
+      "name": "Noah Gregor",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8479393.png",
+      "number": 73,
+      "organizationGroup": "NHL"
+    },
+    {
       "id": 8479973,
       "name": "Stuart Skinner",
       "position": "G",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8479973.png",
       "number": 74,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8482459,
+      "name": "Tyrel Bauer",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482459.png",
+      "number": 77,
       "organizationGroup": "NHL"
     },
     {
@@ -334,15 +350,6 @@
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8485070.png",
       "number": 76,
       "organizationGroup": "Prospects"
-    },
-    {
-      "id": 8482459,
-      "name": "Tyrel Bauer",
-      "position": "D",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482459.png",
-      "number": 77,
-      "organizationGroup": "Prospects",
-      "currentClub": "Winnipeg Jets"
     },
     {
       "id": 8484204,

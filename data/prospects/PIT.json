@@ -1,6 +1,6 @@
 {
   "team": "PIT",
-  "updatedAt": "2026-12-25T17:15:05.487543+00:00",
+  "updatedAt": "2026-12-26T16:27:07.444624+00:00",
   "players": [
     {
       "id": 8481668,
@@ -64,6 +64,14 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8480980.png",
       "number": 19,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8481019,
+      "name": "David Gustafsson",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8481019.png",
+      "number": 13,
       "organizationGroup": "NHL"
     },
     {
@@ -217,15 +225,6 @@
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482758.png",
       "number": 41,
       "organizationGroup": "NHL"
-    },
-    {
-      "id": 8481019,
-      "name": "David Gustafsson",
-      "position": "C",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8481019.png",
-      "number": 13,
-      "organizationGroup": "AHL",
-      "currentClub": "Wilkes-Barre/Scranton Penguins"
     },
     {
       "id": 8484525,
