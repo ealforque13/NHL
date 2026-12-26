@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:49:11.653161+00:00",
+  "updatedAt": "2026-12-26T21:38:37.588507+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
@@ -7,12 +7,6 @@
       "description": "day-to-day",
       "status": "Day-To-Day",
       "team": "PIT"
-    },
-    "8474141": {
-      "injured": true,
-      "description": "Kane (lower body) is doubtful for Sunday's matchup against Ottawa, per Ben Pope of the Chicago Sun-Times.",
-      "status": "Injured Reserve",
-      "team": "CHI"
     },
     "8475151": {
       "injured": true,
@@ -32,12 +26,6 @@
       "status": "Day-To-Day",
       "team": "DET"
     },
-    "8475690": {
-      "injured": true,
-      "description": "Tanev (lower body) is day-to-day, according to Mark Masters of TSN on Saturday.",
-      "status": "Injured Reserve",
-      "team": "TOR"
-    },
     "8475722": {
       "injured": true,
       "description": "ir",
@@ -52,7 +40,7 @@
     },
     "8475794": {
       "injured": true,
-      "description": "Seguin (lower body) is expected to miss several weeks, Stars radio analyst Bruce LeVine reports Tuesday.",
+      "description": "Seguin (lower body) might be able to return in 10-14 days, per Stars radio analyst Bruce LeVine on Saturday.",
       "status": "Injured Reserve",
       "team": "DAL"
     },
@@ -158,12 +146,6 @@
       "status": "Injured Reserve",
       "team": "PIT"
     },
-    "8477942": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "LAK"
-    },
     "8477998": {
       "injured": true,
       "description": "ir",
@@ -184,7 +166,7 @@
     },
     "8478420": {
       "injured": true,
-      "description": "ir",
+      "description": "Rantanen (hand) had surgery and will miss the next 4-6 weeks, per Stars radio analyst Bruce LeVine on Saturday.",
       "status": "Injured Reserve",
       "team": "DAL"
     },
@@ -208,8 +190,8 @@
     },
     "8478840": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Borgen (undisclosed) won't play Saturday against the Islanders or Sunday against the Devils, according to Russ Macias of The Hockey News.",
+      "status": "Out",
       "team": "BOS"
     },
     "8478873": {
@@ -248,17 +230,17 @@
       "status": "Injured Reserve",
       "team": "EDM"
     },
+    "8479385": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "WSH"
+    },
     "8479398": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "PIT"
-    },
-    "8479542": {
-      "injured": true,
-      "description": "Hagel (lower body) is hoping to play against the Panthers on Saturday, Erik Erlendsson of LightningInsider.com reports.",
+      "description": "ir",
       "status": "Injured Reserve",
-      "team": "TBL"
+      "team": "PIT"
     },
     "8479619": {
       "injured": true,
@@ -271,6 +253,12 @@
       "description": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
       "status": "Injured Reserve",
       "team": "FLA"
+    },
+    "8479996": {
+      "injured": true,
+      "description": "Glass (upper body) won't play against Buffalo on Saturday and is unlikely to return against Boston on Sunday, per Amanda Stein of the Devils' official site.",
+      "status": "Out",
+      "team": "NJD"
     },
     "8480009": {
       "injured": true,
@@ -292,8 +280,8 @@
     },
     "8480027": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Robertson (lower body) is expected to miss at least the next few weeks, Stars radio analyst Bruce LeVine reports Saturday.",
+      "status": "Out",
       "team": "DAL"
     },
     "8480078": {
@@ -337,6 +325,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "NYI"
+    },
+    "8481043": {
+      "injured": true,
+      "description": "Koepke (illness) is expected to miss Saturday's game against Minnesota, per Mitchell Clinton of the Jets' official site.",
+      "status": "Out",
+      "team": "WPG"
     },
     "8481186": {
       "injured": true,
@@ -430,8 +424,8 @@
     },
     "8483468": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Kulich (lower body) won't play against New Jersey on Saturday, per Rachel Lenzi of The Buffalo News.",
+      "status": "Out",
       "team": "BUF"
     },
     "8483472": {
@@ -445,12 +439,6 @@
       "description": "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday.",
       "status": "Injured Reserve",
       "team": "BUF"
-    },
-    "8483510": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "WPG"
     },
     "8483546": {
       "injured": true,
@@ -472,20 +460,14 @@
     },
     "8484166": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "CBJ"
-    },
-    "8484387": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "PHI"
     },
     "8484768": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Parekh (upper body) won't play against Vancouver on Saturday, Pat Steinberg of QR Calgary 770 AM reports.",
+      "status": "Out",
       "team": "CGY"
     },
     "8484798": {
@@ -502,8 +484,8 @@
     },
     "8484984": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "MTL"
     },
     "8484994": {
@@ -514,8 +496,8 @@
     },
     "8485402": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "SJS"
     },
     "8485512": {
@@ -529,12 +511,6 @@
       "description": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday.",
       "status": "Injured Reserve",
       "team": "NYR"
-    },
-    "8486103": {
-      "injured": true,
-      "description": "Stenberg (lower body) is not expected to miss much more time, Sheng Peng of San Jose Hockey Now reports Wednesday.",
-      "status": "Day-To-Day",
-      "team": "SJS"
     }
   }
 }
