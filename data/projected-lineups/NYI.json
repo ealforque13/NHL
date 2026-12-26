@@ -3,9 +3,9 @@
   "teamName": "New York Islanders",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38871/NYI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-23T18:28:40.183Z",
-  "sourceDescription": "Last Game (2026-12-22)",
-  "cachedAtUTC": "2026-12-26T15:15:15.599606+00:00",
+  "sourceUpdatedAt": "2026-12-26T16:49:14.035Z",
+  "sourceDescription": "Russ Macias",
+  "cachedAtUTC": "2026-12-26T19:41:00.181690+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pierre Engvall",
-        "number": 18,
+        "name": "Tony DeAngelo",
+        "number": 77,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4744,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4744/NYI_18_Engvall.png",
+        "sourcePlayerId": 2664,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2664/NYI_77_DeAngelo.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matthew Schaefer",
-        "number": 48,
+        "name": "Tony DeAngelo",
+        "number": 77,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 38474,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38474/NYI_48_Schaefer.png",
+        "sourcePlayerId": 2664,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2664/NYI_77_DeAngelo.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -365,12 +365,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pierre Engvall",
-        "number": 18,
+        "name": "Emil Heineman",
+        "number": 51,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 4744,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4744/NYI_18_Engvall.png",
+        "sourcePlayerId": 33094,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33094/NYI_51_Heineman.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

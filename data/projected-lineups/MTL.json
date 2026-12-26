@@ -3,9 +3,9 @@
   "teamName": "Montreal Canadiens",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-23T18:36:46.921Z",
-  "sourceDescription": "Last Game (2026-12-22)",
-  "cachedAtUTC": "2026-12-26T15:15:09.267069+00:00",
+  "sourceUpdatedAt": "2026-12-26T16:48:27.093Z",
+  "sourceDescription": "Eric Engels",
+  "cachedAtUTC": "2026-12-26T19:40:53.937762+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Owen Beck",
-        "number": null,
+        "name": "Alexandre Texier",
+        "number": 85,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 33212,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33212/MTL_62_Beck_2_.png",
+        "sourcePlayerId": 4759,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4759/MTL_85__Texier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

@@ -3,9 +3,9 @@
   "teamName": "Tampa Bay Lightning",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28925/TBL-Front_2024_.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-23T18:26:34.794Z",
-  "sourceDescription": "Last Game (2026-12-22)",
-  "cachedAtUTC": "2026-12-26T15:15:32.456975+00:00",
+  "sourceUpdatedAt": "2026-12-26T15:38:32.047Z",
+  "sourceDescription": "Gabby Shirley",
+  "cachedAtUTC": "2026-12-26T19:41:16.845849+00:00",
   "forwards": [
     [
       {
@@ -41,22 +41,22 @@
     ],
     [
       {
-        "name": "Anthony Cirelli",
-        "number": 71,
+        "name": "Brandon Hagel",
+        "number": 38,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 3842,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3842/TBL_71_Cirelli.png",
+        "sourcePlayerId": 27046,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27046/TBL_38_Hagel.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
-        "name": "Sam O'Reilly",
-        "number": 23,
+        "name": "Anthony Cirelli",
+        "number": 71,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 36872,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
+        "sourcePlayerId": 3842,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3842/TBL_71_Cirelli.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -115,12 +115,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Lucas Mercuri",
-        "number": 75,
+        "name": "Sam O'Reilly",
+        "number": 23,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 32315,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32315/TBL_75__Mercuri.png",
+        "sourcePlayerId": 36872,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36872/TBL_23_O_Reilly.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -237,22 +237,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "John Carlson",
-        "number": 74,
+        "name": "Brandon Hagel",
+        "number": 38,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 1507,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1507/TBL_74__Carlson.png",
+        "sourcePlayerId": 27046,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27046/TBL_38_Hagel.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
-        "name": "Charle-Edouard D'Astous",
-        "number": 51,
+        "name": "John Carlson",
+        "number": 74,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 26500,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26500/TBL_51__D_Astous.png",
+        "sourcePlayerId": 1507,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1507/TBL_74__Carlson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Victor Hedman",
-        "number": 77,
+        "name": "Charle-Edouard D'Astous",
+        "number": 51,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 1369,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1369/TBL_77_Hedman.png",
+        "sourcePlayerId": 26500,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26500/TBL_51__D_Astous.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

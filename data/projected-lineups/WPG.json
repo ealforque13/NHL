@@ -3,9 +3,9 @@
   "teamName": "Winnipeg Jets",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33298/WPG_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-23T18:40:50.999Z",
-  "sourceDescription": "Last Game (2026-12-22)",
-  "cachedAtUTC": "2026-12-26T15:15:42.943808+00:00",
+  "sourceUpdatedAt": "2026-12-26T18:04:44.356Z",
+  "sourceDescription": "Mitchell Clinton",
+  "cachedAtUTC": "2026-12-26T19:41:27.386949+00:00",
   "forwards": [
     [
       {
@@ -61,24 +61,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Gabriel Vilardi",
-        "number": 13,
+        "name": "Dawson Mercer",
+        "number": 19,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2783,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2783/WPG_13_Vilardi.png",
+        "sourcePlayerId": 29327,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29327/WPG_19__Mercer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Alex Iafallo",
-        "number": 9,
+        "name": "Isak Rosen",
+        "number": 63,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2888,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2888/WPG_9_Iafallo.png",
+        "sourcePlayerId": 34670,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34670/WPG_27_Rosen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dawson Mercer",
-        "number": 19,
+        "name": "Alex Iafallo",
+        "number": 9,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29327,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29327/WPG_19__Mercer.png",
+        "sourcePlayerId": 2888,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2888/WPG_9_Iafallo.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Cole Koepke",
-        "number": 45,
+        "name": "Noah Gregor",
+        "number": 18,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29652,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29652/WPG_45_Koepke.png",
+        "sourcePlayerId": 4705,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4705/WPG_73__Gregor.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Isak Rosen",
-        "number": 63,
+        "name": "Tyrel Bauer",
+        "number": 77,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34670,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34670/WPG_27_Rosen.png",
+        "sourcePlayerId": 29948,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29948/WPG_77__Bauer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -149,12 +149,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mario Ferraro",
-        "number": 38,
+        "name": "Elias Salomonsson",
+        "number": 57,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 27666,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27666/WPG_38__Ferraro.png",
+        "sourcePlayerId": 36380,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36380/WPG_57__Salomonsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Haydn Fleury",
-        "number": 24,
+        "name": "Mario Ferraro",
+        "number": 38,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2369,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2369/WPG_24_Fleury.png",
+        "sourcePlayerId": 27666,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27666/WPG_38__Ferraro.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Gabriel Vilardi",
-        "number": 13,
+        "name": "Viggo Björck",
+        "number": 61,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2783,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2783/WPG_13_Vilardi.png",
+        "sourcePlayerId": 38960,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38960/WPG_61__Bjorck.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Viggo Björck",
-        "number": 61,
+        "name": "Isak Rosen",
+        "number": 63,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 38960,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38960/WPG_61__Bjorck.png",
+        "sourcePlayerId": 34670,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34670/WPG_27_Rosen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -430,6 +430,16 @@
       "gameTimeDecision": false
     },
     {
+      "name": "Gabriel Vilardi",
+      "number": 13,
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 2783,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2783/WPG_13_Vilardi.png",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
       "name": "Dylan DeMelo",
       "number": 2,
       "position": "IR3",
@@ -446,17 +456,7 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 29186,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29186/WPG_35_Daws.png",
-      "injuryStatus": "dtd",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Elias Salomonsson",
-      "number": 57,
-      "position": "IR6",
-      "positionName": "Injured Reserve 6",
-      "sourcePlayerId": 36380,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36380/WPG_57__Salomonsson.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     }
   ]

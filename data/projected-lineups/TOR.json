@@ -3,9 +3,9 @@
   "teamName": "Toronto Maple Leafs",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25263/TOR_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-23T18:38:30.442Z",
-  "sourceDescription": "Last Game (2026-12-22)",
-  "cachedAtUTC": "2026-12-26T15:15:34.548451+00:00",
+  "sourceUpdatedAt": "2026-12-26T18:23:39.913Z",
+  "sourceDescription": "David Alter",
+  "cachedAtUTC": "2026-12-26T19:41:18.949976+00:00",
   "forwards": [
     [
       {
@@ -61,24 +61,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Easton Cowan",
-        "number": 53,
+        "name": "Gavin McKenna",
+        "number": 92,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 35106,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35106/TOR_53__Cowan.png",
+        "sourcePlayerId": 37717,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37717/TOR_92_McKenna.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Gavin McKenna",
-        "number": 92,
+        "name": "Easton Cowan",
+        "number": 53,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 37717,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37717/TOR_92_McKenna.png",
+        "sourcePlayerId": 35106,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35106/TOR_53__Cowan.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Dakota Mermis",
-        "number": 36,
+        "name": "Chris Tanev",
+        "number": 8,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2914,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2914/TOR_36_Mermis.png",
+        "sourcePlayerId": 1494,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1494/TOR_8_Tanev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -375,12 +375,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dakota Mermis",
-        "number": 36,
+        "name": "Chris Tanev",
+        "number": 8,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2914,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2914/TOR_36_Mermis.png",
+        "sourcePlayerId": 1494,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1494/TOR_8_Tanev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -436,16 +436,6 @@
       "positionName": "Injured Reserve 2",
       "sourcePlayerId": 2131,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2131/TOR_11_Domi.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Chris Tanev",
-      "number": 8,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 1494,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1494/TOR_8_Tanev.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     },

@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36299/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-23T18:35:18.607Z",
-  "sourceDescription": "Last Game (2026-12-22)",
-  "cachedAtUTC": "2026-12-26T15:15:24.041837+00:00",
+  "sourceUpdatedAt": "2026-12-26T16:50:37.150Z",
+  "sourceDescription": "@PensInsideScoop",
+  "cachedAtUTC": "2026-12-26T19:41:08.525702+00:00",
   "forwards": [
     [
       {
@@ -161,28 +161,6 @@
     ],
     [
       {
-        "name": "Declan Carlile",
-        "number": 72,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 30124,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30124/PIT_72__Carlile.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Kris Letang",
-        "number": 58,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 1233,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1233/PIT_58_Letang.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Nick Blankenburg",
         "number": 3,
         "position": "LD",
@@ -199,6 +177,28 @@
         "positionName": "Right Defense",
         "sourcePlayerId": 28524,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28524/PIT_6__Korczak.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Declan Carlile",
+        "number": 72,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 30124,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30124/PIT_72__Carlile.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Kris Letang",
+        "number": 58,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 1233,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1233/PIT_58_Letang.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

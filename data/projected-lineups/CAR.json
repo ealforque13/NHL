@@ -3,9 +3,9 @@
   "teamName": "Carolina Hurricanes",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-22T15:19:08.856Z",
-  "sourceDescription": "Last Game (2026-12-21)",
-  "cachedAtUTC": "2026-12-26T15:14:46.138914+00:00",
+  "sourceUpdatedAt": "2026-12-26T15:39:54.184Z",
+  "sourceDescription": "Walt Ruff",
+  "cachedAtUTC": "2026-12-26T19:40:30.803602+00:00",
   "forwards": [
     [
       {
@@ -279,10 +279,20 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nikolaj Ehlers",
-        "number": 27,
+        "name": "Logan Stankoven",
+        "number": 22,
         "position": "SK3",
         "positionName": "Skater 3",
+        "sourcePlayerId": 34617,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34617/CAR_22_Stankoven.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Nikolaj Ehlers",
+        "number": 27,
+        "position": "SK4",
+        "positionName": "Skater 4",
         "sourcePlayerId": 2370,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2370/CAR_27_Ehlers.png",
         "injuryStatus": null,
@@ -291,20 +301,10 @@
       {
         "name": "Alexander Nikishin",
         "number": 21,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 32897,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32897/CAR_21_Nikishin.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Logan Stankoven",
-        "number": 22,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 34617,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34617/CAR_22_Stankoven.png",
+        "sourcePlayerId": 32897,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32897/CAR_21_Nikishin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

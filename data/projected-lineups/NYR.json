@@ -3,9 +3,9 @@
   "teamName": "New York Rangers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4810/NYR_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-23T18:32:04.217Z",
-  "sourceDescription": "Last Game (2026-12-22)",
-  "cachedAtUTC": "2026-12-26T15:15:17.693937+00:00",
+  "sourceUpdatedAt": "2026-12-26T16:48:03.892Z",
+  "sourceDescription": "Colin Stephenson",
+  "cachedAtUTC": "2026-12-26T19:41:02.284746+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Max Sasson",
-        "number": 63,
+        "name": "Jaroslav Chmelar",
+        "number": 49,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30007,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30007/NYR_63__Sasson.png",
+        "sourcePlayerId": 34742,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34742/NYR_49_Chmelar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jaroslav Chmelar",
-        "number": 49,
+        "name": "Matt Rempe",
+        "number": 73,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34742,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34742/NYR_49_Chmelar.png",
+        "sourcePlayerId": 32523,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32523/NYR_73_Rempe.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

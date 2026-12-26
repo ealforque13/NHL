@@ -3,9 +3,9 @@
   "teamName": "Vancouver Canucks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28385/VAN_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-22T15:18:09.862Z",
-  "sourceDescription": "Last Game (2026-12-21)",
-  "cachedAtUTC": "2026-12-26T15:15:38.730683+00:00",
+  "sourceUpdatedAt": "2026-12-26T18:37:24.727Z",
+  "sourceDescription": "Thomas Drance",
+  "cachedAtUTC": "2026-12-26T19:41:23.131620+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Brendan Gallagher",
-        "number": 11,
+        "name": "Jonathan Lekkerimaki",
+        "number": 88,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1791,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1791/VAN_7__Gallagher.png",
+        "sourcePlayerId": 36365,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36365/VAN_88__Lekkerimaki.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jonathan Lekkerimaki",
-        "number": 88,
+        "name": "Brendan Gallagher",
+        "number": 11,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 36365,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36365/VAN_88__Lekkerimaki.png",
+        "sourcePlayerId": 1791,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1791/VAN_7__Gallagher.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Cole Reinhardt",
-        "number": 29,
+        "name": "Arshdeep Bains",
+        "number": null,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 28385,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28385/VAN_29__Reinhardt.png",
+        "sourcePlayerId": 28969,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28969/VAN_13__Bains.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Luke Schenn",
-        "number": 2,
+        "name": "Tom Willander",
+        "number": 5,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 1442,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1442/VAN_2__Schenn.png",
+        "sourcePlayerId": 38455,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38455/VAN_5__Willander.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tom Willander",
-        "number": 5,
+        "name": "Luke Schenn",
+        "number": 2,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 38455,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38455/VAN_5__Willander.png",
+        "sourcePlayerId": 1442,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1442/VAN_2__Schenn.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Brendan Gallagher",
-        "number": 11,
+        "name": "Paul Cotter",
+        "number": 47,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 1791,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1791/VAN_7__Gallagher.png",
+        "sourcePlayerId": 27620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Paul Cotter",
-        "number": 47,
+        "name": "Tom Willander",
+        "number": 5,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 27620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
+        "sourcePlayerId": 38455,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38455/VAN_5__Willander.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

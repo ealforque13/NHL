@@ -3,9 +3,9 @@
   "teamName": "Calgary Flames",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2716/CGY_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-23T18:42:34.376Z",
-  "sourceDescription": "Last Game (2026-12-22)",
-  "cachedAtUTC": "2026-12-26T15:14:50.324797+00:00",
+  "sourceUpdatedAt": "2026-12-26T18:28:35.668Z",
+  "sourceDescription": "Pat Steinberg",
+  "cachedAtUTC": "2026-12-26T19:40:35.018220+00:00",
   "forwards": [
     [
       {
@@ -149,12 +149,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Zach Whitecloud",
-        "number": 28,
+        "name": "Simon Nemec",
+        "number": 71,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 4658,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4658/CGY_28__Whitecloud.png",
+        "sourcePlayerId": 35669,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35669/CGY_71_Nemec.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Simon Nemec",
-        "number": 71,
+        "name": "Zach Whitecloud",
+        "number": 28,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 35669,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35669/CGY_71_Nemec.png",
+        "sourcePlayerId": 4658,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4658/CGY_28__Whitecloud.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
