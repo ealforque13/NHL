@@ -6709,6 +6709,7 @@ html.theme-light #parlay #pb-sgp-game{background:white;color:#111}
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="points">Points</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="shots">Shots</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="10x">10x</button>
+      <button type="button" role="tab" aria-selected="false" data-parlay-filter="100x">100x</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="create">Create</button>
       
     </div>
@@ -9588,6 +9589,11 @@ document.addEventListener('DOMContentLoaded', function () {
  const pbStrategies=["probability","balanced"];
  let pbStrategy=pbRead("strategy",pbStrategies,"probability");
  let pbLegCount=Number(pbRead('legs',['3','4','5','6','7'],'3'));
+ let pb100LegCount=Number(pbRead('100x-legs',['3','4','5','6','7'],'3'));
+ let pb100Strategy=pbRead('100x-strategy',pbStrategies,'probability');
+ const pbFixedTargets={'10x':[10,11],'100x':[100,110]};
+ const pbIsFixed=m=>Object.hasOwn(pbFixedTargets,m);
+ const pbLegsFor=m=>m==='100x'?pb100LegCount:pbLegCount;
  let pbView=pbRead('view',['tiles','rows'],'tiles'), pbExpanded=false, pbRankKey='';
  function pbPlayerRow(r,g,m,line,date,feed,ranked=false){
    const money=m==='moneyline';
@@ -9608,7 +9614,7 @@ document.addEventListener('DOMContentLoaded', function () {
      return `<article class="pb-game"><header class="pb-game-header"><strong>${safe(g.away)} @ ${safe(g.home)}</strong>${g.live?'<span class="pb-live">● LIVE</span>':`<small>${safe(boardGameTime(g,feed,date))}</small>`}</header>${Array.from({length:count},(_,i)=>{const r=picks[i];if(!r)return '<div class="pb-card pb-empty">—</div>';return pbPlayerRow(r,g,m,line,date,feed);}).join('')}</article>`;
    }).join('')}</div>`;
  }
- function drawTenX(games,data,date,feed,legCount=pbLegCount,target=10,upper=11,sgp=false){
+ async function drawTenX(games,data,date,feed,legCount=pbLegCount,target=10,upper=11,sgp=false,strategy=pbStrategy,bucketScale=400,ticket=null){
    const board=byId('parlay-board');
    const groups=games.map(g=>{
      const picks=[];
@@ -9644,32 +9650,52 @@ document.addEventListener('DOMContentLoaded', function () {
    // Balanced score penalizes the weakest leg.
    const score=(x,mode)=>mode==='balanced'?x.rate*Math.sqrt(x.weakest??1):x.rate;
    const compare=(mode)=>(a,b)=>score(b,mode)-score(a,mode)||b.rate-a.rate||a.odds-b.odds;
-   const keep=(map,x)=>{
-     const key=Math.round(Math.log(x.odds)*400);
-     const list=map.get(key)||[];
-     list.push(x);list.sort(compare(pbStrategy));
+   const rank=compare(strategy);
+   // Use slightly wider logarithmic price buckets for the 100x search; all final
+   // combinations still have to fall within the exact target range.
+   const balanced=strategy==='balanced';
+   const samePenalty=[1,.95,Math.pow(.95,2),Math.pow(.95,3),Math.pow(.95,4),Math.pow(.95,5),Math.pow(.95,6)];
+   const keep=(map,state,leg,odds,rate,weakest)=>{
+     const key=Math.round(Math.log(odds)*bucketScale);
+     const list=map.get(key);
+     const rankScore=balanced?rate*Math.sqrt(weakest):rate;
+     if(list?.length===6){
+       const worst=list[5];
+       if(rankScore<worst.rankScore||(rankScore===worst.rankScore&&(rate<worst.rate||(rate===worst.rate&&odds>=worst.odds))))return;
+     }
+     // Only allocate a new legs array for candidates that survive the beam.
+     const x={odds,rate,weakest,rankScore,legs:[...state.legs,leg]};
+     if(!list){map.set(key,[x]);return;}
+     let i=list.length;
+     while(i>0&&rank(x,list[i-1])<0)i--;
+     list.splice(i,0,x);
      if(list.length>6)list.length=6;
-     map.set(key,list);
    };
+   let lastYield=ticket!==null?performance.now():0;
    for(const group of players.values()){
+     // The larger fixed-target search yields periodically so controls stay responsive.
+     if(ticket!==null&&performance.now()-lastYield>24){
+       await new Promise(resolve=>setTimeout(resolve,0));
+       if(ticket!==parlayTicket||parlay.classList.contains('hidden'))return;
+       lastYield=performance.now();
+     }
      for(let n=legCount-1;n>=0;n--){
        for(const list of buckets[n].values())for(const state of list)for(const leg of group){
          const odds=state.odds*leg.odds;
          if(odds>upper||(n+1===legCount&&odds<target))continue;
-         const same=state.legs.filter(l=>l.g===leg.g).length;
-         keep(buckets[n+1],{odds,rate:state.rate*leg.adjusted*Math.pow(.95,same),weakest:Math.min(state.weakest??1,leg.adjusted),legs:[...state.legs,leg]});
+         let same=0;for(const l of state.legs)if(l.g===leg.g)same++;
+         keep(buckets[n+1],state,leg,odds,state.rate*leg.adjusted*samePenalty[same],Math.min(state.weakest??1,leg.adjusted));
        }
      }
    }
    const states=[...buckets[legCount].values()].flat();
    const complete=states.filter(x=>x.legs.length===legCount);
-   const rank=compare(pbStrategy);
    const best=complete.filter(x=>x.odds>=target&&x.odds<=upper).sort(rank)[0];
-   const strategyControls=`<div class="pb-strategy" role="group" aria-label="Parlay ranking strategy">${pbStrategies.map(mode=>`<button type="button" data-strategy="${mode}" aria-pressed="${mode===pbStrategy}">${mode==='probability'?'Highest Probability':'Balanced'}</button>`).join('')}</div>`;
+   const strategyControls=`<div class="pb-strategy" role="group" aria-label="Parlay ranking strategy">${pbStrategies.map(mode=>`<button type="button" data-strategy="${mode}" aria-pressed="${mode===strategy}">${mode==='probability'?'Highest Probability':'Balanced'}</button>`).join('')}</div>`;
    if(!best){board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><div class="pb-result-heading"><strong>${legCount} LEGS</strong>${strategyControls}</div></header><p>No ${legCount}-leg combination found in the ${target.toFixed(2)}–${upper.toFixed(2)} range. ${players.size} eligible players with available prices.</p></article>`;return;}
    board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><div class="pb-result-heading"><strong>${best.legs.length} LEGS</strong>${strategyControls}</div><strong class="pb-price">${sgp?"Estimated Odds · ":""}${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong><small>${line}+ ${safe(plural(line,labels[market]))} · ${safe(g.away)} @ ${safe(g.home)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}</article>`;
  }
- function pbSyncControls(){const m=pc.dataset.filter;byId("pb-create").hidden=m!=="create";byId("pb-leg-count").hidden=m!=="10x";byId("pb-shot-lines").hidden=m!=="shots";byId("pb-point-lines").hidden=m!=="points";byId("pb-point-lines").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.pointLine)===pointLine)));byId("pb-view-toggle").hidden=m==="10x"||m==="create";byId("pb-leg-count").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.legCount)===pbLegCount)));}
+ function pbSyncControls(){const m=pc.dataset.filter;byId("pb-create").hidden=m!=="create";byId("pb-leg-count").hidden=!pbIsFixed(m);byId("pb-shot-lines").hidden=m!=="shots";byId("pb-point-lines").hidden=m!=="points";byId("pb-point-lines").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.pointLine)===pointLine)));byId("pb-view-toggle").hidden=pbIsFixed(m)||m==="create";byId("pb-leg-count").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.legCount)===pbLegsFor(m))));}
  async function renderParlay(){
    if(!parlay||parlay.classList.contains('hidden'))return;
    pbSyncControls();
@@ -9678,24 +9704,36 @@ document.addEventListener('DOMContentLoaded', function () {
    const ticket=++parlayTicket, m=pc.dataset.filter, date=today, games=matchups(), status=byId('parlay-status'), rows=byId('parlay-rows'), head=byId('parlay-head');
    const day=new Date(date+'T12:00:00');const n=day.getDate();const suffix=n%100>=11&&n%100<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th');
    byId('pb-day-heading').textContent='NHL - '+day.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+suffix+' - '+games.length+' '+(games.length===1?'game':'games');
-   byId('pb-view-toggle').hidden=m==='10x'||m==='create';
-   byId('pb-leg-count').hidden=m!=='10x';
-   byId('pb-leg-count').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.legCount)===pbLegCount)));
+   byId('pb-view-toggle').hidden=pbIsFixed(m)||m==='create';
+   byId('pb-leg-count').hidden=!pbIsFixed(m);
+   byId('pb-leg-count').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.legCount)===pbLegsFor(m))));
    byId('pb-view-toggle').querySelectorAll('button').forEach(b=>{const active=b.dataset.pbView===pbView;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
    if(slipDate!==date){slip.clear();slipDate=date;}drawSlip();
    if(date && pd.value!==date)pd.value=date;
    const scopedGames=m==='create'?pbSyncGames(games,date):games;
    const teams=[...new Set(scopedGames.flatMap(g=>[g.away,g.home]))].sort();
-   byId('pb-market-title').innerHTML=({goals:'ANYTIME <span class="pb-title-accent">GOAL</span>',points:pointLine===2?'2+ <span class="pb-title-accent">POINTS</span>':'ANYTIME <span class="pb-title-accent">POINT</span>',shots:'<span class="pb-title-accent">SHOTS</span> ON NET','10x':'<span class="pb-title-accent">10X</span> PARLAY',create:'<span class="pb-title-accent">CREATE</span> PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
+   byId('pb-market-title').innerHTML=({goals:'ANYTIME <span class="pb-title-accent">GOAL</span>',points:pointLine===2?'2+ <span class="pb-title-accent">POINTS</span>':'ANYTIME <span class="pb-title-accent">POINT</span>',shots:'<span class="pb-title-accent">SHOTS</span> ON NET','10x':'<span class="pb-title-accent">10X</span> PARLAY','100x':'<span class="pb-title-accent">100X</span> PARLAY',create:'<span class="pb-title-accent">CREATE</span> PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
    if(m==='create'&&pbCreateTarget===null){status.textContent="";return;}
    if(m==='create'&&pbCreateScope==='sgp'&&!scopedGames.length){status.textContent='Select a game to build a same-game parlay.';return;}
    const feed=await loadOdds();if(ticket!==parlayTicket)return;
    if(!games.length){status.textContent='No scheduled matchups available for this date.';return;}
    status.textContent='Loading recorded player statistics…';
    const line=m==='shots'?shotLine:m==='points'?pointLine:1, opponents=new Map();games.forEach(g=>{opponents.set(g.away,{opponent:g.home,venue:'at'});opponents.set(g.home,{opponent:g.away,venue:'vs'});});
-   const [data]=await Promise.all([Promise.all(teams.map(async t=>[t,await load(t),await pbRoster(t)])),loadPropInjuries(),(m==='goals'||m==='points'||m==='10x'||m==='create')?pbLoadDefense(date):Promise.resolve()]);
+   const [data]=await Promise.all([Promise.all(teams.map(async t=>[t,await load(t),await pbRoster(t)])),loadPropInjuries(),(m==='goals'||m==='points'||pbIsFixed(m)||m==='create')?pbLoadDefense(date):Promise.resolve()]);
    if(ticket!==parlayTicket)return;
-   if(m==='10x'||m==='create'){try{if(m==='create')drawTenX(scopedGames,data,date,feed,pbCreateLegCount,pbCreateTarget,pbCreateTarget*1.10,pbCreateScope==='sgp');else drawTenX(games,data,date,feed);drawSlip();status.textContent=pbOddsWarning(feed,date);}catch(e){console.error("10x builder",e);status.textContent="Unable to build combinations from the available data.";}return;}
+   if(pbIsFixed(m)||m==='create'){
+     try{
+       if(m==='create')await drawTenX(scopedGames,data,date,feed,pbCreateLegCount,pbCreateTarget,pbCreateTarget*1.10,pbCreateScope==='sgp');
+       else {
+         const [target,upper]=pbFixedTargets[m],hundred=m==='100x';
+         if(hundred)status.textContent='Building 100x combination…';
+         await drawTenX(games,data,date,feed,pbLegsFor(m),target,upper,false,hundred?pb100Strategy:pbStrategy,hundred?180:400,hundred?ticket:null);
+       }
+       if(ticket!==parlayTicket)return;
+       drawSlip();status.textContent=pbOddsWarning(feed,date);
+     }catch(e){if(ticket===parlayTicket){console.error('Parlay builder',e);status.textContent='Unable to build combinations from the available data.';}}
+     return;
+   }
    const results=[];for(const [team,payload,roster] of data){const match=opponents.get(team);for(const player of payload.players||[]){if(propInjuryMark(player))continue;const r=analyze(player,team,match.opponent,match.venue,date,line,0,false,m);if(r)r.modelDate=date;if(r&&boardHistoricalRate(r)!==null)results.push({...r,roster});}}
    drawMatchupBoard(games,results,m,line,date,feed);
    results.sort((a,b)=>a.name.localeCompare(b.name));
@@ -9708,7 +9746,7 @@ document.addEventListener('DOMContentLoaded', function () {
    byId('pb-create-mode').addEventListener('click',e=>{const b=e.target.closest('[data-scope]');if(!b)return;pbCreateScope=b.dataset.scope;pbPersistCreate();byId('pb-create-mode').querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));renderParlay();});
    byId('pb-sgp-game').addEventListener('change',()=>{pbSavedGame=byId('pb-sgp-game').value;pbPersistCreate();renderParlay();});
    pbRestoreCreate();
-   byId('parlay-board').addEventListener('click',e=>{const b=e.target.closest('[data-strategy]');if(!b||!pbStrategies.includes(b.dataset.strategy)||b.dataset.strategy===pbStrategy)return;pbStrategy=b.dataset.strategy;pbSave('strategy',pbStrategy);renderParlay();});
+   byId('parlay-board').addEventListener('click',e=>{const b=e.target.closest('[data-strategy]');if(!b||!pbStrategies.includes(b.dataset.strategy))return;const mode=b.dataset.strategy;if(pc.dataset.filter==='100x'){if(mode===pb100Strategy)return;pb100Strategy=mode;pbSave('100x-strategy',mode);}else{if(mode===pbStrategy)return;pbStrategy=mode;pbSave('strategy',mode);}renderParlay();});
    byId('pb-create-form').addEventListener('input',pbPersistCreate);
    byId('pb-create-clear').addEventListener('click',()=>{byId('pb-create-form').reset();pbCreateScope='all';pbSavedGame='';byId('pb-sgp-game').value='';pbCreateLegCount=3;pbSubmitted=null;pbStrategy='probability';pbSave('strategy',pbStrategy);pbSyncCreateButtons();pbCreateSummary();pbPersistCreate();renderParlay();});
    byId("pb-create-form").addEventListener("submit",e=>{e.preventDefault();const stake=Number(byId("pb-stake").value),win=Number(byId("pb-win").value),target=1+win/stake;pbCreateTarget=stake>0&&win>0&&Number.isFinite(target)&&Number.isFinite(stake+win)?target:null;byId("pb-create-target").textContent=pbCreateTarget!==null?`Odds: ${target.toFixed(2)}x · Total payout: $${(stake+win).toFixed(2)}`:"Enter valid positive amounts.";byId("pb-create-legs").hidden=pbCreateTarget===null;pbSubmitted=pbCreateTarget===null?null:{stake,win};pbPersistCreate();renderParlay();});
@@ -9719,7 +9757,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
    new MutationObserver(renderParlay).observe(parlay,{attributes:true,attributeFilter:['class']});
    new MutationObserver(renderParlay).observe(pc,{attributes:true,attributeFilter:['data-filter']});
-   byId('pb-leg-count').addEventListener('click',e=>{const b=e.target.closest('[data-leg-count]');if(!b)return;pbLegCount=Number(b.dataset.legCount);pbSave('legs',pbLegCount);byId('pb-leg-count').querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));renderParlay();});
+   byId('pb-leg-count').addEventListener('click',e=>{const b=e.target.closest('[data-leg-count]');if(!b)return;const legs=Number(b.dataset.legCount);if(pc.dataset.filter==='100x'){pb100LegCount=legs;pbSave('100x-legs',legs);}else{pbLegCount=legs;pbSave('legs',legs);}byId('pb-leg-count').querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));renderParlay();});
    byId('pb-point-lines').addEventListener('click',e=>{const b=e.target.closest('[data-point-line]');if(!b)return;pointLine=Number(b.dataset.pointLine);pbSave('points',pointLine);renderParlay();});
    byId('pb-shot-lines').addEventListener('click',e=>{const b=e.target.closest('[data-shot-line]');if(!b)return;shotLine=Number(b.dataset.shotLine);pbSave('shots',shotLine);renderParlay();});
    dateInput?.addEventListener('change',()=>{if(!parlay.classList.contains('hidden'))renderParlay();});
@@ -9855,7 +9893,7 @@ html.theme-light #parlay-board .pb-live{color:#dc2626}
 #parlay .parlay-open-layout{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;margin:16px 0 0;min-width:0}
 #parlay .parlay-open-layout .pb-titlebar{padding:0;margin:0 0 12px}
 </style>
-<style>#parlay-board .pb-tenx{max-width:760px}#parlay-board .pb-tenx-note{font-size:12px;opacity:.75;line-height:1.5}@media(max-width:650px){#parlay .hoist-parlay-tabs button{flex:1 1 20%;padding-inline:2px}}</style>
+<style>#parlay-board .pb-tenx{max-width:760px}#parlay-board .pb-tenx-note{font-size:12px;opacity:.75;line-height:1.5}@media(max-width:650px){#parlay .hoist-parlay-tabs button{flex:1 1 16.6667%;padding-inline:2px}}</style>
 <style>#pb-odds-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px;font-size:11px;color:inherit}#pb-odds-tools:has(#pb-view-toggle[hidden]):has(#pb-shot-lines[hidden]):has(#pb-leg-count[hidden]){display:none}</style><style id="pb-ranked-view">
 #pb-view-toggle{display:flex;align-items:stretch;margin-left:auto;flex:none}
 #pb-view-toggle[hidden]{display:none!important}
@@ -9969,4 +10007,4 @@ html.theme-light #parlay-board .pb-statline .pb-subtitle{color:#526174!important
 
 <style>#parlay #pb-odds-tools:has(#pb-leg-count:not([hidden])){display:flex}#pb-leg-count{display:flex;gap:5px;flex-wrap:wrap}#pb-leg-count[hidden]{display:none!important}#parlay #pb-leg-count button{padding:8px 12px;border:0;border-radius:4px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:14px}#parlay #pb-leg-count button[aria-pressed="true"]{background:#2563eb;color:white;border-color:#2563eb;font-weight:700}</style>
 
-<style id="pb-tenx-controls-fix">#parlay #hoist-parlay-content[data-filter="10x"] #pb-odds-tools{display:flex!important}#parlay #hoist-parlay-content[data-filter="10x"] #pb-leg-count{display:flex!important;gap:5px;flex-wrap:wrap}#parlay #hoist-parlay-content:not([data-filter="10x"]) #pb-leg-count{display:none!important}#parlay #hoist-parlay-content[data-filter="10x"] #pb-view-toggle,#parlay #hoist-parlay-content[data-filter="10x"] #pb-shot-lines{display:none!important}</style>
+<style id="pb-tenx-controls-fix">#parlay #hoist-parlay-content:is([data-filter="10x"],[data-filter="100x"]) #pb-odds-tools{display:flex!important}#parlay #hoist-parlay-content:is([data-filter="10x"],[data-filter="100x"]) #pb-leg-count{display:flex!important;gap:5px;flex-wrap:wrap}#parlay #hoist-parlay-content:not([data-filter="10x"]):not([data-filter="100x"]) #pb-leg-count{display:none!important}#parlay #hoist-parlay-content:is([data-filter="10x"],[data-filter="100x"]) #pb-view-toggle,#parlay #hoist-parlay-content:is([data-filter="10x"],[data-filter="100x"]) #pb-shot-lines{display:none!important}</style>
