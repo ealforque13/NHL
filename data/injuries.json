@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T12:59:26.509365+00:00",
+  "updatedAt": "2026-12-27T22:03:39.120395+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "PIT"
     },
     "8474567": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Bogosian (lower body) won't play against Vegas on Monday, Joe Smith of The Athletic reports.",
+      "status": "Out",
       "team": "MIN"
     },
     "8475151": {
@@ -25,6 +25,12 @@
       "description": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
       "status": "Injured Reserve",
       "team": "DAL"
+    },
+    "8475220": {
+      "injured": true,
+      "description": "Foligno (undisclosed) is considered questionable for Monday's home clash against the Golden Knights, per Joe Smith of The Athletic.",
+      "status": "Day-To-Day",
+      "team": "MIN"
     },
     "8475722": {
       "injured": true,
@@ -148,8 +154,8 @@
     },
     "8477946": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Larkin (lower body) was placed on injured reserve Sunday, per the NHL media site.",
+      "status": "Injured Reserve",
       "team": "MTL"
     },
     "8477998": {
@@ -160,20 +166,20 @@
     },
     "8478042": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "DET"
     },
     "8478109": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VGK"
     },
     "8478397": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VGK"
     },
     "8478420": {
@@ -244,8 +250,8 @@
     },
     "8479385": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "WSH"
     },
     "8479398": {
@@ -292,14 +298,14 @@
     },
     "8480027": {
       "injured": true,
-      "description": "Robertson (lower body) is expected to miss at least the next few weeks, Stars radio analyst Bruce LeVine reports Saturday.",
-      "status": "Out",
+      "description": "Robertson (lower body) was placed on injured reserve Sunday.",
+      "status": "Injured Reserve",
       "team": "DAL"
     },
     "8480064": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "BUF"
     },
     "8480078": {
@@ -332,6 +338,12 @@
       "status": "Injured Reserve",
       "team": "CGY"
     },
+    "8480980": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "PIT"
+    },
     "8480995": {
       "injured": true,
       "description": "ir",
@@ -344,16 +356,16 @@
       "status": "Injured Reserve",
       "team": "NYI"
     },
-    "8481043": {
+    "8481133": {
       "injured": true,
-      "description": "Koepke (illness) is expected to miss Saturday's game against Minnesota, per Mitchell Clinton of the Jets' official site.",
+      "description": "Reinhardt (abdomen) underwent a successful appendectomy Saturday and is expected to miss a couple weeks, Rick Dhaliwal of CHEK reports Sunday.",
       "status": "Out",
-      "team": "WPG"
+      "team": "VAN"
     },
     "8481186": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "COL"
     },
     "8481481": {
@@ -430,8 +442,8 @@
     },
     "8482858": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Evans (upper body) was placed on injured reserve Sunday.",
+      "status": "Injured Reserve",
       "team": "SEA"
     },
     "8482929": {
@@ -454,8 +466,8 @@
     },
     "8483468": {
       "injured": true,
-      "description": "Kulich (lower body) won't play against New Jersey on Saturday, per Rachel Lenzi of The Buffalo News.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "BUF"
     },
     "8483472": {
@@ -472,8 +484,8 @@
     },
     "8483515": {
       "injured": true,
-      "description": "Slafkovsky (lower body) is unlikely to be in the lineup Sunday versus the Stars, Eric Engels of Sportsnet reports.",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "MTL"
     },
     "8483546": {
@@ -487,12 +499,6 @@
       "description": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
       "status": "Injured Reserve",
       "team": "PHI"
-    },
-    "8483771": {
-      "injured": true,
-      "description": "out",
-      "status": "Out",
-      "team": "FLA"
     },
     "8484144": {
       "injured": true,
@@ -508,8 +514,8 @@
     },
     "8484768": {
       "injured": true,
-      "description": "Parekh (upper body) won't play against Vancouver on Saturday, Pat Steinberg of QR Calgary 770 AM reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CGY"
     },
     "8484798": {
@@ -538,8 +544,8 @@
     },
     "8485402": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "SJS"
     },
     "8485512": {
