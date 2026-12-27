@@ -9123,6 +9123,8 @@ document.addEventListener('DOMContentLoaded', function () {
 /* Games date navigator: delegates to the existing games.js date input. */
 (()=>{
   const weekCounts=new Map();
+  const b2bSchedules=new Map();
+  window.hoistB2BSchedules=b2bSchedules;
   let countPromise=null;
   function init(prefix,inputId){
     const input=document.getElementById(inputId),host=document.getElementById(prefix+'week-days');
@@ -9146,6 +9148,7 @@ document.addEventListener('DOMContentLoaded', function () {
           if(!response.ok)throw new Error(code+' HTTP '+response.status);
           const payload=await response.json();
           if(!Array.isArray(payload.games))throw new Error(code+' missing games');
+          b2bSchedules.set(code,payload.games);
           return payload.games;
         }));
         const unique=new Map();
@@ -9167,6 +9170,7 @@ document.addEventListener('DOMContentLoaded', function () {
         if(failures)console.warn('Games calendar: '+failures+' cached team schedules unavailable');
         renderCountLabels();
         renderMonth();
+        document.dispatchEvent(new Event("hoist-b2b-schedules-ready"));
       })().catch(error=>{
         console.error('Games calendar counts unavailable:',error);
         countPromise=null;
@@ -9909,6 +9913,57 @@ html.theme-light #parlay-board .pb-statline .pb-subtitle{color:#526174!important
 #pb-create-form .pb-money-field input{box-sizing:border-box;width:100%;padding-left:26px;appearance:textfield;-moz-appearance:textfield}
 #pb-create-form .pb-money-field input::-webkit-inner-spin-button,#pb-create-form .pb-money-field input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 </style>
+
+<style id="hoist-b2b-style">
+#games .hoist-b2b-badge{display:inline-block!important;margin-left:7px!important;padding:1px 5px!important;background:#b45309!important;color:#fff!important;font-size:9px!important;font-weight:800!important;line-height:13px!important;vertical-align:middle;white-space:nowrap;border-radius:3px!important;letter-spacing:.03em}
+</style>
+<script>
+(function(){
+  function boot(){
+    const grid=document.getElementById('hoist-games-grid');
+    const input=document.getElementById('hoist-games-date');
+    if(!grid||!input)return;
+    let queued=false;
+    function update(){
+      const date=input.value;
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(date))return;
+      const previous=new Date(date+'T12:00:00Z');
+      previous.setUTCDate(previous.getUTCDate()-1);
+      const yesterday=previous.toISOString().slice(0,10);
+      const schedules=window.hoistB2BSchedules;
+      if(!schedules)return;
+      for(const card of grid.querySelectorAll('.hoist-game-card')){
+        const pair=(card.querySelector('.hoist-game-card-foot span')?.textContent||'').match(/\b([A-Z]{3})\s*@\s*([A-Z]{3})\b/);
+        if(!pair)continue;
+        const rows=card.querySelectorAll('.hoist-game-team');
+        rows.forEach((row,i)=>{
+          if(i>1)return;
+          const games=schedules.get(pair[i+1]);
+          const valid=g=>!['PPD','POSTPONED','CANCELLED','CANCELED','CNCL'].includes(String(g.gameScheduleState||'').toUpperCase())&&!['PPD','POSTPONED','CANCELLED','CANCELED','CNCL'].includes(String(g.gameState||'').toUpperCase());
+          const has=d=>games?.some(g=>String(g.gameDate||'').slice(0,10)===d&&valid(g));
+          const show=has(date)&&has(yesterday);
+          const record=row.querySelector('.hoist-game-team-record');
+          const existing=row.querySelector('.hoist-b2b-badge');
+          if(!show||!record){existing?.remove();return;}
+          if(existing&&existing.parentNode===record)return;
+          existing?.remove();
+          const badge=document.createElement('span');
+          badge.className='hoist-b2b-badge';badge.textContent='B2B';
+          badge.title='Second game in two days';badge.setAttribute('aria-label','Back-to-back: second game in two days');
+          record.append(badge);
+        });
+      }
+    }
+    function schedule(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;update();});}
+    new MutationObserver(schedule).observe(grid,{childList:true,subtree:true,characterData:true});
+    input.addEventListener('change',schedule);input.addEventListener('input',schedule);
+    document.addEventListener('hoist-b2b-schedules-ready',schedule);
+    schedule();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+})();
+</script>
+
 </body>
 </html>
 
