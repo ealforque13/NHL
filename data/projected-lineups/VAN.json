@@ -1,11 +1,11 @@
 {
   "team": "VAN",
   "teamName": "Vancouver Canucks",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28385/VAN_Frnt.webp",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27497/VAN_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T15:29:56.676Z",
-  "sourceDescription": "Last Game (2026-12-26)",
-  "cachedAtUTC": "2026-12-27T16:57:48.869356+00:00",
+  "sourceUpdatedAt": "2026-12-27T20:32:05.462Z",
+  "sourceDescription": "Jeff Paterson",
+  "cachedAtUTC": "2026-12-27T21:25:31.707868+00:00",
   "forwards": [
     [
       {
@@ -93,26 +93,26 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brendan Gallagher",
-        "number": 11,
+        "name": "Trey Fix-Wolansky",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1791,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1791/VAN_7__Gallagher.png",
+        "sourcePlayerId": 27497,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27497/VAN_Frnt.webp",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Arshdeep Bains",
-        "number": null,
+        "name": "Paul Cotter",
+        "number": 47,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 28969,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28969/VAN_13__Bains.png",
+        "sourcePlayerId": 27620,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Chase Wouters",
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Paul Cotter",
-        "number": 47,
+        "name": "Brendan Gallagher",
+        "number": 11,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 27620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27620/VAN_47__Cotter.png",
+        "sourcePlayerId": 1791,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1791/VAN_7__Gallagher.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -466,7 +466,7 @@
       "positionName": "Injured Reserve 6",
       "sourcePlayerId": 2801,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2801/VAN_40_Pettersson.png",
-      "injuryStatus": "out",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     },
     {
@@ -477,6 +477,16 @@
       "sourcePlayerId": 28969,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28969/VAN_13__Bains.png",
       "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Cole Reinhardt",
+      "number": 29,
+      "position": "IR8",
+      "positionName": "Injured Reserve 8",
+      "sourcePlayerId": 28385,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28385/VAN_29__Reinhardt.png",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     }
   ]

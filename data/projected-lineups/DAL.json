@@ -3,20 +3,20 @@
   "teamName": "Dallas Stars",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34235/DAL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-23T00:42:35.346Z",
-  "sourceDescription": "Robert Tiffin",
-  "cachedAtUTC": "2026-12-27T16:57:07.175283+00:00",
+  "sourceUpdatedAt": "2026-12-27T17:29:20.816Z",
+  "sourceDescription": "DFO Projections",
+  "cachedAtUTC": "2026-12-27T21:24:50.033485+00:00",
   "forwards": [
     [
       {
-        "name": "Jason Robertson",
-        "number": 21,
+        "name": "Joel Kiviranta",
+        "number": 94,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2793,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2793/DAL_21_Robertson.png",
+        "sourcePlayerId": 31187,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31187/DAL_22_Kiviranta.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Roope Hintz",
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Joel Kiviranta",
-        "number": 94,
+        "name": "Dylan Hryckowian",
+        "number": null,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 31187,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31187/DAL_22_Kiviranta.png",
+        "sourcePlayerId": 34235,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34235/DAL_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,12 +398,12 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Casey DeSmith",
-      "number": 1,
+      "name": "Brandon Halverson",
+      "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2572,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2572/DAL_1_DeSmith.png",
+      "sourcePlayerId": 2752,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2752/DAL_Frnt.webp",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -457,6 +457,16 @@
       "sourcePlayerId": 2793,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2793/DAL_21_Robertson.png",
       "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Casey DeSmith",
+      "number": 1,
+      "position": "IR7",
+      "positionName": "Injured Reserve 7",
+      "sourcePlayerId": 2572,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2572/DAL_1_DeSmith.png",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     }
   ]

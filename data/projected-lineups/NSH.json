@@ -3,9 +3,9 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T15:32:51.055Z",
-  "sourceDescription": "Last Game (2026-12-26)",
-  "cachedAtUTC": "2026-12-27T16:57:23.841366+00:00",
+  "sourceUpdatedAt": "2026-12-27T17:27:10.459Z",
+  "sourceDescription": "Nick Kieser",
+  "cachedAtUTC": "2026-12-27T21:25:06.653918+00:00",
   "forwards": [
     [
       {
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mavrik Bourque",
-        "number": 22,
+        "name": "Jonathan Marchessault",
+        "number": 81,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29958,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29958/NSH_22_Bourque_.png",
+        "sourcePlayerId": 2399,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2399/NSH_81_Marchessault.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jonathan Marchessault",
-        "number": 81,
+        "name": "Reid Schaefer",
+        "number": 49,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2399,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2399/NSH_81_Marchessault.png",
+        "sourcePlayerId": 32867,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32867/NSH_49__Schaefer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mavrik Bourque",
-        "number": 22,
+        "name": "Nils Hoglander",
+        "number": 21,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 29958,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29958/NSH_22_Bourque_.png",
+        "sourcePlayerId": 30614,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30614/NSH_21__Hoglander.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -418,5 +418,16 @@
       "gameTimeDecision": false
     }
   ],
-  "injuries": []
+  "injuries": [
+    {
+      "name": "Mavrik Bourque",
+      "number": 22,
+      "position": "IR1",
+      "positionName": "Injured Reserve 1",
+      "sourcePlayerId": 29958,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29958/NSH_22_Bourque_.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    }
+  ]
 }

@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-27T15:28:13.506Z",
   "sourceDescription": "Last Game (2026-12-26)",
-  "cachedAtUTC": "2026-12-27T16:57:15.582802+00:00",
+  "cachedAtUTC": "2026-12-27T21:24:58.344168+00:00",
   "forwards": [
     [
       {
@@ -190,7 +190,7 @@
         "sourcePlayerId": 25509,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25509/LAK_44_Anderson.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Brian Dumoulin",
@@ -340,7 +340,7 @@
         "sourcePlayerId": 25509,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25509/LAK_44_Anderson.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Drew Doughty",
@@ -426,6 +426,16 @@
       "positionName": "Injured Reserve 1",
       "sourcePlayerId": 1692,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1692/LAK_35_Kuemper.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Mikey Anderson",
+      "number": 44,
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 25509,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25509/LAK_44_Anderson.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

@@ -3,9 +3,9 @@
   "teamName": "Buffalo Sabres",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29746/BUF_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-26T23:40:19.155Z",
+  "sourceUpdatedAt": "2026-12-27T17:07:59.728Z",
   "sourceDescription": "Rachel Lenzi",
-  "cachedAtUTC": "2026-12-27T16:56:54.757635+00:00",
+  "cachedAtUTC": "2026-12-27T21:24:37.567540+00:00",
   "forwards": [
     [
       {
@@ -90,7 +90,7 @@
         "sourcePlayerId": 28056,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28056/BUF_9_Norris.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Justin Danforth",
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Josh Norris",
-        "number": 9,
+        "name": "Olen Zellweger",
+        "number": 8,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 28056,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28056/BUF_9_Norris.png",
+        "sourcePlayerId": 34623,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34623/BUF_8_Zellweger.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -476,6 +476,16 @@
       "positionName": "Injured Reserve 6",
       "sourcePlayerId": 4783,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4783/BUF_1_Luukkonen.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Josh Norris",
+      "number": 9,
+      "position": "IR7",
+      "positionName": "Injured Reserve 7",
+      "sourcePlayerId": 28056,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28056/BUF_9_Norris.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

@@ -3,9 +3,9 @@
   "teamName": "Seattle Kraken",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31585/SEA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-23T18:52:06.215Z",
-  "sourceDescription": "Last Game (2026-12-22)",
-  "cachedAtUTC": "2026-12-27T16:57:36.282731+00:00",
+  "sourceUpdatedAt": "2026-12-27T19:03:48.858Z",
+  "sourceDescription": "Sound of Hockey",
+  "cachedAtUTC": "2026-12-27T21:25:19.184938+00:00",
   "forwards": [
     [
       {
@@ -149,14 +149,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ryker Evans",
-        "number": 41,
+        "name": "Brandon Montour",
+        "number": 62,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 32988,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32988/SEA_41_Evans.png",
+        "sourcePlayerId": 2724,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2724/SEA_62_Montour.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brandon Montour",
-        "number": 62,
+        "name": "Adam Larsson",
+        "number": 6,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2724,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2724/SEA_62_Montour.png",
+        "sourcePlayerId": 1741,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1741/SEA_6_Larsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Larsson",
-        "number": 6,
+        "name": "Ville Ottavainen",
+        "number": 46,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 1741,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1741/SEA_6_Larsson.png",
+        "sourcePlayerId": 31756,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31756/SEA_46__Ottavainen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -375,14 +375,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ryker Evans",
-        "number": 41,
+        "name": "Joshua Mahura",
+        "number": 28,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 32988,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32988/SEA_41_Evans.png",
+        "sourcePlayerId": 3924,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3924/SEA_28_Mahura.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Brandon Montour",
@@ -446,7 +446,7 @@
       "positionName": "Injured Reserve 5",
       "sourcePlayerId": 32988,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32988/SEA_41_Evans.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     }
   ]

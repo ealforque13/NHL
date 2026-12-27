@@ -3,9 +3,9 @@
   "teamName": "Minnesota Wild",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4648/MIN_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T15:31:37.053Z",
+  "sourceUpdatedAt": "2026-12-27T18:48:27.406Z",
   "sourceDescription": "Last Game (2026-12-26)",
-  "cachedAtUTC": "2026-12-27T16:57:17.642714+00:00",
+  "cachedAtUTC": "2026-12-27T21:25:00.420293+00:00",
   "forwards": [
     [
       {
@@ -112,7 +112,7 @@
         "sourcePlayerId": 1689,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1689/MIN_17_Foligno.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Nico Sturm",
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Zach Bogosian",
-        "number": 24,
+        "name": "Matt Kiersted",
+        "number": 26,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 53,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/53/MIN_24_Bogosian.png",
+        "sourcePlayerId": 34534,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34534/MIN_26__Kiersted.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -422,11 +422,31 @@
     {
       "name": "Yakov Trenin",
       "number": 13,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
+      "position": "IR1",
+      "positionName": "Injured Reserve 1",
       "sourcePlayerId": 3775,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3775/MIN_13_Trenin.png",
       "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Zach Bogosian",
+      "number": 24,
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 53,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/53/MIN_24_Bogosian.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Marcus Foligno",
+      "number": 17,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 1689,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1689/MIN_17_Foligno.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

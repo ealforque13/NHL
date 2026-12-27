@@ -3,20 +3,20 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36299/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T16:42:54.010Z",
-  "sourceDescription": "Last Game (2026-12-26)",
-  "cachedAtUTC": "2026-12-27T16:57:34.181029+00:00",
+  "sourceUpdatedAt": "2026-12-27T17:53:36.379Z",
+  "sourceDescription": "Pens Inside Scoop",
+  "cachedAtUTC": "2026-12-27T21:25:17.102233+00:00",
   "forwards": [
     [
       {
-        "name": "Tommy Novak",
-        "number": 18,
+        "name": "Evgeni Malkin",
+        "number": 71,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 26595,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
+        "sourcePlayerId": 1236,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1236/PIT_71_Malkin.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Sidney Crosby",
@@ -105,14 +105,14 @@
     ],
     [
       {
-        "name": "Connor Dewar",
-        "number": 19,
+        "name": "Tommy Novak",
+        "number": 18,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 25396,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25396/PIT_19_Dewar.png",
+        "sourcePlayerId": 26595,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Bill Zonnon",
@@ -161,14 +161,14 @@
     ],
     [
       {
-        "name": "Nick Blankenburg",
-        "number": 3,
+        "name": "Trevor van Riemsdyk",
+        "number": 57,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 36299,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36299/PIT_Frnt.webp",
+        "sourcePlayerId": 2383,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2383/PIT_57_van_Riemsdyk.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Kaedan Korczak",
@@ -247,14 +247,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tommy Novak",
-        "number": 18,
+        "name": "Evgeni Malkin",
+        "number": 71,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 26595,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
+        "sourcePlayerId": 1236,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1236/PIT_71_Malkin.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Bill Zonnon",
-        "number": 23,
+        "name": "Tommy Novak",
+        "number": 18,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 37326,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37326/PIT_23__Zonnon.png",
+        "sourcePlayerId": 26595,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26595/PIT_18_Novak.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -323,14 +323,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Connor Dewar",
-        "number": 19,
+        "name": "Hendrix Lapierre",
+        "number": 22,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 25396,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25396/PIT_19_Dewar.png",
+        "sourcePlayerId": 29894,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29894/PIT_22__Lapierre.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Spencer Stastney",
