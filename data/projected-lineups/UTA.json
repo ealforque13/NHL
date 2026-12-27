@@ -3,38 +3,38 @@
   "teamName": "Utah Mammoth",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36879/UTH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-22T15:17:23.480Z",
-  "sourceDescription": "Last Game (2026-12-21)",
-  "cachedAtUTC": "2026-12-26T23:37:34.529040+00:00",
+  "sourceUpdatedAt": "2026-12-27T02:37:07.567Z",
+  "sourceDescription": "Utah Mammoth",
+  "cachedAtUTC": "2026-12-27T02:52:12.002362+00:00",
   "forwards": [
     [
       {
-        "name": "Nick Schmaltz",
-        "number": 8,
+        "name": "Clayton Keller",
+        "number": 9,
         "position": "LW",
         "positionName": "Left Wing",
+        "sourcePlayerId": 2642,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2642/UTH_9_Keller.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Nick Schmaltz",
+        "number": 8,
+        "position": "C",
+        "positionName": "Center",
         "sourcePlayerId": 2678,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2678/UTH_8_Schmaltz.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Vincent Trocheck",
-        "number": 16,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 2006,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2006/UTA_16_Trocheck.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Clayton Keller",
-        "number": 9,
+        "name": "Lawson Crouse",
+        "number": 67,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2642,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2642/UTH_9_Keller.png",
+        "sourcePlayerId": 2476,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2476/UTH_67_Crouse.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -73,6 +73,38 @@
     ],
     [
       {
+        "name": "Yegor Borikov",
+        "number": 65,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 38905,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTA_65__Borikov.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Vincent Trocheck",
+        "number": 16,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 2006,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2006/UTA_16_Trocheck.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Kailer Yamamoto",
+        "number": 56,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 2796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
         "name": "Jack McBain",
         "number": 22,
         "position": "LW",
@@ -93,44 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Lawson Crouse",
-        "number": 67,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 2476,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2476/UTH_67_Crouse.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Yegor Borikov",
-        "number": 65,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 38905,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTA_65__Borikov.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Kevin Stenlund",
         "number": 82,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 4556,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4556/UTA_82__Stenlund.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Kailer Yamamoto",
-        "number": 56,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2796,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
+        "sourcePlayerId": 4556,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4556/UTA_82__Stenlund.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-26T16:45:49.641Z",
-  "sourceDescription": "Tarik El-Bashir",
-  "cachedAtUTC": "2026-12-26T23:37:42.924058+00:00",
+  "sourceUpdatedAt": "2026-12-27T00:36:35.779Z",
+  "sourceDescription": "Sammi Silber",
+  "cachedAtUTC": "2026-12-27T02:52:20.411002+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Alex Ovechkin",
-        "number": 8,
+        "name": "Ethen Frank",
+        "number": 53,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1534,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1534/WSH_8_Ovechkin.png",
+        "sourcePlayerId": 27817,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27817/WSH_53_Frank.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Ivan Miroshnichenko",
-        "number": 63,
+        "name": "Alex Ovechkin",
+        "number": 8,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 33184,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33184/WSH_63__Miroshnichenko.png",
+        "sourcePlayerId": 1534,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1534/WSH_8_Ovechkin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ethen Frank",
-        "number": 53,
+        "name": "Ivan Miroshnichenko",
+        "number": 63,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 27817,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27817/WSH_53_Frank.png",
+        "sourcePlayerId": 33184,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33184/WSH_63__Miroshnichenko.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

@@ -3,9 +3,9 @@
   "teamName": "Los Angeles Kings",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-23T18:49:10.999Z",
-  "sourceDescription": "Last Game (2026-12-22)",
-  "cachedAtUTC": "2026-12-26T23:37:02.885783+00:00",
+  "sourceUpdatedAt": "2026-12-27T02:38:38.571Z",
+  "sourceDescription": "Zach Dooley",
+  "cachedAtUTC": "2026-12-27T02:51:40.651126+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Mats Zuccarello",
-        "number": 36,
+        "name": "Kevin Fiala",
+        "number": 22,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1065,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1065/LAK_36__Zuccarello.png",
+        "sourcePlayerId": 2455,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2455/LAK_22_Fiala.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Joel Armia",
-        "number": 40,
+        "name": "Mats Zuccarello",
+        "number": 36,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1952,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1952/LAK_40_Armia.png",
+        "sourcePlayerId": 1065,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1065/LAK_36__Zuccarello.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Corey Perry",
-        "number": 90,
+        "name": "Joel Armia",
+        "number": 40,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 36,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36/LAK_90__Perry.png",
+        "sourcePlayerId": 1952,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1952/LAK_40_Armia.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Corey Perry",
-        "number": 90,
+        "name": "Kevin Fiala",
+        "number": 22,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 36,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36/LAK_90__Perry.png",
+        "sourcePlayerId": 2455,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2455/LAK_22_Fiala.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -426,16 +426,6 @@
       "positionName": "Injured Reserve 1",
       "sourcePlayerId": 1692,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1692/LAK_35_Kuemper.png",
-      "injuryStatus": "dtd",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Kevin Fiala",
-      "number": 22,
-      "position": "IR2",
-      "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 2455,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2455/LAK_22_Fiala.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
