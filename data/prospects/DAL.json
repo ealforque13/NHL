@@ -1,6 +1,6 @@
 {
   "team": "DAL",
-  "updatedAt": "2026-12-26T16:26:45.957597+00:00",
+  "updatedAt": "2026-12-27T16:58:37.076838+00:00",
   "players": [
     {
       "id": 8484938,
@@ -8,6 +8,14 @@
       "position": "R",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8484938.png",
       "number": 25,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8477990,
+      "name": "Brandon Halverson",
+      "position": "G",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8477990.png",
+      "number": 33,
       "organizationGroup": "NHL"
     },
     {
@@ -251,15 +259,6 @@
       "position": "L",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8482690.png",
       "number": 60,
-      "organizationGroup": "AHL",
-      "currentClub": "Texas Stars"
-    },
-    {
-      "id": 8477990,
-      "name": "Brandon Halverson",
-      "position": "G",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8477990.png",
-      "number": 33,
       "organizationGroup": "AHL",
       "currentClub": "Texas Stars"
     },
