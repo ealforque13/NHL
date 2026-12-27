@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36299/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-26T23:43:37.437Z",
-  "sourceDescription": "@penguins",
-  "cachedAtUTC": "2026-12-27T10:06:32.547217+00:00",
+  "sourceUpdatedAt": "2026-12-27T16:42:54.010Z",
+  "sourceDescription": "Last Game (2026-12-26)",
+  "cachedAtUTC": "2026-12-27T16:57:34.181029+00:00",
   "forwards": [
     [
       {
@@ -112,7 +112,7 @@
         "sourcePlayerId": 25396,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25396/PIT_19_Dewar.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Bill Zonnon",
@@ -330,7 +330,7 @@
         "sourcePlayerId": 25396,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25396/PIT_19_Dewar.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Spencer Stastney",
@@ -440,6 +440,16 @@
       "gameTimeDecision": false
     },
     {
+      "name": "Rickard Rakell",
+      "number": 67,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 1682,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1682/PIT_67_Rakell.png",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
       "name": "Blake Lizotte",
       "number": 46,
       "position": "IR4",
@@ -450,13 +460,13 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Rickard Rakell",
-      "number": 67,
+      "name": "Connor Dewar",
+      "number": 19,
       "position": "IR5",
       "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 1682,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1682/PIT_67_Rakell.png",
-      "injuryStatus": "ir",
+      "sourcePlayerId": 25396,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25396/PIT_19_Dewar.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     },
     {

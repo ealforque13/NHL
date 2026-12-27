@@ -3,9 +3,9 @@
   "teamName": "Toronto Maple Leafs",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25263/TOR_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-26T23:48:10.831Z",
-  "sourceDescription": "David Alter",
-  "cachedAtUTC": "2026-12-27T10:06:43.041680+00:00",
+  "sourceUpdatedAt": "2026-12-27T15:26:01.466Z",
+  "sourceDescription": "Last Game (2026-12-26)",
+  "cachedAtUTC": "2026-12-27T16:57:44.545668+00:00",
   "forwards": [
     [
       {
@@ -355,12 +355,12 @@
     ],
     [
       {
-        "name": "Nick Paul",
-        "number": 20,
+        "name": "Brandon Duhaime",
+        "number": 24,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2357,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2357/TOR_20_Paul.png",
+        "sourcePlayerId": 26984,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26984/TOR_24_Duhaime.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Darren Raddysh",
-        "number": 43,
+        "name": "Oliver Ekman-Larsson",
+        "number": 95,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 4756,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4756/TOR_43_Raddysh.png",
+        "sourcePlayerId": 1172,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1172/TOR_95_Ekman-Larsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

@@ -3,9 +3,9 @@
   "teamName": "Vancouver Canucks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28385/VAN_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T02:43:35.367Z",
-  "sourceDescription": "Thomas Drance",
-  "cachedAtUTC": "2026-12-27T10:06:47.237558+00:00",
+  "sourceUpdatedAt": "2026-12-27T15:29:56.676Z",
+  "sourceDescription": "Last Game (2026-12-26)",
+  "cachedAtUTC": "2026-12-27T16:57:48.869356+00:00",
   "forwards": [
     [
       {
@@ -112,7 +112,7 @@
         "sourcePlayerId": 28969,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28969/VAN_13__Bains.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Chase Wouters",
@@ -467,6 +467,16 @@
       "sourcePlayerId": 2801,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2801/VAN_40_Pettersson.png",
       "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Arshdeep Bains",
+      "number": null,
+      "position": "IR7",
+      "positionName": "Injured Reserve 7",
+      "sourcePlayerId": 28969,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28969/VAN_13__Bains.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

@@ -3,9 +3,9 @@
   "teamName": "Chicago Blackhawks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2174/CHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-26T18:31:00.925Z",
+  "sourceUpdatedAt": "2026-12-27T13:27:13.350Z",
   "sourceDescription": "Scott Powers",
-  "cachedAtUTC": "2026-12-27T10:06:01.066738+00:00",
+  "cachedAtUTC": "2026-12-27T16:57:03.032940+00:00",
   "forwards": [
     [
       {
@@ -68,7 +68,7 @@
         "sourcePlayerId": 305,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/305/CHI_88_Kane.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
@@ -254,7 +254,7 @@
         "sourcePlayerId": 305,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/305/CHI_88_Kane.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
@@ -398,24 +398,24 @@
   ],
   "goalies": [
     {
-      "name": "Drew Commesso",
-      "number": null,
+      "name": "Spencer Knight",
+      "number": 30,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 30793,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30793/Commesso-Drew-CHI-33.png",
+      "sourcePlayerId": 30475,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30475/CHI_30_Knight.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Spencer Knight",
-      "number": 30,
+      "name": "Drew Commesso",
+      "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 30475,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30475/CHI_30_Knight.png",
+      "sourcePlayerId": 30793,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30793/Commesso-Drew-CHI-33.png",
       "injuryStatus": null,
-      "gameTimeDecision": true
+      "gameTimeDecision": false
     }
   ],
   "injuries": [
@@ -436,16 +436,6 @@
       "positionName": "Injured Reserve 2",
       "sourcePlayerId": 33531,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33531/CHI_98_Bedard.png",
-      "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Patrick Kane",
-      "number": 88,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 305,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/305/CHI_88_Kane.png",
       "injuryStatus": "out",
       "gameTimeDecision": false
     }

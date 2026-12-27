@@ -3,9 +3,9 @@
   "teamName": "San Jose Sharks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35083/SJS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T02:38:06.458Z",
-  "sourceDescription": "Max Miller",
-  "cachedAtUTC": "2026-12-27T10:06:36.742917+00:00",
+  "sourceUpdatedAt": "2026-12-27T15:26:20.035Z",
+  "sourceDescription": "Last Game (2026-12-26)",
+  "cachedAtUTC": "2026-12-27T16:57:38.355727+00:00",
   "forwards": [
     [
       {
@@ -149,12 +149,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Michael Kesselring",
-        "number": 7,
+        "name": "Luca Cagnoni",
+        "number": 42,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 29644,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29644/SJS_7__Kesselring.png",
+        "sourcePlayerId": 38123,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38123/SJS_42_Cagnoni.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Luca Cagnoni",
-        "number": 42,
+        "name": "Michael Kesselring",
+        "number": 7,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 38123,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38123/SJS_42_Cagnoni.png",
+        "sourcePlayerId": 29644,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29644/SJS_7__Kesselring.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

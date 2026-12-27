@@ -3,9 +3,9 @@
   "teamName": "Florida Panthers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-26T22:40:01.344Z",
-  "sourceDescription": "Jameson Olive",
-  "cachedAtUTC": "2026-12-27T10:06:11.552325+00:00",
+  "sourceUpdatedAt": "2026-12-27T15:29:02.397Z",
+  "sourceDescription": "Last Game (2026-12-26)",
+  "cachedAtUTC": "2026-12-27T16:57:13.497258+00:00",
   "forwards": [
     [
       {
@@ -313,48 +313,6 @@
   "penaltyKill": [
     [
       {
-        "name": "Anton Lundell",
-        "number": 15,
-        "position": "SK1",
-        "positionName": "Skater 1",
-        "sourcePlayerId": 33026,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33026/FLA_15_Lundell_2_.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Eetu Luostarinen",
-        "number": 27,
-        "position": "SK2",
-        "positionName": "Skater 2",
-        "sourcePlayerId": 28129,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28129/FLA_27_Luostarinen_2_.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Niko Mikkola",
-        "number": 77,
-        "position": "SK3",
-        "positionName": "Skater 3",
-        "sourcePlayerId": 4770,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4770/FLA_77_Mikkola_2_.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Dmitry Kulikov",
-        "number": 7,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 593,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/593/FLA_7_Kulikov_2_.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Aleksander Barkov",
         "number": 16,
         "position": "SK1",
@@ -391,6 +349,48 @@
         "positionName": "Skater 4",
         "sourcePlayerId": 2363,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2363/FLA_5_Ekblad_2_.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Anton Lundell",
+        "number": 15,
+        "position": "SK1",
+        "positionName": "Skater 1",
+        "sourcePlayerId": 33026,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33026/FLA_15_Lundell_2_.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Eetu Luostarinen",
+        "number": 27,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 28129,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28129/FLA_27_Luostarinen_2_.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Niko Mikkola",
+        "number": 77,
+        "position": "SK3",
+        "positionName": "Skater 3",
+        "sourcePlayerId": 4770,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4770/FLA_77_Mikkola_2_.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Seth Jones",
+        "number": 3,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 2137,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2137/FLA_3_Jones_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T00:36:35.779Z",
+  "sourceUpdatedAt": "2026-12-27T16:48:47.140Z",
   "sourceDescription": "Sammi Silber",
-  "cachedAtUTC": "2026-12-27T10:06:53.555322+00:00",
+  "cachedAtUTC": "2026-12-27T16:57:55.119330+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Ethen Frank",
-        "number": 53,
+        "name": "Alex Ovechkin",
+        "number": 8,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 27817,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27817/WSH_53_Frank.png",
+        "sourcePlayerId": 1534,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1534/WSH_8_Ovechkin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Alex Ovechkin",
-        "number": 8,
+        "name": "Ethen Frank",
+        "number": 53,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1534,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1534/WSH_8_Ovechkin.png",
+        "sourcePlayerId": 27817,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27817/WSH_53_Frank.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ethen Frank",
-        "number": 53,
+        "name": "Justin Sourdif",
+        "number": 34,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 27817,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27817/WSH_53_Frank.png",
+        "sourcePlayerId": 29606,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29606/WSH_34_Sourdif.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Cole Hutson",
-        "number": null,
+        "name": "Rasmus Sandin",
+        "number": 38,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 37137,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37137/WSH_44__Hutson.png",
+        "sourcePlayerId": 4806,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4806/WSH_38_Sandin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

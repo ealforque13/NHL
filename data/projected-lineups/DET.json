@@ -3,9 +3,9 @@
   "teamName": "Detroit Red Wings",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4479/DET_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-26T23:55:04.087Z",
-  "sourceDescription": "@DetroitRedWings",
-  "cachedAtUTC": "2026-12-27T10:06:07.357093+00:00",
+  "sourceUpdatedAt": "2026-12-27T15:33:59.894Z",
+  "sourceDescription": "Last Game (2026-12-26)",
+  "cachedAtUTC": "2026-12-27T16:57:09.324261+00:00",
   "forwards": [
     [
       {
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Andrew Copp",
-        "number": 18,
+        "name": "Michael Brandsegg-Nygård",
+        "number": null,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2457,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2457/DET_18_Copp.png",
+        "sourcePlayerId": 38141,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38141/DET_28_Brandsegg_Nygard.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
