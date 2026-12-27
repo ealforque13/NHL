@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-26T21:38:37.588507+00:00",
+  "updatedAt": "2026-12-27T05:27:28.795279+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
       "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "PIT"
+    },
+    "8474567": {
+      "injured": true,
       "description": "day-to-day",
       "status": "Day-To-Day",
-      "team": "PIT"
+      "team": "MIN"
     },
     "8475151": {
       "injured": true,
@@ -19,12 +25,6 @@
       "description": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
       "status": "Injured Reserve",
       "team": "DAL"
-    },
-    "8475279": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "DET"
     },
     "8475722": {
       "injured": true,
@@ -46,7 +46,7 @@
     },
     "8476312": {
       "injured": true,
-      "description": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports.",
+      "description": "Manson (ankle) is day-to-day, per Evan Rawal of the Denver Gazette on Saturday.",
       "status": "Injured Reserve",
       "team": "COL"
     },
@@ -146,22 +146,34 @@
       "status": "Injured Reserve",
       "team": "PIT"
     },
+    "8477946": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "MTL"
+    },
     "8477998": {
       "injured": true,
       "description": "ir",
       "status": "Injured Reserve",
       "team": "OTT"
     },
+    "8478042": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "DET"
+    },
     "8478109": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "VGK"
     },
     "8478397": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "VGK"
     },
     "8478420": {
@@ -190,8 +202,8 @@
     },
     "8478840": {
       "injured": true,
-      "description": "Borgen (undisclosed) won't play Saturday against the Islanders or Sunday against the Devils, according to Russ Macias of The Hockey News.",
-      "status": "Out",
+      "description": "Borgen (undisclosed) was placed on injured reserve Saturday, per the NHL media site.",
+      "status": "Injured Reserve",
       "team": "BOS"
     },
     "8478873": {
@@ -284,6 +296,12 @@
       "status": "Out",
       "team": "DAL"
     },
+    "8480064": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "BUF"
+    },
     "8480078": {
       "injured": true,
       "description": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
@@ -334,8 +352,8 @@
     },
     "8481186": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "COL"
     },
     "8481481": {
@@ -352,8 +370,8 @@
     },
     "8481716": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "CBJ"
     },
     "8482070": {
@@ -367,6 +385,12 @@
       "description": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday.",
       "status": "Injured Reserve",
       "team": "MTL"
+    },
+    "8482145": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "NSH"
     },
     "8482166": {
       "injured": true,
@@ -416,6 +440,12 @@
       "status": "Injured Reserve",
       "team": "TBL"
     },
+    "8483395": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "VAN"
+    },
     "8483447": {
       "injured": true,
       "description": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months.",
@@ -440,6 +470,12 @@
       "status": "Injured Reserve",
       "team": "BUF"
     },
+    "8483515": {
+      "injured": true,
+      "description": "Slafkovsky (lower body) is unlikely to be in the lineup Sunday versus the Stars, Eric Engels of Sportsnet reports.",
+      "status": "Day-To-Day",
+      "team": "MTL"
+    },
     "8483546": {
       "injured": true,
       "description": "ir",
@@ -451,6 +487,12 @@
       "description": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
       "status": "Injured Reserve",
       "team": "PHI"
+    },
+    "8483771": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "FLA"
     },
     "8484144": {
       "injured": true,
