@@ -1,11 +1,11 @@
 {
   "team": "BOS",
   "teamName": "Boston Bruins",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29624/BOS_Frnt.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38457/BOS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-26T23:39:28.487Z",
-  "sourceDescription": "Russ Macias",
-  "cachedAtUTC": "2026-12-27T21:24:35.485811+00:00",
+  "sourceUpdatedAt": "2026-12-27T23:37:48.232Z",
+  "sourceDescription": "Belle Fraser",
+  "cachedAtUTC": "2026-12-28T01:39:26.174008+00:00",
   "forwards": [
     [
       {
@@ -408,12 +408,12 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Jeremy Swayman",
-      "number": 1,
+      "name": "Simon Zajicek",
+      "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 28098,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28098/BOS_1_Swayman.png",
+      "sourcePlayerId": 38457,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38457/BOS_Frnt.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -457,6 +457,16 @@
       "sourcePlayerId": 4680,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4680/BOS_17_Borgen.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Jeremy Swayman",
+      "number": 1,
+      "position": "IR6",
+      "positionName": "Injured Reserve 6",
+      "sourcePlayerId": 28098,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28098/BOS_1_Swayman.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

@@ -3,9 +3,9 @@
   "teamName": "New York Islanders",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38871/NYI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-26T23:40:48.005Z",
-  "sourceDescription": "Russ Macias",
-  "cachedAtUTC": "2026-12-27T21:25:08.785086+00:00",
+  "sourceUpdatedAt": "2026-12-27T23:38:32.731Z",
+  "sourceDescription": "Stefan Rosner",
+  "cachedAtUTC": "2026-12-28T01:40:00.133249+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tony DeAngelo",
-        "number": 77,
+        "name": "Pierre Engvall",
+        "number": 18,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2664,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2664/NYI_77_DeAngelo.png",
+        "sourcePlayerId": 4744,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4744/NYI_18_Engvall.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tony DeAngelo",
-        "number": 77,
+        "name": "Adam Pelech",
+        "number": 3,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2664,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2664/NYI_77_DeAngelo.png",
+        "sourcePlayerId": 2449,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2449/NYI_3_Pelech.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
