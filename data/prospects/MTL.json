@@ -1,6 +1,6 @@
 {
   "team": "MTL",
-  "updatedAt": "2026-12-27T16:58:40.904955+00:00",
+  "updatedAt": "2026-12-28T20:50:40.296938+00:00",
   "players": [
     {
       "id": 8481618,
@@ -32,6 +32,14 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482964.png",
       "number": 72,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8482132,
+      "name": "Brett Berard",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482132.png",
+      "number": 37,
       "organizationGroup": "NHL"
     },
     {
@@ -255,8 +263,7 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483686.png",
       "number": 42,
-      "organizationGroup": "Prospects",
-      "currentClub": "Montréal Canadiens"
+      "organizationGroup": "Prospects"
     },
     {
       "id": 8482497,

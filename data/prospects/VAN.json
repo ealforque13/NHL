@@ -1,7 +1,15 @@
 {
   "team": "VAN",
-  "updatedAt": "2026-12-27T16:58:52.241163+00:00",
+  "updatedAt": "2026-12-28T20:51:05.076638+00:00",
   "players": [
+    {
+      "id": 8480851,
+      "name": "Akil Thomas",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8480851.png",
+      "number": 44,
+      "organizationGroup": "NHL"
+    },
     {
       "id": 8483395,
       "name": "Arshdeep Bains",
@@ -200,6 +208,14 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8484240.png",
       "number": 5,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8480441,
+      "name": "Trey Fix-Wolansky",
+      "position": "R",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8480441.png",
+      "number": 64,
       "organizationGroup": "NHL"
     },
     {

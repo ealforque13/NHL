@@ -1,6 +1,6 @@
 {
   "team": "NYR",
-  "updatedAt": "2026-12-27T16:58:44.765277+00:00",
+  "updatedAt": "2026-12-28T20:50:48.253286+00:00",
   "players": [
     {
       "id": 8479323,
@@ -8,14 +8,6 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
       "number": 23,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8483669,
-      "name": "Adam Sykora",
-      "position": "L",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8483669.png",
-      "number": 38,
       "organizationGroup": "NHL"
     },
     {
@@ -233,6 +225,15 @@
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482157.png",
       "number": 50,
       "organizationGroup": "NHL"
+    },
+    {
+      "id": 8483669,
+      "name": "Adam Sykora",
+      "position": "L",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8483669.png",
+      "number": 38,
+      "organizationGroup": "AHL",
+      "currentClub": "Hartford Wolf Pack"
     },
     {
       "id": 8482928,
@@ -582,8 +583,7 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/latest/8486232.png",
       "number": "",
-      "organizationGroup": "Prospects",
-      "currentClub": "HK Nitra"
+      "organizationGroup": "Prospects"
     },
     {
       "id": 8484457,
