@@ -3,9 +3,9 @@
   "teamName": "Anaheim Ducks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38824/ANA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T00:36:50.720Z",
+  "sourceUpdatedAt": "2026-12-28T04:04:38.033Z",
   "sourceDescription": "Derek Lee",
-  "cachedAtUTC": "2026-12-28T01:39:24.072323+00:00",
+  "cachedAtUTC": "2026-12-28T09:41:17.865610+00:00",
   "forwards": [
     [
       {
@@ -405,7 +405,7 @@
       "sourcePlayerId": 3837,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3837/ANA_33_Husso.png",
       "injuryStatus": null,
-      "gameTimeDecision": false
+      "gameTimeDecision": true
     },
     {
       "name": "Lukas Dostal",
@@ -430,23 +430,33 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Troy Terry",
-      "number": 19,
+      "name": "Jeff Malott",
+      "number": 39,
       "position": "IR2",
       "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 34555,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34555/ANA_39_Malott.png",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Troy Terry",
+      "number": 19,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
       "sourcePlayerId": 4645,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4645/ANA_19_Terry_2_.png",
       "injuryStatus": "out",
       "gameTimeDecision": false
     },
     {
-      "name": "Jeff Malott",
-      "number": 39,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 34555,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34555/ANA_39_Malott.png",
-      "injuryStatus": "ir",
+      "name": "Ville Husso",
+      "number": 33,
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
+      "sourcePlayerId": 3837,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3837/ANA_33_Husso.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
