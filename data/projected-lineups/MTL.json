@@ -3,9 +3,9 @@
   "teamName": "Montreal Canadiens",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30810/MTL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T23:40:39.592Z",
-  "sourceDescription": "J-F Chaumont",
-  "cachedAtUTC": "2026-12-28T09:41:47.500815+00:00",
+  "sourceUpdatedAt": "2026-12-28T15:11:59.532Z",
+  "sourceDescription": "Last Game (2026-12-27)",
+  "cachedAtUTC": "2026-12-28T20:46:15.450998+00:00",
   "forwards": [
     [
       {
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Oliver Kapanen",
-        "number": null,
+        "name": "Nick Suzuki",
+        "number": 14,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 34678,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34678/MTL_91__Kapanen.png",
+        "sourcePlayerId": 2789,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2789/MTL_14_Suzuki.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mike Matheson",
-        "number": 8,
+        "name": "Oliver Kapanen",
+        "number": null,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2583,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2583/MTL_8_Matheson.png",
+        "sourcePlayerId": 34678,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34678/MTL_91__Kapanen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

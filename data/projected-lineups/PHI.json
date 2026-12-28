@@ -3,9 +3,9 @@
   "teamName": "Philadelphia Flyers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31263/PHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T19:38:59.759Z",
-  "sourceDescription": "Jackie Spiegel",
-  "cachedAtUTC": "2026-12-28T09:42:00.111744+00:00",
+  "sourceUpdatedAt": "2026-12-28T14:58:47.253Z",
+  "sourceDescription": "Last Game (2026-12-27)",
+  "cachedAtUTC": "2026-12-28T20:46:27.878146+00:00",
   "forwards": [
     [
       {
@@ -207,64 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Porter Martone",
-        "number": null,
+        "name": "Tyson Foerster",
+        "number": 71,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 37366,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Denver Barkey",
-        "number": 86,
-        "position": "SK2",
-        "positionName": "Skater 2",
-        "sourcePlayerId": 35098,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35098/PHI_86_Barkey_.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Matvei Michkov",
-        "number": 39,
-        "position": "SK3",
-        "positionName": "Skater 3",
-        "sourcePlayerId": 33997,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33997/PHI_39_Michkov.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Trevor Zegras",
-        "number": 46,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 30202,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30202/PHI_46_Zegras.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Jamie Drysdale",
-        "number": 9,
-        "position": "SK5",
-        "positionName": "Skater 5",
-        "sourcePlayerId": 29756,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29756/PHI_9_Drysdale.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Travis Konecny",
-        "number": 11,
-        "position": "SK1",
-        "positionName": "Skater 1",
-        "sourcePlayerId": 2498,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2498/PHI_11_Konecny.png",
+        "sourcePlayerId": 29750,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,32 +227,84 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tyson Foerster",
-        "number": 71,
+        "name": "Travis Konecny",
+        "number": 11,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29750,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
+        "sourcePlayerId": 2498,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2498/PHI_11_Konecny.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Trevor Zegras",
+        "number": 46,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 30202,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30202/PHI_46_Zegras.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Travis Sanheim",
         "number": 6,
-        "position": "SK4",
-        "positionName": "Skater 4",
+        "position": "SK5",
+        "positionName": "Skater 5",
         "sourcePlayerId": 2827,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2827/PHI_6_Sanheim.png",
         "injuryStatus": null,
         "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Denver Barkey",
+        "number": 86,
+        "position": "SK1",
+        "positionName": "Skater 1",
+        "sourcePlayerId": 35098,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35098/PHI_86_Barkey_.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
       },
       {
-        "name": "Cam York",
-        "number": 8,
+        "name": "Noah Cates",
+        "number": 27,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 28087,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28087/PHI_27_Cates.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Porter Martone",
+        "number": null,
+        "position": "SK3",
+        "positionName": "Skater 3",
+        "sourcePlayerId": 37366,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Matvei Michkov",
+        "number": 39,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 33997,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33997/PHI_39_Michkov.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Jamie Drysdale",
+        "number": 9,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 30422,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30422/PHI_8_York.png",
+        "sourcePlayerId": 29756,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29756/PHI_9_Drysdale.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

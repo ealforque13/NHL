@@ -3,9 +3,9 @@
   "teamName": "Florida Panthers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T15:29:02.397Z",
-  "sourceDescription": "Last Game (2026-12-26)",
-  "cachedAtUTC": "2026-12-28T09:41:41.201461+00:00",
+  "sourceUpdatedAt": "2026-12-28T16:50:04.389Z",
+  "sourceDescription": "Projected",
+  "cachedAtUTC": "2026-12-28T20:46:09.223585+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Bokondji Imama",
-        "number": 14,
+        "name": "Sandis Vilmanis",
+        "number": 95,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 3925,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3925/FLA_14__Imama.png",
+        "sourcePlayerId": 36428,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36428/FLA_95__Vilmanis.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Jacob Markstrom",
-      "number": 25,
+      "name": "Akira Schmid",
+      "number": 40,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 594,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/594/FLA_25_Markstrom.png",
+      "sourcePlayerId": 29148,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29148/FLA_40_Schmid.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Akira Schmid",
-      "number": 40,
+      "name": "Jacob Markstrom",
+      "number": 25,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 29148,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29148/FLA_40_Schmid.png",
+      "sourcePlayerId": 594,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/594/FLA_25_Markstrom.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

@@ -3,9 +3,9 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T17:27:10.459Z",
+  "sourceUpdatedAt": "2026-12-28T20:13:31.403Z",
   "sourceDescription": "Nick Kieser",
-  "cachedAtUTC": "2026-12-28T09:41:51.703018+00:00",
+  "cachedAtUTC": "2026-12-28T20:46:19.587576+00:00",
   "forwards": [
     [
       {
@@ -259,52 +259,52 @@
     ],
     [
       {
-        "name": "Alex Kerfoot",
-        "number": 14,
-        "position": "SK1",
-        "positionName": "Skater 1",
-        "sourcePlayerId": 2833,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2833/NSH_14__Kerfoot.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Shane Wright",
-        "number": 15,
-        "position": "SK2",
-        "positionName": "Skater 2",
-        "sourcePlayerId": 30830,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30830/NSH_15_Wright.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Ross Colton",
         "number": 79,
-        "position": "SK3",
-        "positionName": "Skater 3",
+        "position": "SK1",
+        "positionName": "Skater 1",
         "sourcePlayerId": 27086,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Brady Skjei",
-        "number": 76,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 2425,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2425/NSH_76_Skjei.png",
+        "name": "Alex Kerfoot",
+        "number": 14,
+        "position": "SK2",
+        "positionName": "Skater 2",
+        "sourcePlayerId": 2833,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2833/NSH_14__Kerfoot.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Nils Hoglander",
         "number": 21,
-        "position": "SK5",
-        "positionName": "Skater 5",
+        "position": "SK3",
+        "positionName": "Skater 3",
         "sourcePlayerId": 30614,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30614/NSH_21__Hoglander.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Shane Wright",
+        "number": 15,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 30830,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30830/NSH_15_Wright.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Brady Skjei",
+        "number": 76,
+        "position": "SK5",
+        "positionName": "Skater 5",
+        "sourcePlayerId": 2425,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2425/NSH_76_Skjei.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -426,7 +426,7 @@
       "positionName": "Injured Reserve 1",
       "sourcePlayerId": 29958,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29958/NSH_22_Bourque_.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     }
   ]

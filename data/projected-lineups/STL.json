@@ -3,9 +3,9 @@
   "teamName": "St Louis Blues",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T21:38:00.959Z",
-  "sourceDescription": "Jeremy Rutherford",
-  "cachedAtUTC": "2026-12-28T09:42:08.562745+00:00",
+  "sourceUpdatedAt": "2026-12-28T19:10:20.180Z",
+  "sourceDescription": "Lou Korac",
+  "cachedAtUTC": "2026-12-28T20:46:36.144346+00:00",
   "forwards": [
     [
       {
@@ -41,38 +41,6 @@
     ],
     [
       {
-        "name": "Aleksanteri Kaskimaki",
-        "number": null,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 36379,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36379/STL_41__Kaskimaki.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Dylan Holloway",
-        "number": 81,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 32948,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32948/STL_81_Holloway.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Pavel Buchnevich",
-        "number": 89,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 2673,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Connor McMichael",
         "number": 77,
         "position": "LW",
@@ -99,6 +67,38 @@
         "positionName": "Right Wing",
         "sourcePlayerId": 29107,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29107/STL_29__Berggren.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Aleksanteri Kaskimaki",
+        "number": null,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 36379,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36379/STL_41__Kaskimaki.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Dylan Holloway",
+        "number": 81,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 32948,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32948/STL_81_Holloway.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Pavel Buchnevich",
+        "number": 89,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 2673,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2673/STL_89_Buchnevich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

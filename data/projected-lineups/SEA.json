@@ -3,9 +3,9 @@
   "teamName": "Seattle Kraken",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31585/SEA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T19:03:48.858Z",
+  "sourceUpdatedAt": "2026-12-28T19:08:05.913Z",
   "sourceDescription": "Sound of Hockey",
-  "cachedAtUTC": "2026-12-28T09:42:04.293215+00:00",
+  "cachedAtUTC": "2026-12-28T20:46:32.014836+00:00",
   "forwards": [
     [
       {
@@ -61,14 +61,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Frederick Gaudreau",
-        "number": 89,
+        "name": "Mackie Samoskevich",
+        "number": 11,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2701,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2701/SEA_89_Gaudreau.png",
+        "sourcePlayerId": 31226,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31226/SEA_11__Samoskevich.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -105,32 +105,32 @@
     ],
     [
       {
-        "name": "Ryan Winterton",
-        "number": 26,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 30837,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30837/SEA_26__Winterton.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Ben Meyers",
-        "number": 59,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 30084,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30084/SEA_59_Meyers.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
         "name": "Jacob Melanson",
         "number": 63,
-        "position": "RW",
-        "positionName": "Right Wing",
+        "position": "LW",
+        "positionName": "Left Wing",
         "sourcePlayerId": 31241,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31241/SEA_63_Melanson.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Frederick Gaudreau",
+        "number": 89,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 2701,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2701/SEA_89_Gaudreau.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Ryan Winterton",
+        "number": 26,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 30837,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30837/SEA_26__Winterton.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ville Ottavainen",
-        "number": 46,
+        "name": "Cale Fleury",
+        "number": 8,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 31756,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31756/SEA_46__Ottavainen.png",
+        "sourcePlayerId": 26737,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26737/SEA_8__Fleury.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -289,14 +289,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jagger Firkus",
-        "number": 57,
+        "name": "Mackie Samoskevich",
+        "number": 11,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 31585,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31585/SEA_57__Firkus.png",
+        "sourcePlayerId": 31226,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31226/SEA_11__Samoskevich.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Brandon Montour",
@@ -313,12 +313,12 @@
   "penaltyKill": [
     [
       {
-        "name": "Chandler Stephenson",
-        "number": 9,
+        "name": "Frederick Gaudreau",
+        "number": 89,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2538,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2538/SEA_9_Stephenson.png",
+        "sourcePlayerId": 2701,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2701/SEA_89_Gaudreau.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -355,22 +355,22 @@
     ],
     [
       {
-        "name": "Ben Meyers",
-        "number": 59,
+        "name": "Matty Beniers",
+        "number": 10,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 30084,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30084/SEA_59_Meyers.png",
+        "sourcePlayerId": 30804,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30804/SEA_10_Beniers.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Frederick Gaudreau",
-        "number": 89,
+        "name": "Chandler Stephenson",
+        "number": 9,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2701,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2701/SEA_89_Gaudreau.png",
+        "sourcePlayerId": 2538,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2538/SEA_9_Stephenson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

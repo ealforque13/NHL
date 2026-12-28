@@ -3,9 +3,9 @@
   "teamName": "Boston Bruins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38457/BOS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T23:37:48.232Z",
-  "sourceDescription": "Belle Fraser",
-  "cachedAtUTC": "2026-12-28T09:41:20.118169+00:00",
+  "sourceUpdatedAt": "2026-12-28T15:14:18.116Z",
+  "sourceDescription": "Last Game (2026-12-27)",
+  "cachedAtUTC": "2026-12-28T20:45:48.502563+00:00",
   "forwards": [
     [
       {
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Frederic Brunet",
-        "number": 42,
+        "name": "Mason Lohrei",
+        "number": 6,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 31316,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31316/BOS_42__Brunet.png",
+        "sourcePlayerId": 37934,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37934/BOS_6_Lohrei.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

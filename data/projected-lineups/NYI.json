@@ -3,9 +3,9 @@
   "teamName": "New York Islanders",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38871/NYI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T23:38:32.731Z",
-  "sourceDescription": "Stefan Rosner",
-  "cachedAtUTC": "2026-12-28T09:41:53.821459+00:00",
+  "sourceUpdatedAt": "2026-12-28T15:17:22.948Z",
+  "sourceDescription": "Last Game (2026-12-27)",
+  "cachedAtUTC": "2026-12-28T20:46:21.673534+00:00",
   "forwards": [
     [
       {
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matthew Kessel",
-        "number": 4,
+        "name": "Scott Mayfield",
+        "number": 24,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 30737,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30737/NYI_4__Kessel.png",
+        "sourcePlayerId": 2350,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2350/NYI_24_Mayfield.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Scott Mayfield",
-        "number": 24,
+        "name": "Matthew Kessel",
+        "number": 4,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2350,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2350/NYI_24_Mayfield.png",
+        "sourcePlayerId": 30737,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30737/NYI_4__Kessel.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -217,32 +217,32 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jean-Gabriel Pageau",
-        "number": 44,
+        "name": "Mathew Barzal",
+        "number": 13,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2057,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2057/NYI_44_Pageau.png",
+        "sourcePlayerId": 2482,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2482/NYI_13_Barzal.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Ondrej Palat",
+        "number": 18,
+        "position": "SK3",
+        "positionName": "Skater 3",
+        "sourcePlayerId": 1830,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1830/NYI_81__Palat.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Matias Maccelli",
         "number": 63,
-        "position": "SK3",
-        "positionName": "Skater 3",
-        "sourcePlayerId": 30063,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Mathew Barzal",
-        "number": 13,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2482,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2482/NYI_13_Barzal.png",
+        "sourcePlayerId": 30063,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Pelech",
-        "number": 3,
+        "name": "Matthew Schaefer",
+        "number": 48,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2449,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2449/NYI_3_Pelech.png",
+        "sourcePlayerId": 38474,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38474/NYI_48_Schaefer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

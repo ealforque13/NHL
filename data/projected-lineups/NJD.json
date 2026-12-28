@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T23:49:35.968Z",
-  "sourceDescription": "Kristy Flannery",
-  "cachedAtUTC": "2026-12-28T09:41:49.604681+00:00",
+  "sourceUpdatedAt": "2026-12-28T15:15:23.335Z",
+  "sourceDescription": "Last Game (2026-12-27)",
+  "cachedAtUTC": "2026-12-28T20:46:17.529038+00:00",
   "forwards": [
     [
       {
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Evan Rodrigues",
-        "number": 17,
+        "name": "Anthony Mantha",
+        "number": 39,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2620,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2620/NJD_17__Rodrigues.png",
+        "sourcePlayerId": 2151,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2151/NJD_39__Mantha.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

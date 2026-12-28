@@ -3,9 +3,9 @@
   "teamName": "Los Angeles Kings",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T15:28:13.506Z",
-  "sourceDescription": "Last Game (2026-12-26)",
-  "cachedAtUTC": "2026-12-28T09:41:43.301097+00:00",
+  "sourceUpdatedAt": "2026-12-28T20:20:02.341Z",
+  "sourceDescription": "Zach Dooley",
+  "cachedAtUTC": "2026-12-28T20:46:11.279182+00:00",
   "forwards": [
     [
       {
@@ -90,7 +90,7 @@
         "sourcePlayerId": 2135,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2135/LAK_56__Haula.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Joel Armia",
@@ -161,12 +161,12 @@
     ],
     [
       {
-        "name": "Joel Edmundson",
-        "number": 6,
+        "name": "Brian Dumoulin",
+        "number": 2,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2532,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2532/LAK_6_Edmundson.png",
+        "sourcePlayerId": 1928,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1928/LAK_2_Dumoulin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Mikey Anderson",
-        "number": 44,
+        "name": "Joel Edmundson",
+        "number": 6,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 25509,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25509/LAK_44_Anderson.png",
+        "sourcePlayerId": 2532,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2532/LAK_6_Edmundson.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
-        "name": "Brian Dumoulin",
-        "number": 2,
+        "name": "Cody Ceci",
+        "number": 44,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 1928,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1928/LAK_2_Dumoulin.png",
+        "sourcePlayerId": 2052,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2052/LAK_5_Ceci.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -276,7 +276,7 @@
         "sourcePlayerId": 2135,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2135/LAK_56__Haula.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Mats Zuccarello",
@@ -333,14 +333,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mikey Anderson",
-        "number": 44,
+        "name": "Joel Edmundson",
+        "number": 6,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 25509,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25509/LAK_44_Anderson.png",
+        "sourcePlayerId": 2532,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2532/LAK_6_Edmundson.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Drew Doughty",
@@ -375,12 +375,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Joel Edmundson",
-        "number": 6,
+        "name": "Brian Dumoulin",
+        "number": 2,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2532,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2532/LAK_6_Edmundson.png",
+        "sourcePlayerId": 1928,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1928/LAK_2_Dumoulin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -426,7 +426,7 @@
       "positionName": "Injured Reserve 1",
       "sourcePlayerId": 1692,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1692/LAK_35_Kuemper.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     },
     {
@@ -436,7 +436,7 @@
       "positionName": "Injured Reserve 2",
       "sourcePlayerId": 25509,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25509/LAK_44_Anderson.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     }
   ]

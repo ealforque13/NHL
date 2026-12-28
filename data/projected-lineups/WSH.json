@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T16:48:47.140Z",
+  "sourceUpdatedAt": "2026-12-28T20:02:46.302Z",
   "sourceDescription": "Sammi Silber",
-  "cachedAtUTC": "2026-12-28T09:42:23.292955+00:00",
+  "cachedAtUTC": "2026-12-28T20:46:50.595822+00:00",
   "forwards": [
     [
       {
@@ -156,7 +156,29 @@
         "sourcePlayerId": 4512,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4512/WSH_3_Roy.png",
         "injuryStatus": null,
+        "gameTimeDecision": true
+      }
+    ],
+    [
+      {
+        "name": "Cole Hutson",
+        "number": null,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 37137,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37137/WSH_44__Hutson.png",
+        "injuryStatus": null,
         "gameTimeDecision": false
+      },
+      {
+        "name": "Jakob Chychrun",
+        "number": 6,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 2643,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2643/WSH_6_Chychrun.png",
+        "injuryStatus": null,
+        "gameTimeDecision": true
       }
     ],
     [
@@ -177,28 +199,6 @@
         "positionName": "Right Defense",
         "sourcePlayerId": 25716,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25716/WSH_73__Desharnais.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Cole Hutson",
-        "number": null,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 37137,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37137/WSH_44__Hutson.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Timothy Liljegren",
-        "number": 37,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 2805,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2805/WSH_27__Liljegren.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,14 +279,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Justin Sourdif",
-        "number": 34,
+        "name": "Jakob Chychrun",
+        "number": 6,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 29606,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29606/WSH_34_Sourdif.png",
+        "sourcePlayerId": 2643,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2643/WSH_6_Chychrun.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Alex Ovechkin",
@@ -350,7 +350,7 @@
         "sourcePlayerId": 4512,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4512/WSH_3_Roy.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -446,6 +446,16 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 3867,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3867/WSH_25_Kyrou.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Matt Roy",
+      "number": 3,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 4512,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4512/WSH_3_Roy.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

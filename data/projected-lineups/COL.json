@@ -3,9 +3,9 @@
   "teamName": "Colorado Avalanche",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34357/COL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T00:58:16.064Z",
-  "sourceDescription": "Colorado Avalanche",
-  "cachedAtUTC": "2026-12-28T09:41:32.712302+00:00",
+  "sourceUpdatedAt": "2026-12-28T19:55:06.550Z",
+  "sourceDescription": "@HockeyMtnHighCO",
+  "cachedAtUTC": "2026-12-28T20:46:00.931200+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Fedor Svechkov",
-        "number": 9,
+        "name": "Jaden Schwartz",
+        "number": 71,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 34353,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34353/COL_9__Svechkov.png",
+        "sourcePlayerId": 1864,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1864/COL_71__Schwartz.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jaden Schwartz",
-        "number": 71,
+        "name": "Fedor Svechkov",
+        "number": 9,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1864,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1864/COL_71__Schwartz.png",
+        "sourcePlayerId": 34353,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34353/COL_9__Svechkov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Parker Kelly",
-        "number": 17,
+        "name": "Zachary L'Heureux",
+        "number": 68,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 4600,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4600/COL_17_Kelly.png",
+        "sourcePlayerId": 31229,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31229/COL_68_L_Heureux_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Zachary L'Heureux",
-        "number": 68,
+        "name": "Parker Kelly",
+        "number": 17,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 31229,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31229/COL_68_L_Heureux_.png",
+        "sourcePlayerId": 4600,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4600/COL_17_Kelly.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

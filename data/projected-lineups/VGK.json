@@ -3,9 +3,9 @@
   "teamName": "Vegas Golden Knights",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T15:24:59.651Z",
-  "sourceDescription": "Last Game (2026-12-26)",
-  "cachedAtUTC": "2026-12-28T09:42:19.089687+00:00",
+  "sourceUpdatedAt": "2026-12-28T19:00:07.600Z",
+  "sourceDescription": "@SinBinVegas",
+  "cachedAtUTC": "2026-12-28T20:46:46.465435+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Adin Hill",
-      "number": 33,
+      "name": "Carter Hart",
+      "number": 79,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 2906,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2906/VGK_33_Hill.png",
+      "sourcePlayerId": 3874,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3874/VGK_79_Hart.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Carter Hart",
-      "number": 79,
+      "name": "Adin Hill",
+      "number": 33,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 3874,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3874/VGK_79_Hart.png",
+      "sourcePlayerId": 2906,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2906/VGK_33_Hill.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

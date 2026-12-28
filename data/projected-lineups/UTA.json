@@ -3,9 +3,9 @@
   "teamName": "Utah Mammoth",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36879/UTH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T20:31:23.743Z",
+  "sourceUpdatedAt": "2026-12-28T19:09:36.974Z",
   "sourceDescription": "Brogan Houston",
-  "cachedAtUTC": "2026-12-28T09:42:14.902882+00:00",
+  "cachedAtUTC": "2026-12-28T20:46:42.314817+00:00",
   "forwards": [
     [
       {
@@ -73,38 +73,6 @@
     ],
     [
       {
-        "name": "Yegor Borikov",
-        "number": 65,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 38905,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTA_65__Borikov.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Vincent Trocheck",
-        "number": 16,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 2006,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2006/UTA_16_Trocheck.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Kailer Yamamoto",
-        "number": 56,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 2796,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Jack McBain",
         "number": 22,
         "position": "LW",
@@ -134,6 +102,38 @@
         "injuryStatus": null,
         "gameTimeDecision": false
       }
+    ],
+    [
+      {
+        "name": "Liam O'Brien",
+        "number": 38,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 2377,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2377/UTH_38_O_Brien.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Vincent Trocheck",
+        "number": 16,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 2006,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2006/UTA_16_Trocheck.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Kailer Yamamoto",
+        "number": 56,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 2796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
     ]
   ],
   "defense": [
@@ -149,12 +149,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Andrew Peeke",
-        "number": 20,
+        "name": "MacKenzie Weegar",
+        "number": 52,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 27242,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27242/UTA_20__Peeke.png",
+        "sourcePlayerId": 2777,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2777/UTA_52__Weegar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "MacKenzie Weegar",
-        "number": 52,
+        "name": "Andrew Peeke",
+        "number": 20,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2777,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2777/UTA_52__Weegar.png",
+        "sourcePlayerId": 27242,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27242/UTA_20__Peeke.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
