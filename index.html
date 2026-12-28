@@ -6709,6 +6709,7 @@ html.theme-light #parlay #pb-sgp-game{background:white;color:#111}
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="points">Points</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="shots">Shots</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="10x">10x</button>
+      <button type="button" role="tab" aria-selected="false" data-parlay-filter="50x">50x</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="100x">100x</button>
       <button type="button" role="tab" aria-selected="false" data-parlay-filter="create">Create</button>
       
@@ -9589,11 +9590,14 @@ document.addEventListener('DOMContentLoaded', function () {
  const pbStrategies=["probability","balanced"];
  let pbStrategy=pbRead("strategy",pbStrategies,"probability");
  let pbLegCount=Number(pbRead('legs',['3','4','5','6','7'],'3'));
+ let pb50LegCount=Number(pbRead('50x-legs',['3','4','5','6','7'],'3'));
+ let pb50Strategy=pbRead('50x-strategy',pbStrategies,'probability');
  let pb100LegCount=Number(pbRead('100x-legs',['3','4','5','6','7'],'3'));
  let pb100Strategy=pbRead('100x-strategy',pbStrategies,'probability');
- const pbFixedTargets={'10x':[10,11],'100x':[100,110]};
+ const pbFixedTargets={'10x':[10,11],'50x':[50,55],'100x':[100,110]};
  const pbIsFixed=m=>Object.hasOwn(pbFixedTargets,m);
- const pbLegsFor=m=>m==='100x'?pb100LegCount:pbLegCount;
+ const pbLegsFor=m=>m==='100x'?pb100LegCount:m==='50x'?pb50LegCount:pbLegCount;
+ const pbStrategyFor=m=>m==='100x'?pb100Strategy:m==='50x'?pb50Strategy:pbStrategy;
  let pbView=pbRead('view',['tiles','rows'],'tiles'), pbExpanded=false, pbRankKey='';
  function pbPlayerRow(r,g,m,line,date,feed,ranked=false){
    const money=m==='moneyline';
@@ -9651,7 +9655,7 @@ document.addEventListener('DOMContentLoaded', function () {
    const score=(x,mode)=>mode==='balanced'?x.rate*Math.sqrt(x.weakest??1):x.rate;
    const compare=(mode)=>(a,b)=>score(b,mode)-score(a,mode)||b.rate-a.rate||a.odds-b.odds;
    const rank=compare(strategy);
-   // Use slightly wider logarithmic price buckets for the 100x search; all final
+   // Use slightly wider logarithmic price buckets for the 50x and 100x searches; all final
    // combinations still have to fall within the exact target range.
    const balanced=strategy==='balanced';
    const samePenalty=[1,.95,Math.pow(.95,2),Math.pow(.95,3),Math.pow(.95,4),Math.pow(.95,5),Math.pow(.95,6)];
@@ -9712,7 +9716,7 @@ document.addEventListener('DOMContentLoaded', function () {
    if(date && pd.value!==date)pd.value=date;
    const scopedGames=m==='create'?pbSyncGames(games,date):games;
    const teams=[...new Set(scopedGames.flatMap(g=>[g.away,g.home]))].sort();
-   byId('pb-market-title').innerHTML=({goals:'ANYTIME <span class="pb-title-accent">GOAL</span>',points:pointLine===2?'2+ <span class="pb-title-accent">POINTS</span>':'ANYTIME <span class="pb-title-accent">POINT</span>',shots:'<span class="pb-title-accent">SHOTS</span> ON NET','10x':'<span class="pb-title-accent">10X</span> PARLAY','100x':'<span class="pb-title-accent">100X</span> PARLAY',create:'<span class="pb-title-accent">CREATE</span> PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
+   byId('pb-market-title').innerHTML=({goals:'ANYTIME <span class="pb-title-accent">GOAL</span>',points:pointLine===2?'2+ <span class="pb-title-accent">POINTS</span>':'ANYTIME <span class="pb-title-accent">POINT</span>',shots:'<span class="pb-title-accent">SHOTS</span> ON NET','10x':'<span class="pb-title-accent">10X</span> PARLAY','50x':'<span class="pb-title-accent">50X</span> PARLAY','100x':'<span class="pb-title-accent">100X</span> PARLAY',create:'<span class="pb-title-accent">CREATE</span> PARLAY'})[m];byId('pb-shot-lines').hidden=m!=='shots';byId('pb-shot-lines').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.shotLine)===shotLine)));rows.innerHTML='';head.innerHTML='';byId("parlay-board").innerHTML="";
    if(m==='create'&&pbCreateTarget===null){status.textContent="";return;}
    if(m==='create'&&pbCreateScope==='sgp'&&!scopedGames.length){status.textContent='Select a game to build a same-game parlay.';return;}
    const feed=await loadOdds();if(ticket!==parlayTicket)return;
@@ -9725,9 +9729,9 @@ document.addEventListener('DOMContentLoaded', function () {
      try{
        if(m==='create')await drawTenX(scopedGames,data,date,feed,pbCreateLegCount,pbCreateTarget,pbCreateTarget*1.10,pbCreateScope==='sgp');
        else {
-         const [target,upper]=pbFixedTargets[m],hundred=m==='100x';
-         if(hundred)status.textContent='Building 100x combination…';
-         await drawTenX(games,data,date,feed,pbLegsFor(m),target,upper,false,hundred?pb100Strategy:pbStrategy,hundred?180:400,hundred?ticket:null);
+         const [target,upper]=pbFixedTargets[m],largeTarget=m!=='10x';
+         if(largeTarget)status.textContent='Building '+m+' combination…';
+         await drawTenX(games,data,date,feed,pbLegsFor(m),target,upper,false,pbStrategyFor(m),largeTarget?180:400,largeTarget?ticket:null);
        }
        if(ticket!==parlayTicket)return;
        drawSlip();status.textContent=pbOddsWarning(feed,date);
@@ -9746,7 +9750,7 @@ document.addEventListener('DOMContentLoaded', function () {
    byId('pb-create-mode').addEventListener('click',e=>{const b=e.target.closest('[data-scope]');if(!b)return;pbCreateScope=b.dataset.scope;pbPersistCreate();byId('pb-create-mode').querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));renderParlay();});
    byId('pb-sgp-game').addEventListener('change',()=>{pbSavedGame=byId('pb-sgp-game').value;pbPersistCreate();renderParlay();});
    pbRestoreCreate();
-   byId('parlay-board').addEventListener('click',e=>{const b=e.target.closest('[data-strategy]');if(!b||!pbStrategies.includes(b.dataset.strategy))return;const mode=b.dataset.strategy;if(pc.dataset.filter==='100x'){if(mode===pb100Strategy)return;pb100Strategy=mode;pbSave('100x-strategy',mode);}else{if(mode===pbStrategy)return;pbStrategy=mode;pbSave('strategy',mode);}renderParlay();});
+   byId('parlay-board').addEventListener('click',e=>{const b=e.target.closest('[data-strategy]');if(!b||!pbStrategies.includes(b.dataset.strategy))return;const mode=b.dataset.strategy;if(pc.dataset.filter==='100x'){if(mode===pb100Strategy)return;pb100Strategy=mode;pbSave('100x-strategy',mode);}else if(pc.dataset.filter==='50x'){if(mode===pb50Strategy)return;pb50Strategy=mode;pbSave('50x-strategy',mode);}else{if(mode===pbStrategy)return;pbStrategy=mode;pbSave('strategy',mode);}renderParlay();});
    byId('pb-create-form').addEventListener('input',pbPersistCreate);
    byId('pb-create-clear').addEventListener('click',()=>{byId('pb-create-form').reset();pbCreateScope='all';pbSavedGame='';byId('pb-sgp-game').value='';pbCreateLegCount=3;pbSubmitted=null;pbStrategy='probability';pbSave('strategy',pbStrategy);pbSyncCreateButtons();pbCreateSummary();pbPersistCreate();renderParlay();});
    byId("pb-create-form").addEventListener("submit",e=>{e.preventDefault();const stake=Number(byId("pb-stake").value),win=Number(byId("pb-win").value),target=1+win/stake;pbCreateTarget=stake>0&&win>0&&Number.isFinite(target)&&Number.isFinite(stake+win)?target:null;byId("pb-create-target").textContent=pbCreateTarget!==null?`Odds: ${target.toFixed(2)}x · Total payout: $${(stake+win).toFixed(2)}`:"Enter valid positive amounts.";byId("pb-create-legs").hidden=pbCreateTarget===null;pbSubmitted=pbCreateTarget===null?null:{stake,win};pbPersistCreate();renderParlay();});
@@ -9757,7 +9761,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
    new MutationObserver(renderParlay).observe(parlay,{attributes:true,attributeFilter:['class']});
    new MutationObserver(renderParlay).observe(pc,{attributes:true,attributeFilter:['data-filter']});
-   byId('pb-leg-count').addEventListener('click',e=>{const b=e.target.closest('[data-leg-count]');if(!b)return;const legs=Number(b.dataset.legCount);if(pc.dataset.filter==='100x'){pb100LegCount=legs;pbSave('100x-legs',legs);}else{pbLegCount=legs;pbSave('legs',legs);}byId('pb-leg-count').querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));renderParlay();});
+   byId('pb-leg-count').addEventListener('click',e=>{const b=e.target.closest('[data-leg-count]');if(!b)return;const legs=Number(b.dataset.legCount);if(pc.dataset.filter==='100x'){pb100LegCount=legs;pbSave('100x-legs',legs);}else if(pc.dataset.filter==='50x'){pb50LegCount=legs;pbSave('50x-legs',legs);}else{pbLegCount=legs;pbSave('legs',legs);}byId('pb-leg-count').querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));renderParlay();});
    byId('pb-point-lines').addEventListener('click',e=>{const b=e.target.closest('[data-point-line]');if(!b)return;pointLine=Number(b.dataset.pointLine);pbSave('points',pointLine);renderParlay();});
    byId('pb-shot-lines').addEventListener('click',e=>{const b=e.target.closest('[data-shot-line]');if(!b)return;shotLine=Number(b.dataset.shotLine);pbSave('shots',shotLine);renderParlay();});
    dateInput?.addEventListener('change',()=>{if(!parlay.classList.contains('hidden'))renderParlay();});
@@ -9893,7 +9897,7 @@ html.theme-light #parlay-board .pb-live{color:#dc2626}
 #parlay .parlay-open-layout{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;margin:16px 0 0;min-width:0}
 #parlay .parlay-open-layout .pb-titlebar{padding:0;margin:0 0 12px}
 </style>
-<style>#parlay-board .pb-tenx{max-width:760px}#parlay-board .pb-tenx-note{font-size:12px;opacity:.75;line-height:1.5}@media(max-width:650px){#parlay .hoist-parlay-tabs button{flex:1 1 16.6667%;padding-inline:2px}}</style>
+<style>#parlay-board .pb-tenx{max-width:760px}#parlay-board .pb-tenx-note{font-size:12px;opacity:.75;line-height:1.5}@media(max-width:650px){#parlay .hoist-parlay-tabs button{flex:1 1 14.2857%;padding-inline:2px}}</style>
 <style>#pb-odds-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px;font-size:11px;color:inherit}#pb-odds-tools:has(#pb-view-toggle[hidden]):has(#pb-shot-lines[hidden]):has(#pb-leg-count[hidden]){display:none}</style><style id="pb-ranked-view">
 #pb-view-toggle{display:flex;align-items:stretch;margin-left:auto;flex:none}
 #pb-view-toggle[hidden]{display:none!important}
@@ -10007,4 +10011,4 @@ html.theme-light #parlay-board .pb-statline .pb-subtitle{color:#526174!important
 
 <style>#parlay #pb-odds-tools:has(#pb-leg-count:not([hidden])){display:flex}#pb-leg-count{display:flex;gap:5px;flex-wrap:wrap}#pb-leg-count[hidden]{display:none!important}#parlay #pb-leg-count button{padding:8px 12px;border:0;border-radius:4px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:14px}#parlay #pb-leg-count button[aria-pressed="true"]{background:#2563eb;color:white;border-color:#2563eb;font-weight:700}</style>
 
-<style id="pb-tenx-controls-fix">#parlay #hoist-parlay-content:is([data-filter="10x"],[data-filter="100x"]) #pb-odds-tools{display:flex!important}#parlay #hoist-parlay-content:is([data-filter="10x"],[data-filter="100x"]) #pb-leg-count{display:flex!important;gap:5px;flex-wrap:wrap}#parlay #hoist-parlay-content:not([data-filter="10x"]):not([data-filter="100x"]) #pb-leg-count{display:none!important}#parlay #hoist-parlay-content:is([data-filter="10x"],[data-filter="100x"]) #pb-view-toggle,#parlay #hoist-parlay-content:is([data-filter="10x"],[data-filter="100x"]) #pb-shot-lines{display:none!important}</style>
+<style id="pb-tenx-controls-fix">#parlay #hoist-parlay-content:is([data-filter="10x"],[data-filter="50x"],[data-filter="100x"]) #pb-odds-tools{display:flex!important}#parlay #hoist-parlay-content:is([data-filter="10x"],[data-filter="50x"],[data-filter="100x"]) #pb-leg-count{display:flex!important;gap:5px;flex-wrap:wrap}#parlay #hoist-parlay-content:not([data-filter="10x"]):not([data-filter="50x"]):not([data-filter="100x"]) #pb-leg-count{display:none!important}#parlay #hoist-parlay-content:is([data-filter="10x"],[data-filter="50x"],[data-filter="100x"]) #pb-view-toggle,#parlay #hoist-parlay-content:is([data-filter="10x"],[data-filter="50x"],[data-filter="100x"]) #pb-shot-lines{display:none!important}</style>
