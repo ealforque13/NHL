@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:55:58.056979+00:00",
+  "updatedAt": "2026-12-28T16:15:36.095855+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8471215": {
@@ -274,8 +274,8 @@
     },
     "8479996": {
       "injured": true,
-      "description": "Glass (upper body) won't play against Buffalo on Saturday and is unlikely to return against Boston on Sunday, per Amanda Stein of the Devils' official site.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "NJD"
     },
     "8479998": {
@@ -412,8 +412,8 @@
     },
     "8482166": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "EDM"
     },
     "8482408": {
@@ -470,12 +470,6 @@
       "status": "Injured Reserve",
       "team": "TBL"
     },
-    "8483468": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "BUF"
-    },
     "8483472": {
       "injured": true,
       "description": "ir",
@@ -514,8 +508,8 @@
     },
     "8484166": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CBJ"
     },
     "8484768": {
