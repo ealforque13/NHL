@@ -9728,7 +9728,7 @@ document.addEventListener('DOMContentLoaded', function () {
    const best=complete.filter(x=>x.odds>=target&&x.odds<=upper).sort(rank)[0];
    const strategyControls=`<div class="pb-strategy" role="group" aria-label="Parlay ranking strategy">${pbStrategies.map(mode=>`<button type="button" data-strategy="${mode}" aria-pressed="${mode===strategy}">${mode==='probability'?'Highest Probability':'Balanced'}</button>`).join('')}</div>`;
    if(!best){board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><div class="pb-result-heading"><strong>${legCount} LEGS</strong>${strategyControls}</div></header><p>No ${legCount}-leg combination found in the ${target.toFixed(2)}–${upper.toFixed(2)} range. ${players.size} eligible players with available prices.</p></article>`;return;}
-   board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><div class="pb-result-heading"><strong>${best.legs.length} LEGS</strong>${strategyControls}</div><strong class="pb-price">${sgp?"Estimated Odds · ":""}${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name">${pbPlayerName(r)}<small class="pb-meta"><span><b class="pb-leg-threshold">${line}+ ${safe(plural(line,labels[market]))}</b></span>${pbPlayerMatchTime(r.team,g,date)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}</article>`;
+   board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><div class="pb-result-heading"><strong>${best.legs.length} LEGS</strong>${strategyControls}</div><strong class="pb-price">${sgp?"Estimated Odds · ":""}${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name">${pbPlayerName(r)}<small class="pb-meta"><span class="pb-leg-threshold">${line}+ ${safe(plural(line,labels[market]))}</span>${pbPlayerMatchTime(r.team,g,date)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}</article>`;
  }
  function pbSyncControls(){const m=pc.dataset.filter;byId("pb-create").hidden=m!=="create";byId("pb-leg-count").hidden=!pbIsFixed(m);byId("pb-shot-lines").hidden=m!=="shots";byId("pb-point-lines").hidden=m!=="points";byId("pb-point-lines").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.pointLine)===pointLine)));byId("pb-view-toggle").hidden=pbIsFixed(m)||m==="create";byId("pb-leg-count").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.legCount)===pbLegsFor(m))));}
  async function renderParlay(){
@@ -9927,7 +9927,7 @@ html.theme-light #parlay-board .pb-game .pb-card{background:transparent;color:#0
 #parlay-board .pb-name-line{min-width:0;line-height:1.2}
 #parlay-board .pb-name .pb-game-time{white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.25}
 #parlay-board .pb-name .pb-match-time{display:inline-block;flex:none;white-space:nowrap}
-#parlay-board .pb-name .pb-leg-threshold{font-weight:800;color:inherit;font-size:inherit}
+#parlay-board .pb-name .pb-leg-threshold{font-weight:400;color:inherit;font-size:inherit}
 #parlay-board .pb-live{display:inline-block;color:#f87171;font-size:11px;font-weight:700;margin-left:8px;white-space:nowrap}
 html.theme-light #parlay-board .pb-live{color:#dc2626}
 @media(max-width:760px){#parlay-board .pb-name strong{font-size:15px}}
@@ -9975,6 +9975,10 @@ html.theme-light #parlay #pb-view-toggle button:not(.active){color:#000!importan
 #parlay-board .pb-grid > .pb-game{display:grid;grid-template-rows:auto repeat(2,minmax(min-content,1fr));padding-bottom:0}
 #parlay-board .pb-grid > .pb-game > .pb-card{box-sizing:border-box;padding-block:12px;border-top:1px solid transparent}
 #parlay-board .pb-grid > .pb-game > .pb-card + .pb-card{border-top-color:#64748b44}
+/* Equal-height suggested legs; remove the unused outer bottom padding. */
+#parlay-board .pb-tenx:has(> .pb-card){display:grid;grid-template-rows:auto;grid-auto-rows:minmax(min-content,1fr);padding-bottom:0}
+#parlay-board .pb-tenx > .pb-card{box-sizing:border-box;padding-block:12px;border-top:1px solid transparent}
+#parlay-board .pb-tenx > .pb-card + .pb-card{border-top-color:#64748b44}
 #parlay-board .pb-statline b.pb-price,#parlay-board .pb-statline .pb-price .parlay-price{font-weight:600!important}
 </style>
 <style id="pb-secondary-text-colors">
