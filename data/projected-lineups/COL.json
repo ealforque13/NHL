@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-28T19:55:06.550Z",
   "sourceDescription": "@HockeyMtnHighCO",
-  "cachedAtUTC": "2026-12-29T12:21:39.872923+00:00",
+  "cachedAtUTC": "2026-12-29T20:26:07.298213+00:00",
   "forwards": [
     [
       {
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Noah Juulsen",
-        "number": 47,
+        "name": "Brent Burns",
+        "number": 84,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2500,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2500/COL_47__Juulsen.png",
+        "sourcePlayerId": 792,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/792/COL_84_Burns.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Brent Burns",
-        "number": 84,
+        "name": "Josh Manson",
+        "number": 42,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 792,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/792/COL_84_Burns.png",
+        "sourcePlayerId": 2400,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2400/COL_42_Manson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -419,16 +419,6 @@
     }
   ],
   "injuries": [
-    {
-      "name": "Josh Manson",
-      "number": 42,
-      "position": "IR1",
-      "positionName": "Injured Reserve 1",
-      "sourcePlayerId": 2400,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2400/COL_42_Manson.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
     {
       "name": "Mackenzie Blackwood",
       "number": 39,

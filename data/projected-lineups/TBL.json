@@ -1,11 +1,11 @@
 {
   "team": "TBL",
   "teamName": "Tampa Bay Lightning",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28925/TBL-Front_2024_.webp",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30037/TBL-Front_2024_.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T23:44:58.379Z",
-  "sourceDescription": "Benjamin Pierce",
-  "cachedAtUTC": "2026-12-29T12:22:18.401478+00:00",
+  "sourceUpdatedAt": "2026-12-29T15:13:18.212Z",
+  "sourceDescription": "Projected",
+  "cachedAtUTC": "2026-12-29T20:26:44.967047+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Jake Guentzel",
-        "number": 59,
+        "name": "Jakob Pelletier",
+        "number": 22,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2707,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2707/TBL_59_Guentzel.png",
+        "sourcePlayerId": 28670,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28670/TBL_22__Pelletier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Ilya Mikheyev",
-        "number": 95,
+        "name": "Jeffrey Viel",
+        "number": 28,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30651,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30651/TBL_95__Mikheyev.png",
+        "sourcePlayerId": 24312,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/24312/TBL_25__Viel.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Victor Hedman",
-        "number": 77,
+        "name": "Ilya Mikheyev",
+        "number": 95,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1369,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1369/TBL_77_Hedman.png",
+        "sourcePlayerId": 30651,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30651/TBL_95__Mikheyev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Jeffrey Viel",
-        "number": 28,
+        "name": "Nick Abruzzese",
+        "number": null,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 24312,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/24312/TBL_25__Viel.png",
+        "sourcePlayerId": 30037,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30037/TBL-Front_2024_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -139,12 +139,12 @@
   "defense": [
     [
       {
-        "name": "Charle-Edouard D'Astous",
-        "number": 51,
+        "name": "J.J. Moser",
+        "number": 90,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 26500,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26500/TBL_51__D_Astous.png",
+        "sourcePlayerId": 34680,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34680/TBL_90_Moser.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "J.J. Moser",
-        "number": 90,
+        "name": "Victor Hedman",
+        "number": 77,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 34680,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34680/TBL_90_Moser.png",
+        "sourcePlayerId": 1369,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1369/TBL_77_Hedman.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Jake Guentzel",
-        "number": 59,
+        "name": "Gage Goncalves",
+        "number": 93,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2707,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2707/TBL_59_Guentzel.png",
+        "sourcePlayerId": 32521,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32521/TBL_93_Goncalves.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Ilya Mikheyev",
-        "number": 95,
+        "name": "Jeffrey Viel",
+        "number": 28,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 30651,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30651/TBL_95__Mikheyev.png",
+        "sourcePlayerId": 24312,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/24312/TBL_25__Viel.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,32 +279,32 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Gage Goncalves",
-        "number": 93,
+        "name": "Jakob Pelletier",
+        "number": 22,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 32521,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32521/TBL_93_Goncalves.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Charle-Edouard D'Astous",
-        "number": 51,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 26500,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26500/TBL_51__D_Astous.png",
+        "sourcePlayerId": 28670,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28670/TBL_22__Pelletier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Victor Hedman",
         "number": 77,
-        "position": "SK5",
-        "positionName": "Skater 5",
+        "position": "SK4",
+        "positionName": "Skater 4",
         "sourcePlayerId": 1369,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1369/TBL_77_Hedman.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Ilya Mikheyev",
+        "number": 95,
+        "position": "SK5",
+        "positionName": "Skater 5",
+        "sourcePlayerId": 30651,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30651/TBL_95__Mikheyev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -365,32 +365,32 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jake Guentzel",
-        "number": 59,
+        "name": "Dominic James",
+        "number": 17,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2707,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2707/TBL_59_Guentzel.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Victor Hedman",
-        "number": 77,
-        "position": "SK3",
-        "positionName": "Skater 3",
-        "sourcePlayerId": 1369,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1369/TBL_77_Hedman.png",
+        "sourcePlayerId": 32816,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32816/TBL_17__James.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "J.J. Moser",
         "number": 90,
-        "position": "SK4",
-        "positionName": "Skater 4",
+        "position": "SK3",
+        "positionName": "Skater 3",
         "sourcePlayerId": 34680,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34680/TBL_90_Moser.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Maxwell Crozier",
+        "number": 24,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 28863,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28863/TBL_24__Crozier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Andrei Vasilevskiy",
-      "number": 88,
+      "name": "Dennis Hildeby",
+      "number": null,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 2413,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2413/TBL_88_Vasilevskiy.png",
+      "sourcePlayerId": 36477,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36477/TBL_35__Hildeby.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Dennis Hildeby",
-      "number": null,
+      "name": "Andrei Vasilevskiy",
+      "number": 88,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 36477,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36477/TBL_35__Hildeby.png",
+      "sourcePlayerId": 2413,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2413/TBL_88_Vasilevskiy.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -476,6 +476,26 @@
       "positionName": "Injured Reserve 6",
       "sourcePlayerId": 27046,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27046/TBL_38_Hagel.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Jake Guentzel",
+      "number": 59,
+      "position": "IR7",
+      "positionName": "Injured Reserve 7",
+      "sourcePlayerId": 2707,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2707/TBL_59_Guentzel.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Charle-Edouard D'Astous",
+      "number": 51,
+      "position": "IR8",
+      "positionName": "Injured Reserve 8",
+      "sourcePlayerId": 26500,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26500/TBL_51__D_Astous.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

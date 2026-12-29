@@ -3,9 +3,9 @@
   "teamName": "San Jose Sharks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35083/SJS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T23:49:13.214Z",
-  "sourceDescription": "Sheng Peng",
-  "cachedAtUTC": "2026-12-29T12:22:14.141638+00:00",
+  "sourceUpdatedAt": "2026-12-29T14:55:22.613Z",
+  "sourceDescription": "Last Game (2026-12-28)",
+  "cachedAtUTC": "2026-12-29T20:26:40.797894+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Alex Nedeljkovic",
-      "number": 33,
+      "name": "Eric Comrie",
+      "number": 1,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 2727,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2727/SJS_33_Nedeljkovic.png",
+      "sourcePlayerId": 2772,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2772/SJS_1__Comrie.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Eric Comrie",
-      "number": 1,
+      "name": "Alex Nedeljkovic",
+      "number": 33,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2772,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2772/SJS_1__Comrie.png",
+      "sourcePlayerId": 2727,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2727/SJS_33_Nedeljkovic.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

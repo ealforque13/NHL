@@ -3,9 +3,9 @@
   "teamName": "Carolina Hurricanes",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T23:43:23.264Z",
-  "sourceDescription": "Walt Ruff",
-  "cachedAtUTC": "2026-12-29T12:21:31.231008+00:00",
+  "sourceUpdatedAt": "2026-12-29T14:54:27.553Z",
+  "sourceDescription": "Last Game (2026-12-28)",
+  "cachedAtUTC": "2026-12-29T20:25:58.902377+00:00",
   "forwards": [
     [
       {
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jordan Staal",
-        "number": 11,
+        "name": "Mark Jankowski",
+        "number": 77,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 1246,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1246/CAR_11_Staal.png",
+        "sourcePlayerId": 2711,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2711/CAR_77_Jankowski.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Pyotr Kochetkov",
-      "number": 52,
+      "name": "Brandon Bussi",
+      "number": 32,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 30486,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30486/CAR_52_Kochetkov.png",
+      "sourcePlayerId": 30153,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30153/CAR_32__Bussi.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Brandon Bussi",
-      "number": 32,
+      "name": "Pyotr Kochetkov",
+      "number": 52,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 30153,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30153/CAR_32__Bussi.png",
+      "sourcePlayerId": 30486,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30486/CAR_52_Kochetkov.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

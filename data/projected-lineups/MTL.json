@@ -3,9 +3,9 @@
   "teamName": "Montreal Canadiens",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30810/MTL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T15:11:59.532Z",
-  "sourceDescription": "Last Game (2026-12-27)",
-  "cachedAtUTC": "2026-12-29T12:21:54.905910+00:00",
+  "sourceUpdatedAt": "2026-12-29T16:40:06.743Z",
+  "sourceDescription": "Projected",
+  "cachedAtUTC": "2026-12-29T20:26:21.973344+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Brett Berard",
-        "number": 65,
+        "name": "Florian Xhekaj",
+        "number": 63,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30810,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30810/MTL_Frnt.png",
+        "sourcePlayerId": 37772,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37772/MTL_63__Xhekaj.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -139,12 +139,12 @@
   "defense": [
     [
       {
-        "name": "Mike Matheson",
-        "number": 8,
+        "name": "Lane Hutson",
+        "number": 48,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2583,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2583/MTL_8_Matheson.png",
+        "sourcePlayerId": 33307,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33307/MTL_48_Hutson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,22 +161,22 @@
     ],
     [
       {
-        "name": "Lane Hutson",
-        "number": 48,
+        "name": "Mike Matheson",
+        "number": 8,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 33307,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33307/MTL_48_Hutson.png",
+        "sourcePlayerId": 2583,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2583/MTL_8_Matheson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "David Reinbacher",
-        "number": 64,
+        "name": "Alexandre Carrier",
+        "number": 45,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 37747,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37747/MTL_64__Reinbacher.png",
+        "sourcePlayerId": 2732,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2732/MTL_45_Carrier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alexandre Carrier",
-        "number": 45,
+        "name": "Adam Engstrom",
+        "number": 42,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2732,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2732/MTL_45_Carrier.png",
+        "sourcePlayerId": 36434,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36434/MTL_42__Engstrom.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Jacob Fowler",
-      "number": 32,
+      "name": "Jakub Dobes",
+      "number": 75,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 38444,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38444/MTL_32__Fowler.png",
+      "sourcePlayerId": 31895,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31895/MTL_75_Dobes.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Jakub Dobes",
-      "number": 75,
+      "name": "Jacob Fowler",
+      "number": 32,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 31895,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31895/MTL_75_Dobes.png",
+      "sourcePlayerId": 38444,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38444/MTL_32__Fowler.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -447,6 +447,16 @@
       "sourcePlayerId": 2522,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2522/MTL_89_Larkin.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Kaiden Guhle",
+      "number": 21,
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
+      "sourcePlayerId": 32947,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32947/MTL_21_Guhle.png",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     }
   ]

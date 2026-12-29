@@ -3,9 +3,9 @@
   "teamName": "Minnesota Wild",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4648/MIN_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T18:40:26.910Z",
-  "sourceDescription": "Michael Russo",
-  "cachedAtUTC": "2026-12-29T12:21:52.759911+00:00",
+  "sourceUpdatedAt": "2026-12-29T14:47:01.744Z",
+  "sourceDescription": "Last Game (2026-12-28)",
+  "cachedAtUTC": "2026-12-29T20:26:19.891870+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Filip Gustavsson",
-      "number": 32,
+      "name": "Jesper Wallstedt",
+      "number": null,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 4565,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4565/MIN_32_Gustavsson.png",
+      "sourcePlayerId": 31763,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31763/MIN_30_Wallstedt.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Jesper Wallstedt",
-      "number": null,
+      "name": "Filip Gustavsson",
+      "number": 32,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 31763,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31763/MIN_30_Wallstedt.png",
+      "sourcePlayerId": 4565,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4565/MIN_32_Gustavsson.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

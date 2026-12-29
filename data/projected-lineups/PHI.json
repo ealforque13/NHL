@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-28T14:58:47.253Z",
   "sourceDescription": "Last Game (2026-12-27)",
-  "cachedAtUTC": "2026-12-29T12:22:07.742354+00:00",
+  "cachedAtUTC": "2026-12-29T20:26:34.524217+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Porter Martone",
-        "number": null,
+        "name": "Michael Bunting",
+        "number": 58,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 37366,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
+        "sourcePlayerId": 3778,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3778/PHI_58__Bunting.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Noel Acciari",
-        "number": 52,
+        "name": "Porter Martone",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2589,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2589/PHI_52__Acciari.png",
+        "sourcePlayerId": 37366,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37366/PHI_94__Martone.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Nick Seeler",
-        "number": 24,
+        "name": "Cam York",
+        "number": 8,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 4630,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4630/PHI_24_Seeler.png",
+        "sourcePlayerId": 30422,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30422/PHI_8_York.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Cam York",
-        "number": 8,
+        "name": "Oliver Bonk",
+        "number": 59,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 30422,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30422/PHI_8_York.png",
+        "sourcePlayerId": 35107,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35107/PHI_59__Bonk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -247,12 +247,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Travis Sanheim",
-        "number": 6,
+        "name": "Jamie Drysdale",
+        "number": 9,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2827,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2827/PHI_6_Sanheim.png",
+        "sourcePlayerId": 29756,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29756/PHI_9_Drysdale.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jamie Drysdale",
-        "number": 9,
+        "name": "Oliver Bonk",
+        "number": 59,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 29756,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29756/PHI_9_Drysdale.png",
+        "sourcePlayerId": 35107,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35107/PHI_59__Bonk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Joseph Woll",
-      "number": 53,
+      "name": "Dan Vladar",
+      "number": 80,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 27288,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27288/PHI_53__Woll.png",
+      "sourcePlayerId": 3831,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3831/PHI_80_Vladar.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Dan Vladar",
-      "number": 80,
+      "name": "Joseph Woll",
+      "number": 53,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 3831,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3831/PHI_80_Vladar.png",
+      "sourcePlayerId": 27288,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27288/PHI_53__Woll.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

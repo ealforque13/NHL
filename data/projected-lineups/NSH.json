@@ -3,9 +3,9 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T20:13:31.403Z",
-  "sourceDescription": "Nick Kieser",
-  "cachedAtUTC": "2026-12-29T12:21:59.183908+00:00",
+  "sourceUpdatedAt": "2026-12-29T14:50:54.780Z",
+  "sourceDescription": "Last Game (2026-12-28)",
+  "cachedAtUTC": "2026-12-29T20:26:26.149721+00:00",
   "forwards": [
     [
       {
@@ -93,24 +93,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Reid Schaefer",
-        "number": 49,
+        "name": "Ross Colton",
+        "number": 79,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 32867,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32867/NSH_49__Schaefer.png",
+        "sourcePlayerId": 27086,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Ross Colton",
-        "number": 79,
+        "name": "Reid Schaefer",
+        "number": 49,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 27086,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
+        "sourcePlayerId": 32867,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32867/NSH_49__Schaefer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Ross Colton",
-        "number": 79,
+        "name": "Nino Niederreiter",
+        "number": 62,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 27086,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
+        "sourcePlayerId": 1553,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_28__Niederreiter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

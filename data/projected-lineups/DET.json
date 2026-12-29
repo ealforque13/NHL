@@ -3,9 +3,9 @@
   "teamName": "Detroit Red Wings",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4479/DET_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-27T15:33:59.894Z",
-  "sourceDescription": "Last Game (2026-12-26)",
-  "cachedAtUTC": "2026-12-29T12:21:44.172535+00:00",
+  "sourceUpdatedAt": "2026-12-29T14:48:58.714Z",
+  "sourceDescription": "Last Game (2026-12-28)",
+  "cachedAtUTC": "2026-12-29T20:26:11.532552+00:00",
   "forwards": [
     [
       {
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "William Wallinder",
-        "number": 54,
+        "name": "Ben Chiarot",
+        "number": 8,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 33029,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33029/DET_54__Wallinder.png",
+        "sourcePlayerId": 1587,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1587/DET_8_Chiarot.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -207,22 +207,22 @@
   "powerPlay": [
     [
       {
-        "name": "Michael Brandsegg-Nygård",
-        "number": null,
+        "name": "Alex DeBrincat",
+        "number": 93,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 38141,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38141/DET_28_Brandsegg_Nygard.png",
+        "sourcePlayerId": 2699,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2699/DET_93_DeBrincat.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Emmitt Finnie",
-        "number": null,
+        "name": "Andrew Copp",
+        "number": 18,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 33612,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33612/DET_58_Finnie.png",
+        "sourcePlayerId": 2457,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2457/DET_18_Copp.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -237,12 +237,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alex DeBrincat",
-        "number": 93,
+        "name": "Simon Edvinsson",
+        "number": 77,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2699,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2699/DET_93_DeBrincat.png",
+        "sourcePlayerId": 34667,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34667/DET_77_Edvinsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Nate Danielson",
-        "number": 29,
+        "name": "Emmitt Finnie",
+        "number": null,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 31508,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31508/DET_29_Danielson.png",
+        "sourcePlayerId": 33612,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33612/DET_58_Finnie.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -333,12 +333,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "William Wallinder",
-        "number": 54,
+        "name": "Albert Johansson",
+        "number": 20,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 33029,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33029/DET_54__Wallinder.png",
+        "sourcePlayerId": 30661,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30661/DET_20_Johansson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -385,12 +385,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Anton Johansson",
-        "number": 42,
+        "name": "Justin Faulk",
+        "number": 72,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 36465,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36465/DET_42__Johansson.png",
+        "sourcePlayerId": 1651,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1651/DET_72__Faulk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,37 +398,27 @@
   ],
   "goalies": [
     {
-      "name": "Michal Postava",
-      "number": 35,
+      "name": "Daniil Tarasov",
+      "number": 80,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 38462,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38462/DET_35__Postava.png",
+      "sourcePlayerId": 28133,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28133/DET_80__Tarasov.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Daniil Tarasov",
-      "number": 80,
+      "name": "Michal Postava",
+      "number": 35,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 28133,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28133/DET_80__Tarasov.png",
+      "sourcePlayerId": 38462,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38462/DET_35__Postava.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
   ],
   "injuries": [
-    {
-      "name": "Ben Chiarot",
-      "number": 8,
-      "position": "IR1",
-      "positionName": "Injured Reserve 1",
-      "sourcePlayerId": 1587,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1587/DET_8_Chiarot.png",
-      "injuryStatus": "dtd",
-      "gameTimeDecision": false
-    },
     {
       "name": "Mason Appleton",
       "number": 22,

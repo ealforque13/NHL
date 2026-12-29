@@ -3,9 +3,9 @@
   "teamName": "Los Angeles Kings",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-29T02:17:59.176Z",
-  "sourceDescription": "Zach Dooley",
-  "cachedAtUTC": "2026-12-29T12:21:50.625535+00:00",
+  "sourceUpdatedAt": "2026-12-29T14:57:18.896Z",
+  "sourceDescription": "Last Game (2026-12-28)",
+  "cachedAtUTC": "2026-12-29T20:26:17.786385+00:00",
   "forwards": [
     [
       {
@@ -279,22 +279,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mats Zuccarello",
-        "number": 36,
+        "name": "Joel Armia",
+        "number": 40,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1065,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1065/LAK_36__Zuccarello.png",
+        "sourcePlayerId": 1952,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1952/LAK_40_Armia.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Artemi Panarin",
-        "number": 10,
+        "name": "Mats Zuccarello",
+        "number": 36,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2519,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2519/LAK_10_Panarin.png",
+        "sourcePlayerId": 1065,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1065/LAK_36__Zuccarello.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

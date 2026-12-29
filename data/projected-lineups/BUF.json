@@ -3,9 +3,9 @@
   "teamName": "Buffalo Sabres",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29746/BUF_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T23:40:26.971Z",
-  "sourceDescription": "Rachel Lenzi",
-  "cachedAtUTC": "2026-12-29T12:21:29.103000+00:00",
+  "sourceUpdatedAt": "2026-12-29T14:49:52.954Z",
+  "sourceDescription": "Last Game (2026-12-28)",
+  "cachedAtUTC": "2026-12-29T20:25:56.815215+00:00",
   "forwards": [
     [
       {
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Jason Polin",
-        "number": 14,
+        "name": "Justin Danforth",
+        "number": 15,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 29746,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29746/BUF_Frnt.webp",
+        "sourcePlayerId": 28122,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28122/BUF_15_Danforth.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jiri Kulich",
-        "number": 20,
+        "name": "Peyton Krebs",
+        "number": 19,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 36381,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
+        "sourcePlayerId": 28684,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28684/BUF_19_Krebs.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Olen Zellweger",
-        "number": 8,
+        "name": "Jiri Kulich",
+        "number": 20,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 34623,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34623/BUF_8_Zellweger.png",
+        "sourcePlayerId": 36381,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
