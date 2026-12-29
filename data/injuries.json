@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T14:52:39.845010+00:00",
+  "updatedAt": "2026-12-29T23:24:31.246734+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
       "injured": true,
-      "description": "Kane (foot) is questionable for Tuesday's matchup against Vegas, Charlie Roumeliotis of WGN Radio reports.",
-      "status": "Day-To-Day",
+      "description": "Kane (foot) will not play in Tuesday's home clash against the Golden Knights, per Charlie Roumeliotis of WGN Radio.",
+      "status": "Out",
       "team": "CHI"
     },
     "8474567": {
@@ -44,12 +44,6 @@
       "status": "Injured Reserve",
       "team": "DAL"
     },
-    "8476312": {
-      "injured": true,
-      "description": "Manson (ankle) is day-to-day, per Evan Rawal of the Denver Gazette on Saturday.",
-      "status": "Injured Reserve",
-      "team": "COL"
-    },
     "8476432": {
       "injured": true,
       "description": "ir",
@@ -64,8 +58,8 @@
     },
     "8476826": {
       "injured": true,
-      "description": "Gourde (lower body) is week-to-week, per Eduardo A. Encina of the Tampa Bay Times on Saturday.",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "TBL"
     },
     "8476854": {
@@ -73,12 +67,6 @@
       "description": "Lindholm (upper body) was designated for injured reserve Thursday, per the NHL media site.",
       "status": "Injured Reserve",
       "team": "BOS"
-    },
-    "8476882": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "CHI"
     },
     "8476889": {
       "injured": true,
@@ -134,23 +122,11 @@
       "status": "Injured Reserve",
       "team": "NYI"
     },
-    "8477506": {
-      "injured": true,
-      "description": "Pulock (shoulder) was placed on injured reserve Saturday, retroactive to Nov. 19.",
-      "status": "Injured Reserve",
-      "team": "NYI"
-    },
     "8477507": {
       "injured": true,
       "description": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site.",
       "status": "Injured Reserve",
       "team": "BOS"
-    },
-    "8477845": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "PIT"
     },
     "8477946": {
       "injured": true,
@@ -166,8 +142,8 @@
     },
     "8478042": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "DET"
     },
     "8478109": {
@@ -278,12 +254,6 @@
       "status": "Injured Reserve",
       "team": "FLA"
     },
-    "8479996": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "NJD"
-    },
     "8479998": {
       "injured": true,
       "description": "Anderson (lower body) is considered week-to-week; Zach Dooley of the Kings' official site reports Monday.",
@@ -326,16 +296,10 @@
       "status": "Injured Reserve",
       "team": "VAN"
     },
-    "8480192": {
-      "injured": true,
-      "description": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
-      "status": "Injured Reserve",
-      "team": "NJD"
-    },
     "8480426": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8480807": {
@@ -410,6 +374,12 @@
       "status": "Injured Reserve",
       "team": "MTL"
     },
+    "8482145": {
+      "injured": true,
+      "description": "ir",
+      "status": "Injured Reserve",
+      "team": "NSH"
+    },
     "8482166": {
       "injured": true,
       "description": "day-to-day",
@@ -434,11 +404,11 @@
       "status": "Injured Reserve",
       "team": "OTT"
     },
-    "8482713": {
+    "8482684": {
       "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "SEA"
+      "description": "out",
+      "status": "Out",
+      "team": "NJD"
     },
     "8482858": {
       "injured": true,
@@ -506,29 +476,11 @@
       "status": "Injured Reserve",
       "team": "CHI"
     },
-    "8484166": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "CBJ"
-    },
-    "8484768": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "CGY"
-    },
     "8484770": {
       "injured": true,
-      "description": "O'Reilly (upper body) is considered week-to-week, Benjamin Pierce of the Lightning's official site reports Monday.",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "TBL"
-    },
-    "8484794": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "DET"
     },
     "8484798": {
       "injured": true,
@@ -544,14 +496,14 @@
     },
     "8484984": {
       "injured": true,
-      "description": "out",
+      "description": "Demidov (ankle) underwent successful surgery and is expected to miss at least four weeks, Eric Engels of Sportsnet reports Tuesday.",
       "status": "Out",
       "team": "MTL"
     },
     "8485402": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "SJS"
     },
     "8485512": {
