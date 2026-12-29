@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:43:58.849511+00:00",
+  "updatedAt": "2026-12-29T14:52:39.845010+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -25,12 +25,6 @@
       "description": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
       "status": "Injured Reserve",
       "team": "DAL"
-    },
-    "8475287": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "LAK"
     },
     "8475722": {
       "injured": true,
@@ -100,7 +94,7 @@
     },
     "8477404": {
       "injured": true,
-      "description": "out",
+      "description": "Head coach Jon Cooper said after Monday's 6-2 loss to the Hurricanes that he does not think Guentzel (head) will be available for Tuesday's home matchup versus Nashville, Gabby Shirley of the Lightning's official site reports.",
       "status": "Out",
       "team": "TBL"
     },
@@ -172,20 +166,20 @@
     },
     "8478042": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "DET"
     },
     "8478109": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VGK"
     },
     "8478397": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VGK"
     },
     "8478420": {
@@ -250,8 +244,8 @@
     },
     "8479385": {
       "injured": true,
-      "description": "Kyrou (upper body) will miss Monday's game against Edmonton, per Sammi Silber of The District Standard.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "WSH"
     },
     "8479398": {
@@ -260,10 +254,16 @@
       "status": "Injured Reserve",
       "team": "PIT"
     },
+    "8479525": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "NSH"
+    },
     "8479542": {
       "injured": true,
-      "description": "Hagel (lower body) is set to miss Monday's game against Carolina.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8479619": {
@@ -316,7 +316,7 @@
     },
     "8480064": {
       "injured": true,
-      "description": "out",
+      "description": "Head coach Lindy Ruff said after Monday's 6-2 loss to Detroit that Norris (leg) will be out for at least a month, Matthew Fairburn of The Athletic reports.",
       "status": "Out",
       "team": "BUF"
     },
@@ -331,6 +331,12 @@
       "description": "Kovacevic (ankle) was moved to long-term injured reserve Friday.",
       "status": "Injured Reserve",
       "team": "NJD"
+    },
+    "8480426": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "TBL"
     },
     "8480807": {
       "injured": true,
@@ -406,8 +412,8 @@
     },
     "8482166": {
       "injured": true,
-      "description": "Mukhamadullin (undisclosed) will not suit up in Monday's road matchup versus the Capitals, according to Tom Gulitti of NHL.com.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "EDM"
     },
     "8482408": {
@@ -544,8 +550,8 @@
     },
     "8485402": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "SJS"
     },
     "8485512": {
