@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T16:15:36.095855+00:00",
+  "updatedAt": "2026-12-29T01:43:58.849511+00:00",
   "source": "Realtime Sports API",
   "players": {
-    "8471215": {
+    "8474141": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Kane (foot) is questionable for Tuesday's matchup against Vegas, Charlie Roumeliotis of WGN Radio reports.",
       "status": "Day-To-Day",
-      "team": "PIT"
+      "team": "CHI"
     },
     "8474567": {
       "injured": true,
-      "description": "Bogosian (lower body) won't play against Vegas on Monday, Joe Smith of The Athletic reports.",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "MIN"
     },
     "8475151": {
@@ -26,11 +26,11 @@
       "status": "Injured Reserve",
       "team": "DAL"
     },
-    "8475220": {
+    "8475287": {
       "injured": true,
-      "description": "Foligno (undisclosed) is considered questionable for Monday's home clash against the Golden Knights, per Joe Smith of The Athletic.",
+      "description": "day-to-day",
       "status": "Day-To-Day",
-      "team": "MIN"
+      "team": "LAK"
     },
     "8475722": {
       "injured": true,
@@ -56,12 +56,6 @@
       "status": "Injured Reserve",
       "team": "COL"
     },
-    "8476331": {
-      "injured": true,
-      "description": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnipeg Free Press reports.",
-      "status": "Injured Reserve",
-      "team": "WPG"
-    },
     "8476432": {
       "injured": true,
       "description": "ir",
@@ -86,6 +80,12 @@
       "status": "Injured Reserve",
       "team": "BOS"
     },
+    "8476882": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "CHI"
+    },
     "8476889": {
       "injured": true,
       "description": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
@@ -97,6 +97,12 @@
       "description": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
       "status": "Injured Reserve",
       "team": "BUF"
+    },
+    "8477404": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "TBL"
     },
     "8477407": {
       "injured": true,
@@ -166,20 +172,20 @@
     },
     "8478042": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "DET"
     },
     "8478109": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "VGK"
     },
     "8478397": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "VGK"
     },
     "8478420": {
@@ -214,8 +220,8 @@
     },
     "8478873": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "ANA"
     },
     "8478891": {
@@ -223,12 +229,6 @@
       "description": "Appleton (undisclosed) was placed on injured reserve Friday.",
       "status": "Injured Reserve",
       "team": "DET"
-    },
-    "8479345": {
-      "injured": true,
-      "description": "Chychrun (upper body) was placed on injured reserve Monday.",
-      "status": "Injured Reserve",
-      "team": "WSH"
     },
     "8479346": {
       "injured": true,
@@ -250,8 +250,8 @@
     },
     "8479385": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Kyrou (upper body) will miss Monday's game against Edmonton, per Sammi Silber of The District Standard.",
+      "status": "Out",
       "team": "WSH"
     },
     "8479398": {
@@ -259,6 +259,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "PIT"
+    },
+    "8479542": {
+      "injured": true,
+      "description": "Hagel (lower body) is set to miss Monday's game against Carolina.",
+      "status": "Out",
+      "team": "TBL"
     },
     "8479619": {
       "injured": true,
@@ -280,7 +286,7 @@
     },
     "8479998": {
       "injured": true,
-      "description": "ir",
+      "description": "Anderson (lower body) is considered week-to-week; Zach Dooley of the Kings' official site reports Monday.",
       "status": "Injured Reserve",
       "team": "LAK"
     },
@@ -328,7 +334,7 @@
     },
     "8480807": {
       "injured": true,
-      "description": "Head coach Lindy Ruff said Friday that Samuelsson (lower body) is about a week to 10 days away from skating, Joe Yerdon of Bleacher Report reports.",
+      "description": "Samuelsson (lower body) won't play against Detroit on Monday, but he is getting close to returning, per Justin Alpert and Jourdon LaBarber of the Sabres' official site.",
       "status": "Injured Reserve",
       "team": "BUF"
     },
@@ -343,12 +349,6 @@
       "description": "Bahl will undergo surgery for a ruptured Achilles tendon and won't play again in the 2026-27 season, the Flames announced Sunday.",
       "status": "Injured Reserve",
       "team": "CGY"
-    },
-    "8480980": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "PIT"
     },
     "8480995": {
       "injured": true,
@@ -404,16 +404,10 @@
       "status": "Injured Reserve",
       "team": "MTL"
     },
-    "8482145": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "NSH"
-    },
     "8482166": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Mukhamadullin (undisclosed) will not suit up in Monday's road matchup versus the Capitals, according to Tom Gulitti of NHL.com.",
+      "status": "Out",
       "team": "EDM"
     },
     "8482408": {
@@ -440,17 +434,17 @@
       "status": "Injured Reserve",
       "team": "SEA"
     },
-    "8482747": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "CGY"
-    },
     "8482858": {
       "injured": true,
       "description": "Evans (upper body) was placed on injured reserve Sunday.",
       "status": "Injured Reserve",
       "team": "SEA"
+    },
+    "8482859": {
+      "injured": true,
+      "description": "ir",
+      "status": "Injured Reserve",
+      "team": "SJS"
     },
     "8482929": {
       "injured": true,
@@ -518,6 +512,18 @@
       "status": "Day-To-Day",
       "team": "CGY"
     },
+    "8484770": {
+      "injured": true,
+      "description": "O'Reilly (upper body) is considered week-to-week, Benjamin Pierce of the Lightning's official site reports Monday.",
+      "status": "Out",
+      "team": "TBL"
+    },
+    "8484794": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "DET"
+    },
     "8484798": {
       "injured": true,
       "description": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's Day, Thomas Drance of The Athletic reports.",
@@ -536,16 +542,10 @@
       "status": "Out",
       "team": "MTL"
     },
-    "8484994": {
-      "injured": true,
-      "description": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road trip, Max Miller of NHL.com reports.",
-      "status": "Injured Reserve",
-      "team": "SJS"
-    },
     "8485402": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "SJS"
     },
     "8485512": {
