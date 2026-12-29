@@ -9971,6 +9971,10 @@ html.theme-light #parlay #pb-view-toggle button:not(.active){color:#000!importan
 #parlay-board .pb-grid > .pb-game{display:grid;grid-template-rows:auto repeat(2,minmax(min-content,1fr));padding-bottom:0}
 #parlay-board .pb-grid > .pb-game > .pb-card{box-sizing:border-box;padding-block:12px;border-top:1px solid transparent}
 #parlay-board .pb-grid > .pb-game > .pb-card + .pb-card{border-top-color:#64748b44}
+/* Equal-height suggested legs; remove the unused outer bottom padding. */
+#parlay-board .pb-tenx:has(> .pb-card){display:grid;grid-template-rows:auto;grid-auto-rows:minmax(min-content,1fr);padding-bottom:0}
+#parlay-board .pb-tenx > .pb-card{box-sizing:border-box;padding-block:12px;border-top:1px solid transparent}
+#parlay-board .pb-tenx > .pb-card + .pb-card{border-top-color:#64748b44}
 #parlay-board .pb-statline b.pb-price,#parlay-board .pb-statline .pb-price .parlay-price{font-weight:600!important}
 </style>
 <style id="pb-secondary-text-colors">
