@@ -3,9 +3,9 @@
   "teamName": "Buffalo Sabres",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29746/BUF_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T20:17:10.829Z",
-  "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-12-28T20:45:50.584191+00:00",
+  "sourceUpdatedAt": "2026-12-28T23:40:26.971Z",
+  "sourceDescription": "Rachel Lenzi",
+  "cachedAtUTC": "2026-12-29T03:38:08.721717+00:00",
   "forwards": [
     [
       {
@@ -41,38 +41,6 @@
     ],
     [
       {
-        "name": "Jason Zucker",
-        "number": 17,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 1898,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1898/BUF_17_Zucker.png",
-        "injuryStatus": null,
-        "gameTimeDecision": true
-      },
-      {
-        "name": "Jiri Kulich",
-        "number": 20,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 36381,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
-        "injuryStatus": null,
-        "gameTimeDecision": true
-      },
-      {
-        "name": "Jack Quinn",
-        "number": 22,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 29241,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29241/BUF_22_Quinn.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Peyton Krebs",
         "number": 19,
         "position": "LW",
@@ -93,12 +61,44 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Justin Danforth",
-        "number": 15,
+        "name": "Jack Quinn",
+        "number": 22,
         "position": "RW",
         "positionName": "Right Wing",
+        "sourcePlayerId": 29241,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29241/BUF_22_Quinn.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Justin Danforth",
+        "number": 15,
+        "position": "LW",
+        "positionName": "Left Wing",
         "sourcePlayerId": 28122,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28122/BUF_15_Danforth.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Jiri Kulich",
+        "number": 20,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 36381,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Jason Polin",
+        "number": 14,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 29746,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29746/BUF_Frnt.webp",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -259,14 +259,14 @@
     ],
     [
       {
-        "name": "Jason Zucker",
-        "number": 17,
+        "name": "Jason Polin",
+        "number": 14,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 1898,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1898/BUF_17_Zucker.png",
+        "sourcePlayerId": 29746,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29746/BUF_Frnt.webp",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Konsta Helenius",
@@ -286,7 +286,7 @@
         "sourcePlayerId": 36381,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Owen Power",
@@ -440,16 +440,6 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Jason Zucker",
-      "number": 17,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 1898,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1898/BUF_17_Zucker.png",
-      "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
       "name": "Noah Ostlund",
       "number": 86,
       "position": "IR4",
@@ -457,16 +447,6 @@
       "sourcePlayerId": 36383,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36383/BUF_86__Ostlund.png",
       "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Jiri Kulich",
-      "number": 20,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 36381,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     },
     {
@@ -486,6 +466,16 @@
       "positionName": "Injured Reserve 7",
       "sourcePlayerId": 28056,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28056/BUF_9_Norris.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Jason Zucker",
+      "number": 17,
+      "position": "IR8",
+      "positionName": "Injured Reserve 8",
+      "sourcePlayerId": 1898,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1898/BUF_17_Zucker.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

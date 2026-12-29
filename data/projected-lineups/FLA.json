@@ -3,9 +3,9 @@
   "teamName": "Florida Panthers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T16:50:04.389Z",
-  "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-12-28T20:46:09.223585+00:00",
+  "sourceUpdatedAt": "2026-12-28T23:42:30.530Z",
+  "sourceDescription": "Jameson Olive",
+  "cachedAtUTC": "2026-12-29T03:38:27.493357+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Sandis Vilmanis",
-        "number": 95,
+        "name": "Garnet Hathaway",
+        "number": 21,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 36428,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36428/FLA_95__Vilmanis.png",
+        "sourcePlayerId": 2561,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2561/FLA_21_Hathaway.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Garnet Hathaway",
-        "number": 21,
+        "name": "Sandis Vilmanis",
+        "number": 95,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2561,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2561/FLA_21_Hathaway.png",
+        "sourcePlayerId": 36428,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36428/FLA_95__Vilmanis.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

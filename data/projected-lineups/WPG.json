@@ -3,9 +3,9 @@
   "teamName": "Winnipeg Jets",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33298/WPG_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T16:49:22.351Z",
-  "sourceDescription": "Mitchell Clinton",
-  "cachedAtUTC": "2026-12-28T20:46:48.537518+00:00",
+  "sourceUpdatedAt": "2026-12-28T23:46:30.427Z",
+  "sourceDescription": "Connor Hrabchak",
+  "cachedAtUTC": "2026-12-29T03:39:07.044097+00:00",
   "forwards": [
     [
       {
@@ -105,22 +105,22 @@
     ],
     [
       {
-        "name": "Cole Koepke",
-        "number": 45,
+        "name": "Noah Gregor",
+        "number": 18,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29652,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29652/WPG_45_Koepke.png",
+        "sourcePlayerId": 4705,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4705/WPG_73__Gregor.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Noah Gregor",
-        "number": 18,
+        "name": "Vladislav Namestnikov",
+        "number": 7,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 4705,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4705/WPG_73__Gregor.png",
+        "sourcePlayerId": 1865,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1865/WPG_7_Namestnikov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Elias Salomonsson",
-        "number": 57,
+        "name": "Vladislav Namestnikov",
+        "number": 7,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 36380,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36380/WPG_57__Salomonsson.png",
+        "sourcePlayerId": 1865,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1865/WPG_7_Namestnikov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
