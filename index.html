@@ -9499,6 +9499,11 @@ document.addEventListener('DOMContentLoaded', function () {
    if(start&&Number.isFinite(Date.parse(start)))return new Intl.DateTimeFormat('en-US',{timeZone:'America/Toronto',hour:'numeric',minute:'2-digit'}).format(new Date(start))+' ET';
    const t=g.timeText.match(/\b\d{1,2}:\d{2}\s*(?:AM|PM)(?:\s*(?:ET|EST|EDT))?/i);return t?t[0]:'Time unavailable';
  }
+ function pbPlayerGameTime(g,feed,date){
+   const time=boardGameTime(g,feed,date);
+   if(time==='Time unavailable'&&g.live)return '<small class="pb-game-time">LIVE</small>';
+   return '<small class="pb-game-time">'+safe(time)+'</small>';
+ }
  let pbDefense=new Map();
  async function pbLoadDefense(date){
    pbDefense=new Map();
@@ -9602,7 +9607,7 @@ document.addEventListener('DOMContentLoaded', function () {
  function pbPlayerRow(r,g,m,line,date,feed,ranked=false){
    const money=m==='moneyline';
    const fgs=m==='goals'?oddsLabel(priceFor(feed,date,g.away,g.home,'firstgoal',1,r.name,r.team)):'—';
-   return `<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'};color:${['ANA','BOS','LAK','NSH','PIT','SEA','UTA','VGK','EDM','PHI'].includes(r.team)?'#111':'#fff'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong>${money?'':`<small class="pb-meta"><span>${safe(pbPlayerMeta(r))}</span>${fgs!=='—'?`<span aria-hidden="true">·</span><span class="pb-fgs" title="First goalscorer decimal odds">1st GS · ${safe(fgs)}</span>`:''}${ranked?` · ${safe(g.away)} @ ${safe(g.home)}`:''}</small>`}</div><div class="pb-statline">${money?'':`<span title="Weighted historical hit rate; not a calibrated forecast"><b class="pb-model">${boardHistoricalRate(r)===null?'—':Math.round(100*boardHistoricalRate(r))+'%'}</b><small class="pb-subtitle">Model</small></span>`}<span title="FanDuel decimal odds (may be cached)"><b class="pb-price">${oddsButton(priceFor(feed,date,g.away,g.home,m,line,money?'':r.name,r.team),date,g.away,g.home,m,line,money?'':r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`;
+   return `<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'};color:${['ANA','BOS','LAK','NSH','PIT','SEA','UTA','VGK','EDM','PHI'].includes(r.team)?'#111':'#fff'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong>${money?'':`<small class="pb-meta"><span>${safe(pbPlayerMeta(r))}</span>${fgs!=='—'?`<span aria-hidden="true">·</span><span class="pb-fgs" title="First goalscorer decimal odds">1st GS · ${safe(fgs)}</span>`:''}${ranked?` · ${safe(g.away)} @ ${safe(g.home)}`:''}</small>`}${pbPlayerGameTime(g,feed,date)}</div><div class="pb-statline">${money?'':`<span title="Weighted historical hit rate; not a calibrated forecast"><b class="pb-model">${boardHistoricalRate(r)===null?'—':Math.round(100*boardHistoricalRate(r))+'%'}</b><small class="pb-subtitle">Model</small></span>`}<span title="FanDuel decimal odds (may be cached)"><b class="pb-price">${oddsButton(priceFor(feed,date,g.away,g.home,m,line,money?'':r.name,r.team),date,g.away,g.home,m,line,money?'':r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`;
  }
  function drawMatchupBoard(games,results,m,line,date,feed){
    const money=m==='moneyline', count=2;
@@ -9697,7 +9702,7 @@ document.addEventListener('DOMContentLoaded', function () {
    const best=complete.filter(x=>x.odds>=target&&x.odds<=upper).sort(rank)[0];
    const strategyControls=`<div class="pb-strategy" role="group" aria-label="Parlay ranking strategy">${pbStrategies.map(mode=>`<button type="button" data-strategy="${mode}" aria-pressed="${mode===strategy}">${mode==='probability'?'Highest Probability':'Balanced'}</button>`).join('')}</div>`;
    if(!best){board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><div class="pb-result-heading"><strong>${legCount} LEGS</strong>${strategyControls}</div></header><p>No ${legCount}-leg combination found in the ${target.toFixed(2)}–${upper.toFixed(2)} range. ${players.size} eligible players with available prices.</p></article>`;return;}
-   board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><div class="pb-result-heading"><strong>${best.legs.length} LEGS</strong>${strategyControls}</div><strong class="pb-price">${sgp?"Estimated Odds · ":""}${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong><small>${line}+ ${safe(plural(line,labels[market]))} · ${safe(g.away)} @ ${safe(g.home)}</small></div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}</article>`;
+   board.innerHTML=`<article class="pb-game pb-tenx"><header class="pb-game-header"><div class="pb-result-heading"><strong>${best.legs.length} LEGS</strong>${strategyControls}</div><strong class="pb-price">${sgp?"Estimated Odds · ":""}${best.odds.toFixed(2)}x</strong></header>${best.legs.map(({r,g,market,line,raw,rate})=>`<div class="pb-card"><span class="pb-team" style="background:${boardTeamColors[r.team]||'#365579'}">${safe(r.team)}</span><div class="pb-player"><div class="pb-name"><strong>${safe(r.name)}</strong><small>${line}+ ${safe(plural(line,labels[market]))} · ${safe(g.away)} @ ${safe(g.home)}</small>${pbPlayerGameTime(g,feed,date)}</div><div class="pb-statline"><span><b class="pb-model">${Math.round(rate*100)}%</b><small class="pb-subtitle">Model</small></span><span><b class="pb-price">${oddsButton(raw,date,g.away,g.home,market,line,r.name,r.team)}</b><small class="pb-subtitle">Odds</small></span></div></div></div>`).join('')}</article>`;
  }
  function pbSyncControls(){const m=pc.dataset.filter;byId("pb-create").hidden=m!=="create";byId("pb-leg-count").hidden=!pbIsFixed(m);byId("pb-shot-lines").hidden=m!=="shots";byId("pb-point-lines").hidden=m!=="points";byId("pb-point-lines").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.pointLine)===pointLine)));byId("pb-view-toggle").hidden=pbIsFixed(m)||m==="create";byId("pb-leg-count").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.legCount)===pbLegsFor(m))));}
  async function renderParlay(){
@@ -9890,6 +9895,7 @@ html.theme-light #parlay-board .pb-game .pb-card{background:transparent;color:#0
 #parlay-board .pb-name{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
 #parlay-board .pb-name strong{font-size:17px;line-height:1.2;overflow-wrap:anywhere}
 #parlay-board .pb-name small{font-size:11px;font-weight:400;color:inherit;margin:0}
+#parlay-board .pb-name .pb-game-time{white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.25}
 #parlay-board .pb-live{display:inline-block;color:#f87171;font-size:11px;font-weight:700;margin-left:8px;white-space:nowrap}
 html.theme-light #parlay-board .pb-live{color:#dc2626}
 @media(max-width:760px){#parlay-board .pb-name strong{font-size:15px}}
