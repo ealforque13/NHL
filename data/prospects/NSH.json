@@ -1,6 +1,6 @@
 {
   "team": "NSH",
-  "updatedAt": "2026-12-28T20:50:44.568141+00:00",
+  "updatedAt": "2026-12-29T18:02:52.049956+00:00",
   "players": [
     {
       "id": 8481726,
@@ -32,6 +32,14 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8476869.png",
       "number": 76,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8483696,
+      "name": "Cole O'Hara",
+      "position": "R",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8483696.png",
+      "number": 19,
       "organizationGroup": "NHL"
     },
     {
@@ -201,15 +209,6 @@
       "position": "D",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8484174.png",
       "number": 92,
-      "organizationGroup": "AHL",
-      "currentClub": "Milwaukee Admirals"
-    },
-    {
-      "id": 8483696,
-      "name": "Cole O'Hara",
-      "position": "R",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8483696.png",
-      "number": 19,
       "organizationGroup": "AHL",
       "currentClub": "Milwaukee Admirals"
     },
