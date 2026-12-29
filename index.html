@@ -9504,10 +9504,10 @@ document.addEventListener('DOMContentLoaded', function () {
    if(start){
      const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Toronto',hour:'numeric',minute:'2-digit',hour12:true}).formatToParts(new Date(start));
      const read=type=>parts.find(p=>p.type===type)?.value||'';
-     return read('hour')+(read('minute')==='00'?'':':'+read('minute'))+read('dayPeriod').toLowerCase()+' ET';
+     return read('hour')+(read('minute')==='00'?'':':'+read('minute'))+read('dayPeriod').toLowerCase();
    }
    const t=String(g.timeText||'').match(/\b(1[0-2]|0?[1-9])(?::([0-5]\d))?\s*(AM|PM)\b/i);
-   return t?String(Number(t[1]))+(t[2]&&t[2]!=='00'?':'+t[2]:'')+t[3].toLowerCase()+' ET':'Time unavailable';
+   return t?String(Number(t[1]))+(t[2]&&t[2]!=='00'?':'+t[2]:'')+t[3].toLowerCase():'Time unavailable';
  }
  function pbPlayerGameTime(g,date){
    const time=boardGameTime(g,date);
@@ -9519,7 +9519,7 @@ document.addEventListener('DOMContentLoaded', function () {
  }
  function pbPlayerName(r,g,date){
    const opponent=pbOpponentLabel(r.team,g);
-   return '<div class="pb-name-line"><strong>'+safe(r.name)+'</strong> <span class="pb-opponent">'+(opponent?safe(opponent)+' · ':'')+pbPlayerGameTime(g,date)+'</span></div>';
+   return '<div class="pb-name-line"><strong>'+safe(r.name)+'</strong> <span class="pb-opponent">· '+pbPlayerGameTime(g,date)+(opponent?' '+safe(opponent):'')+'</span></div>';
  }
  let pbDefense=new Map();
  async function pbLoadDefense(date){
