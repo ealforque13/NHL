@@ -3,9 +3,9 @@
   "teamName": "Chicago Blackhawks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2174/CHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-30T00:39:06.527Z",
-  "sourceDescription": "Kalen Lumpkins",
-  "cachedAtUTC": "2026-12-30T08:36:49.352714+00:00",
+  "sourceUpdatedAt": "2026-12-30T15:01:55.151Z",
+  "sourceDescription": "Last Game (2026-12-29)",
+  "cachedAtUTC": "2026-12-30T16:31:17.019984+00:00",
   "forwards": [
     [
       {
@@ -279,22 +279,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Teuvo Teravainen",
-        "number": 86,
+        "name": "Ryan Greene",
+        "number": 20,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2128,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2128/CHI_86_Teravainen.png",
+        "sourcePlayerId": 31310,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31310/CHI_20_Greene.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Wyatt Kaiser",
-        "number": null,
+        "name": "Teuvo Teravainen",
+        "number": 86,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 37913,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37913/CHI_44_Kaiser.png",
+        "sourcePlayerId": 2128,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2128/CHI_86_Teravainen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

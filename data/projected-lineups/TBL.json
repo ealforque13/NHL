@@ -3,9 +3,9 @@
   "teamName": "Tampa Bay Lightning",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30037/TBL-Front_2024_.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-29T23:38:35.450Z",
-  "sourceDescription": "Gabby Shirley",
-  "cachedAtUTC": "2026-12-30T08:37:28.715180+00:00",
+  "sourceUpdatedAt": "2026-12-30T14:26:54.730Z",
+  "sourceDescription": "Last Game (2026-12-29)",
+  "cachedAtUTC": "2026-12-30T16:31:57.061647+00:00",
   "forwards": [
     [
       {
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Jeffrey Viel",
-        "number": 28,
+        "name": "Jakob Pelletier",
+        "number": 22,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 24312,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/24312/TBL_25__Viel.png",
+        "sourcePlayerId": 28670,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28670/TBL_22__Pelletier.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jakob Pelletier",
-        "number": 22,
+        "name": "Nikita Kucherov",
+        "number": 86,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 28670,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28670/TBL_22__Pelletier.png",
+        "sourcePlayerId": 2031,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2031/TBL_86_Kucherov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

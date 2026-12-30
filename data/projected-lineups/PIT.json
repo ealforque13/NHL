@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36299/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-29T23:44:28.726Z",
-  "sourceDescription": "@penguins",
-  "cachedAtUTC": "2026-12-30T08:37:20.381366+00:00",
+  "sourceUpdatedAt": "2026-12-30T15:00:11.154Z",
+  "sourceDescription": "Last Game (2026-12-29)",
+  "cachedAtUTC": "2026-12-30T16:31:48.687832+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Sergei Murashov",
-      "number": 1,
+      "name": "Arturs Silovs",
+      "number": null,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 36361,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36361/PIT_1__Murashov.png",
+      "sourcePlayerId": 31270,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31270/PIT_37_Silovs.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Arturs Silovs",
-      "number": null,
+      "name": "Sergei Murashov",
+      "number": 1,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 31270,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31270/PIT_37_Silovs.png",
+      "sourcePlayerId": 36361,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36361/PIT_1__Murashov.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

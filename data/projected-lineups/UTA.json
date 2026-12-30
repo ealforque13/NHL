@@ -3,9 +3,9 @@
   "teamName": "Utah Mammoth",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36879/UTH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-30T01:36:21.902Z",
-  "sourceDescription": "Utah Mammoth",
-  "cachedAtUTC": "2026-12-30T08:37:32.866238+00:00",
+  "sourceUpdatedAt": "2026-12-30T15:08:02.748Z",
+  "sourceDescription": "Last Game (2026-12-29)",
+  "cachedAtUTC": "2026-12-30T16:32:01.274291+00:00",
   "forwards": [
     [
       {
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Lawson Crouse",
-        "number": 67,
+        "name": "Barrett Hayton",
+        "number": 27,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2476,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2476/UTH_67_Crouse.png",
+        "sourcePlayerId": 4796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4796/UTH_27_Hayton.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dmitri Simashev",
-        "number": 26,
+        "name": "John Marino",
+        "number": 6,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 38458,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38458/UTA_26__Simashev.png",
+        "sourcePlayerId": 25570,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25570/UTH_6_Marino.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
