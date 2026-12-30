@@ -1,6 +1,6 @@
 {
   "team": "DAL",
-  "updatedAt": "2026-12-29T18:02:41.153543+00:00",
+  "updatedAt": "2026-12-30T17:41:29.348586+00:00",
   "players": [
     {
       "id": 8484938,
@@ -8,14 +8,6 @@
       "position": "R",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8484938.png",
       "number": 25,
-      "organizationGroup": "NHL"
-    },
-    {
-      "id": 8477990,
-      "name": "Brandon Halverson",
-      "position": "G",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8477990.png",
-      "number": 33,
       "organizationGroup": "NHL"
     },
     {
@@ -263,6 +255,15 @@
       "currentClub": "Texas Stars"
     },
     {
+      "id": 8477990,
+      "name": "Brandon Halverson",
+      "position": "G",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8477990.png",
+      "number": 33,
+      "organizationGroup": "AHL",
+      "currentClub": "Texas Stars"
+    },
+    {
       "id": 8478888,
       "name": "Cameron Hughes",
       "position": "C",
@@ -349,8 +350,7 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8484468.png",
       "number": 47,
-      "organizationGroup": "Prospects",
-      "currentClub": "Idaho Steelheads"
+      "organizationGroup": "Prospects"
     },
     {
       "id": 8485691,
