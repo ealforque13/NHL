@@ -1,9 +1,12 @@
 """Update the existing Hoist Excel templates from canonical JSON.
-Run on GitHub Actions with openpyxl; Excel recalculates formulas on open.
+Run on GitHub Actions with openpyxl. Save verified formula results in the
+XLSX cache as well as formulas, so non-calculating previews can display them.
 """
 from copy import copy
 from datetime import datetime
-import hashlib, json, os, re
+import hashlib, json, os, re, math, tempfile, zipfile
+from xml.sax.saxutils import escape
+from collections import Counter
 from openpyxl import load_workbook
 from openpyxl.formula.translate import Translator
 from openpyxl.formatting.rule import FormulaRule
@@ -35,6 +38,157 @@ def extend_style(s,row,cols):
 def replace_bound(formula,sheet,ending):
     escaped=re.escape(sheet)
     return re.sub(r"((?:'"+escaped+r"'|"+escaped+r")!\$[A-Z]+\$7:\$[A-Z]+\$)\d+",lambda m:m[1]+str(ending),formula)
+
+
+def quotient(a,b): return a/b if b else "n.a."
+
+def status_values(size, statuses, stake, decimal_odds):
+    hits=statuses.count("hit"); misses=statuses.count("miss")
+    remaining=size-hits-misses
+    if hits==size: outcome="hit"
+    elif remaining==0: outcome="miss"
+    elif any(x in ("void","unresolved") for x in statuses): outcome="void/unresolved"
+    else: outcome="pending"
+    settled=stake if outcome in ("hit","miss") else 0
+    net=stake*(decimal_odds-1) if outcome=="hit" else -stake if outcome=="miss" else None
+    return hits,misses,remaining,outcome,settled,net
+
+def parlay_totals(records):
+    count=Counter(r["status"] for r in records)
+    hit,miss=count["hit"],count["miss"]
+    settled=hit+miss
+    net=math.fsum(r["net"] or 0 for r in records)
+    stake=math.fsum(r["settled"] for r in records)
+    return (len(records),settled,hit,miss,count["pending"],count["void/unresolved"],quotient(hit,settled),
+            quotient(math.fsum(r["odds"] for r in records),len(records)),net,quotient(net,stake))
+
+def leg_totals(legs):
+    counts=Counter(x["status"] for x in legs)
+    hit,miss=counts["hit"],counts["miss"]
+    return len(legs),hit,miss,len(legs)-hit-miss,quotient(hit,hit+miss)
+
+def expected_results(w, pmap, lmap, data):
+    """Derive the current template's exact formula values from its source records.
+    This only supports the known Hoist template. Unknown formulas fail closed.
+    """
+    caches={s.title:{} for s in w if any(c.data_type=="f" for row in s for c in row)}
+    # Include expected sheets even if an earlier faulty writer removed formulas.
+    for title in ("Parlays","Summary","Dec 28 Archive"):caches.setdefault(title,{})
+    ps=w["Parlays"];ls=w["Leg Results"];sm=w["Summary"];archive=w["Dec 28 Archive"]
+    p_records=[];leg_records=[];by_id={}
+    for (pid,idx),r in lmap.items():
+        leg={"strategy":ls.cell(r,3).value,"market":ls.cell(r,10).value,"status":ls.cell(r,15).value}
+        leg_records.append(leg);by_id.setdefault(pid,[]).append(leg["status"])
+    canonical={p["parlayId"]:p for day in data["days"] for p in day["parlays"]}
+    for pid,r in pmap.items():
+        size=int(ps.cell(r,5).value);odds=float(ps.cell(r,6).value);stake=float(ps.cell(r,7).value)
+        statuses=by_id.get(pid,[])
+        if len(statuses)!=size: raise ValueError(f"Parlay {pid} has {len(statuses)} rows; expected {size}")
+        vals=status_values(size,statuses,stake,odds)
+        original=canonical[pid]
+        if vals[3]!=original.get("status"):
+            raise ValueError(f"Parlay {pid} workbook/JSON outcome mismatch: {vals[3]} vs {original.get('status')}")
+        if vals[5] is not None and not math.isclose(vals[5],float(original["netCAD"]),abs_tol=0.011):
+            raise ValueError(f"Parlay {pid} workbook/JSON P/L mismatch")
+        p_records.append({"strategy":ps.cell(r,3).value,"size":size,"odds":odds,"status":vals[3],"settled":vals[4],"net":vals[5]})
+        for col,val in enumerate(vals,8):caches["Parlays"][ps.cell(r,col).coordinate]=val
+    for strategy,start,total in (("Highest Probability",9,14),("Balanced",18,23)):
+        if sm.cell(start-2,2).value!=strategy: raise ValueError("Unexpected Summary strategy layout")
+        selected=[p for p in p_records if p["strategy"]==strategy]
+        for row in range(start,total):
+            size=sm.cell(row,2).value
+            vals=parlay_totals([p for p in selected if p["size"]==size])
+            for col,val in enumerate(vals,3):caches["Summary"][sm.cell(row,col).coordinate]=val
+        for col,val in enumerate(parlay_totals(selected),3):caches["Summary"][sm.cell(total,col).coordinate]=val
+    for col,val in enumerate(parlay_totals(p_records),3):caches["Summary"][sm.cell(25,col).coordinate]=val
+    for strategy,start,total in (("Highest Probability",30,34),("Balanced",38,42)):
+        if sm.cell(start-2,2).value!=strategy: raise ValueError("Unexpected leg summary layout")
+        selected=[l for l in leg_records if l["strategy"]==strategy]
+        for row in range(start,total):
+            market=sm.cell(row,2).value
+            vals=leg_totals([l for l in selected if l["market"]==market])
+            for col,val in enumerate(vals,3):caches["Summary"][sm.cell(row,col).coordinate]=val
+        for col,val in enumerate(leg_totals(selected),3):caches["Summary"][sm.cell(total,col).coordinate]=val
+    for col,val in enumerate(leg_totals(leg_records),3):caches["Summary"][sm.cell(43,col).coordinate]=val
+    # The archive is a separate, non-counting historical snapshot. Keep it readable too.
+    archive_statuses={}
+    for r in range(22,72):
+        pid=archive.cell(r,2).value
+        if pid: archive_statuses.setdefault(pid,[]).append(archive.cell(r,14).value)
+    for r in range(9,19):
+        pid=archive.cell(r,9).value
+        if not pid:raise ValueError(f"Missing archive GUID row {r}")
+        size=int(archive.cell(r,3).value)
+        statuses=archive_statuses.get(pid,[])
+        if len(statuses)!=size:raise ValueError(f"Archive {pid} count mismatch")
+        vals=status_values(size,statuses,0,1)[:4]
+        for col,val in enumerate(vals,5):caches["Dec 28 Archive"][archive.cell(r,col).coordinate]=val
+    # Compare template formulas to coverage; do not write guesses for unfamiliar formulas.
+    for sheet in w:
+        actual={c.coordinate for row in sheet for c in row if c.data_type=="f"}
+        expected=set(caches.get(sheet.title,{}))
+        if actual!=expected:
+            raise ValueError(f"{sheet.title}: formula layout changed; missing {sorted(expected-actual)}, unexpected {sorted(actual-expected)}")
+    return caches
+
+def cached_matches(path,caches):
+    w=load_workbook(path,data_only=True,read_only=True)
+    try:
+        for title,values in caches.items():
+            sheet=w[title]
+            # Materialize once; indexing a ReadOnlyWorksheet cell-by-cell reparses XML.
+            actual={cell.coordinate:cell.value for row in sheet.iter_rows() for cell in row if hasattr(cell,"coordinate")}
+            for addr,expected in values.items():
+                observed=actual.get(addr)
+                if expected is None:
+                    if observed not in (None,""):return False
+                elif isinstance(expected,(int,float)):
+                    if not isinstance(observed,(int,float)) or not math.isclose(observed,expected,rel_tol=1e-10,abs_tol=1e-9):return False
+                elif observed!=expected:return False
+        return True
+    finally:w.close()
+
+def write_cached_values(path,caches,sheetnames):
+    """Patch only cached values in XML exported by openpyxl, retaining every formula
+    and all workbook styles/rules. No Excel or additional dependency is required.
+    """
+    dest=path.with_name(path.stem+".cached.xlsx")
+    targets={f"xl/worksheets/sheet{sheetnames.index(title)+1}.xml":values for title,values in caches.items()}
+    cell_rx=re.compile(rb'<c\b(?P<attrs>[^>]*?)(?<!/)>(?P<body>.*?)</c>',re.S)
+    val_rx=re.compile(rb'<v(?:\s[^>]*)?\s*/>|<v(?:\s[^>]*)?>.*?</v>',re.S)
+    try:
+        with zipfile.ZipFile(path,"r") as src,zipfile.ZipFile(dest,"w") as out:
+            absent=set(targets)-set(src.namelist())
+            if absent:raise ValueError(f"Missing sheet XML {absent}")
+            for item in src.infolist():
+                raw=src.read(item.filename)
+                if item.filename in targets:
+                    vals=targets[item.filename];written=set()
+                    def patch(m):
+                        attrs,body=m["attrs"],m["body"]
+                        found=re.search(rb'\br="([^"]+)"',attrs)
+                        addr=found.group(1).decode("ascii") if found else ""
+                        if addr not in vals:return m.group(0)
+                        if not re.search(rb'<f(?:\s|>)',body): raise ValueError(f"Expected formula at {addr}")
+                        value=vals[addr];written.add(addr)
+                        attrs=re.sub(rb'\s+t="[^"]*"',b'',attrs)
+                        if value is None or isinstance(value,str):
+                            attrs+=b' t="str"'
+                            payload=escape(str(value or "")).encode("utf-8")
+                        elif isinstance(value,(int,float)) and math.isfinite(value):
+                            attrs+=b' t="n"';payload=repr(value).encode("ascii")
+                        else:raise ValueError(f"Unsupported cached value at {addr}: {value!r}")
+                        match=val_rx.search(body)
+                        newval=b"<v>"+payload+b"</v>"
+                        body=body[:match.start()]+newval+body[match.end():] if match else body+newval
+                        return b"<c"+attrs+b">"+body+b"</c>"
+                    raw=cell_rx.sub(patch,raw)
+                    if written!=set(vals):raise ValueError(f"Missing formula XML cells: {set(vals)-written}")
+                out.writestr(item,raw)
+        if not cached_matches(dest,caches):raise ValueError("Cached values failed readback verification")
+        os.replace(dest,path)
+    finally:
+        if dest.exists():dest.unlink()
 
 def sync(cat,folder=DEST):
     f=folder/f"Hoist-{cat}-Performance.xlsx"
@@ -100,9 +254,28 @@ def sync(cat,folder=DEST):
                 s.conditional_formatting.add(target,FormulaRule(formula=[f'{col}{initial+1}="hit"'],fill=__import__('openpyxl').styles.PatternFill("solid",fgColor="D8F0E3"),font=__import__('openpyxl').styles.Font(color="087443")))
                 s.conditional_formatting.add(target,FormulaRule(formula=[f'{col}{initial+1}="miss"'],fill=__import__('openpyxl').styles.PatternFill("solid",fgColor="FCE4E2"),font=__import__('openpyxl').styles.Font(color="C22D30")))
                 changed=True
-    if changed:
+    caches=expected_results(w,pmap,lmap,data)
+    # openpyxl drops all cached values when saving. Rebuild them even if the
+    # worksheet inputs have not changed, so already-blank files are repaired.
+    repair=changed or not cached_matches(f,caches)
+    if repair:
         w.calculation.calcMode="autoNoTable";w.calculation.fullCalcOnLoad=True;w.calculation.forceFullCalc=True
-        t=f.with_name(f.stem+".tmp.xlsx");w.save(t);os.replace(t,f)
+        t=f.with_name(f.stem+".tmp.xlsx")
+        try:
+            w.save(t)
+            write_cached_values(t,caches,w.sheetnames)
+            # Confirm both the formula cells and the cached results survived.
+            check=load_workbook(t,read_only=True)
+            try:
+                for title,values in caches.items():
+                    actual={cell.coordinate for row in check[title].iter_rows() for cell in row if getattr(cell,"data_type",None)=="f"}
+                    if actual!=set(values):raise ValueError(f"{title}: formula coverage changed after export")
+            finally:check.close()
+            os.replace(t,f)
+        finally:
+            if t.exists():t.unlink()
+        changed=True
+    w.close()
     print(f"{cat}: {len(pmap)} parlays, {len(lmap)} legs; {'updated' if changed else 'already synced'}")
     return changed
 
