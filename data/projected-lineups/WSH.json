@@ -3,9 +3,9 @@
   "teamName": "Washington Capitals",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2857/WSH_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-29T14:53:15.347Z",
-  "sourceDescription": "Last Game (2026-12-28)",
-  "cachedAtUTC": "2026-12-30T16:32:09.581693+00:00",
+  "sourceUpdatedAt": "2026-12-30T20:58:07.655Z",
+  "sourceDescription": "Sammi Silber",
+  "cachedAtUTC": "2026-12-30T22:27:56.464977+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Ethen Frank",
-        "number": 53,
+        "name": "Ivan Miroshnichenko",
+        "number": 63,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 27817,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27817/WSH_53_Frank.png",
+        "sourcePlayerId": 33184,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33184/WSH_63__Miroshnichenko.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ivan Miroshnichenko",
-        "number": 63,
+        "name": "Jordan Kyrou",
+        "number": 25,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 33184,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33184/WSH_63__Miroshnichenko.png",
+        "sourcePlayerId": 3867,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3867/WSH_25_Kyrou.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,12 +279,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jakob Chychrun",
-        "number": 6,
+        "name": "Jordan Kyrou",
+        "number": 25,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2643,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2643/WSH_6_Chychrun.png",
+        "sourcePlayerId": 3867,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3867/WSH_25_Kyrou.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Rasmus Sandin",
-        "number": 38,
+        "name": "Jakob Chychrun",
+        "number": 6,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 4806,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4806/WSH_38_Sandin.png",
+        "sourcePlayerId": 2643,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2643/WSH_6_Chychrun.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -313,12 +313,12 @@
   "penaltyKill": [
     [
       {
-        "name": "Ilya Protas",
-        "number": null,
+        "name": "Aliaksei Protas",
+        "number": 21,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 38137,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38137/WSH_62_Protas.png",
+        "sourcePlayerId": 30448,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30448/WSH_21_Protas.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -427,16 +427,6 @@
       "sourcePlayerId": 1902,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1902/WSH_22_Jenner.png",
       "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Jordan Kyrou",
-      "number": 25,
-      "position": "IR4",
-      "positionName": "Injured Reserve 4",
-      "sourcePlayerId": 3867,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3867/WSH_25_Kyrou.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

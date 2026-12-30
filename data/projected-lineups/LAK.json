@@ -3,9 +3,9 @@
   "teamName": "Los Angeles Kings",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-29T14:57:18.896Z",
-  "sourceDescription": "Last Game (2026-12-28)",
-  "cachedAtUTC": "2026-12-30T16:31:29.630488+00:00",
+  "sourceUpdatedAt": "2026-12-30T20:59:24.001Z",
+  "sourceDescription": "Zach Dooley",
+  "cachedAtUTC": "2026-12-30T22:27:16.430936+00:00",
   "forwards": [
     [
       {
@@ -58,7 +58,7 @@
         "sourcePlayerId": 29855,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29855/LAK_55_Byfield.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Mats Zuccarello",
@@ -214,7 +214,7 @@
         "sourcePlayerId": 29855,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29855/LAK_55_Byfield.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Alex Laferriere",
