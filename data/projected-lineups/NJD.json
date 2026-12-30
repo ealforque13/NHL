@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-29T19:24:26.374Z",
   "sourceDescription": "Amanda Stein",
-  "cachedAtUTC": "2026-12-30T01:34:06.584156+00:00",
+  "cachedAtUTC": "2026-12-30T08:37:08.006809+00:00",
   "forwards": [
     [
       {
@@ -168,7 +168,7 @@
         "sourcePlayerId": 38914,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38914/NJD_52__Silaev.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Johnathan Kovacevic",
@@ -178,7 +178,7 @@
         "sourcePlayerId": 28131,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28131/NJD_8_Kovacevic.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
@@ -382,7 +382,7 @@
         "sourcePlayerId": 38914,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38914/NJD_52__Silaev.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Johnathan Kovacevic",
@@ -392,7 +392,7 @@
         "sourcePlayerId": 28131,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28131/NJD_8_Kovacevic.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ]
   ],
@@ -420,16 +420,6 @@
   ],
   "injuries": [
     {
-      "name": "Johnathan Kovacevic",
-      "number": 8,
-      "position": "IR1",
-      "positionName": "Injured Reserve 1",
-      "sourcePlayerId": 28131,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28131/NJD_8_Kovacevic.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
       "name": "Brett Pesce",
       "number": 22,
       "position": "IR2",
@@ -446,6 +436,16 @@
       "positionName": "Injured Reserve 3",
       "sourcePlayerId": 31110,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31110/NJD_43_Hughes.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Anton Silaev",
+      "number": 30,
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
+      "sourcePlayerId": 38914,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38914/NJD_52__Silaev.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

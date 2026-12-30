@@ -3,9 +3,9 @@
   "teamName": "Buffalo Sabres",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29746/BUF_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-29T14:49:52.954Z",
+  "sourceUpdatedAt": "2026-12-30T04:00:14.388Z",
   "sourceDescription": "Last Game (2026-12-28)",
-  "cachedAtUTC": "2026-12-30T01:33:39.367973+00:00",
+  "cachedAtUTC": "2026-12-30T08:36:41.027729+00:00",
   "forwards": [
     [
       {
@@ -398,14 +398,14 @@
   ],
   "goalies": [
     {
-      "name": "Colten Ellis",
-      "number": 92,
+      "name": "Ukko-Pekka Luukkonen",
+      "number": 1,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 28686,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28686/BUF_92__Ellis.png",
+      "sourcePlayerId": 4783,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4783/BUF_1_Luukkonen.png",
       "injuryStatus": null,
-      "gameTimeDecision": false
+      "gameTimeDecision": true
     },
     {
       "name": "Alex Lyon",

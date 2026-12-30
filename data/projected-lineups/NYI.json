@@ -3,9 +3,9 @@
   "teamName": "New York Islanders",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38871/NYI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T15:17:22.948Z",
-  "sourceDescription": "Last Game (2026-12-27)",
-  "cachedAtUTC": "2026-12-29T12:22:01.319418+00:00",
+  "sourceUpdatedAt": "2026-12-29T16:14:07.548Z",
+  "sourceDescription": "Stefen Rosner",
+  "cachedAtUTC": "2026-12-30T08:37:12.134010+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Quinn Finley",
-        "number": 12,
+        "name": "Matias Maccelli",
+        "number": 63,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 33764,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33764/NYI_12_Finley.png",
+        "sourcePlayerId": 30063,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matias Maccelli",
-        "number": 63,
+        "name": "Quinn Finley",
+        "number": 12,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 30063,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
+        "sourcePlayerId": 33764,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33764/NYI_12_Finley.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -193,14 +193,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matthew Kessel",
-        "number": 4,
+        "name": "Ryan Pulock",
+        "number": 6,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 30737,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30737/NYI_4__Kessel.png",
+        "sourcePlayerId": 2146,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2146/NYI_6_Pulock.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ]
   ],
@@ -385,35 +385,35 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Logan Stanley",
-        "number": 8,
+        "name": "Ryan Pulock",
+        "number": 6,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2652,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2652/NYI_8__Stanley.png",
+        "sourcePlayerId": 2146,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2146/NYI_6_Pulock.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ]
   ],
   "goalies": [
     {
-      "name": "Semyon Varlamov",
-      "number": 40,
+      "name": "Ilya Sorokin",
+      "number": 30,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 1545,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1545/NYI_40_Varlamov.png",
+      "sourcePlayerId": 25264,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25264/NYI_30_Sorokin.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Joshua Kotai",
-      "number": null,
+      "name": "Semyon Varlamov",
+      "number": 40,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 38871,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38871/NYI_Frnt.png",
+      "sourcePlayerId": 1545,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1545/NYI_40_Varlamov.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -476,16 +476,6 @@
       "positionName": "Injured Reserve 7",
       "sourcePlayerId": 32923,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32923/NYI_26__Chaffee.png",
-      "injuryStatus": "dtd",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Ilya Sorokin",
-      "number": 30,
-      "position": "IR8",
-      "positionName": "Injured Reserve 8",
-      "sourcePlayerId": 25264,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25264/NYI_30_Sorokin.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

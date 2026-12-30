@@ -3,9 +3,9 @@
   "teamName": "Colorado Avalanche",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34357/COL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T19:55:06.550Z",
-  "sourceDescription": "@HockeyMtnHighCO",
-  "cachedAtUTC": "2026-12-30T01:33:49.857510+00:00",
+  "sourceUpdatedAt": "2026-12-30T01:45:29.813Z",
+  "sourceDescription": "@Avalanche",
+  "cachedAtUTC": "2026-12-30T08:36:51.426951+00:00",
   "forwards": [
     [
       {
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Fedor Svechkov",
-        "number": 9,
+        "name": "Parker Kelly",
+        "number": 17,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34353,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34353/COL_9__Svechkov.png",
+        "sourcePlayerId": 4600,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4600/COL_17_Kelly.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Parker Kelly",
-        "number": 17,
+        "name": "Logan O'Connor",
+        "number": 25,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4600,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4600/COL_17_Kelly.png",
+        "sourcePlayerId": 24994,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/24994/COL_25_O_Connor.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -183,22 +183,22 @@
     ],
     [
       {
-        "name": "Brent Burns",
-        "number": 84,
+        "name": "Josh Manson",
+        "number": 42,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 792,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/792/COL_84_Burns.png",
+        "sourcePlayerId": 2400,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2400/COL_42_Manson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Josh Manson",
-        "number": 42,
+        "name": "Brent Burns",
+        "number": 84,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 2400,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2400/COL_42_Manson.png",
+        "sourcePlayerId": 792,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/792/COL_84_Burns.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -426,16 +426,6 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 3792,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3792/COL_39_Blackwood.png",
-      "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Logan O'Connor",
-      "number": 25,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 24994,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/24994/COL_25_O_Connor.png",
       "injuryStatus": "out",
       "gameTimeDecision": false
     }
