@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T14:03:09.507235+00:00",
+  "updatedAt": "2026-12-30T23:29:12.730637+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
       "injured": true,
-      "description": "Kane (foot) will not play in Tuesday's home clash against the Golden Knights, per Charlie Roumeliotis of WGN Radio.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "CHI"
     },
     "8474567": {
@@ -26,12 +26,6 @@
       "status": "Injured Reserve",
       "team": "DAL"
     },
-    "8475722": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "BUF"
-    },
     "8475786": {
       "injured": true,
       "description": "ir",
@@ -49,6 +43,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "WSH"
+    },
+    "8476453": {
+      "injured": true,
+      "description": "suspension",
+      "status": "Suspension",
+      "team": "TBL"
     },
     "8476483": {
       "injured": true,
@@ -80,10 +80,16 @@
       "status": "Injured Reserve",
       "team": "BUF"
     },
+    "8477018": {
+      "injured": true,
+      "description": "Hutton sustained an upper-body injury and won't return to Wednesday's game against Washington.",
+      "status": "Day-To-Day",
+      "team": "NYI"
+    },
     "8477404": {
       "injured": true,
-      "description": "Head coach Jon Cooper said after Monday's 6-2 loss to the Hurricanes that he does not think Guentzel (head) will be available for Tuesday's home matchup versus Nashville, Gabby Shirley of the Lightning's official site reports.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8477407": {
@@ -122,6 +128,12 @@
       "status": "Injured Reserve",
       "team": "NYI"
     },
+    "8477506": {
+      "injured": true,
+      "description": "Pulock couldn't complete Wednesday's game against Washington due to an upper-body injury.",
+      "status": "Day-To-Day",
+      "team": "NYI"
+    },
     "8477507": {
       "injured": true,
       "description": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site.",
@@ -145,6 +157,18 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "DET"
+    },
+    "8478109": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "VGK"
+    },
+    "8478397": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "VGK"
     },
     "8478420": {
       "injured": true,
@@ -206,22 +230,22 @@
       "status": "Injured Reserve",
       "team": "EDM"
     },
-    "8479385": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "WSH"
-    },
     "8479398": {
       "injured": true,
       "description": "ir",
       "status": "Injured Reserve",
       "team": "PIT"
     },
+    "8479525": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "NSH"
+    },
     "8479542": {
       "injured": true,
-      "description": "Hagel (lower body) won't play against Nashville on Tuesday, according to Benjamin Pierce of the Lightning's official site.",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8479619": {
@@ -268,8 +292,8 @@
     },
     "8480064": {
       "injured": true,
-      "description": "Head coach Lindy Ruff said after Monday's 6-2 loss to Detroit that Norris (leg) will be out for at least a month, Matthew Fairburn of The Athletic reports.",
-      "status": "Out",
+      "description": "Norris (lower body) was put on injured reserve Wednesday, per Rachel Lenzi of The Buffalo News.",
+      "status": "Injured Reserve",
       "team": "BUF"
     },
     "8480078": {
@@ -280,8 +304,8 @@
     },
     "8480426": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "TBL"
     },
     "8480807": {
@@ -350,6 +374,12 @@
       "status": "Injured Reserve",
       "team": "MTL"
     },
+    "8482097": {
+      "injured": true,
+      "description": "Quinn (undisclosed) will miss Wednesday's game against Florida, per Mike Harrington of The Buffalo News.",
+      "status": "Out",
+      "team": "BUF"
+    },
     "8482145": {
       "injured": true,
       "description": "ir",
@@ -358,8 +388,8 @@
     },
     "8482166": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Mukhamadullin (undisclosed) was placed on injured reserve Wednesday.",
+      "status": "Injured Reserve",
       "team": "EDM"
     },
     "8482408": {
@@ -382,8 +412,8 @@
     },
     "8482684": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "NJD"
     },
     "8482858": {
@@ -478,14 +508,20 @@
     },
     "8484987": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Silaev has been diagnosed with a concussion and placed on injured reserve, the team announced Wednesday.",
+      "status": "Injured Reserve",
       "team": "NJD"
+    },
+    "8485388": {
+      "injured": true,
+      "description": "Eklund sustained an upper-body injury and exited Wednesday's game as a result.",
+      "status": "Day-To-Day",
+      "team": "NYI"
     },
     "8485402": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "SJS"
     },
     "8485512": {
