@@ -1,0 +1,69 @@
+name: Hoist daily paper test
+on:
+  schedule:
+    # 8:07 AM ET in both DST/standard time, then every 30 minutes.
+    # Python guards against running capture before 8 AM Toronto or after puck drop.
+    - cron: '7,37 12-21 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hoist-paper-test
+  cancel-in-progress: false
+jobs:
+  paper-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      TZ: America/Toronto
+      PYTHONUNBUFFERED: '1'
+      HOIST_FORCE_RUN: ${{ github.event_name == 'workflow_dispatch' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check if work remains
+        id: gate
+        shell: bash
+        run: |
+          python scripts/hoist_paper_test_gate.py >> "$GITHUB_OUTPUT"
+      - name: Install dependencies
+        if: steps.gate.outputs.run == 'true'
+        run: pip install -r scripts/requirements-paper-test.txt
+      - name: Install Chromium
+        if: steps.gate.outputs.capture == 'true'
+        run: python -m playwright install --with-deps chromium
+      - name: Grade existing picks and capture today's recommendations
+        if: steps.gate.outputs.run == 'true'
+        id: paper
+        continue-on-error: true
+        run: python scripts/hoist_paper_test.py
+      - name: Sync Excel from committed-format canonical JSON
+        if: always() && steps.gate.outputs.run == 'true'
+        id: excel
+        continue-on-error: true
+        run: python scripts/hoist_paper_test_excel.py
+      - name: Save verified changes even when capture or grading is incomplete
+        if: always() && steps.gate.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/paper-test/hoist-*-performance.json data/paper-test/Hoist-*-Performance.xlsx
+          if [ -f data/paper-test/daily-report.json ]; then git add data/paper-test/daily-report.json; fi
+          if [ -f data/paper-test/workbook-sync.json ]; then git add data/paper-test/workbook-sync.json; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update Hoist paper-test records"
+          for attempt in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" || exit 1
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep 5
+          done
+          exit 1
+      - name: Keep incomplete runs visible
+        if: always() && steps.gate.outputs.run == 'true'
+        run: |
+          if [ "${{ steps.paper.outcome }}" != success ] || [ "${{ steps.excel.outcome }}" != success ]; then
+            echo "::error::Paper test incomplete. Verified changes were saved if commit succeeded; next scheduled run can retry."
+            exit 1
+          fi
