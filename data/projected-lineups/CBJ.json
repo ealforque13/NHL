@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2026-12-29T17:57:18.998Z",
   "sourceDescription": "Projected",
-  "cachedAtUTC": "2026-12-29T20:26:00.999242+00:00",
+  "cachedAtUTC": "2026-12-30T01:33:43.584842+00:00",
   "forwards": [
     [
       {
@@ -51,12 +51,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Fantilli",
-        "number": 19,
+        "name": "Sean Monahan",
+        "number": 23,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 33179,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33179/CBJ_19_Fantilli.png",
+        "sourcePlayerId": 2138,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2138/CBJ_23_Monahan.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -83,12 +83,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Sean Monahan",
-        "number": 23,
+        "name": "Adam Fantilli",
+        "number": 19,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 2138,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2138/CBJ_23_Monahan.png",
+        "sourcePlayerId": 33179,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33179/CBJ_19_Fantilli.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

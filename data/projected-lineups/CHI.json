@@ -3,9 +3,9 @@
   "teamName": "Chicago Blackhawks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2174/CHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-28T17:54:42.627Z",
-  "sourceDescription": "Ben Pope",
-  "cachedAtUTC": "2026-12-29T20:26:05.172042+00:00",
+  "sourceUpdatedAt": "2026-12-30T00:39:06.527Z",
+  "sourceDescription": "Kalen Lumpkins",
+  "cachedAtUTC": "2026-12-30T01:33:47.753793+00:00",
   "forwards": [
     [
       {
@@ -61,24 +61,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Patrick Kane",
-        "number": 88,
+        "name": "Ryan Donato",
+        "number": 8,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 305,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/305/CHI_88_Kane.png",
+        "sourcePlayerId": 4635,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4635/CHI_8_Donato.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Ryan Donato",
-        "number": 8,
+        "name": "Jordan Greenway",
+        "number": 12,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 4635,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4635/CHI_8_Donato.png",
+        "sourcePlayerId": 4644,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4644/CHI_12__Greenway.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -100,7 +100,7 @@
         "sourcePlayerId": 2128,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2128/CHI_86_Teravainen.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jordan Greenway",
-        "number": 12,
+        "name": "Andrew Mangiapane",
+        "number": 88,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4644,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4644/CHI_12__Greenway.png",
+        "sourcePlayerId": 4622,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4622/CHI_26_Mangiapane.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -247,14 +247,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Patrick Kane",
-        "number": 88,
+        "name": "Anton Frondell",
+        "number": 16,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 305,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/305/CHI_88_Kane.png",
+        "sourcePlayerId": 38471,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38471/CHI_16__Frondell.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
@@ -286,7 +286,7 @@
         "sourcePlayerId": 2128,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2128/CHI_86_Teravainen.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Wyatt Kaiser",
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Anton Frondell",
-        "number": 16,
+        "name": "Artyom Levshunov",
+        "number": 55,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 38471,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38471/CHI_16__Frondell.png",
+        "sourcePlayerId": 38138,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38138/CHI_55_Levshunov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -446,16 +446,6 @@
       "positionName": "Injured Reserve 3",
       "sourcePlayerId": 305,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/305/CHI_88_Kane.png",
-      "injuryStatus": "dtd",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Teuvo Teravainen",
-      "number": 86,
-      "position": "IR4",
-      "positionName": "Injured Reserve 4",
-      "sourcePlayerId": 2128,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2128/CHI_86_Teravainen.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

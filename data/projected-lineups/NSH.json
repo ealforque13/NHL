@@ -3,9 +3,9 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-29T14:50:54.780Z",
-  "sourceDescription": "Last Game (2026-12-28)",
-  "cachedAtUTC": "2026-12-29T20:26:26.149721+00:00",
+  "sourceUpdatedAt": "2026-12-29T23:41:13.931Z",
+  "sourceDescription": "Brooks Bratten",
+  "cachedAtUTC": "2026-12-30T01:34:08.681576+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Nino Niederreiter",
-        "number": 62,
+        "name": "Vitali Pinchuk",
+        "number": 51,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1553,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_28__Niederreiter.png",
+        "sourcePlayerId": 31775,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31775/NSH_51__Pinchuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ross Colton",
-        "number": 79,
+        "name": "Nino Niederreiter",
+        "number": 62,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 27086,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
+        "sourcePlayerId": 1553,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_28__Niederreiter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -171,12 +171,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Daemon Hunt",
-        "number": 52,
+        "name": "Nick Perbix",
+        "number": 48,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 29543,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29543/NSH_52_Hunt.png",
+        "sourcePlayerId": 28161,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28161/NSH_48_Perbix.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Nino Niederreiter",
-        "number": 62,
+        "name": "Vitali Pinchuk",
+        "number": 51,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 1553,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_28__Niederreiter.png",
+        "sourcePlayerId": 31775,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31775/NSH_51__Pinchuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -427,6 +427,16 @@
       "sourcePlayerId": 29958,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29958/NSH_22_Bourque_.png",
       "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Ross Colton",
+      "number": 79,
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 27086,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
