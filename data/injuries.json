@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:19:41.555007+00:00",
+  "updatedAt": "2026-12-31T23:24:42.314771+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -31,12 +31,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "EDM"
-    },
-    "8475794": {
-      "injured": true,
-      "description": "Seguin (lower body) might be able to return in 10-14 days, per Stars radio analyst Bruce LeVine on Saturday.",
-      "status": "Injured Reserve",
-      "team": "DAL"
     },
     "8476432": {
       "injured": true,
@@ -76,15 +70,9 @@
     },
     "8477018": {
       "injured": true,
-      "description": "Hutton sustained an upper-body injury and won't return to Wednesday's game against Washington.",
-      "status": "Day-To-Day",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "NYI"
-    },
-    "8477404": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "TBL"
     },
     "8477407": {
       "injured": true,
@@ -130,8 +118,8 @@
     },
     "8477506": {
       "injured": true,
-      "description": "Pulock sustained a shoulder injury Wednesday versus the Capitals and could require season-ending surgery, Andrew Gross of Newsday reports.",
-      "status": "Out",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "NYI"
     },
     "8477507": {
@@ -158,16 +146,10 @@
       "status": "Injured Reserve",
       "team": "DET"
     },
-    "8478109": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "VGK"
-    },
     "8478397": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "VGK"
     },
     "8478420": {
@@ -230,12 +212,6 @@
       "status": "Injured Reserve",
       "team": "EDM"
     },
-    "8479398": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "PIT"
-    },
     "8479525": {
       "injured": true,
       "description": "day-to-day",
@@ -244,8 +220,8 @@
     },
     "8479542": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "TBL"
     },
     "8479619": {
@@ -301,12 +277,6 @@
       "description": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday.",
       "status": "Injured Reserve",
       "team": "VAN"
-    },
-    "8480426": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "TBL"
     },
     "8480807": {
       "injured": true,
@@ -385,12 +355,6 @@
       "description": "day-to-day",
       "status": "Day-To-Day",
       "team": "LAK"
-    },
-    "8482145": {
-      "injured": true,
-      "description": "ir",
-      "status": "Injured Reserve",
-      "team": "NSH"
     },
     "8482166": {
       "injured": true,
@@ -505,6 +469,12 @@
       "description": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months.",
       "status": "Injured Reserve",
       "team": "SEA"
+    },
+    "8484938": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "DAL"
     },
     "8484984": {
       "injured": true,
