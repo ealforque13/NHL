@@ -2,8 +2,6 @@ name: Hoist daily paper test
 
 on:
   schedule:
-    # 8:07 AM ET in both DST/standard time, then every 30 minutes.
-    # Python guards against running capture before 8 AM Toronto or after puck drop.
     - cron: '7,37 12-21 * * *'
   workflow_dispatch:
 
@@ -41,12 +39,70 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         run: pip install -r scripts/requirements-paper-test.txt
 
+      - name: Grade historical parlays
+        if: steps.gate.outputs.run == 'true'
+        id: grade
+        continue-on-error: true
+        run: python scripts/hoist_paper_test.py --grade-only
+
+      - name: Check FanDuel odds freshness
+        if: steps.gate.outputs.capture == 'true'
+        id: freshness
+        shell: bash
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          from pathlib import Path
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
+
+          tz = ZoneInfo("America/Toronto")
+          now = datetime.now(tz)
+          stale = True
+
+          try:
+              feed = json.loads(
+                  Path("data/odds.json").read_text()
+              )
+              updated = datetime.fromisoformat(
+                  feed["updatedAt"].replace("Z", "+00:00")
+              ).astimezone(tz)
+
+              stale = (
+                  feed.get("snapshot", False)
+                  or updated.date() != now.date()
+                  or now - updated > timedelta(hours=2)
+                  or updated > now + timedelta(minutes=5)
+                  or not feed.get("games")
+              )
+          except Exception:
+              stale = True
+
+          print(f"stale={str(stale).lower()}")
+          PY
+
+      - name: Refresh stale FanDuel odds
+        if: |
+          steps.gate.outputs.capture == 'true' &&
+          steps.freshness.outputs.stale == 'true'
+        id: odds
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python scripts/update_odds.py
+        env:
+          FANDUEL_APP_KEY: ${{ secrets.FANDUEL_APP_KEY }}
+
       - name: Install Chromium
         if: steps.gate.outputs.capture == 'true'
+        id: chromium
+        continue-on-error: true
         run: python -m playwright install --with-deps chromium
 
       - name: Grade existing picks and capture today's recommendations
-        if: steps.gate.outputs.run == 'true'
+        if: |
+          steps.gate.outputs.capture == 'true' &&
+          steps.chromium.outcome == 'success' &&
+          steps.odds.outcome != 'failure'
         id: paper
         continue-on-error: true
         run: python scripts/hoist_paper_test.py
@@ -59,25 +115,89 @@ jobs:
 
       - name: Save verified changes even when capture or grading is incomplete
         if: always() && steps.gate.outputs.run == 'true'
+        id: save
+        shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/paper-test/hoist-*-performance.json data/paper-test/Hoist-*-Performance.xlsx
-          if [ -f data/paper-test/daily-report.json ]; then git add data/paper-test/daily-report.json; fi
-          if [ -f data/paper-test/workbook-sync.json ]; then git add data/paper-test/workbook-sync.json; fi
-          if git diff --cached --quiet; then exit 0; fi
+
+          git add data/paper-test/hoist-*-performance.json
+          git add data/paper-test/Hoist-*-Performance.xlsx
+
+          if [ -f data/paper-test/daily-report.json ]; then
+            git add data/paper-test/daily-report.json
+          fi
+
+          if [ -f data/paper-test/workbook-sync.json ]; then
+            git add data/paper-test/workbook-sync.json
+          fi
+
+          # Odds refreshed here are local to the paper test.
+          # The dedicated odds workflow owns the published odds cache.
+          git restore -- data/odds.json
+
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+
           git commit -m "Update Hoist paper-test records"
+
           for attempt in 1 2 3; do
             git pull --rebase origin "${GITHUB_REF_NAME}" || exit 1
             git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
             sleep 5
           done
+
           exit 1
 
       - name: Keep incomplete runs visible
         if: always() && steps.gate.outputs.run == 'true'
+        shell: bash
         run: |
-          if [ "${{ steps.paper.outcome }}" != success ] || [ "${{ steps.excel.outcome }}" != success ]; then
-            echo "::error::Paper test incomplete. Verified changes were saved if commit succeeded; next scheduled run can retry."
+          FAILED=0
+
+          if [ "${{ steps.grade.outcome }}" != success ]; then
+            echo "::error::Historical grading incomplete."
+            FAILED=1
+          fi
+
+          if [ "${{ steps.gate.outputs.capture }}" = true ]; then
+
+            if [ "${{ steps.freshness.outcome }}" != success ]; then
+              echo "::error::Odds freshness check failed."
+              FAILED=1
+            fi
+
+            if [ "${{ steps.odds.outcome }}" = failure ]; then
+              echo "::error::FanDuel odds refresh failed."
+              FAILED=1
+            fi
+
+            if [ "${{ steps.chromium.outcome }}" != success ]; then
+              echo "::error::Chromium installation failed."
+              FAILED=1
+            fi
+
+            if [ "${{ steps.paper.outcome }}" != success ]; then
+              echo "::error::Today's paper-test capture incomplete."
+              FAILED=1
+            fi
+
+          fi
+
+          if [ "${{ steps.excel.outcome }}" != success ]; then
+            echo "::error::Excel synchronization failed."
+            FAILED=1
+          fi
+
+          if [ "${{ steps.save.outcome }}" != success ]; then
+            echo "::error::Saving paper-test records failed."
+            FAILED=1
+          fi
+
+          if [ "$FAILED" -ne 0 ]; then
+            echo "::error::Paper test incomplete. Next scheduled run can retry."
             exit 1
           fi
+
+          echo "Paper test completed successfully."
