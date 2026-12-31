@@ -3,9 +3,9 @@
   "teamName": "New York Islanders",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38871/NYI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-30T20:37:45.108Z",
-  "sourceDescription": "Stefen Rosner",
-  "cachedAtUTC": "2026-12-31T10:38:51.404328+00:00",
+  "sourceUpdatedAt": "2026-12-31T13:02:53.592Z",
+  "sourceDescription": "Last Game (2026-12-30)",
+  "cachedAtUTC": "2026-12-31T18:38:54.784993+00:00",
   "forwards": [
     [
       {
@@ -61,24 +61,24 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Victor Eklund",
-        "number": 38,
+        "name": "Matias Maccelli",
+        "number": 63,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38469,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38469/NYI_38__Eklund.png",
+        "sourcePlayerId": 30063,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Matias Maccelli",
-        "number": 63,
+        "name": "Victor Eklund",
+        "number": 38,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30063,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
+        "sourcePlayerId": 38469,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38469/NYI_38__Eklund.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -227,12 +227,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ondrej Palat",
-        "number": 18,
+        "name": "Jean-Gabriel Pageau",
+        "number": 44,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1830,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1830/NYI_81__Palat.png",
+        "sourcePlayerId": 2057,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2057/NYI_44_Pageau.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Victor Eklund",
-        "number": 38,
+        "name": "Ondrej Palat",
+        "number": 18,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 38469,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38469/NYI_38__Eklund.png",
+        "sourcePlayerId": 1830,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1830/NYI_81__Palat.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

@@ -3,9 +3,9 @@
   "teamName": "Florida Panthers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-30T23:39:14.836Z",
-  "sourceDescription": "Jameson Olive",
-  "cachedAtUTC": "2026-12-31T10:38:38.963092+00:00",
+  "sourceUpdatedAt": "2026-12-31T13:04:42.566Z",
+  "sourceDescription": "Last Game (2026-12-30)",
+  "cachedAtUTC": "2026-12-31T18:38:42.312573+00:00",
   "forwards": [
     [
       {
@@ -259,12 +259,12 @@
     ],
     [
       {
-        "name": "Sam Bennett",
-        "number": 9,
+        "name": "Carter Verhaeghe",
+        "number": 23,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2366,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2366/FLA_9_Bennett_2_.png",
+        "sourcePlayerId": 2818,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Carter Verhaeghe",
-        "number": 23,
+        "name": "Uvis Balinskis",
+        "number": 26,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 2818,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2818/FLA_23_Verhaeghe_2_.png",
+        "sourcePlayerId": 37929,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37929/FLA_26_Balinskis_2_.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

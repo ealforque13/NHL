@@ -3,9 +3,9 @@
   "teamName": "New York Rangers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4810/NYR_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-30T14:28:18.664Z",
-  "sourceDescription": "Last Game (2026-12-29)",
-  "cachedAtUTC": "2026-12-31T10:38:53.497826+00:00",
+  "sourceUpdatedAt": "2026-12-31T18:05:49.003Z",
+  "sourceDescription": "Vince Mercogliano",
+  "cachedAtUTC": "2026-12-31T18:38:56.875067+00:00",
   "forwards": [
     [
       {
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Max Sasson",
-        "number": 63,
+        "name": "Joe Veleno",
+        "number": 90,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30007,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30007/NYR_63__Sasson.png",
+        "sourcePlayerId": 26350,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26350/NYR_90__Veleno.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Dylan Garand",
-      "number": null,
+      "name": "Joonas Korpisalo",
+      "number": 70,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 32794,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32794/NYR_33__Garand.png",
+      "sourcePlayerId": 2556,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2556/NYR_70__Korpisalo.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Joonas Korpisalo",
-      "number": 70,
+      "name": "Dylan Garand",
+      "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2556,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2556/NYR_70__Korpisalo.png",
+      "sourcePlayerId": 32794,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32794/NYR_33__Garand.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -430,12 +430,12 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Joe Veleno",
-      "number": 90,
+      "name": "Alberts Smits",
+      "number": 12,
       "position": "IR2",
       "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 26350,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26350/NYR_90__Veleno.png",
+      "sourcePlayerId": 38784,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38784/NYR_12__S%CC%8Cmits.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     },
@@ -456,16 +456,6 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 2603,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2603/NYR_28__Bjorkstrand.png",
-      "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Alberts Smits",
-      "number": 12,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 38784,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38784/NYR_12__S%CC%8Cmits.png",
       "injuryStatus": "ir",
       "gameTimeDecision": false
     }
