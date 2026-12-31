@@ -2544,8 +2544,8 @@
           "capturedAt": "2026-12-30T11:50:24.055-05:00",
           "siteDataUpdated": "2026-12-30T11:48:04-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Quinn Finley",
@@ -2555,11 +2555,11 @@
               "threshold": 1,
               "modelPct": 55,
               "decimalOdds": 4.5,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "108460d3-7f12-5990-8a92-138a3743e2ac",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore"
             },
             {
               "player": "Seth Jones",
@@ -2569,11 +2569,11 @@
               "threshold": 2,
               "modelPct": 74,
               "decimalOdds": 1.71,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "108460d3-7f12-5990-8a92-138a3743e2ac",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore"
             },
             {
               "player": "Connor McDavid",
@@ -2583,11 +2583,11 @@
               "threshold": 1,
               "modelPct": 84,
               "decimalOdds": 1.3,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "108460d3-7f12-5990-8a92-138a3743e2ac",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore"
             }
           ]
         },
@@ -2599,8 +2599,8 @@
           "capturedAt": "2026-12-30T11:50:24.869-05:00",
           "siteDataUpdated": "2026-12-30T11:48:04-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Quinn Finley",
@@ -2610,11 +2610,11 @@
               "threshold": 1,
               "modelPct": 55,
               "decimalOdds": 4.5,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "e75b4bd1-19bd-5314-b6b5-e10966b0b912",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore"
             },
             {
               "player": "Seth Jones",
@@ -2624,11 +2624,11 @@
               "threshold": 2,
               "modelPct": 74,
               "decimalOdds": 1.71,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "e75b4bd1-19bd-5314-b6b5-e10966b0b912",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore"
             },
             {
               "player": "Connor McDavid",
@@ -2638,11 +2638,11 @@
               "threshold": 1,
               "modelPct": 84,
               "decimalOdds": 1.3,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "e75b4bd1-19bd-5314-b6b5-e10966b0b912",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore"
             }
           ]
         },
@@ -2654,8 +2654,8 @@
           "capturedAt": "2026-12-30T11:50:26.753-05:00",
           "siteDataUpdated": "2026-12-30T11:48:04-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Quinn Finley",
@@ -2665,11 +2665,11 @@
               "threshold": 1,
               "modelPct": 55,
               "decimalOdds": 4.5,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "b30e3bc1-f9a6-5398-8092-9be2a4dd5065",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore"
             },
             {
               "player": "Aleksander Barkov",
@@ -2679,11 +2679,11 @@
               "threshold": 1,
               "modelPct": 81,
               "decimalOdds": 1.51,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "hit",
               "parlayId": "b30e3bc1-f9a6-5398-8092-9be2a4dd5065",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore"
             },
             {
               "player": "Connor McDavid",
@@ -2693,11 +2693,11 @@
               "threshold": 1,
               "modelPct": 84,
               "decimalOdds": 1.3,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "b30e3bc1-f9a6-5398-8092-9be2a4dd5065",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore"
             },
             {
               "player": "Alex Laferriere",
@@ -2707,11 +2707,11 @@
               "threshold": 2,
               "modelPct": 93,
               "decimalOdds": 1.13,
-              "result": null,
-              "status": "pending",
+              "result": 3,
+              "status": "hit",
               "parlayId": "b30e3bc1-f9a6-5398-8092-9be2a4dd5065",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             }
           ]
         },
@@ -2723,8 +2723,8 @@
           "capturedAt": "2026-12-30T11:50:27.825-05:00",
           "siteDataUpdated": "2026-12-30T11:48:04-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Quinn Finley",
@@ -2734,11 +2734,11 @@
               "threshold": 1,
               "modelPct": 55,
               "decimalOdds": 4.5,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "7774bef2-ab03-5147-8727-4d453f1a8efb",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore"
             },
             {
               "player": "Aleksander Barkov",
@@ -2748,11 +2748,11 @@
               "threshold": 1,
               "modelPct": 81,
               "decimalOdds": 1.51,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "hit",
               "parlayId": "7774bef2-ab03-5147-8727-4d453f1a8efb",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore"
             },
             {
               "player": "Connor McDavid",
@@ -2762,11 +2762,11 @@
               "threshold": 1,
               "modelPct": 84,
               "decimalOdds": 1.3,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "7774bef2-ab03-5147-8727-4d453f1a8efb",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore"
             },
             {
               "player": "Alex Laferriere",
@@ -2776,11 +2776,11 @@
               "threshold": 2,
               "modelPct": 93,
               "decimalOdds": 1.13,
-              "result": null,
-              "status": "pending",
+              "result": 3,
+              "status": "hit",
               "parlayId": "7774bef2-ab03-5147-8727-4d453f1a8efb",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             }
           ]
         },
@@ -2792,8 +2792,8 @@
           "capturedAt": "2026-12-30T11:50:30.396-05:00",
           "siteDataUpdated": "2026-12-30T11:48:04-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Quinn Finley",
@@ -2803,11 +2803,11 @@
               "threshold": 1,
               "modelPct": 55,
               "decimalOdds": 4.5,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "aef5b60f-8c56-5c7d-86d0-f5c7d0ddd552",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore"
             },
             {
               "player": "Aleksander Barkov",
@@ -2817,11 +2817,11 @@
               "threshold": 1,
               "modelPct": 81,
               "decimalOdds": 1.51,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "hit",
               "parlayId": "aef5b60f-8c56-5c7d-86d0-f5c7d0ddd552",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore"
             },
             {
               "player": "Leon Draisaitl",
@@ -2831,11 +2831,11 @@
               "threshold": 2,
               "modelPct": 93,
               "decimalOdds": 1.13,
-              "result": null,
-              "status": "pending",
+              "result": 5,
+              "status": "hit",
               "parlayId": "aef5b60f-8c56-5c7d-86d0-f5c7d0ddd552",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore"
             },
             {
               "player": "Adrian Kempe",
@@ -2845,11 +2845,11 @@
               "threshold": 2,
               "modelPct": 87,
               "decimalOdds": 1.15,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "aef5b60f-8c56-5c7d-86d0-f5c7d0ddd552",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             },
             {
               "player": "Alex Laferriere",
@@ -2859,11 +2859,11 @@
               "threshold": 2,
               "modelPct": 93,
               "decimalOdds": 1.13,
-              "result": null,
-              "status": "pending",
+              "result": 3,
+              "status": "hit",
               "parlayId": "aef5b60f-8c56-5c7d-86d0-f5c7d0ddd552",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             }
           ]
         },
@@ -2875,8 +2875,8 @@
           "capturedAt": "2026-12-30T11:50:31.688-05:00",
           "siteDataUpdated": "2026-12-30T11:48:04-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Quinn Finley",
@@ -2886,11 +2886,11 @@
               "threshold": 1,
               "modelPct": 55,
               "decimalOdds": 4.5,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "6eb5a104-b1a5-53fc-9938-2f052135cb70",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore"
             },
             {
               "player": "Aleksander Barkov",
@@ -2900,11 +2900,11 @@
               "threshold": 1,
               "modelPct": 81,
               "decimalOdds": 1.51,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "hit",
               "parlayId": "6eb5a104-b1a5-53fc-9938-2f052135cb70",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore"
             },
             {
               "player": "Leon Draisaitl",
@@ -2914,11 +2914,11 @@
               "threshold": 2,
               "modelPct": 93,
               "decimalOdds": 1.13,
-              "result": null,
-              "status": "pending",
+              "result": 5,
+              "status": "hit",
               "parlayId": "6eb5a104-b1a5-53fc-9938-2f052135cb70",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore"
             },
             {
               "player": "Adrian Kempe",
@@ -2928,11 +2928,11 @@
               "threshold": 2,
               "modelPct": 87,
               "decimalOdds": 1.15,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "6eb5a104-b1a5-53fc-9938-2f052135cb70",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             },
             {
               "player": "Alex Laferriere",
@@ -2942,11 +2942,11 @@
               "threshold": 2,
               "modelPct": 93,
               "decimalOdds": 1.13,
-              "result": null,
-              "status": "pending",
+              "result": 3,
+              "status": "hit",
               "parlayId": "6eb5a104-b1a5-53fc-9938-2f052135cb70",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             }
           ]
         },
@@ -2958,8 +2958,8 @@
           "capturedAt": "2026-12-30T11:50:34.606-05:00",
           "siteDataUpdated": "2026-12-30T11:48:04-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Quinn Finley",
@@ -2969,11 +2969,11 @@
               "threshold": 1,
               "modelPct": 55,
               "decimalOdds": 4.5,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "8e2ebbea-a37e-59e7-b30f-54448354e5f0",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore"
             },
             {
               "player": "Matthew Tkachuk",
@@ -2983,11 +2983,11 @@
               "threshold": 2,
               "modelPct": 80,
               "decimalOdds": 1.36,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "8e2ebbea-a37e-59e7-b30f-54448354e5f0",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore"
             },
             {
               "player": "Leon Draisaitl",
@@ -2997,11 +2997,11 @@
               "threshold": 2,
               "modelPct": 93,
               "decimalOdds": 1.13,
-              "result": null,
-              "status": "pending",
+              "result": 5,
+              "status": "hit",
               "parlayId": "8e2ebbea-a37e-59e7-b30f-54448354e5f0",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore"
             },
             {
               "player": "Connor McDavid",
@@ -3011,11 +3011,11 @@
               "threshold": 1,
               "modelPct": 91,
               "decimalOdds": 1.14,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "8e2ebbea-a37e-59e7-b30f-54448354e5f0",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore"
             },
             {
               "player": "Adrian Kempe",
@@ -3025,11 +3025,11 @@
               "threshold": 2,
               "modelPct": 87,
               "decimalOdds": 1.15,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "8e2ebbea-a37e-59e7-b30f-54448354e5f0",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             },
             {
               "player": "Alex Laferriere",
@@ -3039,11 +3039,11 @@
               "threshold": 2,
               "modelPct": 93,
               "decimalOdds": 1.13,
-              "result": null,
-              "status": "pending",
+              "result": 3,
+              "status": "hit",
               "parlayId": "8e2ebbea-a37e-59e7-b30f-54448354e5f0",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             }
           ]
         },
@@ -3055,8 +3055,8 @@
           "capturedAt": "2026-12-30T11:50:36.127-05:00",
           "siteDataUpdated": "2026-12-30T11:48:04-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Ryan Leonard",
@@ -3066,11 +3066,11 @@
               "threshold": 2,
               "modelPct": 87,
               "decimalOdds": 1.25,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "3f4c0186-7d30-53c2-83bb-295e347dfdc7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore"
             },
             {
               "player": "Aleksander Barkov",
@@ -3080,11 +3080,11 @@
               "threshold": 1,
               "modelPct": 81,
               "decimalOdds": 1.51,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "hit",
               "parlayId": "3f4c0186-7d30-53c2-83bb-295e347dfdc7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore"
             },
             {
               "player": "Seth Jones",
@@ -3094,11 +3094,11 @@
               "threshold": 2,
               "modelPct": 74,
               "decimalOdds": 1.71,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "3f4c0186-7d30-53c2-83bb-295e347dfdc7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore"
             },
             {
               "player": "Connor McDavid",
@@ -3108,11 +3108,11 @@
               "threshold": 1,
               "modelPct": 84,
               "decimalOdds": 1.3,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "3f4c0186-7d30-53c2-83bb-295e347dfdc7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore"
             },
             {
               "player": "Jordan Eberle",
@@ -3122,11 +3122,11 @@
               "threshold": 1,
               "modelPct": 73,
               "decimalOdds": 1.68,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "hit",
               "parlayId": "3f4c0186-7d30-53c2-83bb-295e347dfdc7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020640/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020640/boxscore"
             },
             {
               "player": "Darren Raddysh",
@@ -3136,11 +3136,11 @@
               "threshold": 2,
               "modelPct": 81,
               "decimalOdds": 1.47,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "miss",
               "parlayId": "3f4c0186-7d30-53c2-83bb-295e347dfdc7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             }
           ]
         },
@@ -3152,8 +3152,8 @@
           "capturedAt": "2026-12-30T11:50:39.471-05:00",
           "siteDataUpdated": "2026-12-30T11:48:04-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Quinn Finley",
@@ -3163,11 +3163,11 @@
               "threshold": 1,
               "modelPct": 55,
               "decimalOdds": 4.5,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "e098c031-73c7-5746-aa85-878a6601c9c7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore"
             },
             {
               "player": "Ryan Leonard",
@@ -3177,11 +3177,11 @@
               "threshold": 2,
               "modelPct": 87,
               "decimalOdds": 1.25,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "e098c031-73c7-5746-aa85-878a6601c9c7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore"
             },
             {
               "player": "Brady Tkachuk",
@@ -3191,11 +3191,11 @@
               "threshold": 2,
               "modelPct": 87,
               "decimalOdds": 1.11,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "miss",
               "parlayId": "e098c031-73c7-5746-aa85-878a6601c9c7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore"
             },
             {
               "player": "Leon Draisaitl",
@@ -3205,11 +3205,11 @@
               "threshold": 2,
               "modelPct": 93,
               "decimalOdds": 1.13,
-              "result": null,
-              "status": "pending",
+              "result": 5,
+              "status": "hit",
               "parlayId": "e098c031-73c7-5746-aa85-878a6601c9c7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore"
             },
             {
               "player": "Connor McDavid",
@@ -3219,11 +3219,11 @@
               "threshold": 1,
               "modelPct": 91,
               "decimalOdds": 1.14,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "e098c031-73c7-5746-aa85-878a6601c9c7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore"
             },
             {
               "player": "Adrian Kempe",
@@ -3233,11 +3233,11 @@
               "threshold": 2,
               "modelPct": 87,
               "decimalOdds": 1.15,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "e098c031-73c7-5746-aa85-878a6601c9c7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             },
             {
               "player": "Alex Laferriere",
@@ -3247,11 +3247,11 @@
               "threshold": 2,
               "modelPct": 93,
               "decimalOdds": 1.13,
-              "result": null,
-              "status": "pending",
+              "result": 3,
+              "status": "hit",
               "parlayId": "e098c031-73c7-5746-aa85-878a6601c9c7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             }
           ]
         },
@@ -3263,8 +3263,8 @@
           "capturedAt": "2026-12-30T11:50:41.166-05:00",
           "siteDataUpdated": "2026-12-30T11:48:04-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Ryan Leonard",
@@ -3274,11 +3274,11 @@
               "threshold": 2,
               "modelPct": 87,
               "decimalOdds": 1.25,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "b91337e7-9087-58ab-8032-44c8183c9b8a",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore"
             },
             {
               "player": "Aleksander Barkov",
@@ -3288,11 +3288,11 @@
               "threshold": 1,
               "modelPct": 81,
               "decimalOdds": 1.51,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "hit",
               "parlayId": "b91337e7-9087-58ab-8032-44c8183c9b8a",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore"
             },
             {
               "player": "Seth Jones",
@@ -3302,11 +3302,11 @@
               "threshold": 2,
               "modelPct": 74,
               "decimalOdds": 1.71,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "b91337e7-9087-58ab-8032-44c8183c9b8a",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020638/boxscore"
             },
             {
               "player": "Leon Draisaitl",
@@ -3316,11 +3316,11 @@
               "threshold": 2,
               "modelPct": 93,
               "decimalOdds": 1.13,
-              "result": null,
-              "status": "pending",
+              "result": 5,
+              "status": "hit",
               "parlayId": "b91337e7-9087-58ab-8032-44c8183c9b8a",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020639/boxscore"
             },
             {
               "player": "Jordan Eberle",
@@ -3330,11 +3330,11 @@
               "threshold": 1,
               "modelPct": 73,
               "decimalOdds": 1.68,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "hit",
               "parlayId": "b91337e7-9087-58ab-8032-44c8183c9b8a",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020640/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020640/boxscore"
             },
             {
               "player": "Alex Laferriere",
@@ -3344,11 +3344,11 @@
               "threshold": 2,
               "modelPct": 93,
               "decimalOdds": 1.13,
-              "result": null,
-              "status": "pending",
+              "result": 3,
+              "status": "hit",
               "parlayId": "b91337e7-9087-58ab-8032-44c8183c9b8a",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             },
             {
               "player": "Darren Raddysh",
@@ -3358,11 +3358,11 @@
               "threshold": 2,
               "modelPct": 81,
               "decimalOdds": 1.47,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "miss",
               "parlayId": "b91337e7-9087-58ab-8032-44c8183c9b8a",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore"
             }
           ]
         }
@@ -3377,6 +3377,44 @@
           "status": "captured",
           "capturedAt": "2026-12-30T11:50:41.166-05:00",
           "siteDataUpdated": "2026-12-30T11:48:04-05:00"
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "capturedAt": null,
+      "siteDataUpdated": null,
+      "earliestGame": "2026-12-31T14:00:00-05:00",
+      "gamesScheduled": 8,
+      "status": "pending",
+      "notes": "Scheduled GitHub paper test; no wagers.",
+      "parlays": [],
+      "strategyCaptures": {
+        "Highest Probability": {
+          "status": "pending",
+          "capturedAt": null,
+          "siteDataUpdated": null,
+          "missingLegCounts": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reason": "Missing recommendations; retry before first game."
+        },
+        "Balanced": {
+          "status": "pending",
+          "capturedAt": null,
+          "siteDataUpdated": null,
+          "missingLegCounts": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "reason": "Missing recommendations; retry before first game."
         }
       }
     }
