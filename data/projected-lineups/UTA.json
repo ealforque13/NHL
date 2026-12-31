@@ -3,9 +3,9 @@
   "teamName": "Utah Mammoth",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36879/UTH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-30T15:08:02.748Z",
-  "sourceDescription": "Last Game (2026-12-29)",
-  "cachedAtUTC": "2026-12-30T22:27:47.920689+00:00",
+  "sourceUpdatedAt": "2026-12-31T03:00:48.694Z",
+  "sourceDescription": "Brogan Houston",
+  "cachedAtUTC": "2026-12-31T03:02:40.618750+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Anders Lee",
-        "number": 72,
+        "name": "Kailer Yamamoto",
+        "number": 56,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2071,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2071/UTA_72__Lee.png",
+        "sourcePlayerId": 2796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Yegor Borikov",
-        "number": 65,
+        "name": "Anders Lee",
+        "number": 72,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 38905,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTA_65__Borikov.png",
+        "sourcePlayerId": 2071,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2071/UTA_72__Lee.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Kailer Yamamoto",
-        "number": 56,
+        "name": "Yegor Borikov",
+        "number": 65,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2796,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2796/UTA_56_Yamamoto.png",
+        "sourcePlayerId": 38905,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38905/UTA_65__Borikov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -161,28 +161,6 @@
     ],
     [
       {
-        "name": "Nate Schmidt",
-        "number": 88,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 2093,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2093/UTA_88_Schmidt.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "John Marino",
-        "number": 6,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 25570,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25570/UTH_6_Marino.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Dmitri Simashev",
         "number": 26,
         "position": "LD",
@@ -199,6 +177,28 @@
         "positionName": "Right Defense",
         "sourcePlayerId": 27242,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27242/UTA_20__Peeke.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Nate Schmidt",
+        "number": 88,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 2093,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2093/UTA_88_Schmidt.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "John Marino",
+        "number": 6,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 25570,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25570/UTH_6_Marino.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
