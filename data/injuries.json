@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:29:12.730637+00:00",
+  "updatedAt": "2026-12-31T05:58:36.134189+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -43,12 +43,6 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "WSH"
-    },
-    "8476453": {
-      "injured": true,
-      "description": "suspension",
-      "status": "Suspension",
-      "team": "TBL"
     },
     "8476483": {
       "injured": true,
@@ -110,6 +104,12 @@
       "status": "Injured Reserve",
       "team": "TOR"
     },
+    "8477426": {
+      "injured": true,
+      "description": "Paul (lower body) won't return to Wednesday's game versus the Kings.",
+      "status": "Day-To-Day",
+      "team": "TOR"
+    },
     "8477488": {
       "injured": true,
       "description": "Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday.",
@@ -130,8 +130,8 @@
     },
     "8477506": {
       "injured": true,
-      "description": "Pulock couldn't complete Wednesday's game against Washington due to an upper-body injury.",
-      "status": "Day-To-Day",
+      "description": "Pulock sustained a shoulder injury Wednesday versus the Capitals and could require season-ending surgery, Andrew Gross of Newsday reports.",
+      "status": "Out",
       "team": "NYI"
     },
     "8477507": {
@@ -380,6 +380,12 @@
       "status": "Out",
       "team": "BUF"
     },
+    "8482124": {
+      "injured": true,
+      "description": "Byfield (undisclosed) won't play Wednesday versus the Maple Leafs.",
+      "status": "Out",
+      "team": "LAK"
+    },
     "8482145": {
       "injured": true,
       "description": "ir",
@@ -436,8 +442,8 @@
     },
     "8483395": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "Bains (upper body) won't play Wednesday versus the Kraken, Canucks play-by-play announcer Brendan Batchelor reports.",
+      "status": "Out",
       "team": "VAN"
     },
     "8483447": {
