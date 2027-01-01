@@ -1,13 +1,7 @@
 {
-  "updatedAt": "2027-01-01T06:28:26.347673+00:00",
+  "updatedAt": "2027-01-01T19:43:50.094859+00:00",
   "source": "Realtime Sports API",
   "players": {
-    "8474141": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "CHI"
-    },
     "8474567": {
       "injured": true,
       "description": "ir",
@@ -94,8 +88,8 @@
     },
     "8477426": {
       "injured": true,
-      "description": "Paul (lower body) won't return to Wednesday's game versus the Kings.",
-      "status": "Day-To-Day",
+      "description": "Paul (lower body) was put on injured reserve Friday.",
+      "status": "Injured Reserve",
       "team": "TOR"
     },
     "8477488": {
@@ -146,10 +140,16 @@
       "status": "Injured Reserve",
       "team": "DET"
     },
+    "8478109": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "VGK"
+    },
     "8478397": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "VGK"
     },
     "8478420": {
@@ -212,15 +212,9 @@
       "status": "Injured Reserve",
       "team": "EDM"
     },
-    "8479525": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "NSH"
-    },
     "8479542": {
       "injured": true,
-      "description": "out",
+      "description": "Hagel (lower body) will miss Saturday's tilt against Buffalo, per Erik Erlendsson of LightningInsider.com.",
       "status": "Out",
       "team": "TBL"
     },
@@ -478,8 +472,8 @@
     },
     "8484938": {
       "injured": true,
-      "description": "out",
-      "status": "Out",
+      "description": "day-to-day",
+      "status": "Day-To-Day",
       "team": "DAL"
     },
     "8484984": {
@@ -502,7 +496,7 @@
     },
     "8485402": {
       "injured": true,
-      "description": "day-to-day",
+      "description": "Misa (upper body) is expected to be a game-time decision Friday versus Philadelphia, per Curtis Pashelka of The San Jose Mercury News.",
       "status": "Day-To-Day",
       "team": "SJS"
     },
