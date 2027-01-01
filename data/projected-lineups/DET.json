@@ -3,9 +3,9 @@
   "teamName": "Detroit Red Wings",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31874/DET_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-31T19:08:07.444Z",
-  "sourceDescription": "Detroit Red Wings",
-  "cachedAtUTC": "2027-01-01T07:36:08.656692+00:00",
+  "sourceUpdatedAt": "2027-01-01T15:30:09.628Z",
+  "sourceDescription": "Last Game (2026-12-31)",
+  "cachedAtUTC": "2027-01-01T16:04:02.724175+00:00",
   "forwards": [
     [
       {
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Andrew Copp",
-        "number": 18,
+        "name": "Emmitt Finnie",
+        "number": null,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2457,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2457/DET_18_Copp.png",
+        "sourcePlayerId": 33612,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33612/DET_58_Finnie.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -237,12 +237,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Simon Edvinsson",
-        "number": 77,
+        "name": "Justin Faulk",
+        "number": 72,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 34667,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34667/DET_77_Edvinsson.png",
+        "sourcePlayerId": 1651,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1651/DET_72__Faulk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -279,32 +279,32 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Emmitt Finnie",
-        "number": null,
+        "name": "Andrew Copp",
+        "number": 18,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 33612,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33612/DET_58_Finnie.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Justin Faulk",
-        "number": 72,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 1651,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1651/DET_72__Faulk.png",
+        "sourcePlayerId": 2457,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2457/DET_18_Copp.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Marco Kasper",
         "number": null,
-        "position": "SK5",
-        "positionName": "Skater 5",
+        "position": "SK4",
+        "positionName": "Skater 4",
         "sourcePlayerId": 36364,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36364/DET_92_Kasper.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Simon Edvinsson",
+        "number": 77,
+        "position": "SK5",
+        "positionName": "Skater 5",
+        "sourcePlayerId": 34667,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34667/DET_77_Edvinsson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

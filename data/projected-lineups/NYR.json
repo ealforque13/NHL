@@ -3,9 +3,9 @@
   "teamName": "New York Rangers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4810/NYR_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2027-01-01T01:57:04.712Z",
-  "sourceDescription": "Mollie Walker",
-  "cachedAtUTC": "2027-01-01T07:36:28.399033+00:00",
+  "sourceUpdatedAt": "2027-01-01T15:59:19.094Z",
+  "sourceDescription": "Last Game (2026-12-31)",
+  "cachedAtUTC": "2027-01-01T16:04:21.449043+00:00",
   "forwards": [
     [
       {
@@ -279,22 +279,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Vladimir Tarasenko",
-        "number": 91,
+        "name": "Tye Kartye",
+        "number": 24,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1983,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1983/NYR_91__Tarasenko.png",
+        "sourcePlayerId": 29846,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29846/NYR_24__Kartye.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Pavel Dorofeyev",
-        "number": 16,
+        "name": "Vladimir Tarasenko",
+        "number": 91,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 30622,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30622/NYR_16__Dorofeyev.png",
+        "sourcePlayerId": 1983,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1983/NYR_91__Tarasenko.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

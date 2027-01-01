@@ -3,9 +3,9 @@
   "teamName": "Colorado Avalanche",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34357/COL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-31T22:42:23.912Z",
-  "sourceDescription": "Bailey Curtis",
-  "cachedAtUTC": "2027-01-01T07:36:04.437119+00:00",
+  "sourceUpdatedAt": "2027-01-01T15:48:16.347Z",
+  "sourceDescription": "Last Game (2026-12-31)",
+  "cachedAtUTC": "2027-01-01T16:03:58.552078+00:00",
   "forwards": [
     [
       {
@@ -139,12 +139,12 @@
   "defense": [
     [
       {
-        "name": "Brett Kulak",
-        "number": 77,
+        "name": "Devon Toews",
+        "number": 7,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2466,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2466/COL_27_Kulak.png",
+        "sourcePlayerId": 2874,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2874/COL_7_Toews.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,12 +161,12 @@
     ],
     [
       {
-        "name": "Devon Toews",
-        "number": 7,
+        "name": "Brett Kulak",
+        "number": 77,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2874,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2874/COL_7_Toews.png",
+        "sourcePlayerId": 2466,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2466/COL_27_Kulak.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

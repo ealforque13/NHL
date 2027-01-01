@@ -3,18 +3,18 @@
   "teamName": "Vegas Golden Knights",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27245/VGK_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-31T19:39:05.073Z",
-  "sourceDescription": "@SinBinVegas",
-  "cachedAtUTC": "2027-01-01T07:36:54.001550+00:00",
+  "sourceUpdatedAt": "2027-01-01T15:43:46.766Z",
+  "sourceDescription": "Last Game (2026-12-31)",
+  "cachedAtUTC": "2027-01-01T16:04:44.317600+00:00",
   "forwards": [
     [
       {
-        "name": "Mitch Marner",
-        "number": 16,
+        "name": "Ivan Barbashev",
+        "number": 49,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2475,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2475/VGK_93_Marner.png",
+        "sourcePlayerId": 2737,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2737/VGK_49_Barbashev.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Ivan Barbashev",
-        "number": 49,
+        "name": "Mitch Marner",
+        "number": 16,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 2737,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2737/VGK_49_Barbashev.png",
+        "sourcePlayerId": 2475,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2475/VGK_93_Marner.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
