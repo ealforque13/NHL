@@ -1,6 +1,6 @@
 {
   "team": "NYI",
-  "updatedAt": "2026-12-31T17:55:01.681065+00:00",
+  "updatedAt": "2027-01-01T18:13:53.863114+00:00",
   "players": [
     {
       "id": 8476917,
@@ -75,6 +75,14 @@
       "organizationGroup": "NHL"
     },
     {
+      "id": 8483448,
+      "name": "Isaiah George",
+      "position": "D",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8483448.png",
+      "number": 36,
+      "organizationGroup": "NHL"
+    },
+    {
       "id": 8476419,
       "name": "Jean-Gabriel Pageau",
       "position": "C",
@@ -96,6 +104,14 @@
       "position": "C",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8475151.png",
       "number": 21,
+      "organizationGroup": "NHL"
+    },
+    {
+      "id": 8480853,
+      "name": "Liam Foudy",
+      "position": "C",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8480853.png",
+      "number": 43,
       "organizationGroup": "NHL"
     },
     {
