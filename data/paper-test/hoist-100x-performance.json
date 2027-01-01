@@ -3405,8 +3405,8 @@
           "capturedAt": "2026-12-31T12:25:27.065193-05:00",
           "siteDataUpdated": "2026-12-31T12:14:50.552237-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Rutger McGroarty",
@@ -3416,11 +3416,11 @@
               "threshold": 1,
               "modelPct": 29,
               "decimalOdds": 6.25,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "770c5e65-d264-5a9e-9e37-9a837c9f7049",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020642/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020642/boxscore"
             },
             {
               "player": "Nazem Kadri",
@@ -3430,11 +3430,11 @@
               "threshold": 3,
               "modelPct": 56,
               "decimalOdds": 2.75,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "miss",
               "parlayId": "770c5e65-d264-5a9e-9e37-9a837c9f7049",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore"
             },
             {
               "player": "Miro Heiskanen",
@@ -3444,11 +3444,11 @@
               "threshold": 4,
               "modelPct": 34,
               "decimalOdds": 5.9,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "770c5e65-d264-5a9e-9e37-9a837c9f7049",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore"
             }
           ]
         },
@@ -3460,8 +3460,8 @@
           "capturedAt": "2026-12-31T12:25:30.428175-05:00",
           "siteDataUpdated": "2026-12-31T12:14:50.552237-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Jackson Blake",
@@ -3471,11 +3471,11 @@
               "threshold": 1,
               "modelPct": 74,
               "decimalOdds": 1.57,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "72a08d2c-290c-596a-8c08-f571e8048d78",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore"
             },
             {
               "player": "Aliaksei Protas",
@@ -3485,11 +3485,11 @@
               "threshold": 3,
               "modelPct": 51,
               "decimalOdds": 3.35,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "72a08d2c-290c-596a-8c08-f571e8048d78",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore"
             },
             {
               "player": "Mason McTavish",
@@ -3499,11 +3499,11 @@
               "threshold": 3,
               "modelPct": 49,
               "decimalOdds": 3.25,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "72a08d2c-290c-596a-8c08-f571e8048d78",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore"
             },
             {
               "player": "Miro Heiskanen",
@@ -3513,11 +3513,11 @@
               "threshold": 4,
               "modelPct": 34,
               "decimalOdds": 5.9,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "72a08d2c-290c-596a-8c08-f571e8048d78",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore"
             }
           ]
         },
@@ -3529,8 +3529,8 @@
           "capturedAt": "2026-12-31T12:25:34.651546-05:00",
           "siteDataUpdated": "2026-12-31T12:14:50.552237-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Seth Jarvis",
@@ -3540,11 +3540,11 @@
               "threshold": 3,
               "modelPct": 62,
               "decimalOdds": 2.46,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "miss",
               "parlayId": "de65a874-e72a-5774-8f80-d131e95af129",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore"
             },
             {
               "player": "Aliaksei Protas",
@@ -3554,11 +3554,11 @@
               "threshold": 3,
               "modelPct": 51,
               "decimalOdds": 3.35,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "de65a874-e72a-5774-8f80-d131e95af129",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore"
             },
             {
               "player": "Mason McTavish",
@@ -3568,11 +3568,11 @@
               "threshold": 3,
               "modelPct": 49,
               "decimalOdds": 3.25,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "de65a874-e72a-5774-8f80-d131e95af129",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore"
             },
             {
               "player": "Nazem Kadri",
@@ -3582,11 +3582,11 @@
               "threshold": 3,
               "modelPct": 56,
               "decimalOdds": 2.75,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "miss",
               "parlayId": "de65a874-e72a-5774-8f80-d131e95af129",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore"
             },
             {
               "player": "Pavel Dorofeyev",
@@ -3596,11 +3596,11 @@
               "threshold": 2,
               "modelPct": 84,
               "decimalOdds": 1.44,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "de65a874-e72a-5774-8f80-d131e95af129",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore"
             }
           ]
         },
@@ -3612,8 +3612,8 @@
           "capturedAt": "2026-12-31T12:25:39.771246-05:00",
           "siteDataUpdated": "2026-12-31T12:14:50.552237-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Seth Jarvis",
@@ -3623,11 +3623,11 @@
               "threshold": 3,
               "modelPct": 62,
               "decimalOdds": 2.46,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "miss",
               "parlayId": "e0fbaa22-5c91-5beb-b766-3b842c1e0b07",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore"
             },
             {
               "player": "Ryan Leonard",
@@ -3637,11 +3637,11 @@
               "threshold": 2,
               "modelPct": 89,
               "decimalOdds": 1.29,
-              "result": null,
-              "status": "pending",
+              "result": 5,
+              "status": "hit",
               "parlayId": "e0fbaa22-5c91-5beb-b766-3b842c1e0b07",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore"
             },
             {
               "player": "Aliaksei Protas",
@@ -3651,11 +3651,11 @@
               "threshold": 3,
               "modelPct": 51,
               "decimalOdds": 3.35,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "e0fbaa22-5c91-5beb-b766-3b842c1e0b07",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore"
             },
             {
               "player": "Mason McTavish",
@@ -3665,11 +3665,11 @@
               "threshold": 3,
               "modelPct": 49,
               "decimalOdds": 3.25,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "e0fbaa22-5c91-5beb-b766-3b842c1e0b07",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore"
             },
             {
               "player": "Nazem Kadri",
@@ -3679,11 +3679,11 @@
               "threshold": 3,
               "modelPct": 56,
               "decimalOdds": 2.75,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "miss",
               "parlayId": "e0fbaa22-5c91-5beb-b766-3b842c1e0b07",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore"
             },
             {
               "player": "Kyle Connor",
@@ -3693,11 +3693,11 @@
               "threshold": 2,
               "modelPct": 98,
               "decimalOdds": 1.11,
-              "result": null,
-              "status": "pending",
+              "result": 5,
+              "status": "hit",
               "parlayId": "e0fbaa22-5c91-5beb-b766-3b842c1e0b07",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020648/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020648/boxscore"
             }
           ]
         },
@@ -3709,8 +3709,8 @@
           "capturedAt": "2026-12-31T12:25:45.564358-05:00",
           "siteDataUpdated": "2026-12-31T12:14:50.552237-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Seth Jarvis",
@@ -3720,11 +3720,11 @@
               "threshold": 3,
               "modelPct": 62,
               "decimalOdds": 2.46,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "miss",
               "parlayId": "dda78f94-1f92-5445-ae7d-8ed0ba575c93",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore"
             },
             {
               "player": "Aliaksei Protas",
@@ -3734,11 +3734,11 @@
               "threshold": 3,
               "modelPct": 51,
               "decimalOdds": 3.35,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "dda78f94-1f92-5445-ae7d-8ed0ba575c93",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore"
             },
             {
               "player": "Shane Pinto",
@@ -3748,11 +3748,11 @@
               "threshold": 2,
               "modelPct": 79,
               "decimalOdds": 1.41,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "dda78f94-1f92-5445-ae7d-8ed0ba575c93",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020642/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020642/boxscore"
             },
             {
               "player": "Mason McTavish",
@@ -3762,11 +3762,11 @@
               "threshold": 3,
               "modelPct": 49,
               "decimalOdds": 3.25,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "dda78f94-1f92-5445-ae7d-8ed0ba575c93",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore"
             },
             {
               "player": "Brock Nelson",
@@ -3776,11 +3776,11 @@
               "threshold": 2,
               "modelPct": 74,
               "decimalOdds": 1.68,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "dda78f94-1f92-5445-ae7d-8ed0ba575c93",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore"
             },
             {
               "player": "Kyle Connor",
@@ -3790,11 +3790,11 @@
               "threshold": 2,
               "modelPct": 98,
               "decimalOdds": 1.11,
-              "result": null,
-              "status": "pending",
+              "result": 5,
+              "status": "hit",
               "parlayId": "dda78f94-1f92-5445-ae7d-8ed0ba575c93",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020648/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020648/boxscore"
             },
             {
               "player": "Pavel Dorofeyev",
@@ -3804,11 +3804,11 @@
               "threshold": 2,
               "modelPct": 84,
               "decimalOdds": 1.44,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "dda78f94-1f92-5445-ae7d-8ed0ba575c93",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore"
             }
           ]
         },
@@ -3820,8 +3820,8 @@
           "capturedAt": "2026-12-31T12:25:28.036554-05:00",
           "siteDataUpdated": "2026-12-31T12:14:50.552237-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Rutger McGroarty",
@@ -3831,11 +3831,11 @@
               "threshold": 1,
               "modelPct": 29,
               "decimalOdds": 6.25,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "7b387283-2dea-57ef-98f2-90f3e91ee6e8",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020642/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020642/boxscore"
             },
             {
               "player": "Nazem Kadri",
@@ -3845,11 +3845,11 @@
               "threshold": 3,
               "modelPct": 56,
               "decimalOdds": 2.75,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "miss",
               "parlayId": "7b387283-2dea-57ef-98f2-90f3e91ee6e8",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore"
             },
             {
               "player": "Miro Heiskanen",
@@ -3859,11 +3859,11 @@
               "threshold": 4,
               "modelPct": 34,
               "decimalOdds": 5.9,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "7b387283-2dea-57ef-98f2-90f3e91ee6e8",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore"
             }
           ]
         },
@@ -3875,8 +3875,8 @@
           "capturedAt": "2026-12-31T12:25:31.646428-05:00",
           "siteDataUpdated": "2026-12-31T12:14:50.552237-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Taylor Hall",
@@ -3886,11 +3886,11 @@
               "threshold": 3,
               "modelPct": 48,
               "decimalOdds": 3.25,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "miss",
               "parlayId": "2a266336-b649-5e6c-b495-bd2a690d9361",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore"
             },
             {
               "player": "Aliaksei Protas",
@@ -3900,11 +3900,11 @@
               "threshold": 3,
               "modelPct": 51,
               "decimalOdds": 3.35,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "2a266336-b649-5e6c-b495-bd2a690d9361",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore"
             },
             {
               "player": "Mason McTavish",
@@ -3914,11 +3914,11 @@
               "threshold": 3,
               "modelPct": 49,
               "decimalOdds": 3.25,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "2a266336-b649-5e6c-b495-bd2a690d9361",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore"
             },
             {
               "player": "Alexis Lafrenière",
@@ -3928,11 +3928,11 @@
               "threshold": 3,
               "modelPct": 49,
               "decimalOdds": 3.05,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "2a266336-b649-5e6c-b495-bd2a690d9361",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore"
             }
           ]
         },
@@ -3944,8 +3944,8 @@
           "capturedAt": "2026-12-31T12:25:36.181899-05:00",
           "siteDataUpdated": "2026-12-31T12:14:50.552237-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Seth Jarvis",
@@ -3955,11 +3955,11 @@
               "threshold": 3,
               "modelPct": 62,
               "decimalOdds": 2.46,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "miss",
               "parlayId": "87c1728b-4407-508a-9532-6d87bf4fa2d2",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore"
             },
             {
               "player": "Aliaksei Protas",
@@ -3969,11 +3969,11 @@
               "threshold": 3,
               "modelPct": 51,
               "decimalOdds": 3.35,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "87c1728b-4407-508a-9532-6d87bf4fa2d2",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore"
             },
             {
               "player": "Mason McTavish",
@@ -3983,11 +3983,11 @@
               "threshold": 3,
               "modelPct": 49,
               "decimalOdds": 3.25,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "87c1728b-4407-508a-9532-6d87bf4fa2d2",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore"
             },
             {
               "player": "Nazem Kadri",
@@ -3997,11 +3997,11 @@
               "threshold": 3,
               "modelPct": 56,
               "decimalOdds": 2.75,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "miss",
               "parlayId": "87c1728b-4407-508a-9532-6d87bf4fa2d2",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore"
             },
             {
               "player": "Pavel Dorofeyev",
@@ -4011,11 +4011,11 @@
               "threshold": 2,
               "modelPct": 84,
               "decimalOdds": 1.44,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "87c1728b-4407-508a-9532-6d87bf4fa2d2",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore"
             }
           ]
         },
@@ -4027,8 +4027,8 @@
           "capturedAt": "2026-12-31T12:25:41.597202-05:00",
           "siteDataUpdated": "2026-12-31T12:14:50.552237-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Seth Jarvis",
@@ -4038,11 +4038,11 @@
               "threshold": 3,
               "modelPct": 62,
               "decimalOdds": 2.46,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "miss",
               "parlayId": "93b9141e-0442-5880-98cd-b7b7e63b1db6",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore"
             },
             {
               "player": "Ryan Leonard",
@@ -4052,11 +4052,11 @@
               "threshold": 2,
               "modelPct": 89,
               "decimalOdds": 1.29,
-              "result": null,
-              "status": "pending",
+              "result": 5,
+              "status": "hit",
               "parlayId": "93b9141e-0442-5880-98cd-b7b7e63b1db6",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore"
             },
             {
               "player": "Aliaksei Protas",
@@ -4066,11 +4066,11 @@
               "threshold": 3,
               "modelPct": 51,
               "decimalOdds": 3.35,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "93b9141e-0442-5880-98cd-b7b7e63b1db6",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore"
             },
             {
               "player": "Mason McTavish",
@@ -4080,11 +4080,11 @@
               "threshold": 3,
               "modelPct": 49,
               "decimalOdds": 3.25,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "93b9141e-0442-5880-98cd-b7b7e63b1db6",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore"
             },
             {
               "player": "Nazem Kadri",
@@ -4094,11 +4094,11 @@
               "threshold": 3,
               "modelPct": 56,
               "decimalOdds": 2.75,
-              "result": null,
-              "status": "pending",
+              "result": 1,
+              "status": "miss",
               "parlayId": "93b9141e-0442-5880-98cd-b7b7e63b1db6",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore"
             },
             {
               "player": "Kyle Connor",
@@ -4108,11 +4108,11 @@
               "threshold": 2,
               "modelPct": 98,
               "decimalOdds": 1.11,
-              "result": null,
-              "status": "pending",
+              "result": 5,
+              "status": "hit",
               "parlayId": "93b9141e-0442-5880-98cd-b7b7e63b1db6",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020648/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020648/boxscore"
             }
           ]
         },
@@ -4124,8 +4124,8 @@
           "capturedAt": "2026-12-31T12:25:47.579578-05:00",
           "siteDataUpdated": "2026-12-31T12:14:50.552237-05:00",
           "stakeCAD": 10,
-          "status": "pending",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Seth Jarvis",
@@ -4135,11 +4135,11 @@
               "threshold": 3,
               "modelPct": 62,
               "decimalOdds": 2.46,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "miss",
               "parlayId": "3c253f5e-66f9-5ad3-bd90-b0e6e843575d",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020643/boxscore"
             },
             {
               "player": "Aliaksei Protas",
@@ -4149,11 +4149,11 @@
               "threshold": 3,
               "modelPct": 51,
               "decimalOdds": 3.35,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "3c253f5e-66f9-5ad3-bd90-b0e6e843575d",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020645/boxscore"
             },
             {
               "player": "Shane Pinto",
@@ -4163,11 +4163,11 @@
               "threshold": 2,
               "modelPct": 79,
               "decimalOdds": 1.41,
-              "result": null,
-              "status": "pending",
+              "result": 2,
+              "status": "hit",
               "parlayId": "3c253f5e-66f9-5ad3-bd90-b0e6e843575d",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020642/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020642/boxscore"
             },
             {
               "player": "Mason McTavish",
@@ -4177,11 +4177,11 @@
               "threshold": 3,
               "modelPct": 49,
               "decimalOdds": 3.25,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "3c253f5e-66f9-5ad3-bd90-b0e6e843575d",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020646/boxscore"
             },
             {
               "player": "Brock Nelson",
@@ -4191,11 +4191,11 @@
               "threshold": 2,
               "modelPct": 74,
               "decimalOdds": 1.68,
-              "result": null,
-              "status": "pending",
+              "result": 4,
+              "status": "hit",
               "parlayId": "3c253f5e-66f9-5ad3-bd90-b0e6e843575d",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore"
             },
             {
               "player": "Kyle Connor",
@@ -4205,11 +4205,11 @@
               "threshold": 2,
               "modelPct": 98,
               "decimalOdds": 1.11,
-              "result": null,
-              "status": "pending",
+              "result": 5,
+              "status": "hit",
               "parlayId": "3c253f5e-66f9-5ad3-bd90-b0e6e843575d",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020648/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020648/boxscore"
             },
             {
               "player": "Pavel Dorofeyev",
@@ -4219,11 +4219,11 @@
               "threshold": 2,
               "modelPct": 84,
               "decimalOdds": 1.44,
-              "result": null,
-              "status": "pending",
+              "result": 0,
+              "status": "miss",
               "parlayId": "3c253f5e-66f9-5ad3-bd90-b0e6e843575d",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore"
             }
           ]
         }
@@ -4238,6 +4238,859 @@
           "status": "captured",
           "capturedAt": "2026-12-31T12:25:47.579578-05:00",
           "siteDataUpdated": "2026-12-31T12:14:50.552237-05:00"
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "capturedAt": "2027-01-01T08:15:28.718950-05:00",
+      "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
+      "earliestGame": "2027-01-01T14:00:00-05:00",
+      "gamesScheduled": 5,
+      "status": "captured",
+      "notes": "Scheduled GitHub paper test; no wagers.",
+      "parlays": [
+        {
+          "parlayId": "5afc9a3a-a5b7-5a32-a548-7a9fbdbff824",
+          "strategy": "Highest Probability",
+          "legCount": 3,
+          "decimalOdds": 108.22,
+          "capturedAt": "2027-01-01T08:15:18.071182-05:00",
+          "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
+          "stakeCAD": 10,
+          "status": "pending",
+          "netCAD": null,
+          "legs": [
+            {
+              "player": "Matthew Tkachuk",
+              "team": "FLA",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 58,
+              "decimalOdds": 2.22,
+              "result": null,
+              "status": "pending",
+              "parlayId": "5afc9a3a-a5b7-5a32-a548-7a9fbdbff824",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Jonathan Aspirot",
+              "team": "BOS",
+              "matchup": "BOS @ CHI",
+              "market": "goals",
+              "threshold": 1,
+              "modelPct": 19,
+              "decimalOdds": 15.0,
+              "result": null,
+              "status": "pending",
+              "parlayId": "5afc9a3a-a5b7-5a32-a548-7a9fbdbff824",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Beckett Sennecke",
+              "team": "ANA",
+              "matchup": "NJD @ ANA",
+              "market": "shots",
+              "threshold": 4,
+              "modelPct": 49,
+              "decimalOdds": 3.25,
+              "result": null,
+              "status": "pending",
+              "parlayId": "5afc9a3a-a5b7-5a32-a548-7a9fbdbff824",
+              "source": null,
+              "evidenceUrl": null
+            }
+          ]
+        },
+        {
+          "parlayId": "f92c75b6-cdfb-5595-b1a8-066b92f39934",
+          "strategy": "Highest Probability",
+          "legCount": 4,
+          "decimalOdds": 102.07,
+          "capturedAt": "2027-01-01T08:15:19.739467-05:00",
+          "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
+          "stakeCAD": 10,
+          "status": "pending",
+          "netCAD": null,
+          "legs": [
+            {
+              "player": "Ryan O'Reilly",
+              "team": "NSH",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 51,
+              "decimalOdds": 2.82,
+              "result": null,
+              "status": "pending",
+              "parlayId": "f92c75b6-cdfb-5595-b1a8-066b92f39934",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "JJ Peterka",
+              "team": "BOS",
+              "matchup": "BOS @ CHI",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 83,
+              "decimalOdds": 1.39,
+              "result": null,
+              "status": "pending",
+              "parlayId": "f92c75b6-cdfb-5595-b1a8-066b92f39934",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Beckett Sennecke",
+              "team": "ANA",
+              "matchup": "NJD @ ANA",
+              "market": "shots",
+              "threshold": 4,
+              "modelPct": 49,
+              "decimalOdds": 3.25,
+              "result": null,
+              "status": "pending",
+              "parlayId": "f92c75b6-cdfb-5595-b1a8-066b92f39934",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Elmer Soderblom",
+              "team": "PIT",
+              "matchup": "MIN @ PIT",
+              "market": "goals",
+              "threshold": 1,
+              "modelPct": 29,
+              "decimalOdds": 8.0,
+              "result": null,
+              "status": "pending",
+              "parlayId": "f92c75b6-cdfb-5595-b1a8-066b92f39934",
+              "source": null,
+              "evidenceUrl": null
+            }
+          ]
+        },
+        {
+          "parlayId": "17183a84-d8bf-59e1-bbe0-13abe2fa4712",
+          "strategy": "Highest Probability",
+          "legCount": 5,
+          "decimalOdds": 100.54,
+          "capturedAt": "2027-01-01T08:15:21.814031-05:00",
+          "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
+          "stakeCAD": 10,
+          "status": "pending",
+          "netCAD": null,
+          "legs": [
+            {
+              "player": "Brad Marchand",
+              "team": "FLA",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 49,
+              "decimalOdds": 3.35,
+              "result": null,
+              "status": "pending",
+              "parlayId": "17183a84-d8bf-59e1-bbe0-13abe2fa4712",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Jonathan Aspirot",
+              "team": "BOS",
+              "matchup": "BOS @ CHI",
+              "market": "goals",
+              "threshold": 1,
+              "modelPct": 19,
+              "decimalOdds": 15.0,
+              "result": null,
+              "status": "pending",
+              "parlayId": "17183a84-d8bf-59e1-bbe0-13abe2fa4712",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Beckett Sennecke",
+              "team": "ANA",
+              "matchup": "NJD @ ANA",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 85,
+              "decimalOdds": 1.28,
+              "result": null,
+              "status": "pending",
+              "parlayId": "17183a84-d8bf-59e1-bbe0-13abe2fa4712",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Macklin Celebrini",
+              "team": "SJS",
+              "matchup": "PHI @ SJS",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 96,
+              "decimalOdds": 1.13,
+              "result": null,
+              "status": "pending",
+              "parlayId": "17183a84-d8bf-59e1-bbe0-13abe2fa4712",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Quinn Hughes",
+              "team": "MIN",
+              "matchup": "MIN @ PIT",
+              "market": "points",
+              "threshold": 1,
+              "modelPct": 77,
+              "decimalOdds": 1.38,
+              "result": null,
+              "status": "pending",
+              "parlayId": "17183a84-d8bf-59e1-bbe0-13abe2fa4712",
+              "source": null,
+              "evidenceUrl": null
+            }
+          ]
+        },
+        {
+          "parlayId": "0dd45587-fd6d-5ad9-bc8e-5ba9494cd2c5",
+          "strategy": "Highest Probability",
+          "legCount": 6,
+          "decimalOdds": 101.27,
+          "capturedAt": "2027-01-01T08:15:24.334131-05:00",
+          "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
+          "stakeCAD": 10,
+          "status": "pending",
+          "netCAD": null,
+          "legs": [
+            {
+              "player": "Sam Bennett",
+              "team": "FLA",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 78,
+              "decimalOdds": 1.47,
+              "result": null,
+              "status": "pending",
+              "parlayId": "0dd45587-fd6d-5ad9-bc8e-5ba9494cd2c5",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Seth Jones",
+              "team": "FLA",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 74,
+              "decimalOdds": 1.68,
+              "result": null,
+              "status": "pending",
+              "parlayId": "0dd45587-fd6d-5ad9-bc8e-5ba9494cd2c5",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "JJ Peterka",
+              "team": "BOS",
+              "matchup": "BOS @ CHI",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 83,
+              "decimalOdds": 1.39,
+              "result": null,
+              "status": "pending",
+              "parlayId": "0dd45587-fd6d-5ad9-bc8e-5ba9494cd2c5",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Beckett Sennecke",
+              "team": "ANA",
+              "matchup": "NJD @ ANA",
+              "market": "shots",
+              "threshold": 4,
+              "modelPct": 49,
+              "decimalOdds": 3.25,
+              "result": null,
+              "status": "pending",
+              "parlayId": "0dd45587-fd6d-5ad9-bc8e-5ba9494cd2c5",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Macklin Celebrini",
+              "team": "SJS",
+              "matchup": "PHI @ SJS",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 96,
+              "decimalOdds": 1.13,
+              "result": null,
+              "status": "pending",
+              "parlayId": "0dd45587-fd6d-5ad9-bc8e-5ba9494cd2c5",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Elmer Soderblom",
+              "team": "PIT",
+              "matchup": "MIN @ PIT",
+              "market": "goals",
+              "threshold": 1,
+              "modelPct": 29,
+              "decimalOdds": 8.0,
+              "result": null,
+              "status": "pending",
+              "parlayId": "0dd45587-fd6d-5ad9-bc8e-5ba9494cd2c5",
+              "source": null,
+              "evidenceUrl": null
+            }
+          ]
+        },
+        {
+          "parlayId": "505ac7d4-d470-5e70-bb03-3a64fb42f7fc",
+          "strategy": "Highest Probability",
+          "legCount": 7,
+          "decimalOdds": 103.07,
+          "capturedAt": "2027-01-01T08:15:27.470339-05:00",
+          "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
+          "stakeCAD": 10,
+          "status": "pending",
+          "netCAD": null,
+          "legs": [
+            {
+              "player": "Matthew Tkachuk",
+              "team": "FLA",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 83,
+              "decimalOdds": 1.38,
+              "result": null,
+              "status": "pending",
+              "parlayId": "505ac7d4-d470-5e70-bb03-3a64fb42f7fc",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Seth Jones",
+              "team": "FLA",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 74,
+              "decimalOdds": 1.68,
+              "result": null,
+              "status": "pending",
+              "parlayId": "505ac7d4-d470-5e70-bb03-3a64fb42f7fc",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "JJ Peterka",
+              "team": "BOS",
+              "matchup": "BOS @ CHI",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 83,
+              "decimalOdds": 1.39,
+              "result": null,
+              "status": "pending",
+              "parlayId": "505ac7d4-d470-5e70-bb03-3a64fb42f7fc",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Cutter Gauthier",
+              "team": "ANA",
+              "matchup": "NJD @ ANA",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 93,
+              "decimalOdds": 1.08,
+              "result": null,
+              "status": "pending",
+              "parlayId": "505ac7d4-d470-5e70-bb03-3a64fb42f7fc",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Beckett Sennecke",
+              "team": "ANA",
+              "matchup": "NJD @ ANA",
+              "market": "shots",
+              "threshold": 4,
+              "modelPct": 49,
+              "decimalOdds": 3.25,
+              "result": null,
+              "status": "pending",
+              "parlayId": "505ac7d4-d470-5e70-bb03-3a64fb42f7fc",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Macklin Celebrini",
+              "team": "SJS",
+              "matchup": "PHI @ SJS",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 96,
+              "decimalOdds": 1.13,
+              "result": null,
+              "status": "pending",
+              "parlayId": "505ac7d4-d470-5e70-bb03-3a64fb42f7fc",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Elmer Soderblom",
+              "team": "PIT",
+              "matchup": "MIN @ PIT",
+              "market": "goals",
+              "threshold": 1,
+              "modelPct": 29,
+              "decimalOdds": 8.0,
+              "result": null,
+              "status": "pending",
+              "parlayId": "505ac7d4-d470-5e70-bb03-3a64fb42f7fc",
+              "source": null,
+              "evidenceUrl": null
+            }
+          ]
+        },
+        {
+          "parlayId": "1f2da61c-a8c8-595c-9e25-357bc6bcc9ea",
+          "strategy": "Balanced",
+          "legCount": 3,
+          "decimalOdds": 101.52,
+          "capturedAt": "2027-01-01T08:15:18.588522-05:00",
+          "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
+          "stakeCAD": 10,
+          "status": "pending",
+          "netCAD": null,
+          "legs": [
+            {
+              "player": "Ryan O'Reilly",
+              "team": "NSH",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 51,
+              "decimalOdds": 2.82,
+              "result": null,
+              "status": "pending",
+              "parlayId": "1f2da61c-a8c8-595c-9e25-357bc6bcc9ea",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Arseny Gritsyuk",
+              "team": "NJD",
+              "matchup": "NJD @ ANA",
+              "market": "shots",
+              "threshold": 4,
+              "modelPct": 33,
+              "decimalOdds": 4.5,
+              "result": null,
+              "status": "pending",
+              "parlayId": "1f2da61c-a8c8-595c-9e25-357bc6bcc9ea",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Elmer Soderblom",
+              "team": "PIT",
+              "matchup": "MIN @ PIT",
+              "market": "goals",
+              "threshold": 1,
+              "modelPct": 29,
+              "decimalOdds": 8.0,
+              "result": null,
+              "status": "pending",
+              "parlayId": "1f2da61c-a8c8-595c-9e25-357bc6bcc9ea",
+              "source": null,
+              "evidenceUrl": null
+            }
+          ]
+        },
+        {
+          "parlayId": "f83ac22e-1b0e-5abf-8da3-c93747493534",
+          "strategy": "Balanced",
+          "legCount": 4,
+          "decimalOdds": 101.32,
+          "capturedAt": "2027-01-01T08:15:20.352397-05:00",
+          "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
+          "stakeCAD": 10,
+          "status": "pending",
+          "netCAD": null,
+          "legs": [
+            {
+              "player": "Brad Marchand",
+              "team": "FLA",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 49,
+              "decimalOdds": 3.35,
+              "result": null,
+              "status": "pending",
+              "parlayId": "f83ac22e-1b0e-5abf-8da3-c93747493534",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Ryan O'Reilly",
+              "team": "NSH",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 51,
+              "decimalOdds": 2.82,
+              "result": null,
+              "status": "pending",
+              "parlayId": "f83ac22e-1b0e-5abf-8da3-c93747493534",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Beckett Sennecke",
+              "team": "ANA",
+              "matchup": "NJD @ ANA",
+              "market": "shots",
+              "threshold": 4,
+              "modelPct": 49,
+              "decimalOdds": 3.25,
+              "result": null,
+              "status": "pending",
+              "parlayId": "f83ac22e-1b0e-5abf-8da3-c93747493534",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Will Smith",
+              "team": "SJS",
+              "matchup": "PHI @ SJS",
+              "market": "goals",
+              "threshold": 1,
+              "modelPct": 42,
+              "decimalOdds": 3.3,
+              "result": null,
+              "status": "pending",
+              "parlayId": "f83ac22e-1b0e-5abf-8da3-c93747493534",
+              "source": null,
+              "evidenceUrl": null
+            }
+          ]
+        },
+        {
+          "parlayId": "dbd78951-9fd9-55ea-b8dc-8402ec3b65aa",
+          "strategy": "Balanced",
+          "legCount": 5,
+          "decimalOdds": 103.69,
+          "capturedAt": "2027-01-01T08:15:22.554906-05:00",
+          "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
+          "stakeCAD": 10,
+          "status": "pending",
+          "netCAD": null,
+          "legs": [
+            {
+              "player": "Brad Marchand",
+              "team": "FLA",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 49,
+              "decimalOdds": 3.35,
+              "result": null,
+              "status": "pending",
+              "parlayId": "dbd78951-9fd9-55ea-b8dc-8402ec3b65aa",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Ryan O'Reilly",
+              "team": "NSH",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 51,
+              "decimalOdds": 2.82,
+              "result": null,
+              "status": "pending",
+              "parlayId": "dbd78951-9fd9-55ea-b8dc-8402ec3b65aa",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Tyler Bertuzzi",
+              "team": "CHI",
+              "matchup": "BOS @ CHI",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 47,
+              "decimalOdds": 2.98,
+              "result": null,
+              "status": "pending",
+              "parlayId": "dbd78951-9fd9-55ea-b8dc-8402ec3b65aa",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Beckett Sennecke",
+              "team": "ANA",
+              "matchup": "NJD @ ANA",
+              "market": "shots",
+              "threshold": 4,
+              "modelPct": 49,
+              "decimalOdds": 3.25,
+              "result": null,
+              "status": "pending",
+              "parlayId": "dbd78951-9fd9-55ea-b8dc-8402ec3b65aa",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Macklin Celebrini",
+              "team": "SJS",
+              "matchup": "PHI @ SJS",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 96,
+              "decimalOdds": 1.13,
+              "result": null,
+              "status": "pending",
+              "parlayId": "dbd78951-9fd9-55ea-b8dc-8402ec3b65aa",
+              "source": null,
+              "evidenceUrl": null
+            }
+          ]
+        },
+        {
+          "parlayId": "9be84032-2c77-5782-9c38-df75f5e01d20",
+          "strategy": "Balanced",
+          "legCount": 6,
+          "decimalOdds": 100.61,
+          "capturedAt": "2027-01-01T08:15:25.304300-05:00",
+          "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
+          "stakeCAD": 10,
+          "status": "pending",
+          "netCAD": null,
+          "legs": [
+            {
+              "player": "Brad Marchand",
+              "team": "FLA",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 49,
+              "decimalOdds": 3.35,
+              "result": null,
+              "status": "pending",
+              "parlayId": "9be84032-2c77-5782-9c38-df75f5e01d20",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Matthew Tkachuk",
+              "team": "FLA",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 58,
+              "decimalOdds": 2.22,
+              "result": null,
+              "status": "pending",
+              "parlayId": "9be84032-2c77-5782-9c38-df75f5e01d20",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Tyler Bertuzzi",
+              "team": "CHI",
+              "matchup": "BOS @ CHI",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 47,
+              "decimalOdds": 2.98,
+              "result": null,
+              "status": "pending",
+              "parlayId": "9be84032-2c77-5782-9c38-df75f5e01d20",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Beckett Sennecke",
+              "team": "ANA",
+              "matchup": "NJD @ ANA",
+              "market": "shots",
+              "threshold": 4,
+              "modelPct": 49,
+              "decimalOdds": 3.25,
+              "result": null,
+              "status": "pending",
+              "parlayId": "9be84032-2c77-5782-9c38-df75f5e01d20",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Macklin Celebrini",
+              "team": "SJS",
+              "matchup": "PHI @ SJS",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 96,
+              "decimalOdds": 1.13,
+              "result": null,
+              "status": "pending",
+              "parlayId": "9be84032-2c77-5782-9c38-df75f5e01d20",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Kirill Kaprizov",
+              "team": "MIN",
+              "matchup": "MIN @ PIT",
+              "market": "points",
+              "threshold": 1,
+              "modelPct": 85,
+              "decimalOdds": 1.23,
+              "result": null,
+              "status": "pending",
+              "parlayId": "9be84032-2c77-5782-9c38-df75f5e01d20",
+              "source": null,
+              "evidenceUrl": null
+            }
+          ]
+        },
+        {
+          "parlayId": "a5fd766b-dd67-583b-85d0-c8c94930e1d7",
+          "strategy": "Balanced",
+          "legCount": 7,
+          "decimalOdds": 100.6,
+          "capturedAt": "2027-01-01T08:15:28.718950-05:00",
+          "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
+          "stakeCAD": 10,
+          "status": "pending",
+          "netCAD": null,
+          "legs": [
+            {
+              "player": "Brad Marchand",
+              "team": "FLA",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 49,
+              "decimalOdds": 3.35,
+              "result": null,
+              "status": "pending",
+              "parlayId": "a5fd766b-dd67-583b-85d0-c8c94930e1d7",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Seth Jones",
+              "team": "FLA",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 74,
+              "decimalOdds": 1.68,
+              "result": null,
+              "status": "pending",
+              "parlayId": "a5fd766b-dd67-583b-85d0-c8c94930e1d7",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Ryan O'Reilly",
+              "team": "NSH",
+              "matchup": "FLA @ NSH",
+              "market": "shots",
+              "threshold": 3,
+              "modelPct": 51,
+              "decimalOdds": 2.82,
+              "result": null,
+              "status": "pending",
+              "parlayId": "a5fd766b-dd67-583b-85d0-c8c94930e1d7",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "JJ Peterka",
+              "team": "BOS",
+              "matchup": "BOS @ CHI",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 83,
+              "decimalOdds": 1.39,
+              "result": null,
+              "status": "pending",
+              "parlayId": "a5fd766b-dd67-583b-85d0-c8c94930e1d7",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Beckett Sennecke",
+              "team": "ANA",
+              "matchup": "NJD @ ANA",
+              "market": "shots",
+              "threshold": 4,
+              "modelPct": 49,
+              "decimalOdds": 3.25,
+              "result": null,
+              "status": "pending",
+              "parlayId": "a5fd766b-dd67-583b-85d0-c8c94930e1d7",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Macklin Celebrini",
+              "team": "SJS",
+              "matchup": "PHI @ SJS",
+              "market": "shots",
+              "threshold": 2,
+              "modelPct": 96,
+              "decimalOdds": 1.13,
+              "result": null,
+              "status": "pending",
+              "parlayId": "a5fd766b-dd67-583b-85d0-c8c94930e1d7",
+              "source": null,
+              "evidenceUrl": null
+            },
+            {
+              "player": "Kirill Kaprizov",
+              "team": "MIN",
+              "matchup": "MIN @ PIT",
+              "market": "points",
+              "threshold": 1,
+              "modelPct": 85,
+              "decimalOdds": 1.23,
+              "result": null,
+              "status": "pending",
+              "parlayId": "a5fd766b-dd67-583b-85d0-c8c94930e1d7",
+              "source": null,
+              "evidenceUrl": null
+            }
+          ]
+        }
+      ],
+      "strategyCaptures": {
+        "Highest Probability": {
+          "status": "captured",
+          "capturedAt": "2027-01-01T08:15:27.470339-05:00",
+          "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00"
+        },
+        "Balanced": {
+          "status": "captured",
+          "capturedAt": "2027-01-01T08:15:28.718950-05:00",
+          "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00"
         }
       }
     }
