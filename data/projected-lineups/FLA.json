@@ -3,9 +3,9 @@
   "teamName": "Florida Panthers",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-31T13:04:42.566Z",
-  "sourceDescription": "Last Game (2026-12-30)",
-  "cachedAtUTC": "2027-01-01T16:04:06.888100+00:00",
+  "sourceUpdatedAt": "2027-01-01T18:43:39.072Z",
+  "sourceDescription": "Rob Darragh",
+  "cachedAtUTC": "2027-01-01T22:12:48.861488+00:00",
   "forwards": [
     [
       {
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Dmitry Kulikov",
-        "number": 7,
+        "name": "Radko Gudas",
+        "number": 6,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 593,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/593/FLA_7_Kulikov_2_.png",
+        "sourcePlayerId": 1366,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1366/FLA_6_Gudas.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Jacob Markstrom",
-      "number": 25,
+      "name": "Akira Schmid",
+      "number": 40,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 594,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/594/FLA_25_Markstrom.png",
+      "sourcePlayerId": 29148,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29148/FLA_40_Schmid.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Akira Schmid",
-      "number": 40,
+      "name": "Jacob Markstrom",
+      "number": 25,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 29148,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29148/FLA_40_Schmid.png",
+      "sourcePlayerId": 594,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/594/FLA_25_Markstrom.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

@@ -3,9 +3,9 @@
   "teamName": "Buffalo Sabres",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29746/BUF_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-31T13:03:49.467Z",
-  "sourceDescription": "Last Game (2026-12-30)",
-  "cachedAtUTC": "2027-01-01T16:03:48.126012+00:00",
+  "sourceUpdatedAt": "2027-01-01T21:46:59.395Z",
+  "sourceDescription": "Mike Harrington",
+  "cachedAtUTC": "2027-01-01T22:12:29.878719+00:00",
   "forwards": [
     [
       {
@@ -61,14 +61,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Konsta Helenius",
-        "number": 94,
+        "name": "Jack Quinn",
+        "number": 22,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38139,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38139/BUF_94__Helenius.png",
+        "sourcePlayerId": 29241,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29241/BUF_22_Quinn.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Justin Danforth",
-        "number": 15,
+        "name": "Konsta Helenius",
+        "number": 94,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 28122,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28122/BUF_15_Danforth.png",
+        "sourcePlayerId": 38139,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38139/BUF_94__Helenius.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jason Polin",
-        "number": 14,
+        "name": "Justin Danforth",
+        "number": 15,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29746,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29746/BUF_Frnt.webp",
+        "sourcePlayerId": 28122,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28122/BUF_15_Danforth.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Tage Thompson",
-        "number": 72,
+        "name": "Josh Doan",
+        "number": 91,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2659,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2659/BUF_72_Thompson.png",
+        "sourcePlayerId": 32990,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32990/BUF_91_Doan.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -227,32 +227,32 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Josh Doan",
-        "number": 91,
+        "name": "Jack Quinn",
+        "number": 22,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 32990,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32990/BUF_91_Doan.png",
+        "sourcePlayerId": 29241,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29241/BUF_22_Quinn.png",
+        "injuryStatus": null,
+        "gameTimeDecision": true
+      },
+      {
+        "name": "Tage Thompson",
+        "number": 72,
+        "position": "SK4",
+        "positionName": "Skater 4",
+        "sourcePlayerId": 2659,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2659/BUF_72_Thompson.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Rasmus Dahlin",
         "number": 26,
-        "position": "SK4",
-        "positionName": "Skater 4",
-        "sourcePlayerId": 4786,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4786/BUF_26_Dahlin.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Jiri Kulich",
-        "number": 20,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 36381,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
+        "sourcePlayerId": 4786,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4786/BUF_26_Dahlin.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -299,12 +299,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Olen Zellweger",
-        "number": 8,
+        "name": "Jiri Kulich",
+        "number": 20,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 34623,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34623/BUF_8_Zellweger.png",
+        "sourcePlayerId": 36381,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36381/BUF_20__Kulich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

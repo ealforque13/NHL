@@ -3,38 +3,38 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-30T14:25:29.240Z",
-  "sourceDescription": "Last Game (2026-12-29)",
-  "cachedAtUTC": "2027-01-01T16:04:17.302614+00:00",
+  "sourceUpdatedAt": "2027-01-01T18:43:09.892Z",
+  "sourceDescription": "Brooks Bratten",
+  "cachedAtUTC": "2027-01-01T22:12:59.397399+00:00",
   "forwards": [
     [
       {
-        "name": "Steven Stamkos",
-        "number": 91,
+        "name": "Ross Colton",
+        "number": 79,
         "position": "LW",
         "positionName": "Left Wing",
+        "sourcePlayerId": 27086,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Steven Stamkos",
+        "number": 91,
+        "position": "C",
+        "positionName": "Center",
         "sourcePlayerId": 1392,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1392/NSH_91_Stamkos.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Ryan O'Reilly",
-        "number": 90,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 362,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/362/NSH_90_O_Reilly.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Nino Niederreiter",
-        "number": 62,
+        "name": "Reid Schaefer",
+        "number": 49,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1553,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_28__Niederreiter.png",
+        "sourcePlayerId": 32867,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32867/NSH_49__Schaefer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -105,12 +105,12 @@
     ],
     [
       {
-        "name": "Reid Schaefer",
-        "number": 49,
+        "name": "Nino Niederreiter",
+        "number": 62,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 32867,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32867/NSH_49__Schaefer.png",
+        "sourcePlayerId": 1553,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_28__Niederreiter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -217,12 +217,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ryan O'Reilly",
-        "number": 90,
+        "name": "Alex Kerfoot",
+        "number": 14,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 362,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/362/NSH_90_O_Reilly.png",
+        "sourcePlayerId": 2833,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2833/NSH_14__Kerfoot.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alex Kerfoot",
-        "number": 14,
+        "name": "Ross Colton",
+        "number": 79,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2833,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2833/NSH_14__Kerfoot.png",
+        "sourcePlayerId": 27086,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -323,12 +323,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alex Kerfoot",
-        "number": 14,
+        "name": "Adam Edstrom",
+        "number": 84,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2833,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2833/NSH_14__Kerfoot.png",
+        "sourcePlayerId": 30691,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30691/NSH_84_Edstrom.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -355,22 +355,22 @@
     ],
     [
       {
-        "name": "Ryan O'Reilly",
-        "number": 90,
+        "name": "Alex Kerfoot",
+        "number": 14,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 362,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/362/NSH_90_O_Reilly.png",
+        "sourcePlayerId": 2833,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2833/NSH_14__Kerfoot.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Edstrom",
-        "number": 84,
+        "name": "Reid Schaefer",
+        "number": 49,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 30691,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30691/NSH_84_Edstrom.png",
+        "sourcePlayerId": 32867,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32867/NSH_49__Schaefer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -430,12 +430,12 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Ross Colton",
-      "number": 79,
+      "name": "Ryan O'Reilly",
+      "number": 90,
       "position": "IR2",
       "positionName": "Injured Reserve 2",
-      "sourcePlayerId": 27086,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
+      "sourcePlayerId": 362,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/362/NSH_90_O_Reilly.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

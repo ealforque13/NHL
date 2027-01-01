@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2027-01-01T04:48:19.378Z",
-  "sourceDescription": "Amanda Stein",
-  "cachedAtUTC": "2027-01-01T16:04:15.229115+00:00",
+  "sourceUpdatedAt": "2027-01-01T20:56:53.736Z",
+  "sourceDescription": "New Jersey Devils",
+  "cachedAtUTC": "2027-01-01T22:12:57.292094+00:00",
   "forwards": [
     [
       {
@@ -146,7 +146,7 @@
         "sourcePlayerId": 31110,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31110/NJD_43_Hughes.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       },
       {
         "name": "Johnathan Kovacevic",
@@ -254,7 +254,7 @@
         "sourcePlayerId": 31110,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31110/NJD_43_Hughes.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
@@ -430,23 +430,13 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Luke Hughes",
-      "number": 43,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 31110,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31110/NJD_43_Hughes.png",
-      "injuryStatus": "dtd",
-      "gameTimeDecision": false
-    },
-    {
       "name": "Anton Silaev",
       "number": 30,
       "position": "IR4",
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 38914,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38914/NJD_52__Silaev.png",
-      "injuryStatus": "out",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     }
   ]

@@ -3,18 +3,18 @@
   "teamName": "New York Islanders",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38871/NYI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-31T13:02:53.592Z",
-  "sourceDescription": "Last Game (2026-12-30)",
-  "cachedAtUTC": "2027-01-01T16:04:19.371001+00:00",
+  "sourceUpdatedAt": "2027-01-01T21:44:05.964Z",
+  "sourceDescription": "Andrew Gross",
+  "cachedAtUTC": "2027-01-01T22:13:01.500900+00:00",
   "forwards": [
     [
       {
-        "name": "Simon Holmstrom",
-        "number": 92,
+        "name": "Quinn Finley",
+        "number": 12,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30654,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30654/NYI_92_Holmstrom.png",
+        "sourcePlayerId": 33764,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33764/NYI_12_Finley.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ondrej Palat",
-        "number": 18,
+        "name": "Simon Holmstrom",
+        "number": 92,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1830,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1830/NYI_81__Palat.png",
+        "sourcePlayerId": 30654,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30654/NYI_92_Holmstrom.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Victor Eklund",
-        "number": 38,
+        "name": "Ondrej Palat",
+        "number": 18,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 38469,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38469/NYI_38__Eklund.png",
+        "sourcePlayerId": 1830,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1830/NYI_81__Palat.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Quinn Finley",
-        "number": 12,
+        "name": "Mitchell Chaffee",
+        "number": 41,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 33764,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33764/NYI_12_Finley.png",
+        "sourcePlayerId": 32923,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32923/NYI_26__Chaffee.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Pierre Engvall",
-        "number": 18,
+        "name": "Liam Foudy",
+        "number": 43,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 4744,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4744/NYI_18_Engvall.png",
+        "sourcePlayerId": 4816,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4816/NYI_43_Foudy.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -171,6 +171,28 @@
         "gameTimeDecision": false
       },
       {
+        "name": "Tony DeAngelo",
+        "number": 77,
+        "position": "RD",
+        "positionName": "Right Defense",
+        "sourcePlayerId": 2664,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2664/NYI_77_DeAngelo.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Isaiah George",
+        "number": 36,
+        "position": "LD",
+        "positionName": "Left Defense",
+        "sourcePlayerId": 33251,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33251/NYI_36__George.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
         "name": "Scott Mayfield",
         "number": 24,
         "position": "RD",
@@ -178,29 +200,7 @@
         "sourcePlayerId": 2350,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2350/NYI_24_Mayfield.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Ben Hutton",
-        "number": 17,
-        "position": "LD",
-        "positionName": "Left Defense",
-        "sourcePlayerId": 2508,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2508/NYI_71__Hutton.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Ryan Pulock",
-        "number": 6,
-        "position": "RD",
-        "positionName": "Right Defense",
-        "sourcePlayerId": 2146,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2146/NYI_6_Pulock.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ]
   ],
@@ -217,30 +217,20 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Mathew Barzal",
-        "number": 13,
+        "name": "Liam Foudy",
+        "number": 43,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 2482,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2482/NYI_13_Barzal.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Jean-Gabriel Pageau",
-        "number": 44,
-        "position": "SK3",
-        "positionName": "Skater 3",
-        "sourcePlayerId": 2057,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2057/NYI_44_Pageau.png",
+        "sourcePlayerId": 4816,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4816/NYI_43_Foudy.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
         "name": "Matias Maccelli",
         "number": 63,
-        "position": "SK4",
-        "positionName": "Skater 4",
+        "position": "SK3",
+        "positionName": "Skater 3",
         "sourcePlayerId": 30063,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30063/NYI_63__Maccelli.png",
         "injuryStatus": null,
@@ -249,10 +239,20 @@
       {
         "name": "Matthew Schaefer",
         "number": 48,
-        "position": "SK5",
-        "positionName": "Skater 5",
+        "position": "SK4",
+        "positionName": "Skater 4",
         "sourcePlayerId": 38474,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38474/NYI_48_Schaefer.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Mathew Barzal",
+        "number": 13,
+        "position": "SK5",
+        "positionName": "Skater 5",
+        "sourcePlayerId": 2482,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2482/NYI_13_Barzal.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Brayden Schenn",
-        "number": 10,
+        "name": "Quinn Finley",
+        "number": 12,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 773,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/773/NYI_10_Schenn.png",
+        "sourcePlayerId": 33764,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33764/NYI_12_Finley.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,22 +289,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Quinn Finley",
-        "number": 12,
+        "name": "Tony DeAngelo",
+        "number": 77,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 33764,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33764/NYI_12_Finley.png",
+        "sourcePlayerId": 2664,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2664/NYI_77_DeAngelo.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Matthew Schaefer",
-        "number": 48,
+        "name": "Brayden Schenn",
+        "number": 10,
         "position": "SK5",
         "positionName": "Skater 5",
-        "sourcePlayerId": 38474,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38474/NYI_48_Schaefer.png",
+        "sourcePlayerId": 773,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/773/NYI_10_Schenn.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -350,7 +350,7 @@
         "sourcePlayerId": 2350,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2350/NYI_24_Mayfield.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -375,22 +375,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Ben Hutton",
-        "number": 17,
+        "name": "Logan Stanley",
+        "number": 8,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 2508,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2508/NYI_71__Hutton.png",
+        "sourcePlayerId": 2652,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2652/NYI_8__Stanley.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Ryan Pulock",
-        "number": 6,
+        "name": "Matthew Schaefer",
+        "number": 48,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2146,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2146/NYI_6_Pulock.png",
+        "sourcePlayerId": 38474,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38474/NYI_48_Schaefer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -442,11 +442,31 @@
     {
       "name": "Anthony Duclair",
       "number": 11,
-      "position": "IR4",
-      "positionName": "Injured Reserve 4",
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
       "sourcePlayerId": 2380,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2380/NYI_11_Duclair.png",
-      "injuryStatus": "out",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Ben Hutton",
+      "number": 17,
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
+      "sourcePlayerId": 2508,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2508/NYI_71__Hutton.png",
+      "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Ryan Pulock",
+      "number": 6,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 2146,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2146/NYI_6_Pulock.png",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     },
     {
@@ -456,16 +476,16 @@
       "positionName": "Injured Reserve 6",
       "sourcePlayerId": 2141,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2141/NYI_14_Horvat.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     },
     {
-      "name": "Mitchell Chaffee",
-      "number": 41,
+      "name": "Victor Eklund",
+      "number": 38,
       "position": "IR7",
       "positionName": "Injured Reserve 7",
-      "sourcePlayerId": 32923,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32923/NYI_26__Chaffee.png",
+      "sourcePlayerId": 38469,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38469/NYI_38__Eklund.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

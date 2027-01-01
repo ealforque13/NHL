@@ -3,9 +3,9 @@
   "teamName": "Philadelphia Flyers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31263/PHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2027-01-01T04:46:55.844Z",
+  "sourceUpdatedAt": "2027-01-01T20:47:09.501Z",
   "sourceDescription": "Jackie Spiegel",
-  "cachedAtUTC": "2027-01-01T16:04:25.604528+00:00",
+  "cachedAtUTC": "2027-01-01T22:13:07.784317+00:00",
   "forwards": [
     [
       {
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Cole Knuble",
-        "number": 54,
+        "name": "Tyson Foerster",
+        "number": 71,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 33787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33787/PHI_54__Knuble.png",
+        "sourcePlayerId": 29750,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Tyson Foerster",
-        "number": 71,
+        "name": "Cole Knuble",
+        "number": 54,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 29750,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
+        "sourcePlayerId": 33787,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33787/PHI_54__Knuble.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }

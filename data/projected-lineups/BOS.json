@@ -3,9 +3,9 @@
   "teamName": "Boston Bruins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38457/BOS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-31T17:56:08.641Z",
-  "sourceDescription": "Jack Studley",
-  "cachedAtUTC": "2027-01-01T16:03:46.040020+00:00",
+  "sourceUpdatedAt": "2027-01-01T19:46:36.343Z",
+  "sourceDescription": "@NHLBruins",
+  "cachedAtUTC": "2027-01-01T22:12:27.778383+00:00",
   "forwards": [
     [
       {
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "Marat Khusnutdinov",
-        "number": 92,
+        "name": "JJ Peterka",
+        "number": 10,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 31738,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31738/BOS_92_Khusnutdinov.png",
+        "sourcePlayerId": 31777,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31777/BOS_10_Peterka.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -61,12 +61,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "JJ Peterka",
-        "number": 10,
+        "name": "Marat Khusnutdinov",
+        "number": 92,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 31777,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31777/BOS_10_Peterka.png",
+        "sourcePlayerId": 31738,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31738/BOS_92_Khusnutdinov.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Michael DiPietro",
-      "number": 80,
+      "name": "Jeremy Swayman",
+      "number": 1,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 4771,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4771/BOS_80_DiPietro.png",
+      "sourcePlayerId": 28098,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28098/BOS_1_Swayman.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Jeremy Swayman",
-      "number": 1,
+      "name": "Michael DiPietro",
+      "number": 80,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 28098,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28098/BOS_1_Swayman.png",
+      "sourcePlayerId": 4771,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4771/BOS_80_DiPietro.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

@@ -3,9 +3,9 @@
   "teamName": "Chicago Blackhawks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2174/CHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-31T18:00:13.234Z",
-  "sourceDescription": "Ben Pope",
-  "cachedAtUTC": "2027-01-01T16:03:56.460920+00:00",
+  "sourceUpdatedAt": "2027-01-01T19:38:44.560Z",
+  "sourceDescription": "Kalen Lumpkins",
+  "cachedAtUTC": "2027-01-01T22:12:38.295837+00:00",
   "forwards": [
     [
       {
@@ -254,7 +254,7 @@
         "sourcePlayerId": 305,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/305/CHI_88_Kane.png",
         "injuryStatus": null,
-        "gameTimeDecision": true
+        "gameTimeDecision": false
       }
     ],
     [
@@ -269,12 +269,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Oliver Moore",
-        "number": 11,
+        "name": "Ryan Greene",
+        "number": 20,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 33143,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33143/CHI_11_Moore.png",
+        "sourcePlayerId": 31310,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31310/CHI_20_Greene.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -437,16 +437,6 @@
       "sourcePlayerId": 33531,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33531/CHI_98_Bedard.png",
       "injuryStatus": "out",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Patrick Kane",
-      "number": 88,
-      "position": "IR3",
-      "positionName": "Injured Reserve 3",
-      "sourcePlayerId": 305,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/305/CHI_88_Kane.png",
-      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]
