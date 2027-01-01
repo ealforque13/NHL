@@ -1,11 +1,11 @@
 {
   "team": "CGY",
   "teamName": "Calgary Flames",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2716/CGY_Frnt.webp",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38909/CGY_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-31T17:56:46.549Z",
-  "sourceDescription": "Pat Steinberg",
-  "cachedAtUTC": "2026-12-31T18:38:29.981126+00:00",
+  "sourceUpdatedAt": "2027-01-01T00:43:39.127Z",
+  "sourceDescription": "Derek Wills",
+  "cachedAtUTC": "2027-01-01T07:36:00.250297+00:00",
   "forwards": [
     [
       {
@@ -408,12 +408,12 @@
       "gameTimeDecision": false
     },
     {
-      "name": "Devin Cooley",
+      "name": "Kirill Zarubin",
       "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 32944,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32944/CGY_1__Cooley.png",
+      "sourcePlayerId": 38909,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38909/CGY_Frnt.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -427,6 +427,16 @@
       "sourcePlayerId": 27807,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27807/CGY_7_Bahl.png",
       "injuryStatus": "ir",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Devin Cooley",
+      "number": null,
+      "position": "IR2",
+      "positionName": "Injured Reserve 2",
+      "sourcePlayerId": 32944,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32944/CGY_1__Cooley.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

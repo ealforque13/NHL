@@ -3,18 +3,18 @@
   "teamName": "Philadelphia Flyers",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31263/PHI_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-30T15:09:11.122Z",
-  "sourceDescription": "Last Game (2026-12-29)",
-  "cachedAtUTC": "2026-12-31T18:39:00.980872+00:00",
+  "sourceUpdatedAt": "2027-01-01T04:46:55.844Z",
+  "sourceDescription": "Jackie Spiegel",
+  "cachedAtUTC": "2027-01-01T07:36:34.975926+00:00",
   "forwards": [
     [
       {
-        "name": "Trevor Zegras",
-        "number": 46,
+        "name": "Alex Bump",
+        "number": 20,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 30202,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30202/PHI_46_Zegras.png",
+        "sourcePlayerId": 34874,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34874/PHI_20_Bump.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,44 +41,12 @@
     ],
     [
       {
-        "name": "Tyson Foerster",
-        "number": 71,
+        "name": "Trevor Zegras",
+        "number": 46,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29750,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Denver Barkey",
-        "number": 86,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 35098,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35098/PHI_86_Barkey_.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Cole Knuble",
-        "number": 54,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 33787,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33787/PHI_54__Knuble.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
-        "name": "Alex Bump",
-        "number": 20,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 34874,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34874/PHI_20_Bump.png",
+        "sourcePlayerId": 30202,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30202/PHI_46_Zegras.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -105,12 +73,44 @@
     ],
     [
       {
-        "name": "Michael Bunting",
-        "number": 58,
+        "name": "Cole Knuble",
+        "number": 54,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 3778,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3778/PHI_58__Bunting.png",
+        "sourcePlayerId": 33787,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33787/PHI_54__Knuble.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Denver Barkey",
+        "number": 86,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 35098,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/35098/PHI_86_Barkey_.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Tyson Foerster",
+        "number": 71,
+        "position": "RW",
+        "positionName": "Right Wing",
+        "sourcePlayerId": 29750,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29750/PHI_71_Foerster.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Noel Acciari",
+        "number": 52,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 2589,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2589/PHI_52__Acciari.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Dan Vladar",
-      "number": 80,
+      "name": "Joseph Woll",
+      "number": 53,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 3831,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3831/PHI_80_Vladar.png",
+      "sourcePlayerId": 27288,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27288/PHI_53__Woll.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Joseph Woll",
-      "number": 53,
+      "name": "Dan Vladar",
+      "number": 80,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 27288,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27288/PHI_53__Woll.png",
+      "sourcePlayerId": 3831,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3831/PHI_80_Vladar.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

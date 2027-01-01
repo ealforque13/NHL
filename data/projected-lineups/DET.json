@@ -3,9 +3,9 @@
   "teamName": "Detroit Red Wings",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31874/DET_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-30T14:27:42.294Z",
-  "sourceDescription": "Last Game (2026-12-29)",
-  "cachedAtUTC": "2026-12-31T18:38:38.203924+00:00",
+  "sourceUpdatedAt": "2026-12-31T19:08:07.444Z",
+  "sourceDescription": "Detroit Red Wings",
+  "cachedAtUTC": "2027-01-01T07:36:08.656692+00:00",
   "forwards": [
     [
       {
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Ben Chiarot",
-        "number": 8,
+        "name": "William Wallinder",
+        "number": 54,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 1587,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1587/DET_8_Chiarot.png",
+        "sourcePlayerId": 33029,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33029/DET_54__Wallinder.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },

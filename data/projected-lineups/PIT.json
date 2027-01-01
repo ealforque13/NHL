@@ -3,9 +3,9 @@
   "teamName": "Pittsburgh Penguins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/36299/PIT_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-30T15:00:11.154Z",
-  "sourceDescription": "Last Game (2026-12-29)",
-  "cachedAtUTC": "2026-12-31T18:39:03.051616+00:00",
+  "sourceUpdatedAt": "2026-12-31T18:41:27.719Z",
+  "sourceDescription": "@penguins",
+  "cachedAtUTC": "2027-01-01T07:36:37.093004+00:00",
   "forwards": [
     [
       {
@@ -83,12 +83,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Bill Zonnon",
-        "number": 23,
+        "name": "Hendrix Lapierre",
+        "number": 22,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 37326,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37326/PIT_23__Zonnon.png",
+        "sourcePlayerId": 29894,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29894/PIT_22__Lapierre.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -115,22 +115,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Connor Dewar",
-        "number": 19,
+        "name": "Bill Zonnon",
+        "number": 23,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 25396,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25396/PIT_19_Dewar.png",
+        "sourcePlayerId": 37326,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/37326/PIT_23__Zonnon.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Atley Calvert",
-        "number": 84,
+        "name": "Connor Dewar",
+        "number": 19,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 38076,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38076/PIT_84__Calvert.png",
+        "sourcePlayerId": 25396,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25396/PIT_19_Dewar.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -161,12 +161,12 @@
     ],
     [
       {
-        "name": "Declan Carlile",
-        "number": 72,
+        "name": "Samuel Girard",
+        "number": 49,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 30124,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30124/PIT_72__Carlile.png",
+        "sourcePlayerId": 2773,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2773/PIT_49_Girard.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -375,12 +375,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Declan Carlile",
-        "number": 72,
+        "name": "Samuel Girard",
+        "number": 49,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 30124,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30124/PIT_72__Carlile.png",
+        "sourcePlayerId": 2773,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2773/PIT_49_Girard.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -457,16 +457,6 @@
       "sourcePlayerId": 27482,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27482/PIT_46_Lizotte.png",
       "injuryStatus": "ir",
-      "gameTimeDecision": false
-    },
-    {
-      "name": "Samuel Girard",
-      "number": 49,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
-      "sourcePlayerId": 2773,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2773/PIT_49_Girard.png",
-      "injuryStatus": "out",
       "gameTimeDecision": false
     }
   ]
