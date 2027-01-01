@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:24:42.314771+00:00",
+  "updatedAt": "2027-01-01T06:28:26.347673+00:00",
   "source": "Realtime Sports API",
   "players": {
     "8474141": {
@@ -22,7 +22,7 @@
     },
     "8475168": {
       "injured": true,
-      "description": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports.",
+      "description": "Duchene (abdomen) could return in as little as two more weeks and likely no longer than four weeks, Stars radio analyst Bruce LeVine reports Thursday.",
       "status": "Injured Reserve",
       "team": "DAL"
     },
@@ -58,7 +58,7 @@
     },
     "8476889": {
       "injured": true,
-      "description": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday.",
+      "description": "Faksa is dealing with muscle and ligament damage in the knee area resulting from the skate cut that has kept him out of the lineup since Dec. 3, Stars radio analyst Bruce LeVine reports Thursday.",
       "status": "Injured Reserve",
       "team": "DAL"
     },
@@ -154,7 +154,7 @@
     },
     "8478420": {
       "injured": true,
-      "description": "Rantanen (hand) had surgery and will miss the next 4-6 weeks, per Stars radio analyst Bruce LeVine on Saturday.",
+      "description": "Rantanen (finger) is slated to return at some point in January, Stars radio analyst Bruce LeVine reports Thursday.",
       "status": "Injured Reserve",
       "team": "DAL"
     },
@@ -262,7 +262,7 @@
     },
     "8480027": {
       "injured": true,
-      "description": "Robertson (lower body) was placed on injured reserve Sunday.",
+      "description": "Robertson (lower body) is slated to return within the next four weeks, Stars radio analyst Bruce LeVine reports Thursday.",
       "status": "Injured Reserve",
       "team": "DAL"
     },
@@ -440,6 +440,12 @@
       "status": "Injured Reserve",
       "team": "TOR"
     },
+    "8483609": {
+      "injured": true,
+      "description": "Klapka (upper body) won't return to Thursday's game versus the Jets, Eric Francis of Sportsnet reports.",
+      "status": "Day-To-Day",
+      "team": "CGY"
+    },
     "8483733": {
       "injured": true,
       "description": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
@@ -472,8 +478,8 @@
     },
     "8484938": {
       "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
+      "description": "out",
+      "status": "Out",
       "team": "DAL"
     },
     "8484984": {
