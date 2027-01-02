@@ -3,9 +3,9 @@
   "teamName": "Seattle Kraken",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31585/SEA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2026-12-31T13:18:36.086Z",
-  "sourceDescription": "Last Game (2026-12-30)",
-  "cachedAtUTC": "2027-01-01T22:13:11.987995+00:00",
+  "sourceUpdatedAt": "2027-01-01T23:24:15.429Z",
+  "sourceDescription": "@CirclingSports",
+  "cachedAtUTC": "2027-01-02T02:55:01.497481+00:00",
   "forwards": [
     [
       {
@@ -41,38 +41,6 @@
     ],
     [
       {
-        "name": "Jared McCann",
-        "number": 19,
-        "position": "LW",
-        "positionName": "Left Wing",
-        "sourcePlayerId": 2488,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2488/SEA_19_McCann.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Chandler Stephenson",
-        "number": 9,
-        "position": "C",
-        "positionName": "Center",
-        "sourcePlayerId": 2538,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2538/SEA_9_Stephenson.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      },
-      {
-        "name": "Mackie Samoskevich",
-        "number": 11,
-        "position": "RW",
-        "positionName": "Right Wing",
-        "sourcePlayerId": 31226,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31226/SEA_11__Samoskevich.png",
-        "injuryStatus": null,
-        "gameTimeDecision": false
-      }
-    ],
-    [
-      {
         "name": "Bobby McMann",
         "number": 74,
         "position": "LW",
@@ -93,24 +61,56 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Jagger Firkus",
-        "number": 57,
+        "name": "Mackie Samoskevich",
+        "number": 11,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 31585,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31585/SEA_57__Firkus.png",
+        "sourcePlayerId": 31226,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31226/SEA_11__Samoskevich.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Ryan Winterton",
-        "number": 26,
+        "name": "Jared McCann",
+        "number": 19,
         "position": "LW",
         "positionName": "Left Wing",
+        "sourcePlayerId": 2488,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2488/SEA_19_McCann.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Chandler Stephenson",
+        "number": 9,
+        "position": "C",
+        "positionName": "Center",
+        "sourcePlayerId": 2538,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2538/SEA_9_Stephenson.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      },
+      {
+        "name": "Ryan Winterton",
+        "number": 26,
+        "position": "RW",
+        "positionName": "Right Wing",
         "sourcePlayerId": 30837,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30837/SEA_26__Winterton.png",
+        "injuryStatus": null,
+        "gameTimeDecision": false
+      }
+    ],
+    [
+      {
+        "name": "Ben Meyers",
+        "number": 59,
+        "position": "LW",
+        "positionName": "Left Wing",
+        "sourcePlayerId": 30084,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30084/SEA_59_Meyers.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -193,12 +193,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Cale Fleury",
-        "number": 8,
+        "name": "Ville Ottavainen",
+        "number": 46,
         "position": "RD",
         "positionName": "Right Defense",
-        "sourcePlayerId": 26737,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/26737/SEA_8__Fleury.png",
+        "sourcePlayerId": 31756,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31756/SEA_46__Ottavainen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
