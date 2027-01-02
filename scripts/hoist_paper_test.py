@@ -78,6 +78,10 @@ def schedule(day):
 def boxscore(game_id):
     return fetch_json(f"{BASE}/gamecenter/{game_id}/boxscore")
 
+@functools.lru_cache(maxsize=128)
+def right_rail(game_id):
+    return fetch_json(f"{BASE}/gamecenter/{game_id}/right-rail")
+
 def team_code(game, side): return game[side+"Team"]["abbrev"]
 def matchup(game): return f"{team_code(game,'away')} @ {team_code(game,'home')}"
 def normal_name(s):
@@ -87,6 +91,27 @@ def normal_name(s):
 def name_keys(name):
     parts = name.split()
     return {normal_name(name), normal_name(parts[0][0] + " " + " ".join(parts[1:]))} if len(parts) > 1 else {normal_name(name)}
+
+def localized_text(value):
+    return value.get("default", "") if isinstance(value, dict) else str(value or "")
+
+def confirmed_scratch(leg, game_id, side):
+    """Only an explicitly named NHL scratch for this game/team confirms a void.
+    Absence from a box score or an ambiguous player name alone is not evidence.
+    """
+    rail = right_rail(game_id)
+    info = rail.get("gameInfo", {}).get(side+"Team", {})
+    scratches = info.get("scratches", [])
+    if not isinstance(scratches, list): return None
+    wanted = normal_name(leg["player"])
+    matching = []
+    for entry in scratches:
+        if not isinstance(entry, dict): continue
+        full = " ".join(localized_text(entry.get(k)) for k in ("firstName", "lastName")).strip()
+        if full and normal_name(full) == wanted:
+            matching.append(entry)
+    if len(matching) != 1: return None
+    return None, f"{BASE}/gamecenter/{game_id}/right-rail"
 
 def actual_for_leg(leg, game):
     if game.get("gameState") not in FINAL: return None
@@ -106,9 +131,12 @@ def actual_for_leg(leg, game):
         full = " ".join(x.get("default","") if isinstance(x,dict) else str(x or "") for x in [first,last]).strip()
         if normal_name(name) in name_keys(leg["player"]) or (full and normal_name(full) in name_keys(leg["player"])):
             candidates.append(p)
-    if len(candidates) != 1: return None
+    if len(candidates) > 1: return None
+    if not candidates:
+        return confirmed_scratch(leg, bid, side)
     player = candidates[0]
-    if player.get("toi") in (None,"0:00","00:00","0:00:00"): return None
+    if player.get("toi") in (None,"0:00","00:00","0:00:00"):
+        return confirmed_scratch(leg, bid, side)
     metric = METRICS.get(leg["market"])
     value = player.get(metric)
     if metric == "points" and value is None and all(isinstance(player.get(m),int) for m in ("goals","assists")):
@@ -117,23 +145,44 @@ def actual_for_leg(leg, game):
     if not isinstance(value,int) or isinstance(value,bool) or value < 0: return None
     return value, f"https://api-web.nhle.com/v1/gamecenter/{bid}/boxscore"
 
+def settlement_values(statuses, stake, decimal_odds):
+    """Return outcome, net and explanation without inventing adjusted odds."""
+    if statuses and all(s == "hit" for s in statuses):
+        return "hit", round(stake * (decimal_odds-1), 2), None
+    if statuses and all(s in ("hit","miss","void") for s in statuses):
+        if "miss" in statuses:
+            return "miss", -stake, None
+        if all(s == "void" for s in statuses):
+            return "void/unresolved", 0, "All legs void; simulated stake returned."
+        return "void/unresolved", None, "Remaining legs hit; adjusted combined odds not verified."
+    if any(s in ("void","unresolved") for s in statuses):
+        return "void/unresolved", None, "At least one leg remains unverified."
+    return "pending", None, None
+
 def settle(p):
     statuses = [l.get("status") for l in p["legs"]]
-    if all(s == "hit" for s in statuses):
-        p.update(status="hit", netCAD=round(p["stakeCAD"] * (p["decimalOdds"]-1), 2))
-    elif all(s in ("hit","miss") for s in statuses):
-        p.update(status="miss", netCAD=-p["stakeCAD"])
-    elif any(s in ("void","unresolved") for s in statuses):
-        p.update(status="void/unresolved", netCAD=None)
-    else: p.update(status="pending", netCAD=None)
+    outcome, net, reason = settlement_values(statuses, p["stakeCAD"], p["decimalOdds"])
+    p.update(status=outcome, netCAD=net)
+    if reason: p["settlementReason"] = reason
+    else: p.pop("settlementReason", None)
 
 def grade(data, today):
+    data["voidSettlementPolicy"] = ("Verified NHL scratches are void legs. If every leg has a verified "
+        "hit, miss or void status, a miss settles the parlay as a loss. All-void parlays have zero "
+        "net and are excluded from settled ROI. All-hit remaining legs with a void are excluded "
+        "until adjusted combined odds can be verified. Original captured odds and GUIDs are retained.")
     problems = []
     grade_deadline=min(WORK_DEADLINE,time.monotonic()+120)
     for day in sorted(data["days"],key=lambda d:d["date"],reverse=True):
         if time.monotonic() >= grade_deadline: return problems+["Grading deadline reached; retry next run"]
         if day["date"] >= today: continue
         pending = [p for p in day["parlays"] if p.get("status") not in ("hit","miss")]
+        if not pending: continue
+        # Final leg statuses need no further network requests (including voids
+        # whose adjusted winning payout is intentionally excluded).
+        for p in pending:
+            if all(l.get("status") in ("hit","miss","void") for l in p["legs"]): settle(p)
+        pending = [p for p in pending if any(l.get("status") not in ("hit","miss","void") for l in p["legs"])]
         if not pending: continue
         try: games = {matchup(g):g for g in schedule(day["date"])}
         except Exception as e:
@@ -153,10 +202,17 @@ def grade(data, today):
                     leg["result"] = None
                     continue
                 value, evidence = result
-                leg.update(result=value,status="hit" if value >= leg["threshold"] else "miss",source=evidence,evidenceUrl=evidence)
+                if value is None:
+                    leg.update(result=None,status="void",source=evidence,evidenceUrl=evidence,
+                               voidReason="Official NHL game scratch; did not dress.")
+                    log.info("Verified void: %s %s (%s)",day["date"],leg["player"],leg["matchup"])
+                else:
+                    leg.update(result=value,status="hit" if value >= leg["threshold"] else "miss",source=evidence,evidenceUrl=evidence)
+                    leg.pop("voidReason",None)
             settle(p)
             if p.get("status") in ("pending","void/unresolved") and any(l.get("status") not in ("hit","miss","void") for l in p["legs"]):
-                problems.append(f"{day['date']} {p['parlayId']}: unresolved or pending legs")
+                open_legs = ", ".join(f"{l['player']} ({l['team']}, {l.get('status')})" for l in p["legs"] if l.get("status") not in ("hit","miss","void"))
+                problems.append(f"{day['date']} {p['parlayId']}: unresolved or pending legs: {open_legs}")
     return problems
 
 def ensure_day(data, day, games):
@@ -330,7 +386,7 @@ def statistics(parlays):
         stake=sum(p["stakeCAD"] for p in pp if p["status"] in ("hit","miss"))
         net=round(sum(p["netCAD"] or 0 for p in pp),2)
         stats[strategy]={"captured":len(pp),"hit":counts["hit"],"miss":counts["miss"],"pending":counts["pending"],"other":len(pp)-settled-counts["pending"],
-          "hitRate":counts["hit"]/settled if settled else None,"legsRecorded":sum(ll.values()),"legsHit":ll["hit"],"legsMiss":ll["miss"],
+          "hitRate":counts["hit"]/settled if settled else None,"legsRecorded":sum(ll.values()),"legsHit":ll["hit"],"legsMiss":ll["miss"],"legsVoid":ll["void"],"legsUnresolved":ll["unresolved"],
           "legHitRate":ll["hit"]/(ll["hit"]+ll["miss"]) if ll["hit"]+ll["miss"] else None,"netCAD":net,"roi":net/stake if stake else None}
     return stats
 
