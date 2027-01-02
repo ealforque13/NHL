@@ -11,7 +11,7 @@ from openpyxl import load_workbook
 from openpyxl.formula.translate import Translator
 from openpyxl.formatting.rule import FormulaRule
 from openpyxl.utils import get_column_letter
-from hoist_paper_test import DEST,CATS,STRATEGIES,parse_time,atomic_json
+from hoist_paper_test import DEST,CATS,STRATEGIES,parse_time,atomic_json,settlement_values
 
 def dt_value(value):
     if not value: return None
@@ -42,15 +42,20 @@ def replace_bound(formula,sheet,ending):
 
 def quotient(a,b): return a/b if b else "n.a."
 
-def status_values(size, statuses, stake, decimal_odds):
+def status_values(size, statuses, stake, decimal_odds, archive=False):
     hits=statuses.count("hit"); misses=statuses.count("miss")
-    remaining=size-hits-misses
-    if hits==size: outcome="hit"
-    elif remaining==0: outcome="miss"
-    elif any(x in ("void","unresolved") for x in statuses): outcome="void/unresolved"
-    else: outcome="pending"
+    if archive:
+        # Preserve the independent historical snapshot's original rules.
+        remaining=size-hits-misses
+        if hits==size: outcome="hit"
+        elif remaining==0: outcome="miss"
+        elif any(x in ("void","unresolved") for x in statuses): outcome="void/unresolved"
+        else: outcome="pending"
+        net=stake*(decimal_odds-1) if outcome=="hit" else -stake if outcome=="miss" else None
+    else:
+        remaining=size-hits-misses-statuses.count("void")
+        outcome,net,_=settlement_values(statuses,stake,decimal_odds)
     settled=stake if outcome in ("hit","miss") else 0
-    net=stake*(decimal_odds-1) if outcome=="hit" else -stake if outcome=="miss" else None
     return hits,misses,remaining,outcome,settled,net
 
 def parlay_totals(records):
@@ -121,7 +126,7 @@ def expected_results(w, pmap, lmap, data):
         size=int(archive.cell(r,3).value)
         statuses=archive_statuses.get(pid,[])
         if len(statuses)!=size:raise ValueError(f"Archive {pid} count mismatch")
-        vals=status_values(size,statuses,0,1)[:4]
+        vals=status_values(size,statuses,0,1,archive=True)[:4]
         for col,val in enumerate(vals,5):caches["Dec 28 Archive"][archive.cell(r,col).coordinate]=val
     # Compare template formulas to coverage; do not write guesses for unfamiliar formulas.
     for sheet in w:
@@ -194,6 +199,8 @@ def sync(cat,folder=DEST):
     f=folder/f"Hoist-{cat}-Performance.xlsx"
     data=json.loads((folder/f"hoist-{cat}-performance.json").read_text(encoding="utf-8"))
     w=load_workbook(f);ps=w["Parlays"];ls=w["Leg Results"];ds=w["Daily Captures"];sm=w["Summary"];changed=False
+    changed|=put(ps,5,2,"Paper test, CAD. Verified voids excluded; losses settle after all legs are verified.")
+    changed|=put(ls,5,2,"Each row is one captured leg. NHL final statistics or confirmed scratches determine status.")
     pmap={ps.cell(r,2).value:r for r in range(7,ps.max_row+1) if ps.cell(r,2).value}
     lmap={(ls.cell(r,2).value,ls.cell(r,6).value):r for r in range(7,ls.max_row+1) if ls.cell(r,2).value}
     dmap={(str(ds.cell(r,2).value.date()) if isinstance(ds.cell(r,2).value,datetime) else str(ds.cell(r,2).value),ds.cell(r,3).value):r for r in range(7,ds.max_row+1) if ds.cell(r,2).value}
@@ -238,6 +245,14 @@ def sync(cat,folder=DEST):
             cell=ps.cell(r,col)
             if isinstance(cell.value,str) and cell.value.startswith("="):
                 changed|=put(ps,r,col,replace_bound(cell.value,"Leg Results",endl))
+        # Keep the actual Excel formulas consistent with the JSON settlement,
+        # not just the saved formula caches. Confirmed voids are not open legs.
+        prefix = f"'Leg Results'!$B$7:$B${endl},B{r},'Leg Results'!$O$7:$O${endl}"
+        voids = f'COUNTIFS({prefix},"void")'
+        unresolved = f'COUNTIFS({prefix},"unresolved")'
+        changed|=put(ps,r,10,f'=E{r}-H{r}-I{r}-{voids}')
+        changed|=put(ps,r,11,f'=IF(H{r}=E{r},"hit",IF(AND(J{r}=0,I{r}>0),"miss",IF({voids}+{unresolved}>0,"void/unresolved","pending")))')
+        changed|=put(ps,r,13,f'=IF(K{r}="hit",ROUND(G{r}*(F{r}-1),2),IF(K{r}="miss",-G{r},IF({voids}=E{r},0,"")))')
     for row in sm.iter_rows():
         for cell in row:
             if isinstance(cell.value,str) and cell.value.startswith("="):
