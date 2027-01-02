@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T19:43:50.094859+00:00",
+  "updatedAt": "2027-01-02T05:50:19.643022+00:00",
   "source": "Realtime Sports API",
   "players": {
+    "8471215": {
+      "injured": true,
+      "description": "Malkin won't be in the lineup Friday versus Minnesota because he missed a team meeting.",
+      "status": "Out",
+      "team": "PIT"
+    },
+    "8473986": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "ANA"
+    },
     "8474567": {
       "injured": true,
       "description": "ir",
@@ -25,6 +37,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "EDM"
+    },
+    "8476429": {
+      "injured": true,
+      "description": "Mayfield (undisclosed) is day-to-day, Andrew Gross of Newsday reports Friday.",
+      "status": "Day-To-Day",
+      "team": "NYI"
     },
     "8476432": {
       "injured": true,
@@ -62,6 +80,12 @@
       "status": "Injured Reserve",
       "team": "BUF"
     },
+    "8476931": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "TOR"
+    },
     "8477018": {
       "injured": true,
       "description": "ir",
@@ -88,7 +112,7 @@
     },
     "8477426": {
       "injured": true,
-      "description": "Paul (lower body) was put on injured reserve Friday.",
+      "description": "Paul (lower body) is considered week-by-week, David Alter of The Hockey News reports Friday.",
       "status": "Injured Reserve",
       "team": "TOR"
     },
@@ -121,6 +145,12 @@
       "description": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site.",
       "status": "Injured Reserve",
       "team": "BOS"
+    },
+    "8477511": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "NJD"
     },
     "8477946": {
       "injured": true,
@@ -157,6 +187,12 @@
       "description": "Rantanen (finger) is slated to return at some point in January, Stars radio analyst Bruce LeVine reports Thursday.",
       "status": "Injured Reserve",
       "team": "DAL"
+    },
+    "8478439": {
+      "injured": true,
+      "description": "day-to-day",
+      "status": "Day-To-Day",
+      "team": "PHI"
     },
     "8478465": {
       "injured": true,
@@ -223,6 +259,12 @@
       "description": "ir",
       "status": "Injured Reserve",
       "team": "UTA"
+    },
+    "8479772": {
+      "injured": true,
+      "description": "out",
+      "status": "Out",
+      "team": "TOR"
     },
     "8479981": {
       "injured": true,
@@ -374,12 +416,6 @@
       "status": "Injured Reserve",
       "team": "OTT"
     },
-    "8482684": {
-      "injured": true,
-      "description": "day-to-day",
-      "status": "Day-To-Day",
-      "team": "NJD"
-    },
     "8482858": {
       "injured": true,
       "description": "Evans (upper body) was placed on injured reserve Sunday.",
@@ -436,8 +472,8 @@
     },
     "8483609": {
       "injured": true,
-      "description": "Klapka (upper body) won't return to Thursday's game versus the Jets, Eric Francis of Sportsnet reports.",
-      "status": "Day-To-Day",
+      "description": "ir",
+      "status": "Injured Reserve",
       "team": "CGY"
     },
     "8483733": {
@@ -494,11 +530,11 @@
       "status": "Day-To-Day",
       "team": "NYI"
     },
-    "8485402": {
+    "8485391": {
       "injured": true,
-      "description": "Misa (upper body) is expected to be a game-time decision Friday versus Philadelphia, per Curtis Pashelka of The San Jose Mercury News.",
+      "description": "day-to-day",
       "status": "Day-To-Day",
-      "team": "SJS"
+      "team": "CHI"
     },
     "8485512": {
       "injured": true,
