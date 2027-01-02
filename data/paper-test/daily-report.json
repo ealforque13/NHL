@@ -1,6 +1,6 @@
 {
-  "asOf": "2027-01-01",
-  "yesterdayDate": "2026-12-31",
+  "asOf": "2027-01-02",
+  "yesterdayDate": "2027-01-01",
   "categories": {
     "10x": {
       "today": {
@@ -9,13 +9,13 @@
         "strategies": {
           "Highest Probability": {
             "status": "captured",
-            "capturedAt": "2027-01-01T08:15:05.953331-05:00",
-            "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00"
+            "capturedAt": "2027-01-02T08:04:04.084706-05:00",
+            "siteDataUpdated": "2027-01-02T08:03:02.943527-05:00"
           },
           "Balanced": {
             "status": "captured",
-            "capturedAt": "2027-01-01T08:15:06.688609-05:00",
-            "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00"
+            "capturedAt": "2027-01-02T08:04:06.857637-05:00",
+            "siteDataUpdated": "2027-01-02T08:03:02.943527-05:00"
           }
         }
       },
@@ -24,33 +24,19 @@
         "stats": {
           "All": {
             "captured": 10,
-            "hit": 1,
+            "hit": 0,
             "miss": 9,
             "pending": 0,
-            "other": 0,
-            "hitRate": 0.1,
+            "other": 1,
+            "hitRate": 0.0,
             "legsRecorded": 50,
-            "legsHit": 36,
-            "legsMiss": 14,
-            "legHitRate": 0.72,
-            "netCAD": 0.5,
-            "roi": 0.005
+            "legsHit": 29,
+            "legsMiss": 20,
+            "legHitRate": 0.5918367346938775,
+            "netCAD": -90,
+            "roi": -1.0
           },
           "Highest Probability": {
-            "captured": 5,
-            "hit": 1,
-            "miss": 4,
-            "pending": 0,
-            "other": 0,
-            "hitRate": 0.2,
-            "legsRecorded": 25,
-            "legsHit": 20,
-            "legsMiss": 5,
-            "legHitRate": 0.8,
-            "netCAD": 50.5,
-            "roi": 1.01
-          },
-          "Balanced": {
             "captured": 5,
             "hit": 0,
             "miss": 5,
@@ -63,51 +49,65 @@
             "legHitRate": 0.64,
             "netCAD": -50,
             "roi": -1.0
+          },
+          "Balanced": {
+            "captured": 5,
+            "hit": 0,
+            "miss": 4,
+            "pending": 0,
+            "other": 1,
+            "hitRate": 0.0,
+            "legsRecorded": 25,
+            "legsHit": 13,
+            "legsMiss": 11,
+            "legHitRate": 0.5416666666666666,
+            "netCAD": -40,
+            "roi": -1.0
           }
         }
       },
       "allTime": {
         "All": {
-          "captured": 60,
+          "captured": 70,
           "hit": 9,
-          "miss": 41,
+          "miss": 50,
           "pending": 10,
-          "other": 0,
-          "hitRate": 0.18,
-          "legsRecorded": 300,
-          "legsHit": 182,
-          "legsMiss": 68,
-          "legHitRate": 0.728,
-          "netCAD": 427.3,
-          "roi": 0.8546
+          "other": 1,
+          "hitRate": 0.15254237288135594,
+          "legsRecorded": 350,
+          "legsHit": 211,
+          "legsMiss": 88,
+          "legHitRate": 0.705685618729097,
+          "netCAD": 337.3,
+          "roi": 0.5716949152542373
         },
         "Highest Probability": {
-          "captured": 30,
+          "captured": 35,
           "hit": 6,
-          "miss": 19,
+          "miss": 24,
           "pending": 5,
           "other": 0,
-          "hitRate": 0.24,
-          "legsRecorded": 150,
-          "legsHit": 94,
-          "legsMiss": 31,
-          "legHitRate": 0.752,
-          "netCAD": 369.6,
-          "roi": 1.4784000000000002
+          "hitRate": 0.2,
+          "legsRecorded": 175,
+          "legsHit": 110,
+          "legsMiss": 40,
+          "legHitRate": 0.7333333333333333,
+          "netCAD": 319.6,
+          "roi": 1.0653333333333335
         },
         "Balanced": {
-          "captured": 30,
+          "captured": 35,
           "hit": 3,
-          "miss": 22,
+          "miss": 26,
           "pending": 5,
-          "other": 0,
-          "hitRate": 0.12,
-          "legsRecorded": 150,
-          "legsHit": 88,
-          "legsMiss": 37,
-          "legHitRate": 0.704,
-          "netCAD": 57.7,
-          "roi": 0.2308
+          "other": 1,
+          "hitRate": 0.10344827586206896,
+          "legsRecorded": 175,
+          "legsHit": 101,
+          "legsMiss": 48,
+          "legHitRate": 0.6778523489932886,
+          "netCAD": 17.7,
+          "roi": 0.06103448275862069
         }
       }
     },
@@ -118,13 +118,13 @@
         "strategies": {
           "Highest Probability": {
             "status": "captured",
-            "capturedAt": "2027-01-01T08:15:16.183583-05:00",
-            "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00"
+            "capturedAt": "2027-01-02T08:04:41.188266-05:00",
+            "siteDataUpdated": "2027-01-02T08:03:02.943527-05:00"
           },
           "Balanced": {
             "status": "captured",
-            "capturedAt": "2027-01-01T08:15:17.136783-05:00",
-            "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00"
+            "capturedAt": "2027-01-02T08:04:44.505520-05:00",
+            "siteDataUpdated": "2027-01-02T08:03:02.943527-05:00"
           }
         }
       },
@@ -139,9 +139,9 @@
             "other": 0,
             "hitRate": 0.0,
             "legsRecorded": 50,
-            "legsHit": 26,
-            "legsMiss": 24,
-            "legHitRate": 0.52,
+            "legsHit": 35,
+            "legsMiss": 15,
+            "legHitRate": 0.7,
             "netCAD": -100,
             "roi": -1.0
           },
@@ -153,9 +153,9 @@
             "other": 0,
             "hitRate": 0.0,
             "legsRecorded": 25,
-            "legsHit": 14,
-            "legsMiss": 11,
-            "legHitRate": 0.56,
+            "legsHit": 18,
+            "legsMiss": 7,
+            "legHitRate": 0.72,
             "netCAD": -50,
             "roi": -1.0
           },
@@ -167,118 +167,9 @@
             "other": 0,
             "hitRate": 0.0,
             "legsRecorded": 25,
-            "legsHit": 12,
-            "legsMiss": 13,
-            "legHitRate": 0.48,
-            "netCAD": -50,
-            "roi": -1.0
-          }
-        }
-      },
-      "allTime": {
-        "All": {
-          "captured": 50,
-          "hit": 2,
-          "miss": 38,
-          "pending": 10,
-          "other": 0,
-          "hitRate": 0.05,
-          "legsRecorded": 250,
-          "legsHit": 122,
-          "legsMiss": 78,
-          "legHitRate": 0.61,
-          "netCAD": 642.3,
-          "roi": 1.6057499999999998
-        },
-        "Highest Probability": {
-          "captured": 25,
-          "hit": 0,
-          "miss": 20,
-          "pending": 5,
-          "other": 0,
-          "hitRate": 0.0,
-          "legsRecorded": 125,
-          "legsHit": 61,
-          "legsMiss": 39,
-          "legHitRate": 0.61,
-          "netCAD": -200,
-          "roi": -1.0
-        },
-        "Balanced": {
-          "captured": 25,
-          "hit": 2,
-          "miss": 18,
-          "pending": 5,
-          "other": 0,
-          "hitRate": 0.1,
-          "legsRecorded": 125,
-          "legsHit": 61,
-          "legsMiss": 39,
-          "legHitRate": 0.61,
-          "netCAD": 842.3,
-          "roi": 4.2115
-        }
-      }
-    },
-    "100x": {
-      "today": {
-        "status": "captured",
-        "captured": 10,
-        "strategies": {
-          "Highest Probability": {
-            "status": "captured",
-            "capturedAt": "2027-01-01T08:15:27.470339-05:00",
-            "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00"
-          },
-          "Balanced": {
-            "status": "captured",
-            "capturedAt": "2027-01-01T08:15:28.718950-05:00",
-            "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00"
-          }
-        }
-      },
-      "yesterday": {
-        "status": "captured",
-        "stats": {
-          "All": {
-            "captured": 10,
-            "hit": 0,
-            "miss": 10,
-            "pending": 0,
-            "other": 0,
-            "hitRate": 0.0,
-            "legsRecorded": 50,
-            "legsHit": 22,
-            "legsMiss": 28,
-            "legHitRate": 0.44,
-            "netCAD": -100,
-            "roi": -1.0
-          },
-          "Highest Probability": {
-            "captured": 5,
-            "hit": 0,
-            "miss": 5,
-            "pending": 0,
-            "other": 0,
-            "hitRate": 0.0,
-            "legsRecorded": 25,
-            "legsHit": 11,
-            "legsMiss": 14,
-            "legHitRate": 0.44,
-            "netCAD": -50,
-            "roi": -1.0
-          },
-          "Balanced": {
-            "captured": 5,
-            "hit": 0,
-            "miss": 5,
-            "pending": 0,
-            "other": 0,
-            "hitRate": 0.0,
-            "legsRecorded": 25,
-            "legsHit": 11,
-            "legsMiss": 14,
-            "legHitRate": 0.44,
+            "legsHit": 17,
+            "legsMiss": 8,
+            "legHitRate": 0.68,
             "netCAD": -50,
             "roi": -1.0
           }
@@ -293,11 +184,11 @@
           "other": 0,
           "hitRate": 0.04,
           "legsRecorded": 300,
-          "legsHit": 146,
-          "legsMiss": 104,
-          "legHitRate": 0.584,
-          "netCAD": 1506.4,
-          "roi": 3.0128000000000004
+          "legsHit": 157,
+          "legsMiss": 93,
+          "legHitRate": 0.628,
+          "netCAD": 542.3,
+          "roi": 1.0846
         },
         "Highest Probability": {
           "captured": 30,
@@ -307,9 +198,9 @@
           "other": 0,
           "hitRate": 0.0,
           "legsRecorded": 150,
-          "legsHit": 74,
-          "legsMiss": 51,
-          "legHitRate": 0.592,
+          "legsHit": 79,
+          "legsMiss": 46,
+          "legHitRate": 0.632,
           "netCAD": -250,
           "roi": -1.0
         },
@@ -321,11 +212,120 @@
           "other": 0,
           "hitRate": 0.08,
           "legsRecorded": 150,
-          "legsHit": 72,
-          "legsMiss": 53,
-          "legHitRate": 0.576,
-          "netCAD": 1756.4,
-          "roi": 7.025600000000001
+          "legsHit": 78,
+          "legsMiss": 47,
+          "legHitRate": 0.624,
+          "netCAD": 792.3,
+          "roi": 3.1692
+        }
+      }
+    },
+    "100x": {
+      "today": {
+        "status": "captured",
+        "captured": 10,
+        "strategies": {
+          "Highest Probability": {
+            "status": "captured",
+            "capturedAt": "2027-01-02T08:05:22.425955-05:00",
+            "siteDataUpdated": "2027-01-02T08:03:02.943527-05:00"
+          },
+          "Balanced": {
+            "status": "captured",
+            "capturedAt": "2027-01-02T08:05:26.305081-05:00",
+            "siteDataUpdated": "2027-01-02T08:03:02.943527-05:00"
+          }
+        }
+      },
+      "yesterday": {
+        "status": "captured",
+        "stats": {
+          "All": {
+            "captured": 10,
+            "hit": 0,
+            "miss": 5,
+            "pending": 0,
+            "other": 5,
+            "hitRate": 0.0,
+            "legsRecorded": 50,
+            "legsHit": 23,
+            "legsMiss": 22,
+            "legHitRate": 0.5111111111111111,
+            "netCAD": -50,
+            "roi": -1.0
+          },
+          "Highest Probability": {
+            "captured": 5,
+            "hit": 0,
+            "miss": 4,
+            "pending": 0,
+            "other": 1,
+            "hitRate": 0.0,
+            "legsRecorded": 25,
+            "legsHit": 12,
+            "legsMiss": 12,
+            "legHitRate": 0.5,
+            "netCAD": -40,
+            "roi": -1.0
+          },
+          "Balanced": {
+            "captured": 5,
+            "hit": 0,
+            "miss": 1,
+            "pending": 0,
+            "other": 4,
+            "hitRate": 0.0,
+            "legsRecorded": 25,
+            "legsHit": 11,
+            "legsMiss": 10,
+            "legHitRate": 0.5238095238095238,
+            "netCAD": -10,
+            "roi": -1.0
+          }
+        }
+      },
+      "allTime": {
+        "All": {
+          "captured": 70,
+          "hit": 2,
+          "miss": 53,
+          "pending": 10,
+          "other": 5,
+          "hitRate": 0.03636363636363636,
+          "legsRecorded": 350,
+          "legsHit": 169,
+          "legsMiss": 126,
+          "legHitRate": 0.5728813559322034,
+          "netCAD": 1456.4,
+          "roi": 2.648
+        },
+        "Highest Probability": {
+          "captured": 35,
+          "hit": 0,
+          "miss": 29,
+          "pending": 5,
+          "other": 1,
+          "hitRate": 0.0,
+          "legsRecorded": 175,
+          "legsHit": 86,
+          "legsMiss": 63,
+          "legHitRate": 0.5771812080536913,
+          "netCAD": -290,
+          "roi": -1.0
+        },
+        "Balanced": {
+          "captured": 35,
+          "hit": 2,
+          "miss": 24,
+          "pending": 5,
+          "other": 4,
+          "hitRate": 0.07692307692307693,
+          "legsRecorded": 175,
+          "legsHit": 83,
+          "legsMiss": 63,
+          "legHitRate": 0.5684931506849316,
+          "netCAD": 1746.4,
+          "roi": 6.716923076923077
         }
       }
     }
