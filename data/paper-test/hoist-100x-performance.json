@@ -4313,8 +4313,8 @@
           "capturedAt": "2027-01-01T08:15:19.739467-05:00",
           "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
           "stakeCAD": 10,
-          "status": "void/unresolved",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Ryan O'Reilly",
@@ -4325,10 +4325,11 @@
               "modelPct": 51,
               "decimalOdds": 2.82,
               "result": null,
-              "status": "unresolved",
+              "status": "void",
               "parlayId": "f92c75b6-cdfb-5595-b1a8-066b92f39934",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020650/right-rail",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020650/right-rail",
+              "voidReason": "Official NHL game scratch; did not dress."
             },
             {
               "player": "JJ Peterka",
@@ -4673,8 +4674,8 @@
           "capturedAt": "2027-01-01T08:15:18.588522-05:00",
           "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
           "stakeCAD": 10,
-          "status": "void/unresolved",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Ryan O'Reilly",
@@ -4685,10 +4686,11 @@
               "modelPct": 51,
               "decimalOdds": 2.82,
               "result": null,
-              "status": "unresolved",
+              "status": "void",
               "parlayId": "1f2da61c-a8c8-595c-9e25-357bc6bcc9ea",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020650/right-rail",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020650/right-rail",
+              "voidReason": "Official NHL game scratch; did not dress."
             },
             {
               "player": "Arseny Gritsyuk",
@@ -4728,8 +4730,8 @@
           "capturedAt": "2027-01-01T08:15:20.352397-05:00",
           "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
           "stakeCAD": 10,
-          "status": "void/unresolved",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Brad Marchand",
@@ -4754,10 +4756,11 @@
               "modelPct": 51,
               "decimalOdds": 2.82,
               "result": null,
-              "status": "unresolved",
+              "status": "void",
               "parlayId": "f83ac22e-1b0e-5abf-8da3-c93747493534",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020650/right-rail",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020650/right-rail",
+              "voidReason": "Official NHL game scratch; did not dress."
             },
             {
               "player": "Beckett Sennecke",
@@ -4797,8 +4800,8 @@
           "capturedAt": "2027-01-01T08:15:22.554906-05:00",
           "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
           "stakeCAD": 10,
-          "status": "void/unresolved",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Brad Marchand",
@@ -4823,10 +4826,11 @@
               "modelPct": 51,
               "decimalOdds": 2.82,
               "result": null,
-              "status": "unresolved",
+              "status": "void",
               "parlayId": "dbd78951-9fd9-55ea-b8dc-8402ec3b65aa",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020650/right-rail",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020650/right-rail",
+              "voidReason": "Official NHL game scratch; did not dress."
             },
             {
               "player": "Tyler Bertuzzi",
@@ -4977,8 +4981,8 @@
           "capturedAt": "2027-01-01T08:15:28.718950-05:00",
           "siteDataUpdated": "2027-01-01T08:14:17.652653-05:00",
           "stakeCAD": 10,
-          "status": "void/unresolved",
-          "netCAD": null,
+          "status": "miss",
+          "netCAD": -10,
           "legs": [
             {
               "player": "Brad Marchand",
@@ -5017,10 +5021,11 @@
               "modelPct": 51,
               "decimalOdds": 2.82,
               "result": null,
-              "status": "unresolved",
+              "status": "void",
               "parlayId": "a5fd766b-dd67-583b-85d0-c8c94930e1d7",
-              "source": null,
-              "evidenceUrl": null
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020650/right-rail",
+              "evidenceUrl": "https://api-web.nhle.com/v1/gamecenter/2026020650/right-rail",
+              "voidReason": "Official NHL game scratch; did not dress."
             },
             {
               "player": "JJ Peterka",
@@ -5961,5 +5966,6 @@
       "Balanced": "balanced"
     }
   },
-  "historyPolicy": "Unified recorded performance includes the Dec 28 manual capture; preserve the actual approximate capture time, original GUIDs and all verified grades. The separate Dec 28 source archive is reference only; do not count it again. Future scheduled captures remain pregame."
+  "historyPolicy": "Unified recorded performance includes the Dec 28 manual capture; preserve the actual approximate capture time, original GUIDs and all verified grades. The separate Dec 28 source archive is reference only; do not count it again. Future scheduled captures remain pregame.",
+  "voidSettlementPolicy": "Verified NHL scratches are void legs. If every leg has a verified hit, miss or void status, a miss settles the parlay as a loss. All-void parlays have zero net and are excluded from settled ROI. All-hit remaining legs with a void are excluded until adjusted combined odds can be verified. Original captured odds and GUIDs are retained."
 }

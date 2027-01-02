@@ -5159,5 +5159,6 @@
       "Balanced": "balanced"
     }
   },
-  "historyPolicy": "Unified recorded performance includes the Dec 28 manual capture; preserve the actual approximate capture time, original GUIDs and all verified grades. The separate Dec 28 source archive is reference only; do not count it again. Future scheduled captures remain pregame."
+  "historyPolicy": "Unified recorded performance includes the Dec 28 manual capture; preserve the actual approximate capture time, original GUIDs and all verified grades. The separate Dec 28 source archive is reference only; do not count it again. Future scheduled captures remain pregame.",
+  "voidSettlementPolicy": "Verified NHL scratches are void legs. If every leg has a verified hit, miss or void status, a miss settles the parlay as a loss. All-void parlays have zero net and are excluded from settled ROI. All-hit remaining legs with a void are excluded until adjusted combined odds can be verified. Original captured odds and GUIDs are retained."
 }

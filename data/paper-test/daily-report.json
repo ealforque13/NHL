@@ -25,15 +25,17 @@
           "All": {
             "captured": 10,
             "hit": 0,
-            "miss": 9,
+            "miss": 10,
             "pending": 0,
-            "other": 1,
+            "other": 0,
             "hitRate": 0.0,
             "legsRecorded": 50,
             "legsHit": 29,
             "legsMiss": 20,
+            "legsVoid": 1,
+            "legsUnresolved": 0,
             "legHitRate": 0.5918367346938775,
-            "netCAD": -90,
+            "netCAD": -100,
             "roi": -1.0
           },
           "Highest Probability": {
@@ -46,6 +48,8 @@
             "legsRecorded": 25,
             "legsHit": 16,
             "legsMiss": 9,
+            "legsVoid": 0,
+            "legsUnresolved": 0,
             "legHitRate": 0.64,
             "netCAD": -50,
             "roi": -1.0
@@ -53,15 +57,17 @@
           "Balanced": {
             "captured": 5,
             "hit": 0,
-            "miss": 4,
+            "miss": 5,
             "pending": 0,
-            "other": 1,
+            "other": 0,
             "hitRate": 0.0,
             "legsRecorded": 25,
             "legsHit": 13,
             "legsMiss": 11,
+            "legsVoid": 1,
+            "legsUnresolved": 0,
             "legHitRate": 0.5416666666666666,
-            "netCAD": -40,
+            "netCAD": -50,
             "roi": -1.0
           }
         }
@@ -70,16 +76,18 @@
         "All": {
           "captured": 70,
           "hit": 9,
-          "miss": 50,
+          "miss": 51,
           "pending": 10,
-          "other": 1,
-          "hitRate": 0.15254237288135594,
+          "other": 0,
+          "hitRate": 0.15,
           "legsRecorded": 350,
           "legsHit": 211,
           "legsMiss": 88,
+          "legsVoid": 1,
+          "legsUnresolved": 0,
           "legHitRate": 0.705685618729097,
-          "netCAD": 337.3,
-          "roi": 0.5716949152542373
+          "netCAD": 327.3,
+          "roi": 0.5455
         },
         "Highest Probability": {
           "captured": 35,
@@ -91,6 +99,8 @@
           "legsRecorded": 175,
           "legsHit": 110,
           "legsMiss": 40,
+          "legsVoid": 0,
+          "legsUnresolved": 0,
           "legHitRate": 0.7333333333333333,
           "netCAD": 319.6,
           "roi": 1.0653333333333335
@@ -98,16 +108,18 @@
         "Balanced": {
           "captured": 35,
           "hit": 3,
-          "miss": 26,
+          "miss": 27,
           "pending": 5,
-          "other": 1,
-          "hitRate": 0.10344827586206896,
+          "other": 0,
+          "hitRate": 0.1,
           "legsRecorded": 175,
           "legsHit": 101,
           "legsMiss": 48,
+          "legsVoid": 1,
+          "legsUnresolved": 0,
           "legHitRate": 0.6778523489932886,
-          "netCAD": 17.7,
-          "roi": 0.06103448275862069
+          "netCAD": 7.7,
+          "roi": 0.025666666666666667
         }
       }
     },
@@ -141,6 +153,8 @@
             "legsRecorded": 50,
             "legsHit": 35,
             "legsMiss": 15,
+            "legsVoid": 0,
+            "legsUnresolved": 0,
             "legHitRate": 0.7,
             "netCAD": -100,
             "roi": -1.0
@@ -155,6 +169,8 @@
             "legsRecorded": 25,
             "legsHit": 18,
             "legsMiss": 7,
+            "legsVoid": 0,
+            "legsUnresolved": 0,
             "legHitRate": 0.72,
             "netCAD": -50,
             "roi": -1.0
@@ -169,6 +185,8 @@
             "legsRecorded": 25,
             "legsHit": 17,
             "legsMiss": 8,
+            "legsVoid": 0,
+            "legsUnresolved": 0,
             "legHitRate": 0.68,
             "netCAD": -50,
             "roi": -1.0
@@ -186,6 +204,8 @@
           "legsRecorded": 300,
           "legsHit": 157,
           "legsMiss": 93,
+          "legsVoid": 0,
+          "legsUnresolved": 0,
           "legHitRate": 0.628,
           "netCAD": 542.3,
           "roi": 1.0846
@@ -200,6 +220,8 @@
           "legsRecorded": 150,
           "legsHit": 79,
           "legsMiss": 46,
+          "legsVoid": 0,
+          "legsUnresolved": 0,
           "legHitRate": 0.632,
           "netCAD": -250,
           "roi": -1.0
@@ -214,6 +236,8 @@
           "legsRecorded": 150,
           "legsHit": 78,
           "legsMiss": 47,
+          "legsVoid": 0,
+          "legsUnresolved": 0,
           "legHitRate": 0.624,
           "netCAD": 792.3,
           "roi": 3.1692
@@ -243,43 +267,49 @@
           "All": {
             "captured": 10,
             "hit": 0,
-            "miss": 5,
+            "miss": 10,
             "pending": 0,
-            "other": 5,
+            "other": 0,
             "hitRate": 0.0,
             "legsRecorded": 50,
             "legsHit": 23,
             "legsMiss": 22,
+            "legsVoid": 5,
+            "legsUnresolved": 0,
             "legHitRate": 0.5111111111111111,
-            "netCAD": -50,
+            "netCAD": -100,
             "roi": -1.0
           },
           "Highest Probability": {
             "captured": 5,
             "hit": 0,
-            "miss": 4,
+            "miss": 5,
             "pending": 0,
-            "other": 1,
+            "other": 0,
             "hitRate": 0.0,
             "legsRecorded": 25,
             "legsHit": 12,
             "legsMiss": 12,
+            "legsVoid": 1,
+            "legsUnresolved": 0,
             "legHitRate": 0.5,
-            "netCAD": -40,
+            "netCAD": -50,
             "roi": -1.0
           },
           "Balanced": {
             "captured": 5,
             "hit": 0,
-            "miss": 1,
+            "miss": 5,
             "pending": 0,
-            "other": 4,
+            "other": 0,
             "hitRate": 0.0,
             "legsRecorded": 25,
             "legsHit": 11,
             "legsMiss": 10,
+            "legsVoid": 4,
+            "legsUnresolved": 0,
             "legHitRate": 0.5238095238095238,
-            "netCAD": -10,
+            "netCAD": -50,
             "roi": -1.0
           }
         }
@@ -288,44 +318,50 @@
         "All": {
           "captured": 70,
           "hit": 2,
-          "miss": 53,
+          "miss": 58,
           "pending": 10,
-          "other": 5,
-          "hitRate": 0.03636363636363636,
+          "other": 0,
+          "hitRate": 0.03333333333333333,
           "legsRecorded": 350,
           "legsHit": 169,
           "legsMiss": 126,
+          "legsVoid": 5,
+          "legsUnresolved": 0,
           "legHitRate": 0.5728813559322034,
-          "netCAD": 1456.4,
-          "roi": 2.648
+          "netCAD": 1406.4,
+          "roi": 2.3440000000000003
         },
         "Highest Probability": {
           "captured": 35,
           "hit": 0,
-          "miss": 29,
+          "miss": 30,
           "pending": 5,
-          "other": 1,
+          "other": 0,
           "hitRate": 0.0,
           "legsRecorded": 175,
           "legsHit": 86,
           "legsMiss": 63,
+          "legsVoid": 1,
+          "legsUnresolved": 0,
           "legHitRate": 0.5771812080536913,
-          "netCAD": -290,
+          "netCAD": -300,
           "roi": -1.0
         },
         "Balanced": {
           "captured": 35,
           "hit": 2,
-          "miss": 24,
+          "miss": 28,
           "pending": 5,
-          "other": 4,
-          "hitRate": 0.07692307692307693,
+          "other": 0,
+          "hitRate": 0.06666666666666667,
           "legsRecorded": 175,
           "legsHit": 83,
           "legsMiss": 63,
+          "legsVoid": 4,
+          "legsUnresolved": 0,
           "legHitRate": 0.5684931506849316,
-          "netCAD": 1746.4,
-          "roi": 6.716923076923077
+          "netCAD": 1706.4,
+          "roi": 5.688000000000001
         }
       }
     }
