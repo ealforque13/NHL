@@ -1,11 +1,11 @@
 {
   "team": "CGY",
   "teamName": "Calgary Flames",
-  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38909/CGY_Frnt.png",
+  "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3927/CGY_Frnt.png",
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2027-01-01T15:51:33.358Z",
   "sourceDescription": "Last Game (2026-12-31)",
-  "cachedAtUTC": "2027-01-02T10:12:00.474218+00:00",
+  "cachedAtUTC": "2027-01-02T17:04:28.872324+00:00",
   "forwards": [
     [
       {
@@ -125,12 +125,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Adam Klapka",
-        "number": 43,
+        "name": "Alex Gallant",
+        "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34398,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34398/CGY_43__Klapka.png",
+        "sourcePlayerId": 3927,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3927/CGY_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -437,6 +437,16 @@
       "sourcePlayerId": 32944,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32944/CGY_1__Cooley.png",
       "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Adam Klapka",
+      "number": 43,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 34398,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34398/CGY_43__Klapka.png",
+      "injuryStatus": "ir",
       "gameTimeDecision": false
     }
   ]

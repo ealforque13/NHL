@@ -5,7 +5,7 @@
   "source": "Daily Faceoff",
   "sourceUpdatedAt": "2027-01-01T15:48:16.347Z",
   "sourceDescription": "Last Game (2026-12-31)",
-  "cachedAtUTC": "2027-01-02T10:12:04.793482+00:00",
+  "cachedAtUTC": "2027-01-02T17:04:33.057521+00:00",
   "forwards": [
     [
       {
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Scott Wedgewood",
-      "number": 41,
+      "name": "Ilya Nabokov",
+      "number": 30,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 1873,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1873/COL_41_Wedgewood.png",
+      "sourcePlayerId": 38460,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38460/COL_30__Nabokov.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Ilya Nabokov",
-      "number": 30,
+      "name": "Scott Wedgewood",
+      "number": 41,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 38460,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38460/COL_30__Nabokov.png",
+      "sourcePlayerId": 1873,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1873/COL_41_Wedgewood.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

@@ -3,9 +3,9 @@
   "teamName": "Dallas Stars",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32796/DAL_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2027-01-01T16:00:46.053Z",
-  "sourceDescription": "Last Game (2026-12-31)",
-  "cachedAtUTC": "2027-01-02T10:12:06.946577+00:00",
+  "sourceUpdatedAt": "2027-01-02T16:39:42.828Z",
+  "sourceDescription": "Robert Tiffin",
+  "cachedAtUTC": "2027-01-02T17:04:35.173357+00:00",
   "forwards": [
     [
       {
@@ -29,14 +29,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Joel Kiviranta",
-        "number": 94,
+        "name": "Arttu Hyry",
+        "number": 25,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 31187,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31187/DAL_22_Kiviranta.png",
+        "sourcePlayerId": 38114,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38114/DAL_25__Hyry.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       }
     ],
     [
@@ -73,12 +73,12 @@
     ],
     [
       {
-        "name": "Oskar Back",
-        "number": 10,
+        "name": "Joel Kiviranta",
+        "number": 94,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 29109,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29109/DAL_10_Back.png",
+        "sourcePlayerId": 31187,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31187/DAL_22_Kiviranta.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -115,22 +115,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Matthew Seminoff",
-        "number": null,
+        "name": "Oskar Back",
+        "number": 10,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 32796,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32796/DAL_Frnt.png",
+        "sourcePlayerId": 29109,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29109/DAL_10_Back.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Dylan Hryckowian",
+        "name": "Matthew Seminoff",
         "number": null,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 34235,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/34235/DAL_Frnt.png",
+        "sourcePlayerId": 32796,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32796/DAL_Frnt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -139,12 +139,12 @@
   "defense": [
     [
       {
-        "name": "Thomas Harley",
-        "number": 55,
+        "name": "Esa Lindell",
+        "number": 23,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 29213,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29213/DAL_55_Harley.png",
+        "sourcePlayerId": 2517,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2517/DAL_23_Lindell.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -161,12 +161,12 @@
     ],
     [
       {
-        "name": "Esa Lindell",
-        "number": 23,
+        "name": "Thomas Harley",
+        "number": 55,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2517,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2517/DAL_23_Lindell.png",
+        "sourcePlayerId": 29213,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29213/DAL_55_Harley.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -365,14 +365,14 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Oskar Back",
-        "number": 10,
+        "name": "Arttu Hyry",
+        "number": 25,
         "position": "SK2",
         "positionName": "Skater 2",
-        "sourcePlayerId": 29109,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29109/DAL_10_Back.png",
+        "sourcePlayerId": 38114,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38114/DAL_25__Hyry.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Lian Bichsel",
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Jake Oettinger",
-      "number": 29,
+      "name": "Casey DeSmith",
+      "number": 1,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 2813,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2813/DAL_29_Oettinger.png",
+      "sourcePlayerId": 2572,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2572/DAL_1_DeSmith.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Casey DeSmith",
-      "number": 1,
+      "name": "Cal Petersen",
+      "number": null,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2572,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2572/DAL_1_DeSmith.png",
+      "sourcePlayerId": 2819,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2819/DAL_Frnt.webp",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
@@ -442,8 +442,8 @@
     {
       "name": "Radek Faksa",
       "number": 12,
-      "position": "IR5",
-      "positionName": "Injured Reserve 5",
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
       "sourcePlayerId": 1989,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1989/DAL_12_Faksa.png",
       "injuryStatus": "ir",
@@ -452,20 +452,30 @@
     {
       "name": "Jason Robertson",
       "number": 21,
-      "position": "IR6",
-      "positionName": "Injured Reserve 6",
+      "position": "IR4",
+      "positionName": "Injured Reserve 4",
       "sourcePlayerId": 2793,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2793/DAL_21_Robertson.png",
-      "injuryStatus": "dtd",
+      "injuryStatus": "out",
       "gameTimeDecision": false
     },
     {
       "name": "Arttu Hyry",
       "number": 25,
-      "position": "IR8",
-      "positionName": "Injured Reserve 8",
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
       "sourcePlayerId": 38114,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38114/DAL_25__Hyry.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Jake Oettinger",
+      "number": 29,
+      "position": "IR6",
+      "positionName": "Injured Reserve 6",
+      "sourcePlayerId": 2813,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2813/DAL_29_Oettinger.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

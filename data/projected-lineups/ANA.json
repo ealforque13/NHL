@@ -3,9 +3,9 @@
   "teamName": "Anaheim Ducks",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38824/ANA_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2027-01-01T20:42:38.992Z",
-  "sourceDescription": "Zach Cavanagh",
-  "cachedAtUTC": "2027-01-02T10:11:49.671412+00:00",
+  "sourceUpdatedAt": "2027-01-02T14:23:03.693Z",
+  "sourceDescription": "Last Game (2027-01-01)",
+  "cachedAtUTC": "2027-01-02T17:04:18.292096+00:00",
   "forwards": [
     [
       {
@@ -48,7 +48,7 @@
         "sourcePlayerId": 1877,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1877/ANA_17_Killorn_2_.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Mikael Granlund",
@@ -266,7 +266,7 @@
         "sourcePlayerId": 1877,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1877/ANA_17_Killorn_2_.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Ryan Poehling",
@@ -330,7 +330,7 @@
         "sourcePlayerId": 1877,
         "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1877/ANA_17_Killorn_2_.png",
         "injuryStatus": null,
-        "gameTimeDecision": false
+        "gameTimeDecision": true
       },
       {
         "name": "Jackson Lacombe",
@@ -456,6 +456,16 @@
       "positionName": "Injured Reserve 4",
       "sourcePlayerId": 3837,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3837/ANA_33_Husso.png",
+      "injuryStatus": "dtd",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Alex Killorn",
+      "number": 17,
+      "position": "IR5",
+      "positionName": "Injured Reserve 5",
+      "sourcePlayerId": 1877,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1877/ANA_17_Killorn_2_.png",
       "injuryStatus": "dtd",
       "gameTimeDecision": false
     }

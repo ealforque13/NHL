@@ -3,9 +3,9 @@
   "teamName": "New Jersey Devils",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29791/NJD_Frnt.webp",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2027-01-01T20:56:53.736Z",
-  "sourceDescription": "New Jersey Devils",
-  "cachedAtUTC": "2027-01-02T10:12:22.065961+00:00",
+  "sourceUpdatedAt": "2027-01-02T14:21:22.619Z",
+  "sourceDescription": "Last Game (2027-01-01)",
+  "cachedAtUTC": "2027-01-02T17:04:49.892869+00:00",
   "forwards": [
     [
       {
@@ -207,12 +207,12 @@
   "powerPlay": [
     [
       {
-        "name": "Jesper Bratt",
-        "number": 63,
+        "name": "Arseny Gritsyuk",
+        "number": 81,
         "position": "SK1",
         "positionName": "Skater 1",
-        "sourcePlayerId": 2845,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2845/NJD_63_Bratt.png",
+        "sourcePlayerId": 30695,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30695/NJD_81_Gritsyuk.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Arseny Gritsyuk",
-        "number": 81,
+        "name": "Jesper Bratt",
+        "number": 63,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 30695,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/30695/NJD_81_Gritsyuk.png",
+        "sourcePlayerId": 2845,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2845/NJD_63_Bratt.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Connor Hellebuyck",
-      "number": 37,
+      "name": "Jake Allen",
+      "number": 34,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 2465,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2465/NJD_37__Hellebuyck.png",
+      "sourcePlayerId": 1305,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1305/NJD_34_Allen.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Jake Allen",
-      "number": 34,
+      "name": "Connor Hellebuyck",
+      "number": 37,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 1305,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1305/NJD_34_Allen.png",
+      "sourcePlayerId": 2465,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2465/NJD_37__Hellebuyck.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

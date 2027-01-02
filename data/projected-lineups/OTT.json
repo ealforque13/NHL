@@ -3,9 +3,9 @@
   "teamName": "Ottawa Senators",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2027-01-01T15:27:03.987Z",
-  "sourceDescription": "Last Game (2026-12-31)",
-  "cachedAtUTC": "2027-01-02T10:12:30.700960+00:00",
+  "sourceUpdatedAt": "2027-01-02T15:50:19.409Z",
+  "sourceDescription": "@Senatorst",
+  "cachedAtUTC": "2027-01-02T17:04:58.465894+00:00",
   "forwards": [
     [
       {
@@ -93,12 +93,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Claude Giroux",
-        "number": 28,
+        "name": "Philip Tomasino",
+        "number": 53,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 1126,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1126/OTT_28_Giroux.png",
+        "sourcePlayerId": 29220,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29220/OTT_62__Tomasino.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -279,22 +279,22 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Claude Giroux",
-        "number": 28,
+        "name": "Dylan Cozens",
+        "number": 24,
         "position": "SK3",
         "positionName": "Skater 3",
-        "sourcePlayerId": 1126,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1126/OTT_28_Giroux.png",
+        "sourcePlayerId": 28444,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28444/OTT_24_Cozens.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Dylan Cozens",
-        "number": 24,
+        "name": "Fabian Zetterlund",
+        "number": 20,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 28444,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28444/OTT_24_Cozens.png",
+        "sourcePlayerId": 28130,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28130/OTT_20_Zetterlund.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -437,6 +437,16 @@
       "sourcePlayerId": 3911,
       "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/3911/OTT_37__Foegele.png",
       "injuryStatus": "out",
+      "gameTimeDecision": false
+    },
+    {
+      "name": "Claude Giroux",
+      "number": 28,
+      "position": "IR3",
+      "positionName": "Injured Reserve 3",
+      "sourcePlayerId": 1126,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1126/OTT_28_Giroux.png",
+      "injuryStatus": "dtd",
       "gameTimeDecision": false
     }
   ]

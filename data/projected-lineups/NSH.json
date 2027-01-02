@@ -3,18 +3,18 @@
   "teamName": "Nashville Predators",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2027-01-01T18:43:09.892Z",
-  "sourceDescription": "Brooks Bratten",
-  "cachedAtUTC": "2027-01-02T10:12:24.219898+00:00",
+  "sourceUpdatedAt": "2027-01-02T14:15:56.175Z",
+  "sourceDescription": "Last Game (2027-01-01)",
+  "cachedAtUTC": "2027-01-02T17:04:52.142229+00:00",
   "forwards": [
     [
       {
-        "name": "Ross Colton",
-        "number": 79,
+        "name": "Alex Kerfoot",
+        "number": 14,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 27086,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
+        "sourcePlayerId": 2833,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2833/NSH_14__Kerfoot.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -29,12 +29,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Reid Schaefer",
-        "number": 49,
+        "name": "Jonathan Marchessault",
+        "number": 81,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 32867,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32867/NSH_49__Schaefer.png",
+        "sourcePlayerId": 2399,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2399/NSH_81_Marchessault.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
@@ -83,34 +83,34 @@
         "gameTimeDecision": false
       },
       {
-        "name": "Alex Kerfoot",
-        "number": 14,
+        "name": "Reid Schaefer",
+        "number": 49,
         "position": "C",
         "positionName": "Center",
-        "sourcePlayerId": 2833,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2833/NSH_14__Kerfoot.png",
+        "sourcePlayerId": 32867,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/32867/NSH_49__Schaefer.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
       {
-        "name": "Jonathan Marchessault",
-        "number": 81,
+        "name": "Nino Niederreiter",
+        "number": 62,
         "position": "RW",
         "positionName": "Right Wing",
-        "sourcePlayerId": 2399,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2399/NSH_81_Marchessault.png",
+        "sourcePlayerId": 1553,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_28__Niederreiter.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       }
     ],
     [
       {
-        "name": "Nino Niederreiter",
-        "number": 62,
+        "name": "Ross Colton",
+        "number": 79,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 1553,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1553/NSH_28__Niederreiter.png",
+        "sourcePlayerId": 27086,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/27086/NSH_79__Colton.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Justus Annunen",
-      "number": 29,
+      "name": "Juuse Saros",
+      "number": 74,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 29146,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29146/NSH_29_Annunen.png",
+      "sourcePlayerId": 2557,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2557/NSH_74_Saros.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Juuse Saros",
-      "number": 74,
+      "name": "Justus Annunen",
+      "number": 29,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 2557,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2557/NSH_74_Saros.png",
+      "sourcePlayerId": 29146,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29146/NSH_29_Annunen.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

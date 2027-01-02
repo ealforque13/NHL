@@ -3,18 +3,18 @@
   "teamName": "Boston Bruins",
   "teamFrontJerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/38457/BOS_Frnt.png",
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2027-01-01T19:46:36.343Z",
-  "sourceDescription": "@NHLBruins",
-  "cachedAtUTC": "2027-01-02T10:11:51.828230+00:00",
+  "sourceUpdatedAt": "2027-01-02T14:17:00.650Z",
+  "sourceDescription": "Last Game (2027-01-01)",
+  "cachedAtUTC": "2027-01-02T17:04:20.398229+00:00",
   "forwards": [
     [
       {
-        "name": "Morgan Geekie",
-        "number": 39,
+        "name": "JJ Peterka",
+        "number": 10,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 28001,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28001/BOS_39_Geekie.png",
+        "sourcePlayerId": 31777,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31777/BOS_10_Peterka.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -41,12 +41,12 @@
     ],
     [
       {
-        "name": "JJ Peterka",
-        "number": 10,
+        "name": "Morgan Geekie",
+        "number": 39,
         "position": "LW",
         "positionName": "Left Wing",
-        "sourcePlayerId": 31777,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/31777/BOS_10_Peterka.png",
+        "sourcePlayerId": 28001,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28001/BOS_39_Geekie.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -289,12 +289,12 @@
         "gameTimeDecision": false
       },
       {
-        "name": "David Pastrnak",
-        "number": 88,
+        "name": "Matthew Poitras",
+        "number": 51,
         "position": "SK4",
         "positionName": "Skater 4",
-        "sourcePlayerId": 2376,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2376/BOS_88_Pastrnak.png",
+        "sourcePlayerId": 33196,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/33196/BOS_51_Poitras.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Jeremy Swayman",
-      "number": 1,
+      "name": "Michael DiPietro",
+      "number": 80,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 28098,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28098/BOS_1_Swayman.png",
+      "sourcePlayerId": 4771,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4771/BOS_80_DiPietro.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Michael DiPietro",
-      "number": 80,
+      "name": "Jeremy Swayman",
+      "number": 1,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 4771,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/4771/BOS_80_DiPietro.png",
+      "sourcePlayerId": 28098,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/28098/BOS_1_Swayman.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }

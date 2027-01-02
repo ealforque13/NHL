@@ -3,9 +3,9 @@
   "teamName": "Columbus Blue Jackets",
   "teamFrontJerseyUrl": null,
   "source": "Daily Faceoff",
-  "sourceUpdatedAt": "2027-01-01T15:39:37.462Z",
-  "sourceDescription": "Last Game (2026-12-31)",
-  "cachedAtUTC": "2027-01-02T10:11:58.302865+00:00",
+  "sourceUpdatedAt": "2027-01-02T15:36:20.186Z",
+  "sourceDescription": "Mark Scheig",
+  "cachedAtUTC": "2027-01-02T17:04:26.766528+00:00",
   "forwards": [
     [
       {
@@ -183,12 +183,12 @@
     ],
     [
       {
-        "name": "Dante Fabbro",
-        "number": 15,
+        "name": "Jake Christiansen",
+        "number": 2,
         "position": "LD",
         "positionName": "Left Defense",
-        "sourcePlayerId": 2651,
-        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/2651/CBJ_15_Fabbro.png",
+        "sourcePlayerId": 25394,
+        "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/25394/CBJ_2_Christiansen.png",
         "injuryStatus": null,
         "gameTimeDecision": false
       },
@@ -398,22 +398,22 @@
   ],
   "goalies": [
     {
-      "name": "Cam Talbot",
-      "number": 33,
+      "name": "Jet Greaves",
+      "number": null,
       "position": "G1",
       "positionName": "Starting Goalie",
-      "sourcePlayerId": 1059,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1059/CBJ_33__Talbot.png",
+      "sourcePlayerId": 29751,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29751/CBJ_73__Greaves.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     },
     {
-      "name": "Jet Greaves",
-      "number": null,
+      "name": "Cam Talbot",
+      "number": 33,
       "position": "G2",
       "positionName": "Backup Goalie",
-      "sourcePlayerId": 29751,
-      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/29751/CBJ_73__Greaves.png",
+      "sourcePlayerId": 1059,
+      "jerseyUrl": "https://api.dailyfaceoff.com/uploads/player/jersey/1059/CBJ_33__Talbot.png",
       "injuryStatus": null,
       "gameTimeDecision": false
     }
